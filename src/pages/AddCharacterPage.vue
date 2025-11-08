@@ -48,12 +48,14 @@
 
 <script setup>
 import { ref } from 'vue'
-import { useRouter } from 'vue-router'
+import { useRouter, useRoute } from 'vue-router'
 import { addCharacter } from 'src/api/character'
 
 const router = useRouter()
+const route = useRoute()
 
-const symbol = ref('')
+// prefill if symbol passed from search
+const symbol = ref(route.query.symbol || '')
 const pinyin = ref('')
 const meaning = ref('')
 const radical = ref('')
