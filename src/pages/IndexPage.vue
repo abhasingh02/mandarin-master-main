@@ -2,19 +2,24 @@
   <q-page class="q-pa-md">
     <div class="text-h5 q-mb-md text-center">📘 Mandarin Dictionary Builder</div>
 
-    <q-input v-model="search" label="Search by symbol or meaning" outlined dense class="q-mb-md">
+    <!-- Search input -->
+    <q-input
+      v-model="search"
+      label="Search or type a Chinese symbol (汉字)"
+      outlined
+      dense
+      class="q-mb-md"
+      @keyup.enter="searchSymbol"
+    >
       <template v-slot:append>
-        <q-icon name="search" />
+        <q-icon name="search" class="cursor-pointer" @click="searchSymbol" />
       </template>
     </q-input>
 
     <q-btn color="primary" icon="add" label="Add New Symbol" class="q-mb-md" @click="addNew" />
 
-    <div v-if="filtered.length === 0" class="text-grey text-center q-mt-lg">
-      No matching symbols found.
-    </div>
-
-    <div class="row q-col-gutter-md justify-center">
+    <!-- Cards -->
+    <div class="row q-col-gutter-md justify-center" v-if="filtered.length > 0">
       <q-card
         v-for="char in filtered"
         :key="char.symbol"
@@ -28,6 +33,20 @@
         </q-card-section>
       </q-card>
     </div>
+
+    <!-- ✅ QDialog must be inside template root (QPage) -->
+    <q-dialog v-model="showDialog" persistent>
+      <q-card>
+        <q-card-section class="text-h6"> Symbol "{{ search }}" not found </q-card-section>
+
+        <q-card-section> Do you want to add this new symbol to your dictionary? </q-card-section>
+
+        <q-card-actions align="right">
+          <q-btn flat label="No" color="negative" v-close-popup />
+          <q-btn flat label="Yes" color="primary" @click="addSymbol" />
+        </q-card-actions>
+      </q-card>
+    </q-dialog>
   </q-page>
 </template>
 
@@ -37,8 +56,10 @@ import { useRouter } from 'vue-router'
 import { loadCharacters } from 'src/api/character'
 
 const router = useRouter()
+
 const search = ref('')
 const characters = ref(loadCharacters())
+const showDialog = ref(false)
 
 const filtered = computed(() => {
   if (!search.value) return characters.value
@@ -54,7 +75,26 @@ function addNew() {
 }
 
 function goToDetail(symbol) {
+  console.log('symbol', symbol)
+
   router.push(`/char/${symbol}`)
+}
+
+function searchSymbol() {
+  if (!search.value.trim()) return
+  const symbol = search.value.trim()
+  const match = characters.value.find((c) => c.symbol === symbol)
+
+  if (match) {
+    goToDetail(symbol)
+  } else {
+    showDialog.value = true // ✅ Opens QDialog
+  }
+}
+
+function addSymbol() {
+  showDialog.value = false
+  router.push({ path: '/add', query: { symbol: search.value.trim() } })
 }
 </script>
 
