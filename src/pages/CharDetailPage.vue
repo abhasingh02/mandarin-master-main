@@ -10,7 +10,7 @@
       <img v-if="details.image" :src="details.image" class="q-mb-md" style="max-height: 150px" />
       <div class="text-h2">{{ details.symbol }}</div>
       <div class="text-h5 text-primary">{{ details.pinyin }}</div>
-      <div class="text-body1 q-mb-md">{{ details.meaning }}</div>
+      <div class="text-body1 q-mb-md" v-html="details.meaning"></div>
 
       <q-separator class="q-my-md" />
       <div>Radical: {{ details.radical }}</div>
