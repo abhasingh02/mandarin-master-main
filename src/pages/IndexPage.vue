@@ -2,7 +2,6 @@
   <q-page class="q-pa-md">
     <div class="text-h5 q-mb-md text-center">📘 Mandarin Dictionary Builder</div>
 
-    <!-- Search input -->
     <q-input
       v-model="search"
       label="Search or type a Chinese symbol (汉字)"
@@ -18,7 +17,13 @@
 
     <q-btn color="primary" icon="add" label="Add New Symbol" class="q-mb-md" @click="addNew" />
 
-    <!-- Cards -->
+    <div v-if="filtered.length === 0 && !search">
+      <div class="text-grey text-center q-mt-xl">
+        No characters yet.<br />
+        Click <b>Add New Symbol</b> to start.
+      </div>
+    </div>
+
     <div class="row q-col-gutter-md justify-center" v-if="filtered.length > 0">
       <q-card
         v-for="char in filtered"
@@ -34,67 +39,72 @@
       </q-card>
     </div>
 
-    <!-- ✅ QDialog must be inside template root (QPage) -->
-    <q-dialog v-model="showDialog" persistent>
-      <q-card>
-        <q-card-section class="text-h6"> Symbol "{{ search }}" not found </q-card-section>
-
-        <q-card-section> Do you want to add this new symbol to your dictionary? </q-card-section>
-
-        <q-card-actions align="right">
-          <q-btn flat label="No" color="negative" v-close-popup />
-          <q-btn flat label="Yes" color="primary" @click="addSymbol" />
-        </q-card-actions>
-      </q-card>
-    </q-dialog>
+    <!-- Use the reusable dialog -->
+    <NewCharDialog v-model="showDialog" :symbol="search" @confirm="addSymbol" />
   </q-page>
 </template>
 
-<script setup>
+<script>
 import { ref, computed } from 'vue'
 import { useRouter } from 'vue-router'
 import { loadCharacters } from 'src/api/character'
+import NewCharDialog from 'src/components/NewCharDialog.vue'
 
-const router = useRouter()
+export default {
+  name: 'IndexPage',
+  components: {
+    NewCharDialog,
+  },
+  setup() {
+    const router = useRouter()
+    const search = ref('')
+    const characters = ref(loadCharacters())
+    const showDialog = ref(false)
 
-const search = ref('')
-const characters = ref(loadCharacters())
-const showDialog = ref(false)
+    const filtered = computed(() => {
+      if (!search.value) return characters.value
+      return characters.value.filter(
+        (c) =>
+          c.symbol.includes(search.value) ||
+          c.meaning.toLowerCase().includes(search.value.toLowerCase()),
+      )
+    })
 
-const filtered = computed(() => {
-  if (!search.value) return characters.value
-  return characters.value.filter(
-    (c) =>
-      c.symbol.includes(search.value) ||
-      c.meaning.toLowerCase().includes(search.value.toLowerCase()),
-  )
-})
+    function addNew() {
+      router.push('/add')
+    }
 
-function addNew() {
-  router.push('/add')
-}
+    function goToDetail(symbol) {
+      router.push(`/char/${symbol}`)
+    }
 
-function goToDetail(symbol) {
-  console.log('symbol', symbol)
+    function searchSymbol() {
+      if (!search.value.trim()) return
+      const symbol = search.value.trim()
+      const match = characters.value.find((c) => c.symbol === symbol)
 
-  router.push(`/char/${symbol}`)
-}
+      if (match) {
+        goToDetail(symbol)
+      } else {
+        showDialog.value = true
+      }
+    }
 
-function searchSymbol() {
-  if (!search.value.trim()) return
-  const symbol = search.value.trim()
-  const match = characters.value.find((c) => c.symbol === symbol)
+    function addSymbol() {
+      showDialog.value = false
+      router.push({ path: '/add', query: { symbol: search.value.trim() } })
+    }
 
-  if (match) {
-    goToDetail(symbol)
-  } else {
-    showDialog.value = true // ✅ Opens QDialog
-  }
-}
-
-function addSymbol() {
-  showDialog.value = false
-  router.push({ path: '/add', query: { symbol: search.value.trim() } })
+    return {
+      search,
+      showDialog,
+      filtered,
+      addNew,
+      goToDetail,
+      searchSymbol,
+      addSymbol,
+    }
+  },
 }
 </script>
 
