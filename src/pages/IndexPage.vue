@@ -16,6 +16,8 @@
     </q-input>
 
     <q-btn color="primary" icon="add" label="Add New Symbol" class="q-mb-md" @click="addNew" />
+    <br />
+    <br />
 
     <div v-if="filtered.length === 0 && !search">
       <div class="text-grey text-center q-mt-xl">
@@ -32,9 +34,7 @@
         @click="goToDetail(char.symbol)"
       >
         <q-card-section>
-          <q-img v-if="char.image" :src="char.image" style="height: 80px; width: auto" />
           <div class="text-h4">{{ char.symbol }}</div>
-          <div class="text-caption text-grey">{{ char.meaning }}</div>
         </q-card-section>
       </q-card>
     </div>
