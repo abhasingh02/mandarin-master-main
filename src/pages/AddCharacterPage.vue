@@ -26,18 +26,17 @@
           <q-input v-model="ex.meaning" label="Meaning" outlined />
         </div>
         <div class="col-auto flex items-center">
-          <q-btn dense flat icon="delete" color="negative" @click="removeExample(i)" />
+          <q-btn
+            v-if="i < examples.length - 1"
+            dense
+            flat
+            icon="delete"
+            color="negative"
+            @click="removeExample(i)"
+          />
+          <q-btn v-else dense flat icon="add" color="negative" @click="addExample(ex)" />
         </div>
       </div>
-
-      <q-btn
-        flat
-        icon="add"
-        color="primary"
-        label="Add Example"
-        @click="addExample"
-        class="q-mb-md"
-      />
 
       <div class="text-center">
         <q-btn label="Save Character" color="primary" type="submit" />
@@ -63,8 +62,11 @@ const strokes = ref('')
 const imageFile = ref(null)
 const examples = ref([{ word: '', pinyin: '', meaning: '' }])
 
-function addExample() {
-  examples.value.push({ word: '', pinyin: '', meaning: '' })
+function addExample(item) {
+  const hasEmptyField = !item.word.trim() || !item.pinyin.trim() || !item.meaning.trim()
+  if (!hasEmptyField) {
+    examples.value.push({ word: '', pinyin: '', meaning: '' })
+  }
 }
 
 function removeExample(index) {
