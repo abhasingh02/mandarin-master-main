@@ -7,8 +7,10 @@
 
     <!-- Details shown -->
     <div v-else>
-      <img v-if="details.image" :src="details.image" class="q-mb-md" style="max-height: 150px" />
-      <div class="text-h2">{{ details.symbol }}</div>
+      <!-- Title Row -->
+      <div class="row items-center justify-between q-mb-md">
+        <div class="text-h2">{{ details.symbol }}</div>
+      </div>
       <div class="text-h5 text-primary">{{ details.pinyin }}</div>
       <div class="text-body1 q-mb-md" v-html="details.meaning"></div>
 
@@ -31,18 +33,28 @@
         </div>
       </div>
     </div>
+    <!-- ✏️ Pencil Edit Button -->
+    <div class="row items-center justify-between q-mb-md">
+      <q-btn icon="delete" round color="negative" size="md" @click="confirmEdit = true"> </q-btn>
+      <q-btn icon="edit" round color="primary" size="md" @click="confirmEdit = true"> </q-btn>
+    </div>
 
-    <!-- Dialog for missing symbol -->
-    <!-- <q-dialog v-model="showDialog" persistent>
+    <!-- ⚠️ Confirm Edit Dialog -->
+    <q-dialog v-model="confirmEdit" persistent>
       <q-card>
-        <q-card-section class="text-h6"> Symbol "{{ pendingChar }}" not found </q-card-section>
-        <q-card-section> Do you want to add this new symbol to your dictionary? </q-card-section>
+        <q-card-section class="text-h6"> Confirm Edit </q-card-section>
+
+        <q-card-section>
+          Are you sure you want to edit the details of "<b>{{ details.symbol }}</b
+          >"?
+        </q-card-section>
+
         <q-card-actions align="right">
           <q-btn flat label="No" color="negative" v-close-popup />
-          <q-btn flat label="Yes" color="primary" @click="addSymbol" />
+          <q-btn flat label="Yes" color="primary" @click="goToEditPage" />
         </q-card-actions>
       </q-card>
-    </q-dialog> -->
+    </q-dialog>
     <NewCharDialog v-model="showDialog" :symbol="pendingChar" @confirm="addSymbol" />
   </q-page>
 </template>
@@ -52,6 +64,7 @@ import { ref, watch } from 'vue'
 import { useRoute, useRouter } from 'vue-router'
 import { getCharDetails, loadCharacters } from 'src/api/character'
 import NewCharDialog from 'src/components/NewCharDialog.vue'
+import { useCharacterStore } from 'src/stores/characterStore'
 
 const route = useRoute()
 const router = useRouter()
@@ -60,6 +73,8 @@ const router = useRouter()
 const details = ref(null)
 const showDialog = ref(false)
 const pendingChar = ref('')
+const confirmEdit = ref(false)
+const store = useCharacterStore()
 
 // load first character
 loadCharacter(route.params.symbol)
@@ -100,6 +115,27 @@ function loadCharacter(symbol) {
 // function: add missing symbol
 function addSymbol() {
   showDialog.value = false
-  router.push({ path: '/add', query: { symbol: pendingChar.value } })
+  router.push({
+    path: '/add',
+    query: { symbol: pendingChar.value },
+  })
+}
+
+function goToEditPage() {
+  // const charData = details.value
+  console.log('details', details.value)
+  store.setEditCharacter(details.value)
+  confirmEdit.value = false
+
+  router.push({
+    path: '/add',
+    query: { symbol: details.value.symbol },
+  })
 }
 </script>
+
+<style>
+.text-h2 {
+  font-size: 3rem;
+}
+</style>

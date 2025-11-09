@@ -1,7 +1,9 @@
 <template>
   <q-page class="q-pa-md">
     <q-btn flat icon="arrow_back" label="Back" @click="$router.back()" />
-    <div class="text-h5 q-my-md text-center">➕ Add New Character</div>
+    <div class="text-h5 q-my-md text-center">
+      {{ isEditMode ? '✏️ Edit Character' : '➕ Add New Character' }}
+    </div>
 
     <q-form @submit.prevent="saveCharacter" class="q-gutter-md">
       <q-input v-model="symbol" label="Symbol (汉字)" outlined required />
@@ -14,12 +16,9 @@
         @click="openMeaningDialog"
         autogrow
         type="textarea"
-      >
-      </q-input>
+      />
       <q-input v-model="radical" label="Radical" outlined />
       <q-input v-model.number="strokes" label="Stroke Count" outlined type="number" />
-
-      <q-file v-model="imageFile" label="Character Image" outlined accept="image/*" />
 
       <q-separator class="q-my-md" />
 
@@ -48,11 +47,15 @@
       </div>
 
       <div class="text-center">
-        <q-btn label="Save Character" color="primary" type="submit" />
+        <q-btn
+          :label="isEditMode ? 'Update Character' : 'Save Character'"
+          color="primary"
+          type="submit"
+        />
       </div>
     </q-form>
 
-    <!-- QEditor Dialog for Meaning -->
+    <!-- Meaning Editor Dialog -->
     <q-dialog v-model="showMeaningDialog" persistent>
       <q-card style="min-width: 600px; max-width: 90vw">
         <q-card-section class="row items-center justify-between">
@@ -81,82 +84,97 @@
     </q-dialog>
   </q-page>
 </template>
-
 <script setup>
-import { ref } from 'vue'
+import { ref, onMounted, computed } from 'vue'
 import { useRouter, useRoute } from 'vue-router'
-import { addCharacter } from 'src/api/character'
+import { addCharacter, updateCharacter, getCharDetails } from 'src/api/character'
+import { useCharacterStore } from 'src/stores/characterStore'
+const store = useCharacterStore()
 
 const router = useRouter()
 const route = useRoute()
 
-// prefill if symbol passed from search
-const symbol = ref(route.query.symbol || '')
+// form fields
+const symbol = ref(route.params.symbol || '')
 const pinyin = ref('')
 const meaning = ref('')
 const meaningDisplay = ref('')
 const radical = ref('')
 const strokes = ref('')
-const imageFile = ref(null)
 const examples = ref([{ word: '', pinyin: '', meaning: '' }])
 
-// QDialog for Meaning
+// dialog state
 const showMeaningDialog = ref(false)
 const tempMeaning = ref('')
 
+// determine edit mode
+const isEditMode = computed(() => !!symbol.value)
+
+onMounted(() => {
+  const data = store.editChar || store.getCharacter(route.params.symbol)
+  if (data) fillForm(data)
+  // 1️⃣ If data was passed from edit page
+  // 2️⃣ Fallback: if symbol param exists but no state (e.g. refresh)
+  else if (route.params.symbol) {
+    const data = getCharDetails(route.params.symbol)
+    if (data) fillForm(data)
+  }
+})
+
+function fillForm(data) {
+  symbol.value = data.symbol || ''
+  pinyin.value = data.pinyin || ''
+  meaning.value = data.meaning || ''
+  meaningDisplay.value = data.meaning?.replace(/<[^>]+>/g, '') || ''
+  radical.value = data.radical || ''
+  strokes.value = data.strokes || ''
+  examples.value = data.examples?.length
+    ? JSON.parse(JSON.stringify(data.examples))
+    : [{ word: '', pinyin: '', meaning: '' }]
+}
+
+// QEditor handlers
 function openMeaningDialog() {
   tempMeaning.value = meaning.value
   showMeaningDialog.value = true
 }
-
 function closeMeaningDialog() {
   showMeaningDialog.value = false
 }
-
 function saveMeaning() {
   meaning.value = tempMeaning.value
-  meaningDisplay.value = tempMeaning.value.replace(/<[^>]+>/g, '') // strip HTML for input display
+  meaningDisplay.value = tempMeaning.value.replace(/<[^>]+>/g, '')
   closeMeaningDialog()
 }
 
+// Example controls
 function addExample(item) {
   const hasEmptyField = !item.word.trim() || !item.pinyin.trim() || !item.meaning.trim()
-  if (!hasEmptyField) {
-    examples.value.push({ word: '', pinyin: '', meaning: '' })
-  }
+  if (!hasEmptyField) examples.value.push({ word: '', pinyin: '', meaning: '' })
+}
+function removeExample(i) {
+  examples.value.splice(i, 1)
 }
 
-function removeExample(index) {
-  examples.value.splice(index, 1)
-}
-
+// Save
 async function saveCharacter() {
-  let imageUrl = ''
-  if (imageFile.value) {
-    imageUrl = await readFileAsDataUrl(imageFile.value)
-  }
-
-  const newChar = {
+  const charData = {
     symbol: symbol.value,
     pinyin: pinyin.value,
     meaning: meaning.value,
     radical: radical.value,
     strokes: strokes.value,
-    image: imageUrl,
     examples: examples.value,
   }
 
-  addCharacter(newChar)
-  alert('✅ Character added successfully!')
+  if (route.params.symbol) {
+    updateCharacter(charData)
+    alert('✅ Character updated successfully!')
+  } else {
+    addCharacter(charData)
+    alert('✅ Character added successfully!')
+  }
   router.push('/')
-}
-
-function readFileAsDataUrl(file) {
-  return new Promise((resolve) => {
-    const reader = new FileReader()
-    reader.onload = (e) => resolve(e.target.result)
-    reader.readAsDataURL(file)
-  })
 }
 </script>
 
