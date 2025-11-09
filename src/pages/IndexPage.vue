@@ -16,19 +16,20 @@
     </q-input>
 
     <q-btn color="primary" icon="add" label="Add New Symbol" class="q-mb-md" @click="addNew" />
-    <br />
-    <br />
+    <br /><br />
 
-    <div v-if="filtered.length === 0 && !search">
+    <!-- No characters yet -->
+    <div v-if="combined.filteredChars.length === 0 && !search">
       <div class="text-grey text-center q-mt-xl">
         No characters yet.<br />
         Click <b>Add New Symbol</b> to start.
       </div>
     </div>
 
-    <div class="row q-col-gutter-md justify-center" v-if="filtered.length > 0">
+    <!-- Filtered characters -->
+    <div class="row q-col-gutter-md justify-center" v-if="combined.filteredChars.length > 0">
       <q-card
-        v-for="char in filtered"
+        v-for="char in combined.filteredChars"
         :key="char.symbol"
         class="col-3 col-sm-2 text-center cursor-pointer hover-shadow"
         @click="goToDetail(char.symbol)"
@@ -38,59 +39,102 @@
         </q-card-section>
       </q-card>
     </div>
+    <br /><br />
+    <br /><br />
+    <p style="text-decoration-color: blue">Radicals:</p>
+    <!-- Radicals -->
+    <div class="row q-col-gutter-md justify-center">
+      <q-card
+        v-for="rad in combined.filteredRads"
+        :key="rad.symbol"
+        class="col-3 col-sm-2 text-center cursor-pointer hover-shadow"
+        @click="goToDetail(rad.symbol)"
+      >
+        <q-card-section>
+          <div class="text-h4">{{ rad.symbol }}</div>
+        </q-card-section>
+      </q-card>
+    </div>
 
-    <!-- Use the reusable dialog -->
+    <!-- Dialog -->
     <NewCharDialog v-model="showDialog" :symbol="search" @confirm="addSymbol" />
   </q-page>
 </template>
 
 <script>
-import { ref, computed } from 'vue'
 import { useRouter } from 'vue-router'
-import { loadCharacters } from 'src/api/character'
+import { loadCharacters, showRadicals } from 'src/api/character'
 import NewCharDialog from 'src/components/NewCharDialog.vue'
+import { ref, computed, onMounted, onBeforeUnmount } from 'vue'
 
 export default {
   name: 'IndexPage',
-  components: {
-    NewCharDialog,
-  },
+  components: { NewCharDialog },
+
   setup() {
     const router = useRouter()
     const search = ref('')
     const characters = ref(loadCharacters())
+    const radicals = ref(showRadicals())
     const showDialog = ref(false)
+    const visibleItems = ref([])
 
-    const filtered = computed(() => {
-      if (!search.value) return characters.value
-      return characters.value.filter(
-        (c) =>
-          c.symbol.includes(search.value) ||
-          c.meaning.toLowerCase().includes(search.value.toLowerCase()),
-      )
+    const updateVisibleItems = () => {
+      const reversed = [...characters.value].reverse()
+      const screenWidth = window.innerWidth
+      const itemsPerRow = Math.floor(screenWidth / 120)
+      visibleItems.value = reversed.slice(0, itemsPerRow)
+    }
+
+    onMounted(() => {
+      updateVisibleItems()
+      window.addEventListener('resize', updateVisibleItems)
     })
 
-    function addNew() {
-      router.push('/add')
-    }
+    onBeforeUnmount(() => {
+      window.removeEventListener('resize', updateVisibleItems)
+    })
 
-    function goToDetail(symbol) {
-      router.push(`/char/${symbol}`)
-    }
+    // ✅ Combined Computed
+    const combined = computed(() => {
+      // --- Character filtering ---
+      let filteredChars
+      if (!search.value) {
+        const reversed = [...characters.value].reverse()
+        const screenWidth = window.innerWidth
+        const itemsPerRow = Math.floor(screenWidth / 120)
+        filteredChars = reversed.slice(0, itemsPerRow)
+      } else {
+        filteredChars = characters.value.filter(
+          (c) =>
+            c.symbol.includes(search.value) ||
+            c.meaning?.includes(search.value) ||
+            c.pinyin?.includes(search.value),
+        )
+      }
 
-    function searchSymbol() {
+      // --- Radicals filtering (can later apply search filter) ---
+      const filteredRads = radicals.value
+
+      return {
+        filteredChars,
+        filteredRads,
+      }
+    })
+
+    // 🔹 Navigation and actions
+    const addNew = () => router.push('/add')
+    const goToDetail = (symbol) => router.push(`/char/${symbol}`)
+
+    const searchSymbol = () => {
       if (!search.value.trim()) return
       const symbol = search.value.trim()
       const match = characters.value.find((c) => c.symbol === symbol)
-
-      if (match) {
-        goToDetail(symbol)
-      } else {
-        showDialog.value = true
-      }
+      if (match) goToDetail(symbol)
+      else showDialog.value = true
     }
 
-    function addSymbol() {
+    const addSymbol = () => {
       showDialog.value = false
       router.push({ path: '/add', query: { symbol: search.value.trim() } })
     }
@@ -98,7 +142,7 @@ export default {
     return {
       search,
       showDialog,
-      filtered,
+      combined,
       addNew,
       goToDetail,
       searchSymbol,
