@@ -129,7 +129,10 @@ export default {
     const searchSymbol = () => {
       if (!search.value.trim()) return
       const symbol = search.value.trim()
-      const match = characters.value.find((c) => c.symbol === symbol)
+      const match =
+        characters.value.find((c) => c.symbol === symbol) ||
+        radicals.value.find((r) => r.symbol === symbol)
+
       if (match) goToDetail(symbol)
       else showDialog.value = true
     }
