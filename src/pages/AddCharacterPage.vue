@@ -95,7 +95,7 @@ const router = useRouter()
 const route = useRoute()
 
 // form fields
-const symbol = ref(route.params.symbol || '')
+const symbol = ref(route.query.symbol || '')
 const pinyin = ref('')
 const meaning = ref('')
 const meaningDisplay = ref('')
@@ -111,13 +111,23 @@ const tempMeaning = ref('')
 const isEditMode = computed(() => !!symbol.value)
 
 onMounted(() => {
-  const data = store.editChar || store.getCharacter(route.params.symbol)
-  if (data) fillForm(data)
-  // 1️⃣ If data was passed from edit page
-  // 2️⃣ Fallback: if symbol param exists but no state (e.g. refresh)
-  else if (route.params.symbol) {
-    const data = getCharDetails(route.params.symbol)
+  const data = store.editChar || store.getCharacter(route.query.symbol)
+  if (route.query.editing && data) {
+    alert(route.query.editing)
+    fillForm(data)
+  } else if (route.query.symbol) {
+    const data = getCharDetails(route.query.symbol)
     if (data) fillForm(data)
+  } else {
+    // New character mode: ensure form is empty
+    fillForm({
+      symbol: '',
+      pinyin: '',
+      meaning: '',
+      radical: '',
+      strokes: '',
+      examples: [{ word: '', pinyin: '', meaning: '' }],
+    })
   }
 })
 
@@ -167,7 +177,7 @@ async function saveCharacter() {
     examples: examples.value,
   }
 
-  if (route.params.symbol) {
+  if (route.query.symbol) {
     updateCharacter(charData)
     alert('✅ Character updated successfully!')
   } else {

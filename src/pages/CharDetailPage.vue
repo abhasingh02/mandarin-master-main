@@ -117,7 +117,7 @@ function addSymbol() {
   showDialog.value = false
   router.push({
     path: '/add',
-    query: { symbol: pendingChar.value },
+    query: { symbol: pendingChar.value, editing: false },
   })
 }
 
@@ -129,7 +129,7 @@ function goToEditPage() {
 
   router.push({
     path: '/add',
-    query: { symbol: details.value.symbol },
+    query: { symbol: details.value.symbol, editing: true },
   })
 }
 </script>
