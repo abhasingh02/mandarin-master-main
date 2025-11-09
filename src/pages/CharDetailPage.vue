@@ -7,31 +7,31 @@
 
     <!-- Details shown -->
     <div v-else>
-      <!-- Title Row -->
-      <div class="row items-center justify-between q-mb-md">
+      <q-card class="text-align-justify">
+        <!-- Title Row -->
         <div class="text-h2">{{ details.symbol }}</div>
-      </div>
-      <div class="text-h5 text-primary">{{ details.pinyin }}</div>
-      <div class="text-body1 q-mb-md" v-html="details.meaning"></div>
+        <div class="text-h5 text-primary">{{ details.pinyin }}</div>
+        <div class="text-body1 q-mb-md" v-html="details.meaning"></div>
 
-      <q-separator class="q-my-md" />
-      <div>Radical: {{ details.radical }}</div>
-      <div>Stroke Count: {{ details.strokes }}</div>
+        <q-separator class="q-my-md" />
+        <div>Radical: {{ details.radical }}</div>
+        <div>Stroke Count: {{ details.strokes }}</div>
 
-      <q-separator class="q-my-md" />
-      <div class="text-subtitle2 q-mb-sm">Examples:</div>
+        <q-separator class="q-my-md" />
+        <div class="text-subtitle2 q-mb-sm">Examples:</div>
 
-      <div v-if="details.examples?.length">
-        <div v-for="(ex, i) in details.examples" :key="i" class="q-my-xs">
-          <!-- clickable only for individual symbols -->
-          <span v-for="(char, j) in ex.word.split('')" :key="j">
-            <q-btn flat dense color="primary" class="q-mx-xs" @click="openChar(char)">
-              {{ char }}
-            </q-btn>
-          </span>
-          <span class="q-ml-sm">({{ ex.pinyin }}) — {{ ex.meaning }}</span>
+        <div v-if="details.examples?.length">
+          <div v-for="(ex, i) in details.examples" :key="i" class="q-my-xs">
+            <!-- clickable only for individual symbols -->
+            <span v-for="(char, j) in ex.word.split('')" :key="j">
+              <q-btn flat dense color="primary" class="q-mx-xs" @click="openChar(char)">
+                {{ char }}
+              </q-btn>
+            </span>
+            <span class="q-ml-sm">({{ ex.pinyin }}) — {{ ex.meaning }}</span>
+          </div>
         </div>
-      </div>
+      </q-card>
     </div>
     <!-- ✏️ Pencil Edit Button -->
     <div class="row items-center justify-between q-mb-md">
@@ -62,7 +62,7 @@
 <script setup>
 import { ref, watch } from 'vue'
 import { useRoute, useRouter } from 'vue-router'
-import { getCharDetails, loadCharacters } from 'src/api/character'
+import { getCharDetails, getRadDetails, loadCharacters } from 'src/api/character'
 import NewCharDialog from 'src/components/NewCharDialog.vue'
 import { useCharacterStore } from 'src/stores/characterStore'
 
@@ -109,7 +109,11 @@ function openChar(char) {
 // function: load character details
 function loadCharacter(symbol) {
   const char = getCharDetails(symbol)
-  details.value = char
+  if (!char) {
+    details.value = getRadDetails(symbol)
+  } else {
+    details.value = char
+  }
 }
 
 // function: add missing symbol
