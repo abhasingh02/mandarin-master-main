@@ -122,11 +122,8 @@ function addSymbol() {
 }
 
 function goToEditPage() {
-  // const charData = details.value
-  console.log('details', details.value)
   store.setEditCharacter(details.value)
   confirmEdit.value = false
-
   router.push({
     path: '/add',
     query: { symbol: details.value.symbol, editing: true },
