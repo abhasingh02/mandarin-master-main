@@ -87,7 +87,7 @@
 <script setup>
 import { ref, onMounted, computed } from 'vue'
 import { useRouter, useRoute } from 'vue-router'
-import { addCharacter, updateCharacter, getCharDetails } from 'src/api/character'
+import { addCharacter, updateCharacter } from 'src/api/character'
 import { useCharacterStore } from 'src/stores/characterStore'
 const store = useCharacterStore()
 
@@ -112,12 +112,13 @@ const isEditMode = computed(() => !!symbol.value)
 
 onMounted(() => {
   const data = store.editChar || store.getCharacter(route.query.symbol)
-  if (route.query.editing && data) {
-    alert(route.query.editing)
+  const edtiMode = route.query.editing === 'true' ? true : false
+  if (edtiMode && data) {
     fillForm(data)
-  } else if (route.query.symbol) {
-    const data = getCharDetails(route.query.symbol)
-    if (data) fillForm(data)
+  } else if (route.query.symbol && !edtiMode) {
+    fillForm({
+      symbol: route.query.symbol,
+    })
   } else {
     // New character mode: ensure form is empty
     fillForm({
@@ -177,7 +178,7 @@ async function saveCharacter() {
     examples: examples.value,
   }
 
-  if (route.query.symbol) {
+  if (route.query.symbol && route.query.editing) {
     updateCharacter(charData)
     alert('✅ Character updated successfully!')
   } else {
