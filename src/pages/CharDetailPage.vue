@@ -15,7 +15,7 @@
 
         <q-separator class="q-my-md" />
         <div>Radical: {{ details.radical }}</div>
-        <div>Stroke Count: {{ details.strokes }}</div>
+        <div>Notes: {{ details.notes }}</div>
 
         <q-separator class="q-my-md" />
         <div class="text-subtitle2 q-mb-sm">Examples:</div>

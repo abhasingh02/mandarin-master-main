@@ -18,7 +18,7 @@
         type="textarea"
       />
       <q-input v-model="radical" label="Radical" outlined />
-      <q-input v-model.number="strokes" label="Stroke Count" outlined type="number" />
+      <q-input v-model="notes" label="Notes" outlined />
 
       <q-separator class="q-my-md" />
 
@@ -100,7 +100,7 @@ const pinyin = ref('')
 const meaning = ref('')
 const meaningDisplay = ref('')
 const radical = ref('')
-const strokes = ref('')
+const notes = ref('')
 const examples = ref([{ word: '', pinyin: '', meaning: '' }])
 
 // dialog state
@@ -126,7 +126,7 @@ onMounted(() => {
       pinyin: '',
       meaning: '',
       radical: '',
-      strokes: '',
+      notes: '',
       examples: [{ word: '', pinyin: '', meaning: '' }],
     })
   }
@@ -138,7 +138,7 @@ function fillForm(data) {
   meaning.value = data.meaning || ''
   meaningDisplay.value = data.meaning?.replace(/<[^>]+>/g, '') || ''
   radical.value = data.radical || ''
-  strokes.value = data.strokes || ''
+  notes.value = data.notes || ''
   examples.value = data.examples?.length
     ? JSON.parse(JSON.stringify(data.examples))
     : [{ word: '', pinyin: '', meaning: '' }]
@@ -174,7 +174,7 @@ async function saveCharacter() {
     pinyin: pinyin.value,
     meaning: meaning.value,
     radical: radical.value,
-    strokes: strokes.value,
+    notes: notes.value,
     examples: examples.value,
   }
 

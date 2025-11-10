@@ -3,7 +3,7 @@ import { loadCharacters, addCharacter, updateCharacter } from 'src/api/character
 
 export const useCharacterStore = defineStore('character', {
   state: () => ({
-    characters: loadCharacters(),
+    characters: loadCharacters() || [],
     editChar: null, // currently editing character
   }),
 
@@ -13,7 +13,9 @@ export const useCharacterStore = defineStore('character', {
     },
 
     getCharacter(symbol) {
-      return this.characters.find((c) => c.symbol === symbol)
+      console.log('getCharacter', symbol, this.characters)
+
+      return this.characters?.find((c) => c.symbol === symbol)
     },
 
     setEditCharacter(char) {
