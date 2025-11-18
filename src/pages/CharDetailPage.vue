@@ -15,7 +15,7 @@
 
         <q-separator class="q-my-md" />
         <div>Radical: {{ details.radical }}</div>
-        <div>Stroke Count: {{ details.strokes }}</div>
+        <div>Notes: {{ details.notes }}</div>
 
         <q-separator class="q-my-md" />
         <div class="text-subtitle2 q-mb-sm">Examples:</div>
@@ -36,6 +36,8 @@
     <!-- ✏️ Pencil Edit Button -->
     <div class="row items-center justify-between q-mb-md">
       <q-btn icon="delete" round color="negative" size="md" @click="confirmEdit = true"> </q-btn>
+      <q-btn icon="volume_up" round color="primary" size="md" @click="speakText(details.symbol)">
+      </q-btn>
       <q-btn icon="edit" round color="primary" size="md" @click="confirmEdit = true"> </q-btn>
     </div>
 
@@ -132,6 +134,17 @@ function goToEditPage() {
     path: '/add',
     query: { symbol: details.value.symbol, editing: true },
   })
+}
+
+function speakText(symbol) {
+  const utterance = new SpeechSynthesisUtterance(symbol)
+  utterance.lang = 'zh-CN' // Set the language
+  // Optional: Set voice, pitch, rate
+  // utterance.voice = ...
+  utterance.pitch = 1
+  utterance.rate = 0.5
+
+  speechSynthesis.speak(utterance)
 }
 </script>
 
