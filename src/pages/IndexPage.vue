@@ -135,21 +135,42 @@ export default {
     }
     const searchSymbol = () => {
       console.log('search', search)
-      const numberOfChars = search.value
-        .trim()
-        .split('')
-        .map((ch) => ({
-          symbol: ch,
-        }))
-      console.log('numberOfChars', numberOfChars)
-      if (!search.value.trim()) return
-      const symbol = search.value.trim()
-      const match =
-        characters.value.find((c) => c.symbol === symbol) ||
-        radicals.value.find((r) => r.symbol === symbol)
 
-      if (match) goToDetail(symbol)
-      else showDialog.value = true
+      const trimmed = (search.value || '').trim()
+      if (!trimmed) return
+
+      const numberOfChars = trimmed.split('').map((ch) => ({ symbol: ch }))
+      console.log('numberOfChars', numberOfChars)
+
+      const duplicates = []
+
+      // 🔁 loop for numberOfChars
+      for (const item of numberOfChars) {
+        const sym = item.symbol
+
+        const existsInCharacters = characters.value.some((c) => c.symbol === sym)
+        const existsInRadicals = radicals.value.some((r) => r.symbol === sym)
+
+        if (existsInCharacters || existsInRadicals) {
+          duplicates.push(sym)
+        }
+      }
+
+      // If duplicates found → show in console and STOP
+      if (duplicates.length > 0) {
+        console.log('These symbols already existed:', duplicates)
+        return
+      } else if (numberOfChars.length > 1) {
+        console.log('No duplicates found, proceeding with search for:', trimmed)
+      } else if (numberOfChars.length === 1) {
+        console.log('Single character', trimmed)
+        const match =
+          characters.value.find((c) => c.symbol === trimmed) ||
+          radicals.value.find((r) => r.symbol === trimmed)
+
+        if (match) goToDetail(trimmed)
+        else showDialog.value = true
+      }
     }
 
     const addSymbol = () => {
