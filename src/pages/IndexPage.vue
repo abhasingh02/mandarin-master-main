@@ -75,7 +75,6 @@ export default {
   setup() {
     const router = useRouter()
     const search = ref('')
-    const charData = ref([])
     const characters = ref(loadCharacters())
     const radicals = ref(showRadicals())
     const showDialog = ref(false)
@@ -136,8 +135,12 @@ export default {
     }
     const searchSymbol = () => {
       console.log('search', search)
-      processWord()
-      const numberOfChars = search.value.trim().length
+      const numberOfChars = search.value
+        .trim()
+        .split('')
+        .map((ch) => ({
+          symbol: ch,
+        }))
       console.log('numberOfChars', numberOfChars)
       if (!search.value.trim()) return
       const symbol = search.value.trim()
@@ -153,16 +156,6 @@ export default {
       showDialog.value = false
       router.push({ path: '/add', query: { symbol: search.value.trim() } })
     }
-    const processWord = async () => {
-      charData.value = search.value
-        .trim()
-        .split('')
-        .map((ch) => ({
-          symbol: ch,
-        }))
-      console.log('charData', charData.value)
-      return charData.value
-    }
 
     return {
       search,
@@ -173,7 +166,6 @@ export default {
       searchSymbol,
       addSymbol,
       speakCharacter,
-      processWord,
     }
   },
 }
