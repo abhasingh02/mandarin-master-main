@@ -16,6 +16,7 @@
     </q-input>
 
     <q-btn color="primary" icon="add" label="Add New Symbol" class="q-mb-md" @click="addNew" />
+    <q-btn color="primary" icon="volume_up" class="q-mb-md q-ml-xl" @click="speakCharacter" />
     <br /><br />
 
     <!-- No characters yet -->
@@ -125,7 +126,13 @@ export default {
     // 🔹 Navigation and actions
     const addNew = () => router.push('/add')
     const goToDetail = (symbol) => router.push(`/char/${symbol}`)
-
+    const speakCharacter = () => {
+      const utterance = new SpeechSynthesisUtterance(search.value)
+      utterance.lang = 'zh-CN'
+      utterance.pitch = 1
+      utterance.rate = 0.5
+      speechSynthesis.speak(utterance)
+    }
     const searchSymbol = () => {
       if (!search.value.trim()) return
       const symbol = search.value.trim()
@@ -150,6 +157,7 @@ export default {
       goToDetail,
       searchSymbol,
       addSymbol,
+      speakCharacter,
     }
   },
 }
