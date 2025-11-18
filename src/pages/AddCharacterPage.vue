@@ -18,7 +18,26 @@
         type="textarea"
       />
       <q-input v-model="radical" label="Radical" outlined />
-      <q-input v-model.number="strokes" label="Stroke Count" outlined type="number" />
+      <q-input v-model="phonetic" label="Phonetic Component" outlined />
+      <q-input v-model="notes" label="Notes" outlined />
+      <div class="q-gutter-md">
+        <div class="row q-col-gutter-md q-mb-sm" v-for="(tone, i) in tones" :key="i">
+          <div class="col">
+            {{ tone.label }}
+            <q-input v-model="tone.word" label="Word" outlined dense />
+          </div>
+
+          <div class="col">
+            Pinyin
+            <q-input v-model="tone.pinyin" label="Pinyin" outlined dense />
+          </div>
+
+          <div class="col">
+            Meaning(s)
+            <q-input v-model="tone.meaning" label="Meaning" outlined dense />
+          </div>
+        </div>
+      </div>
 
       <q-separator class="q-my-md" />
 
@@ -100,9 +119,15 @@ const pinyin = ref('')
 const meaning = ref('')
 const meaningDisplay = ref('')
 const radical = ref('')
-const strokes = ref('')
+const phonetic = ref('')
+const notes = ref('')
 const examples = ref([{ word: '', pinyin: '', meaning: '' }])
-
+const tones = ref([
+  { label: '1st Tone (High & Flat)', word: '', pinyin: '', meaning: '' },
+  { label: '2nd Tone (Rising)', word: '', pinyin: '', meaning: '' },
+  { label: '3rd Tone (Falling & Rising)', word: '', pinyin: '', meaning: '' },
+  { label: '4th Tone (Sharp Falling)', word: '', pinyin: '', meaning: '' },
+])
 // dialog state
 const showMeaningDialog = ref(false)
 const tempMeaning = ref('')
@@ -114,6 +139,8 @@ onMounted(() => {
   const data = store.editChar || store.getCharacter(route.query.symbol)
   const edtiMode = route.query.editing === 'true' ? true : false
   if (edtiMode && data) {
+    console.log('data', data)
+
     fillForm(data)
   } else if (route.query.symbol && !edtiMode) {
     fillForm({
@@ -126,19 +153,35 @@ onMounted(() => {
       pinyin: '',
       meaning: '',
       radical: '',
-      strokes: '',
+      phonetic: '',
+      notes: '',
+      tones: [
+        { label: '1st Tone (High & Flat)', word: '', pinyin: '', meaning: '' },
+        { label: '2nd Tone (Rising)', word: '', pinyin: '', meaning: '' },
+        { label: '3rd Tone (Falling & Rising)', word: '', pinyin: '', meaning: '' },
+        { label: '4th Tone (Sharp Falling)', word: '', pinyin: '', meaning: '' },
+      ],
       examples: [{ word: '', pinyin: '', meaning: '' }],
     })
   }
 })
 
 function fillForm(data) {
+  console.log()
+
   symbol.value = data.symbol || ''
   pinyin.value = data.pinyin || ''
   meaning.value = data.meaning || ''
   meaningDisplay.value = data.meaning?.replace(/<[^>]+>/g, '') || ''
   radical.value = data.radical || ''
-  strokes.value = data.strokes || ''
+  phonetic.value = data.phonetic || ''
+  notes.value = data.notes || ''
+  tones.value = (data.tones && JSON.parse(JSON.stringify(data.tones))) || [
+    { label: '1st Tone (High & Flat)', word: '', pinyin: '', meaning: '' },
+    { label: '2nd Tone (Rising)', word: '', pinyin: '', meaning: '' },
+    { label: '3rd Tone (Falling & Rising)', word: '', pinyin: '', meaning: '' },
+    { label: '4th Tone (Sharp Falling)', word: '', pinyin: '', meaning: '' },
+  ]
   examples.value = data.examples?.length
     ? JSON.parse(JSON.stringify(data.examples))
     : [{ word: '', pinyin: '', meaning: '' }]
@@ -174,7 +217,9 @@ async function saveCharacter() {
     pinyin: pinyin.value,
     meaning: meaning.value,
     radical: radical.value,
-    strokes: strokes.value,
+    phonetic: phonetic.value,
+    notes: notes.value,
+    tones: tones.value,
     examples: examples.value,
   }
 

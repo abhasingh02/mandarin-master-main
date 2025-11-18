@@ -19,16 +19,38 @@
           {{ details.pinyin }}
           <q-btn icon="volume_up" flat size="md" @click="speakText(details.symbol)"> </q-btn>
         </div>
-        <div class="text-body1 q-mb-md" v-html="details.meaning"></div>
-
-        <q-separator class="q-my-md" />
         <div class="text-left q-pa-md">
-          <div>Radical: {{ details.radical }}</div>
-          <div>Notes: {{ details.notes }}</div>
+          <div class="text-body1 q-mb-md" v-html="details.meaning"></div>
+          <q-separator class="q-my-md" />
+          <div>
+            <span class="text-bold"> Radical: </span>
+            {{ details.radical }}
+          </div>
+          <div>
+            <span class="text-bold"> Phonetic Component: </span>
+            {{ details.phonetic }}
+          </div>
 
           <q-separator class="q-my-md" />
-          <div class="text-subtitle2 q-mb-sm">Examples:</div>
-
+          <span class="text-bold"> Tones:</span>
+          <div v-if="details.tones?.length">
+            <table class="q-table q-my-md">
+              <tr>
+                <th>Tones</th>
+                <th>Word</th>
+                <th>Pinyin</th>
+                <th>Meaning</th>
+              </tr>
+              <tr v-for="(tn, i) in details.tones" :key="i">
+                <td>{{ tn.label }}</td>
+                <td>{{ tn.word }}</td>
+                <td>{{ tn.pinyin }}</td>
+                <td>{{ tn.meaning }}</td>
+              </tr>
+            </table>
+          </div>
+          <q-separator class="q-my-md" />
+          <span class="text-bold"> Examples:</span>
           <div v-if="details.examples?.length">
             <div v-for="(ex, i) in details.examples" :key="i" class="q-my-xs">
               <!-- clickable only for individual symbols -->
@@ -39,6 +61,11 @@
               </span>
               <span class="q-ml-sm">({{ ex.pinyin }}) — {{ ex.meaning }}</span>
             </div>
+          </div>
+          <q-separator class="q-my-md" />
+          <div>
+            <span class="text-bold"> Summary: </span>
+            {{ details.notes }}
           </div>
         </div>
       </q-card>
