@@ -1,46 +1,48 @@
 <template>
   <q-page class="q-pa-md text-center">
-    <q-btn flat icon="arrow_back" label="Back" @click="$router.back()" class="q-mb-md" />
+    <div class="row items-center justify-between q-mb-md">
+      <q-btn icon="delete" flat color="negative" size="md" @click="confirmEdit = true"> </q-btn>
+      <q-btn flat icon="arrow_back" label="Back" @click="$router.back()" class="q-mb-md" />
+
+      <q-btn icon="edit" flat color="primary" size="md" @click="confirmEdit = true"> </q-btn>
+    </div>
 
     <!-- No data yet -->
     <div v-if="!details" class="text-grey q-mt-xl">⚠️ Character not found.</div>
 
     <!-- Details shown -->
     <div v-else>
-      <q-card class="text-align-justify">
+      <q-card>
         <!-- Title Row -->
         <div class="text-h2">{{ details.symbol }}</div>
-        <div class="text-h5 text-primary">{{ details.pinyin }}</div>
+        <div class="text-h5 text-primary">
+          {{ details.pinyin }}
+          <q-btn icon="volume_up" flat size="md" @click="speakText(details.symbol)"> </q-btn>
+        </div>
         <div class="text-body1 q-mb-md" v-html="details.meaning"></div>
 
         <q-separator class="q-my-md" />
-        <div>Radical: {{ details.radical }}</div>
-        <div>Notes: {{ details.notes }}</div>
+        <div class="text-left q-pa-md">
+          <div>Radical: {{ details.radical }}</div>
+          <div>Notes: {{ details.notes }}</div>
 
-        <q-separator class="q-my-md" />
-        <div class="text-subtitle2 q-mb-sm">Examples:</div>
+          <q-separator class="q-my-md" />
+          <div class="text-subtitle2 q-mb-sm">Examples:</div>
 
-        <div v-if="details.examples?.length">
-          <div v-for="(ex, i) in details.examples" :key="i" class="q-my-xs">
-            <!-- clickable only for individual symbols -->
-            <span v-for="(char, j) in ex.word.split('')" :key="j">
-              <q-btn flat dense color="primary" class="q-mx-xs" @click="openChar(char)">
-                {{ char }}
-              </q-btn>
-            </span>
-            <span class="q-ml-sm">({{ ex.pinyin }}) — {{ ex.meaning }}</span>
+          <div v-if="details.examples?.length">
+            <div v-for="(ex, i) in details.examples" :key="i" class="q-my-xs">
+              <!-- clickable only for individual symbols -->
+              <span v-for="(char, j) in ex.word.split('')" :key="j">
+                <q-btn flat dense color="primary" class="q-mx-xs" @click="openChar(char)">
+                  {{ char }}
+                </q-btn>
+              </span>
+              <span class="q-ml-sm">({{ ex.pinyin }}) — {{ ex.meaning }}</span>
+            </div>
           </div>
         </div>
       </q-card>
     </div>
-    <!-- ✏️ Pencil Edit Button -->
-    <div class="row items-center justify-between q-mb-md">
-      <q-btn icon="delete" round color="negative" size="md" @click="confirmEdit = true"> </q-btn>
-      <q-btn icon="volume_up" round color="primary" size="md" @click="speakText(details.symbol)">
-      </q-btn>
-      <q-btn icon="edit" round color="primary" size="md" @click="confirmEdit = true"> </q-btn>
-    </div>
-
     <!-- ⚠️ Confirm Edit Dialog -->
     <q-dialog v-model="confirmEdit" persistent>
       <q-card>
