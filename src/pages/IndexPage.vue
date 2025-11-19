@@ -67,12 +67,14 @@ import { useRouter } from 'vue-router'
 import { loadCharacters, showRadicals } from 'src/api/character'
 import NewCharDialog from 'src/components/NewCharDialog.vue'
 import { ref, computed, onMounted, onBeforeUnmount } from 'vue'
+import { useQuasar } from 'quasar'
 
 export default {
   name: 'IndexPage',
   components: { NewCharDialog },
 
   setup() {
+    const $q = useQuasar()
     const router = useRouter()
     const search = ref('')
     const characters = ref(loadCharacters())
@@ -132,6 +134,7 @@ export default {
       utterance.pitch = 1
       utterance.rate = 0.5
       speechSynthesis.speak(utterance)
+      $q.notify('Speaking...', { color: 'blue', position: 'top' })
     }
     const searchSymbol = () => {
       if (!search.value.trim()) return
