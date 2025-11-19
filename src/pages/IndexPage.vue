@@ -136,20 +136,88 @@ export default {
       speechSynthesis.speak(utterance)
       $q.notify('Speaking...', { color: 'blue', position: 'top' })
     }
-    const searchSymbol = () => {
-      if (!search.value.trim()) return
-      const symbol = search.value.trim()
-      const match =
-        characters.value.find((c) => c.symbol === symbol) ||
-        radicals.value.find((r) => r.symbol === symbol)
-
-      if (match) goToDetail(symbol)
-      else showDialog.value = true
+    const showAddButtons = (newSymbols, existed) => {
+      $q.dialog({
+        title: 'New Symbols Found',
+        message: `
+    ${
+      existed && existed.length > 0
+        ? existed.join(', ') + ' are already existed. '
+        : 'No existing symbols. '
+    }
+    ${
+      newSymbols && newSymbols.length > 0
+        ? newSymbols.join(', ') + ' are new characters. Do you want to add these symbols?'
+        : 'No new symbols to add.'
+    }
+  `,
+        options: {
+          type: 'radio',
+          model: '',
+          items:
+            Array.isArray(newSymbols) && newSymbols.length > 0
+              ? newSymbols.map((sym) => ({
+                  label: `Add "${sym}"`,
+                  value: sym,
+                }))
+              : [],
+        },
+      }).onOk((symbol) => {
+        addSymbol(symbol) // <-- your method
+      })
     }
 
-    const addSymbol = () => {
+    const searchSymbol = () => {
+      const trimmed = (search.value || '').trim()
+      if (!trimmed) return
+      const numberOfChars = trimmed.split('').map((ch) => ({ symbol: ch }))
+      console.log('numberOfChars', numberOfChars)
+
+      const existed = []
+      const newChars = []
+
+      // 🔁 loop for numberOfChars
+      for (const item of numberOfChars) {
+        const sym = item.symbol
+
+        const existsInCharacters = characters.value.some((c) => c.symbol === sym)
+        const existsInRadicals = radicals.value.some((r) => r.symbol === sym)
+
+        if (existsInCharacters || existsInRadicals) {
+          existed.push(sym)
+        } else {
+          newChars.push(sym)
+        }
+      }
+
+      // If duplicates found → show in console and STOP
+      if (numberOfChars.length > 1) {
+        console.log('more than one', trimmed)
+        if (existed.length === numberOfChars.length) {
+          $q.dialog({
+            message: `These symbols already existed: ${existed.join(', ')}`,
+            ok: true,
+          })
+        } else {
+          console.log('newChars', newChars)
+
+          showAddButtons(newChars, existed)
+        }
+      } else if (numberOfChars.length === 1) {
+        console.log('Single character', trimmed)
+        const match =
+          characters.value.find((c) => c.symbol === trimmed) ||
+          radicals.value.find((r) => r.symbol === trimmed)
+
+        if (match) goToDetail(trimmed)
+        else showDialog.value = true
+      }
+    }
+
+    const addSymbol = (addNew) => {
+      const symbol = addNew || search.value.trim()
       showDialog.value = false
-      router.push({ path: '/add', query: { symbol: search.value.trim() } })
+      router.push({ path: '/add', query: { symbol } })
     }
 
     return {
@@ -161,6 +229,7 @@ export default {
       searchSymbol,
       addSymbol,
       speakCharacter,
+      showAddButtons,
     }
   },
 }
