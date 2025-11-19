@@ -67,12 +67,14 @@ import { useRouter } from 'vue-router'
 import { loadCharacters, showRadicals } from 'src/api/character'
 import NewCharDialog from 'src/components/NewCharDialog.vue'
 import { ref, computed, onMounted, onBeforeUnmount } from 'vue'
+import { useQuasar } from 'quasar'
 
 export default {
   name: 'IndexPage',
   components: { NewCharDialog },
 
   setup() {
+    const $q = useQuasar()
     const router = useRouter()
     const search = ref('')
     const characters = ref(loadCharacters())
@@ -133,16 +135,45 @@ export default {
       utterance.rate = 0.5
       speechSynthesis.speak(utterance)
     }
-    const searchSymbol = () => {
-      console.log('search', search)
+    const showAddButtons = (newSymbols, existed) => {
+      $q.dialog({
+        title: 'New Symbols Found',
+        message: `
+    ${
+      existed && existed.length > 0
+        ? existed.join(', ') + ' are already existed. '
+        : 'No existing symbols. '
+    }
+    ${
+      newSymbols && newSymbols.length > 0
+        ? newSymbols.join(', ') + ' are new characters. Do you want to add these symbols?'
+        : 'No new symbols to add.'
+    }
+  `,
+        options: {
+          type: 'radio',
+          model: '',
+          items:
+            Array.isArray(newSymbols) && newSymbols.length > 0
+              ? newSymbols.map((sym) => ({
+                  label: `Add "${sym}"`,
+                  value: sym,
+                }))
+              : [],
+        },
+      }).onOk((symbol) => {
+        addSymbol(symbol) // <-- your method
+      })
+    }
 
+    const searchSymbol = () => {
       const trimmed = (search.value || '').trim()
       if (!trimmed) return
-
       const numberOfChars = trimmed.split('').map((ch) => ({ symbol: ch }))
       console.log('numberOfChars', numberOfChars)
 
-      const duplicates = []
+      const existed = []
+      const newChars = []
 
       // 🔁 loop for numberOfChars
       for (const item of numberOfChars) {
@@ -152,16 +183,25 @@ export default {
         const existsInRadicals = radicals.value.some((r) => r.symbol === sym)
 
         if (existsInCharacters || existsInRadicals) {
-          duplicates.push(sym)
+          existed.push(sym)
+        } else {
+          newChars.push(sym)
         }
       }
 
       // If duplicates found → show in console and STOP
-      if (duplicates.length > 0) {
-        console.log('These symbols already existed:', duplicates)
-        return
-      } else if (numberOfChars.length > 1) {
-        console.log('No duplicates found, proceeding with search for:', trimmed)
+      if (numberOfChars.length > 1) {
+        console.log('more than one', trimmed)
+        if (existed.length === numberOfChars.length) {
+          $q.dialog({
+            message: `These symbols already existed: ${existed.join(', ')}`,
+            ok: true,
+          })
+        } else {
+          console.log('newChars', newChars)
+
+          showAddButtons(newChars, existed)
+        }
       } else if (numberOfChars.length === 1) {
         console.log('Single character', trimmed)
         const match =
@@ -173,9 +213,10 @@ export default {
       }
     }
 
-    const addSymbol = () => {
+    const addSymbol = (addNew) => {
+      const symbol = addNew || search.value.trim()
       showDialog.value = false
-      router.push({ path: '/add', query: { symbol: search.value.trim() } })
+      router.push({ path: '/add', query: { symbol } })
     }
 
     return {
@@ -187,6 +228,7 @@ export default {
       searchSymbol,
       addSymbol,
       speakCharacter,
+      showAddButtons,
     }
   },
 }
