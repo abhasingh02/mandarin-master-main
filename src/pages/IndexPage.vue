@@ -134,6 +134,7 @@ export default {
       utterance.pitch = 1
       utterance.rate = 0.5
       speechSynthesis.speak(utterance)
+      $q.notify('Speaking...', { color: 'blue', position: 'top' })
     }
     const showAddButtons = (newSymbols, existed) => {
       $q.dialog({
