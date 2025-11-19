@@ -17,6 +17,16 @@
 
     <q-btn color="primary" icon="add" label="Add New Symbol" class="q-mb-md" @click="addNew" />
     <q-btn color="primary" icon="volume_up" class="q-mb-md q-ml-xl" @click="speakCharacter" />
+
+    <!-- Excel -->
+
+    <q-btn
+      color="positive"
+      icon="save"
+      class="q-mb-md q-ml-md"
+      label="Update Excel"
+      @click="updateExcelFile"
+    />
     <br /><br />
 
     <!-- No characters yet -->
