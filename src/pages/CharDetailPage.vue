@@ -59,7 +59,10 @@
                   {{ char }}
                 </q-btn>
               </span>
-              <span class="q-ml-sm">({{ ex.pinyin }}) — {{ ex.meaning }}</span>
+              <span class="q-ml-sm">
+                ( <span class="text-primary" @click="speakText(ex.word)"> {{ ex.pinyin }} </span>) —
+                {{ ex.meaning }}
+              </span>
             </div>
           </div>
           <q-separator class="q-my-md" />
