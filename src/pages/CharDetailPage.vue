@@ -44,7 +44,9 @@
               <tr v-for="(tn, i) in details.tones" :key="i">
                 <td>{{ tn.label }}</td>
                 <td>{{ tn.word }}</td>
-                <td>{{ tn.pinyin }}</td>
+                <td>
+                  <span class="text-primary" @click="speakText(tn.word)"> {{ tn.pinyin }} </span>
+                </td>
                 <td>{{ tn.meaning }}</td>
               </tr>
             </table>
@@ -59,7 +61,10 @@
                   {{ char }}
                 </q-btn>
               </span>
-              <span class="q-ml-sm">({{ ex.pinyin }}) — {{ ex.meaning }}</span>
+              <span class="q-ml-sm">
+                ( <span class="text-primary" @click="speakText(ex.word)"> {{ ex.pinyin }} </span>) —
+                {{ ex.meaning }}
+              </span>
             </div>
           </div>
           <q-separator class="q-my-md" />
@@ -166,7 +171,9 @@ function goToEditPage() {
 }
 
 function speakText(symbol) {
-  const utterance = new SpeechSynthesisUtterance(symbol)
+  const match = symbol.match(/[\u4e00-\u9fff]/)
+  const firstChinese = match.index === 0 ? symbol : match[0]
+  const utterance = new SpeechSynthesisUtterance(firstChinese || symbol)
   utterance.lang = 'zh-CN' // Set the language
   // Optional: Set voice, pitch, rate
   // utterance.voice = ...
