@@ -138,6 +138,8 @@ const pinyin = ref('')
 const meaning = ref('')
 const meaningDisplay = ref('')
 const radical = ref('')
+const index = ref(null)
+const id = ref(null)
 const phonetic = ref('')
 const notes = ref('')
 const examples = ref([{ word: '', pinyin: '', meaning: '' }])
@@ -153,9 +155,9 @@ const tempMeaning = ref('')
 
 // determine edit mode
 const isEditMode = computed(() => (route.query.editing === 'true' ? true : false))
+const data = store.editChar || store.getCharacter(route.query.symbol)
 
 onMounted(() => {
-  const data = store.editChar || store.getCharacter(route.query.symbol)
   // const edtiMode = route.query.editing === 'true' ? true : false
   if (isEditMode.value && data) {
     console.log('data', data)
@@ -174,6 +176,8 @@ onMounted(() => {
       radical: '',
       phonetic: '',
       notes: '',
+      id: null,
+      index: null,
       tones: [
         { label: '1st Tone (High & Flat)', word: '', pinyin: '', meaning: '' },
         { label: '2nd Tone (Rising)', word: '', pinyin: '', meaning: '' },
@@ -186,8 +190,9 @@ onMounted(() => {
 })
 
 function fillForm(data) {
-  console.log()
-
+  console.log(data, 'filling form====')
+  id.value = data.id || ''
+  index.value = data.index || ''
   symbol.value = data.symbol || ''
   pinyin.value = data.pinyin || ''
   meaning.value = data.meaning || ''
@@ -231,9 +236,23 @@ function removeExample(i) {
 
 // Save
 async function saveCharacter() {
+  console.log(
+    data,
+    'saving====',
+    symbol.value,
+    pinyin.value,
+    meaning.value,
+    phonetic.value,
+    notes.value,
+    tones.value,
+    examples.value,
+    '====chars==',
+    allChars.value,
+  )
   const index = allChars.findIndex((c) => c.symbol === symbol.value)
 
   const charData = {
+    id: id.value || null,
     index: index >= 214 ? index : index + 215,
     symbol: symbol.value,
     pinyin: pinyin.value,
