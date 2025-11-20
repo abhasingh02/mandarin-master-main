@@ -148,16 +148,16 @@ const showMeaningDialog = ref(false)
 const tempMeaning = ref('')
 
 // determine edit mode
-const isEditMode = computed(() => !!symbol.value)
+const isEditMode = computed(() => (route.query.editing === 'true' ? true : false))
 
 onMounted(() => {
   const data = store.editChar || store.getCharacter(route.query.symbol)
-  const edtiMode = route.query.editing === 'true' ? true : false
-  if (edtiMode && data) {
+  // const edtiMode = route.query.editing === 'true' ? true : false
+  if (isEditMode.value && data) {
     console.log('data', data)
 
     fillForm(data)
-  } else if (route.query.symbol && !edtiMode) {
+  } else if (route.query.symbol && !isEditMode.value) {
     fillForm({
       symbol: route.query.symbol,
     })
