@@ -1,7 +1,7 @@
 <template>
   <q-page class="q-pa-md text-center">
     <div class="row items-center justify-between q-mb-md">
-      <q-btn icon="delete" flat color="negative" size="md" @click="confirmEdit = true"> </q-btn>
+      <q-btn icon="delete" flat color="negative" size="md" @click="deleteSymbol()"> </q-btn>
       <q-btn flat icon="arrow_back" label="Back" @click="$router.back()" class="q-mb-md" />
 
       <q-btn icon="edit" flat color="primary" size="md" @click="confirmEdit = true"> </q-btn>
@@ -102,7 +102,7 @@
 <script setup>
 import { ref, watch } from 'vue'
 import { useRoute, useRouter } from 'vue-router'
-import { getCharDetails, getRadDetails, loadCharacters } from 'src/api/character'
+import { getCharDetails, getRadDetails, loadCharacters, saveCharacters } from 'src/api/character'
 import NewCharDialog from 'src/components/NewCharDialog.vue'
 import { useCharacterStore } from 'src/stores/characterStore'
 
@@ -115,6 +115,7 @@ const showDialog = ref(false)
 const pendingChar = ref('')
 const confirmEdit = ref(false)
 const store = useCharacterStore()
+const allChars = loadCharacters()
 
 // load first character
 loadCharacter(route.params.symbol)
@@ -131,7 +132,6 @@ watch(
 function openChar(char) {
   console.log('char clicked:', char)
 
-  const allChars = loadCharacters()
   const found = allChars.find((c) => c.symbol === char)
 
   if (found) {
@@ -185,6 +185,14 @@ function speakText(symbol) {
   utterance.rate = 0.5
 
   speechSynthesis.speak(utterance)
+}
+
+function deleteSymbol() {
+  console.log('details', details.value, allChars)
+  const index = allChars.findIndex((item) => item.symbol === details.value?.symbol)
+  allChars.splice(index, 1)
+  saveCharacters(allChars)
+  router.push('/')
 }
 </script>
 
