@@ -105,6 +105,8 @@ import { useRoute, useRouter } from 'vue-router'
 import { getCharDetails, getRadDetails, loadCharacters, saveCharacters } from 'src/api/character'
 import NewCharDialog from 'src/components/NewCharDialog.vue'
 import { useCharacterStore } from 'src/stores/characterStore'
+import { useQuasar } from 'quasar'
+const $q = useQuasar()
 
 const route = useRoute()
 const router = useRouter()
@@ -188,11 +190,32 @@ function speakText(symbol) {
 }
 
 function deleteSymbol() {
-  console.log('details', details.value, allChars)
-  const index = allChars.findIndex((item) => item.symbol === details.value?.symbol)
-  allChars.splice(index, 1)
-  saveCharacters(allChars)
-  router.push('/')
+  $q.dialog({
+    title: 'Delete Symbol',
+    message: `Are you sure you want to delete "${details.value.symbol}"?`,
+    persistent: true,
+    ok: {
+      label: 'Yes',
+      color: 'negative',
+    },
+    cancel: {
+      label: 'No',
+      color: 'primary',
+    },
+  })
+    .onOk(() => {
+      const index = allChars.findIndex((item) => item.symbol === details.value?.symbol)
+
+      if (index !== -1) {
+        allChars.splice(index, 1)
+        saveCharacters(allChars)
+        router.push('/')
+        $q.notify({ type: 'positive', message: 'Symbol deleted successfully' })
+      }
+    })
+    .onCancel(() => {
+      $q.notify({ type: 'info', message: 'Delete cancelled' })
+    })
 }
 </script>
 
