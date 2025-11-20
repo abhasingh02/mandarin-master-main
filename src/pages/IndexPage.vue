@@ -27,6 +27,8 @@
       label="Update Excel"
       @click="updateExcelFile"
     />
+    <q-btn flat color="primary" label="Show All" @click="goToAllSymbols" />
+
     <br /><br />
 
     <!-- No characters yet -->
@@ -92,6 +94,9 @@ export default {
     const radicals = ref(showRadicals())
     const showDialog = ref(false)
     const visibleItems = ref([])
+    const goToAllSymbols = () => {
+      router.push('/all-symbols')
+    }
 
     const updateVisibleItems = () => {
       const reversed = [...characters.value].reverse()
@@ -282,6 +287,7 @@ export default {
       speakCharacter,
       showAddButtons,
       updateExcelFile,
+      goToAllSymbols,
     }
   },
 }
