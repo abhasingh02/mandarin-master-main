@@ -64,6 +64,7 @@
         @click="goToDetail(rad.symbol)"
       >
         <q-card-section>
+          <div>{{ rad.id }}</div>
           <div class="text-h4">{{ rad.symbol }}</div>
         </q-card-section>
       </q-card>

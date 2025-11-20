@@ -121,12 +121,16 @@
 <script setup>
 import { ref, onMounted, computed } from 'vue'
 import { useRouter, useRoute } from 'vue-router'
-import { addCharacter, updateCharacter } from 'src/api/character'
+import { addCharacter, updateCharacter, loadCharacters } from 'src/api/character'
 import { useCharacterStore } from 'src/stores/characterStore'
+import { useQuasar } from 'quasar'
+const $q = useQuasar()
+
 const store = useCharacterStore()
 
 const router = useRouter()
 const route = useRoute()
+const allChars = loadCharacters()
 
 // form fields
 const symbol = ref(route.query.symbol || '')
@@ -227,7 +231,10 @@ function removeExample(i) {
 
 // Save
 async function saveCharacter() {
+  const index = allChars.findIndex((c) => c.symbol === symbol.value)
+
   const charData = {
+    index: index >= 214 ? index : index + 215,
     symbol: symbol.value,
     pinyin: pinyin.value,
     meaning: meaning.value,
@@ -240,10 +247,10 @@ async function saveCharacter() {
 
   if (route.query.symbol && route.query.editing) {
     updateCharacter(charData)
-    alert('✅ Character updated successfully!')
+    $q.notify({ message: '✅ Character updated successfully!', color: 'positive' })
   } else {
     addCharacter(charData)
-    alert('✅ Character added successfully!')
+    $q.notify({ message: '✅ Character updated successfully!', color: 'positive' })
   }
   router.push('/')
 }
