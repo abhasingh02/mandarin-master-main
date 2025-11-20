@@ -233,37 +233,43 @@ export default {
 
     const updateExcelFile = () => {
       const merged = characters.value.slice()
-      loadExcel().then((workbook) => {
-        console.log('Workbook loaded:', workbook)
+      // loadExcel().then((workbook) => {
+      //   console.log('Workbook loaded:', workbook)
 
-        const existingSheet = workbook.Sheets['Characters']
-        const existingData = XLSX.utils.sheet_to_json(existingSheet)
+      //   const existingSheet = workbook.Sheets['Characters']
+      //   const existingData = XLSX.utils.sheet_to_json(existingSheet)
 
-        // Merge existing data with current characters
-        for (const existingChar of existingData) {
-          const exists = merged.some((c) => c.symbol === existingChar.symbol)
-          if (!exists) {
-            merged.push(existingChar)
-          }
-        }
-        console.log('existingData', existingData, characters.value)
-        console.log('merged', merged)
-        // Convert to Excel
-        const rows = merged.map((c) => convertCharacterToExcelRow(c))
-        const worksheet = XLSX.utils.json_to_sheet(rows)
-        const newWorkbook = XLSX.utils.book_new()
+      //   // Merge existing data with current characters
+      //   for (const existingChar of existingData) {
+      //     const exists = merged.some((c) => c.symbol === existingChar.symbol)
+      //     if (!exists) {
+      //       merged.push(existingChar)
+      //     }
+      //   }
+      //   console.log('existingData', existingData, characters.value)
+      //   console.log('merged', merged)
+      //   // Convert to Excel
+      //   const rows = merged.map((c) => convertCharacterToExcelRow(c))
+      //   const worksheet = XLSX.utils.json_to_sheet(rows)
+      //   const newWorkbook = XLSX.utils.book_new()
 
-        XLSX.utils.book_append_sheet(newWorkbook, worksheet, 'Characters')
-        XLSX.writeFile(newWorkbook, 'MandarinDictionary.xlsx')
+      //   XLSX.utils.book_append_sheet(newWorkbook, worksheet, 'Characters')
+      //   XLSX.writeFile(newWorkbook, 'MandarinDictionary.xlsx')
 
-        $q.notify({ message: 'Excel Updated (Previous data preserved)', color: 'positive' })
-      })
+      //   $q.notify({ message: 'Excel Updated (Previous data preserved)', color: 'positive' })
+      // })
+      const rows = merged.map((c) => convertCharacterToExcelRow(c))
+      const worksheet = XLSX.utils.json_to_sheet(rows)
+      const workbook = XLSX.utils.book_new()
+
+      XLSX.utils.book_append_sheet(workbook, worksheet, 'Characters')
+      XLSX.writeFile(workbook, 'MandarinDictionary.xlsx')
     }
-    async function loadExcel() {
-      const res = await fetch('/MandarinDictionary.xlsx')
-      const buffer = await res.arrayBuffer()
-      return XLSX.read(buffer, { type: 'array' })
-    }
+    // async function loadExcel() {
+    //   const res = await fetch('/MandarinDictionary.xlsx')
+    //   const buffer = await res.arrayBuffer()
+    //   return XLSX.read(buffer, { type: 'array' })
+    // }
 
     return {
       search,

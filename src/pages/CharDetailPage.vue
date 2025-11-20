@@ -35,20 +35,24 @@
           <span class="text-bold"> Tones:</span>
           <div v-if="details.tones?.length">
             <table class="q-table q-my-md">
-              <tr>
-                <th>Tones</th>
-                <th>Word</th>
-                <th>Pinyin</th>
-                <th>Meaning</th>
-              </tr>
-              <tr v-for="(tn, i) in details.tones" :key="i">
-                <td>{{ tn.label }}</td>
-                <td>{{ tn.word }}</td>
-                <td>
-                  <span class="text-primary" @click="speakText(tn.word)"> {{ tn.pinyin }} </span>
-                </td>
-                <td>{{ tn.meaning }}</td>
-              </tr>
+              <thead>
+                <tr>
+                  <th>Tones</th>
+                  <th>Word</th>
+                  <th>Pinyin</th>
+                  <th>Meaning</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr v-for="(tn, i) in details.tones" :key="i">
+                  <td>{{ tn.label }}</td>
+                  <td>{{ tn.word }}</td>
+                  <td>
+                    <span class="text-primary" @click="speakText(tn.word)"> {{ tn.pinyin }} </span>
+                  </td>
+                  <td>{{ tn.meaning }}</td>
+                </tr>
+              </tbody>
             </table>
           </div>
           <q-separator class="q-my-md" />
