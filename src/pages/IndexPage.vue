@@ -27,7 +27,7 @@
       label="Update Excel"
       @click="updateExcelFile"
     />
-    <q-btn flat color="primary" label="Show All" @click="goToAllSymbols" />
+    <q-btn color="primary" class="q-mb-md q-ml-md" label="Show All" @click="goToAllSymbols" />
 
     <br /><br />
 
