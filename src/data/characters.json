@@ -1,0 +1,1500 @@
+[
+  {
+    "id": 1,
+    "symbol": "一",
+    "pinyin": "yī",
+    "meaning": "one",
+    "example": "三"
+  },
+  {
+    "id": 2,
+    "symbol": "丨",
+    "pinyin": "gǔn",
+    "meaning": "line",
+    "example": "中"
+  },
+  {
+    "id": 3,
+    "symbol": "丶",
+    "pinyin": "zhǔ",
+    "meaning": "dot",
+    "example": "主"
+  },
+  {
+    "id": 4,
+    "symbol": "丿",
+    "pinyin": "piě",
+    "meaning": "slash",
+    "example": "人"
+  },
+  {
+    "id": 5,
+    "symbol": "乙",
+    "pinyin": "yǐ",
+    "meaning": "second",
+    "example": "乞"
+  },
+  {
+    "id": 6,
+    "symbol": "亅",
+    "pinyin": "jué",
+    "meaning": "hook",
+    "example": "了"
+  },
+  {
+    "id": 7,
+    "symbol": "二",
+    "pinyin": "èr",
+    "meaning": "two",
+    "example": "五"
+  },
+  {
+    "id": 8,
+    "symbol": "亠",
+    "pinyin": "tóu",
+    "meaning": "lid",
+    "example": "京"
+  },
+  {
+    "id": 9,
+    "symbol": "人",
+    "pinyin": "rén",
+    "meaning": "person",
+    "example": "他"
+  },
+  {
+    "id": 10,
+    "symbol": "儿",
+    "pinyin": "ér",
+    "meaning": "son",
+    "example": "兄"
+  },
+  {
+    "id": 11,
+    "symbol": "入",
+    "pinyin": "rù",
+    "meaning": "enter",
+    "example": "内"
+  },
+  {
+    "id": 12,
+    "symbol": "八",
+    "pinyin": "bā",
+    "meaning": "eight",
+    "example": "公"
+  },
+  {
+    "id": 13,
+    "symbol": "冂",
+    "pinyin": "jiōng",
+    "meaning": "down box",
+    "example": "同"
+  },
+  {
+    "id": 14,
+    "symbol": "冖",
+    "pinyin": "mì",
+    "meaning": "cover",
+    "example": "写"
+  },
+  {
+    "id": 15,
+    "symbol": "冫",
+    "pinyin": "bīng",
+    "meaning": "ice",
+    "example": "冷"
+  },
+  {
+    "id": 16,
+    "symbol": "几",
+    "pinyin": "jī",
+    "meaning": "small table",
+    "example": "风"
+  },
+  {
+    "id": 17,
+    "symbol": "凵",
+    "pinyin": "qiǎn",
+    "meaning": "open box",
+    "example": "凶"
+  },
+  {
+    "id": 18,
+    "symbol": "刀",
+    "pinyin": "dāo",
+    "meaning": "knife",
+    "example": "分"
+  },
+  {
+    "id": 19,
+    "symbol": "力",
+    "pinyin": "lì",
+    "meaning": "power",
+    "example": "加"
+  },
+  {
+    "id": 20,
+    "symbol": "勹",
+    "pinyin": "bāo",
+    "meaning": "wrap",
+    "example": "句"
+  },
+  {
+    "id": 21,
+    "symbol": "匕",
+    "pinyin": "bǐ",
+    "meaning": "spoon",
+    "example": "北"
+  },
+  {
+    "id": 22,
+    "symbol": "匚",
+    "pinyin": "fāng",
+    "meaning": "box",
+    "example": "匠"
+  },
+  {
+    "id": 23,
+    "symbol": "匸",
+    "pinyin": "xǐ",
+    "meaning": "hiding enclosure",
+    "example": "匹"
+  },
+  {
+    "id": 24,
+    "symbol": "十",
+    "pinyin": "shí",
+    "meaning": "ten",
+    "example": "午"
+  },
+  {
+    "id": 25,
+    "symbol": "卜",
+    "pinyin": "bǔ",
+    "meaning": "divination",
+    "example": "占"
+  },
+  {
+    "id": 26,
+    "symbol": "卩",
+    "pinyin": "jié",
+    "meaning": "seal",
+    "example": "即"
+  },
+  {
+    "id": 27,
+    "symbol": "厂",
+    "pinyin": "hàn",
+    "meaning": "cliff",
+    "example": "原"
+  },
+  {
+    "id": 28,
+    "symbol": "厶",
+    "pinyin": "sī",
+    "meaning": "private",
+    "example": "参"
+  },
+  {
+    "id": 29,
+    "symbol": "又",
+    "pinyin": "yòu",
+    "meaning": "again",
+    "example": "双"
+  },
+  {
+    "id": 30,
+    "symbol": "口",
+    "pinyin": "kǒu",
+    "meaning": "mouth",
+    "example": "吃"
+  },
+  {
+    "id": 31,
+    "symbol": "囗",
+    "pinyin": "wéi",
+    "meaning": "enclosure",
+    "example": "国"
+  },
+  {
+    "id": 32,
+    "symbol": "土",
+    "pinyin": "tǔ",
+    "meaning": "earth",
+    "example": "在"
+  },
+  {
+    "id": 33,
+    "symbol": "士",
+    "pinyin": "shì",
+    "meaning": "scholar",
+    "example": "声"
+  },
+  {
+    "id": 34,
+    "symbol": "夂",
+    "pinyin": "zhǐ",
+    "meaning": "go",
+    "example": "冬"
+  },
+  {
+    "id": 35,
+    "symbol": "夊",
+    "pinyin": "suī",
+    "meaning": "go slowly",
+    "example": "夏"
+  },
+  {
+    "id": 36,
+    "symbol": "夕",
+    "pinyin": "xī",
+    "meaning": "evening",
+    "example": "多"
+  },
+  {
+    "id": 37,
+    "symbol": "大",
+    "pinyin": "dà",
+    "meaning": "big",
+    "example": "天"
+  },
+  {
+    "id": 38,
+    "symbol": "女",
+    "pinyin": "nǚ",
+    "meaning": "woman",
+    "example": "好"
+  },
+  {
+    "id": 39,
+    "symbol": "子",
+    "pinyin": "zǐ",
+    "meaning": "child",
+    "example": "字"
+  },
+  {
+    "id": 40,
+    "symbol": "宀",
+    "pinyin": "mián",
+    "meaning": "roof",
+    "example": "家"
+  },
+  {
+    "id": 41,
+    "symbol": "寸",
+    "pinyin": "cùn",
+    "meaning": "inch",
+    "example": "寺"
+  },
+  {
+    "id": 42,
+    "symbol": "小",
+    "pinyin": "xiǎo",
+    "meaning": "small",
+    "example": "少"
+  },
+  {
+    "id": 43,
+    "symbol": "尢",
+    "pinyin": "wāng",
+    "meaning": "lame",
+    "example": "尬"
+  },
+  {
+    "id": 44,
+    "symbol": "尸",
+    "pinyin": "shī",
+    "meaning": "corpse",
+    "example": "局"
+  },
+  {
+    "id": 45,
+    "symbol": "屮",
+    "pinyin": "chè",
+    "meaning": "sprout",
+    "example": "屯"
+  },
+  {
+    "id": 46,
+    "symbol": "山",
+    "pinyin": "shān",
+    "meaning": "mountain",
+    "example": "峰"
+  },
+  {
+    "id": 47,
+    "symbol": "巛",
+    "pinyin": "chuān",
+    "meaning": "river",
+    "example": "巡"
+  },
+  {
+    "id": 48,
+    "symbol": "工",
+    "pinyin": "gōng",
+    "meaning": "work",
+    "example": "红"
+  },
+  {
+    "id": 49,
+    "symbol": "己",
+    "pinyin": "jǐ",
+    "meaning": "self",
+    "example": "改"
+  },
+  {
+    "id": 50,
+    "symbol": "巾",
+    "pinyin": "jīn",
+    "meaning": "towel",
+    "example": "市"
+  },
+  {
+    "id": 51,
+    "symbol": "干",
+    "pinyin": "gān",
+    "meaning": "dry",
+    "example": "刊"
+  },
+  {
+    "id": 52,
+    "symbol": "幺",
+    "pinyin": "yāo",
+    "meaning": "tiny",
+    "example": "幻"
+  },
+  {
+    "id": 53,
+    "symbol": "广",
+    "pinyin": "guǎng",
+    "meaning": "shelter",
+    "example": "店"
+  },
+  {
+    "id": 54,
+    "symbol": "廴",
+    "pinyin": "yǐn",
+    "meaning": "long stride",
+    "example": "延"
+  },
+  {
+    "id": 55,
+    "symbol": "廾",
+    "pinyin": "gǒng",
+    "meaning": "two hands",
+    "example": "弄"
+  },
+  {
+    "id": 56,
+    "symbol": "弋",
+    "pinyin": "yì",
+    "meaning": "shoot",
+    "example": "式"
+  },
+  {
+    "id": 57,
+    "symbol": "弓",
+    "pinyin": "gōng",
+    "meaning": "bow",
+    "example": "张"
+  },
+  {
+    "id": 58,
+    "symbol": "彐",
+    "pinyin": "jì",
+    "meaning": "snout",
+    "example": "寻"
+  },
+  {
+    "id": 59,
+    "symbol": "彡",
+    "pinyin": "shān",
+    "meaning": "hair",
+    "example": "形"
+  },
+  {
+    "id": 60,
+    "symbol": "彳",
+    "pinyin": "chì",
+    "meaning": "step",
+    "example": "很"
+  },
+  {
+    "id": 61,
+    "symbol": "心",
+    "pinyin": "xīn",
+    "meaning": "heart",
+    "example": "想"
+  },
+  {
+    "id": 62,
+    "symbol": "戈",
+    "pinyin": "gē",
+    "meaning": "spear",
+    "example": "战"
+  },
+  {
+    "id": 63,
+    "symbol": "戶",
+    "pinyin": "hù",
+    "meaning": "door",
+    "example": "房"
+  },
+  {
+    "id": 64,
+    "symbol": "手",
+    "pinyin": "shǒu",
+    "meaning": "hand",
+    "example": "打"
+  },
+  {
+    "id": 65,
+    "symbol": "支",
+    "pinyin": "zhī",
+    "meaning": "branch",
+    "example": "技"
+  },
+  {
+    "id": 66,
+    "symbol": "攴",
+    "pinyin": "pū",
+    "meaning": "tap",
+    "example": "教"
+  },
+  {
+    "id": 67,
+    "symbol": "文",
+    "pinyin": "wén",
+    "meaning": "script",
+    "example": "斌"
+  },
+  {
+    "id": 68,
+    "symbol": "斗",
+    "pinyin": "dǒu",
+    "meaning": "dipper",
+    "example": "料"
+  },
+  {
+    "id": 69,
+    "symbol": "斤",
+    "pinyin": "jīn",
+    "meaning": "axe",
+    "example": "所"
+  },
+  {
+    "id": 70,
+    "symbol": "方",
+    "pinyin": "fāng",
+    "meaning": "square",
+    "example": "放"
+  },
+  {
+    "id": 71,
+    "symbol": "无",
+    "pinyin": "wú",
+    "meaning": "without",
+    "example": "既"
+  },
+  {
+    "id": 72,
+    "symbol": "日",
+    "pinyin": "rì",
+    "meaning": "sun",
+    "example": "明"
+  },
+  {
+    "id": 73,
+    "symbol": "月",
+    "pinyin": "yuè",
+    "meaning": "moon",
+    "example": "服"
+  },
+  {
+    "id": 74,
+    "symbol": "木",
+    "pinyin": "mù",
+    "meaning": "wood",
+    "example": "林"
+  },
+  {
+    "id": 75,
+    "symbol": "欠",
+    "pinyin": "qiàn",
+    "meaning": "lack",
+    "example": "欣"
+  },
+  {
+    "id": 76,
+    "symbol": "止",
+    "pinyin": "zhǐ",
+    "meaning": "stop",
+    "example": "此"
+  },
+  {
+    "id": 77,
+    "symbol": "歹",
+    "pinyin": "dǎi",
+    "meaning": "death",
+    "example": "列"
+  },
+  {
+    "id": 78,
+    "symbol": "殳",
+    "pinyin": "shū",
+    "meaning": "weapon",
+    "example": "役"
+  },
+  {
+    "id": 79,
+    "symbol": "毋",
+    "pinyin": "wú",
+    "meaning": "do not",
+    "example": "母"
+  },
+  {
+    "id": 80,
+    "symbol": "比",
+    "pinyin": "bǐ",
+    "meaning": "compare",
+    "example": "皆"
+  },
+  {
+    "id": 81,
+    "symbol": "毛",
+    "pinyin": "máo",
+    "meaning": "fur",
+    "example": "毫"
+  },
+  {
+    "id": 82,
+    "symbol": "氏",
+    "pinyin": "shì",
+    "meaning": "clan",
+    "example": "纸"
+  },
+  {
+    "id": 83,
+    "symbol": "气",
+    "pinyin": "qì",
+    "meaning": "air",
+    "example": "氢"
+  },
+  {
+    "id": 84,
+    "symbol": "水",
+    "pinyin": "shuǐ",
+    "meaning": "water",
+    "example": "河"
+  },
+  {
+    "id": 85,
+    "symbol": "火",
+    "pinyin": "huǒ",
+    "meaning": "fire",
+    "example": "烧"
+  },
+  {
+    "id": 86,
+    "symbol": "爪",
+    "pinyin": "zhǎo",
+    "meaning": "claw",
+    "example": "爱"
+  },
+  {
+    "id": 87,
+    "symbol": "父",
+    "pinyin": "fù",
+    "meaning": "father",
+    "example": "爷"
+  },
+  {
+    "id": 88,
+    "symbol": "爻",
+    "pinyin": "yáo",
+    "meaning": "trigrams",
+    "example": "爻"
+  },
+  {
+    "id": 89,
+    "symbol": "爿",
+    "pinyin": "qiáng",
+    "meaning": "half of tree trunk",
+    "example": "献"
+  },
+  {
+    "id": 90,
+    "symbol": "片",
+    "pinyin": "piàn",
+    "meaning": "slice",
+    "example": "版"
+  },
+  {
+    "id": 91,
+    "symbol": "牙",
+    "pinyin": "yá",
+    "meaning": "tooth",
+    "example": "雅"
+  },
+  {
+    "id": 92,
+    "symbol": "牛",
+    "pinyin": "niú",
+    "meaning": "cow",
+    "example": "物"
+  },
+  {
+    "id": 93,
+    "symbol": "犬",
+    "pinyin": "quǎn",
+    "meaning": "dog",
+    "example": "狠"
+  },
+  {
+    "id": 94,
+    "symbol": "玄",
+    "pinyin": "xuán",
+    "meaning": "mysterious",
+    "example": "率"
+  },
+  {
+    "id": 95,
+    "symbol": "玉",
+    "pinyin": "yù",
+    "meaning": "jade",
+    "example": "现"
+  },
+  {
+    "id": 96,
+    "symbol": "瓜",
+    "pinyin": "guā",
+    "meaning": "melon",
+    "example": "瓞"
+  },
+  {
+    "id": 97,
+    "symbol": "瓦",
+    "pinyin": "wǎ",
+    "meaning": "tile",
+    "example": "瓶"
+  },
+  {
+    "id": 98,
+    "symbol": "甘",
+    "pinyin": "gān",
+    "meaning": "sweet",
+    "example": "某"
+  },
+  {
+    "id": 99,
+    "symbol": "生",
+    "pinyin": "shēng",
+    "meaning": "life",
+    "example": "产"
+  },
+  {
+    "id": 100,
+    "symbol": "用",
+    "pinyin": "yòng",
+    "meaning": "use",
+    "example": "甩"
+  },
+  {
+    "id": 101,
+    "symbol": "田",
+    "pinyin": "tián",
+    "meaning": "field",
+    "example": "界"
+  },
+  {
+    "id": 102,
+    "symbol": "疋",
+    "pinyin": "pǐ",
+    "meaning": "bolt of cloth",
+    "example": "疏"
+  },
+  {
+    "id": 103,
+    "symbol": "疒",
+    "pinyin": "nè",
+    "meaning": "sickness",
+    "example": "病"
+  },
+  {
+    "id": 104,
+    "symbol": "癶",
+    "pinyin": "bō",
+    "meaning": "footsteps",
+    "example": "登"
+  },
+  {
+    "id": 105,
+    "symbol": "白",
+    "pinyin": "bái",
+    "meaning": "white",
+    "example": "的"
+  },
+  {
+    "id": 106,
+    "symbol": "皮",
+    "pinyin": "pí",
+    "meaning": "skin",
+    "example": "彼"
+  },
+  {
+    "id": 107,
+    "symbol": "皿",
+    "pinyin": "mǐn",
+    "meaning": "dish",
+    "example": "盛"
+  },
+  {
+    "id": 108,
+    "symbol": "目",
+    "pinyin": "mù",
+    "meaning": "eye",
+    "example": "盯"
+  },
+  {
+    "id": 109,
+    "symbol": "矛",
+    "pinyin": "máo",
+    "meaning": "spear",
+    "example": "矜"
+  },
+  {
+    "id": 110,
+    "symbol": "矢",
+    "pinyin": "shǐ",
+    "meaning": "arrow",
+    "example": "矮"
+  },
+  {
+    "id": 111,
+    "symbol": "石",
+    "pinyin": "shí",
+    "meaning": "stone",
+    "example": "破"
+  },
+  {
+    "id": 112,
+    "symbol": "示",
+    "pinyin": "shì",
+    "meaning": "spirit",
+    "example": "祈"
+  },
+  {
+    "id": 113,
+    "symbol": "禸",
+    "pinyin": "róu",
+    "meaning": "track",
+    "example": "禹"
+  },
+  {
+    "id": 114,
+    "symbol": "禾",
+    "pinyin": "hé",
+    "meaning": "grain",
+    "example": "秋"
+  },
+  {
+    "id": 115,
+    "symbol": "穴",
+    "pinyin": "xué",
+    "meaning": "cave",
+    "example": "空"
+  },
+  {
+    "id": 116,
+    "symbol": "立",
+    "pinyin": "lì",
+    "meaning": "stand",
+    "example": "端"
+  },
+  {
+    "id": 117,
+    "symbol": "竹",
+    "pinyin": "zhú",
+    "meaning": "bamboo",
+    "example": "笑"
+  },
+  {
+    "id": 118,
+    "symbol": "米",
+    "pinyin": "mǐ",
+    "meaning": "rice",
+    "example": "料"
+  },
+  {
+    "id": 119,
+    "symbol": "糸",
+    "pinyin": "mì",
+    "meaning": "silk",
+    "example": "系"
+  },
+  {
+    "id": 120,
+    "symbol": "缶",
+    "pinyin": "fǒu",
+    "meaning": "jar",
+    "example": "缸"
+  },
+  {
+    "id": 121,
+    "symbol": "网",
+    "pinyin": "wǎng",
+    "meaning": "net",
+    "example": "罗"
+  },
+  {
+    "id": 122,
+    "symbol": "羊",
+    "pinyin": "yáng",
+    "meaning": "sheep",
+    "example": "美"
+  },
+  {
+    "id": 123,
+    "symbol": "羽",
+    "pinyin": "yǔ",
+    "meaning": "feather",
+    "example": "翌"
+  },
+  {
+    "id": 124,
+    "symbol": "老",
+    "pinyin": "lǎo",
+    "meaning": "old",
+    "example": "考"
+  },
+  {
+    "id": 125,
+    "symbol": "而",
+    "pinyin": "ér",
+    "meaning": "and",
+    "example": "耐"
+  },
+  {
+    "id": 126,
+    "symbol": "耒",
+    "pinyin": "lěi",
+    "meaning": "plow",
+    "example": "耕"
+  },
+  {
+    "id": 127,
+    "symbol": "耳",
+    "pinyin": "ěr",
+    "meaning": "ear",
+    "example": "闻"
+  },
+  {
+    "id": 128,
+    "symbol": "聿",
+    "pinyin": "yù",
+    "meaning": "brush",
+    "example": "律"
+  },
+  {
+    "id": 129,
+    "symbol": "肉",
+    "pinyin": "ròu",
+    "meaning": "meat",
+    "example": "肚"
+  },
+  {
+    "id": 130,
+    "symbol": "臣",
+    "pinyin": "chén",
+    "meaning": "minister",
+    "example": "臧"
+  },
+  {
+    "id": 131,
+    "symbol": "自",
+    "pinyin": "zì",
+    "meaning": "self",
+    "example": "息"
+  },
+  {
+    "id": 132,
+    "symbol": "至",
+    "pinyin": "zhì",
+    "meaning": "arrive",
+    "example": "室"
+  },
+  {
+    "id": 133,
+    "symbol": "臼",
+    "pinyin": "jiù",
+    "meaning": "mortar",
+    "example": "舅"
+  },
+  {
+    "id": 134,
+    "symbol": "舌",
+    "pinyin": "shé",
+    "meaning": "tongue",
+    "example": "甜"
+  },
+  {
+    "id": 135,
+    "symbol": "舛",
+    "pinyin": "chuǎn",
+    "meaning": "opposed",
+    "example": "舞"
+  },
+  {
+    "id": 136,
+    "symbol": "舟",
+    "pinyin": "zhōu",
+    "meaning": "boat",
+    "example": "航"
+  },
+  {
+    "id": 137,
+    "symbol": "艮",
+    "pinyin": "gèn",
+    "meaning": "stopping",
+    "example": "恨"
+  },
+  {
+    "id": 138,
+    "symbol": "色",
+    "pinyin": "sè",
+    "meaning": "color",
+    "example": "艳"
+  },
+  {
+    "id": 139,
+    "symbol": "艸",
+    "pinyin": "cǎo",
+    "meaning": "grass",
+    "example": "花"
+  },
+  {
+    "id": 140,
+    "symbol": "虍",
+    "pinyin": "hū",
+    "meaning": "tiger stripes",
+    "example": "虐"
+  },
+  {
+    "id": 141,
+    "symbol": "虫",
+    "pinyin": "chóng",
+    "meaning": "insect",
+    "example": "蚁"
+  },
+  {
+    "id": 142,
+    "symbol": "血",
+    "pinyin": "xuè",
+    "meaning": "blood",
+    "example": "衄"
+  },
+  {
+    "id": 143,
+    "symbol": "行",
+    "pinyin": "xíng",
+    "meaning": "walk",
+    "example": "街"
+  },
+  {
+    "id": 144,
+    "symbol": "衣",
+    "pinyin": "yī",
+    "meaning": "clothes",
+    "example": "裳"
+  },
+  {
+    "id": 145,
+    "symbol": "襾",
+    "pinyin": "yà",
+    "meaning": "cover",
+    "example": "要"
+  },
+  {
+    "id": 146,
+    "symbol": "見",
+    "pinyin": "jiàn",
+    "meaning": "see",
+    "example": "观"
+  },
+  {
+    "id": 147,
+    "symbol": "角",
+    "pinyin": "jiǎo",
+    "meaning": "horn",
+    "example": "解"
+  },
+  {
+    "id": 148,
+    "symbol": "言",
+    "pinyin": "yán",
+    "meaning": "speech",
+    "example": "语"
+  },
+  {
+    "id": 149,
+    "symbol": "谷",
+    "pinyin": "gǔ",
+    "meaning": "valley",
+    "example": "容"
+  },
+  {
+    "id": 150,
+    "symbol": "豆",
+    "pinyin": "dòu",
+    "meaning": "bean",
+    "example": "豌"
+  },
+  {
+    "id": 151,
+    "symbol": "豕",
+    "pinyin": "shǐ",
+    "meaning": "pig",
+    "example": "家"
+  },
+  {
+    "id": 152,
+    "symbol": "象",
+    "pinyin": "xiàng",
+    "meaning": "elephant",
+    "example": "像"
+  },
+  {
+    "id": 153,
+    "symbol": "貝",
+    "pinyin": "bèi",
+    "meaning": "shell",
+    "example": "财"
+  },
+  {
+    "id": 154,
+    "symbol": "赤",
+    "pinyin": "chì",
+    "meaning": "red",
+    "example": "赦"
+  },
+  {
+    "id": 155,
+    "symbol": "走",
+    "pinyin": "zǒu",
+    "meaning": "walk",
+    "example": "赴"
+  },
+  {
+    "id": 156,
+    "symbol": "足",
+    "pinyin": "zú",
+    "meaning": "foot",
+    "example": "跑"
+  },
+  {
+    "id": 157,
+    "symbol": "身",
+    "pinyin": "shēn",
+    "meaning": "body",
+    "example": "躺"
+  },
+  {
+    "id": 158,
+    "symbol": "車",
+    "pinyin": "chē",
+    "meaning": "vehicle",
+    "example": "转"
+  },
+  {
+    "id": 159,
+    "symbol": "辛",
+    "pinyin": "xīn",
+    "meaning": "bitter",
+    "example": "辣"
+  },
+  {
+    "id": 160,
+    "symbol": "辰",
+    "pinyin": "chén",
+    "meaning": "morning",
+    "example": "農"
+  },
+  {
+    "id": 161,
+    "symbol": "辵",
+    "pinyin": "chuò",
+    "meaning": "walk movement",
+    "example": "近"
+  },
+  {
+    "id": 162,
+    "symbol": "邑",
+    "pinyin": "yì",
+    "meaning": "city",
+    "example": "都"
+  },
+  {
+    "id": 163,
+    "symbol": "酉",
+    "pinyin": "yǒu",
+    "meaning": "wine",
+    "example": "酒"
+  },
+  {
+    "id": 164,
+    "symbol": "釆",
+    "pinyin": "biàn",
+    "meaning": "distinguish",
+    "example": "采"
+  },
+  {
+    "id": 165,
+    "symbol": "里",
+    "pinyin": "lǐ",
+    "meaning": "village",
+    "example": "重"
+  },
+  {
+    "id": 166,
+    "symbol": "金",
+    "pinyin": "jīn",
+    "meaning": "metal",
+    "example": "钱"
+  },
+  {
+    "id": 167,
+    "symbol": "長",
+    "pinyin": "cháng",
+    "meaning": "long",
+    "example": "张"
+  },
+  {
+    "id": 168,
+    "symbol": "門",
+    "pinyin": "mén",
+    "meaning": "gate",
+    "example": "问"
+  },
+  {
+    "id": 169,
+    "symbol": "阜",
+    "pinyin": "fù",
+    "meaning": "mound",
+    "example": "陪"
+  },
+  {
+    "id": 170,
+    "symbol": "隶",
+    "pinyin": "lì",
+    "meaning": "slave",
+    "example": "隶"
+  },
+  {
+    "id": 171,
+    "symbol": "隹",
+    "pinyin": "zhuī",
+    "meaning": "short-tailed bird",
+    "example": "集"
+  },
+  {
+    "id": 172,
+    "symbol": "雨",
+    "pinyin": "yǔ",
+    "meaning": "rain",
+    "example": "雪"
+  },
+  {
+    "id": 173,
+    "symbol": "青",
+    "pinyin": "qīng",
+    "meaning": "blue/green",
+    "example": "清"
+  },
+  {
+    "id": 174,
+    "symbol": "非",
+    "pinyin": "fēi",
+    "meaning": "wrong",
+    "example": "罪"
+  },
+  {
+    "id": 175,
+    "symbol": "面",
+    "pinyin": "miàn",
+    "meaning": "face",
+    "example": "靣"
+  },
+  {
+    "id": 176,
+    "symbol": "革",
+    "pinyin": "gé",
+    "meaning": "leather",
+    "example": "靴"
+  },
+  {
+    "id": 177,
+    "symbol": "韋",
+    "pinyin": "wéi",
+    "meaning": "tanned leather",
+    "example": "韓"
+  },
+  {
+    "id": 178,
+    "symbol": "韭",
+    "pinyin": "jiǔ",
+    "meaning": "leek",
+    "example": "音"
+  },
+  {
+    "id": 179,
+    "symbol": "音",
+    "pinyin": "yīn",
+    "meaning": "sound",
+    "example": "暗"
+  },
+  {
+    "id": 180,
+    "symbol": "頁",
+    "pinyin": "yè",
+    "meaning": "page",
+    "example": "顶"
+  },
+  {
+    "id": 181,
+    "symbol": "風",
+    "pinyin": "fēng",
+    "meaning": "wind",
+    "example": "飒"
+  },
+  {
+    "id": 182,
+    "symbol": "飛",
+    "pinyin": "fēi",
+    "meaning": "fly",
+    "example": "飘"
+  },
+  {
+    "id": 183,
+    "symbol": "食",
+    "pinyin": "shí",
+    "meaning": "eat",
+    "example": "饭"
+  },
+  {
+    "id": 184,
+    "symbol": "首",
+    "pinyin": "shǒu",
+    "meaning": "head",
+    "example": "道"
+  },
+  {
+    "id": 185,
+    "symbol": "香",
+    "pinyin": "xiāng",
+    "meaning": "fragrance",
+    "example": "馥"
+  },
+  {
+    "id": 186,
+    "symbol": "馬",
+    "pinyin": "mǎ",
+    "meaning": "horse",
+    "example": "骑"
+  },
+  {
+    "id": 187,
+    "symbol": "骨",
+    "pinyin": "gǔ",
+    "meaning": "bone",
+    "example": "骂"
+  },
+  {
+    "id": 188,
+    "symbol": "高",
+    "pinyin": "gāo",
+    "meaning": "tall",
+    "example": "搞"
+  },
+  {
+    "id": 189,
+    "symbol": "髟",
+    "pinyin": "biāo",
+    "meaning": "long hair",
+    "example": "髦"
+  },
+  {
+    "id": 190,
+    "symbol": "鬥",
+    "pinyin": "dòu",
+    "meaning": "fight",
+    "example": "鬧"
+  },
+  {
+    "id": 191,
+    "symbol": "鬯",
+    "pinyin": "chàng",
+    "meaning": "sacrificial wine",
+    "example": "鬯"
+  },
+  {
+    "id": 192,
+    "symbol": "鬲",
+    "pinyin": "gé",
+    "meaning": "cauldron",
+    "example": "鬲"
+  },
+  {
+    "id": 193,
+    "symbol": "鬼",
+    "pinyin": "guǐ",
+    "meaning": "ghost",
+    "example": "魁"
+  },
+  {
+    "id": 194,
+    "symbol": "魚",
+    "pinyin": "yú",
+    "meaning": "fish",
+    "example": "鲜"
+  },
+  {
+    "id": 195,
+    "symbol": "鳥",
+    "pinyin": "niǎo",
+    "meaning": "bird",
+    "example": "鸡"
+  },
+  {
+    "id": 196,
+    "symbol": "鹿",
+    "pinyin": "lù",
+    "meaning": "deer",
+    "example": "麓"
+  },
+  {
+    "id": 197,
+    "symbol": "麥",
+    "pinyin": "mài",
+    "meaning": "wheat",
+    "example": "麵"
+  },
+  {
+    "id": 198,
+    "symbol": "麻",
+    "pinyin": "má",
+    "meaning": "hemp",
+    "example": "磨"
+  },
+  {
+    "id": 199,
+    "symbol": "黃",
+    "pinyin": "huáng",
+    "meaning": "yellow",
+    "example": "横"
+  },
+  {
+    "id": 200,
+    "symbol": "黍",
+    "pinyin": "shǔ",
+    "meaning": "millet",
+    "example": "黍"
+  },
+  {
+    "id": 201,
+    "symbol": "黑",
+    "pinyin": "hēi",
+    "meaning": "black",
+    "example": "墨"
+  },
+  {
+    "id": 202,
+    "symbol": "黹",
+    "pinyin": "zhǐ",
+    "meaning": "embroidery",
+    "example": "黻"
+  },
+  {
+    "id": 203,
+    "symbol": "黽",
+    "pinyin": "mǐn",
+    "meaning": "frog",
+    "example": "黽"
+  },
+  {
+    "id": 204,
+    "symbol": "鼎",
+    "pinyin": "dǐng",
+    "meaning": "tripod",
+    "example": "鼎"
+  },
+  {
+    "id": 205,
+    "symbol": "鼓",
+    "pinyin": "gǔ",
+    "meaning": "drum",
+    "example": "鼙"
+  },
+  {
+    "id": 206,
+    "symbol": "鼠",
+    "pinyin": "shǔ",
+    "meaning": "rat",
+    "example": "鼬"
+  },
+  {
+    "id": 207,
+    "symbol": "鼻",
+    "pinyin": "bí",
+    "meaning": "nose",
+    "example": "鼻"
+  },
+  {
+    "id": 208,
+    "symbol": "齊",
+    "pinyin": "qí",
+    "meaning": "even",
+    "example": "齋"
+  },
+  {
+    "id": 209,
+    "symbol": "齒",
+    "pinyin": "chǐ",
+    "meaning": "tooth",
+    "example": "龄"
+  },
+  {
+    "id": 210,
+    "symbol": "龍",
+    "pinyin": "lóng",
+    "meaning": "dragon",
+    "example": "龖"
+  },
+  {
+    "id": 211,
+    "symbol": "龜",
+    "pinyin": "guī",
+    "meaning": "turtle",
+    "example": "龟"
+  },
+  {
+    "id": 212,
+    "symbol": "龠",
+    "pinyin": "yuè",
+    "meaning": "flute",
+    "example": "龠"
+  },
+  {
+    "id": 213,
+    "symbol": "⻌",
+    "pinyin": "chuò",
+    "meaning": "walk movement (variant)",
+    "example": "迅"
+  },
+  {
+    "id": 214,
+    "symbol": "⻍",
+    "pinyin": "chuò",
+    "meaning": "walk movement (variant)",
+    "example": "返"
+  }
+]

@@ -33,10 +33,10 @@ yarn-error.log*
 .env.local*
 
 # Ignore local Mandarin dictionary data
-src/data/characters.json
+# src/data/characters.json
 
 # Ignore any local images you add inside assets/characters
 src/assets/characters/
 
 # Ignore local API that stores data handlers (optional)
-src/api/character.js
+# src/api/character.js
