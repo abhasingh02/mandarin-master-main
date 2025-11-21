@@ -64,7 +64,29 @@
           <q-btn v-else dense flat icon="add" color="primary" @click="addExample(ex)" />
         </div>
       </div>
-
+      <div class="text-subtitle2">Similar-looking Characters:</div>
+      <div v-for="(ex, i) in similars" :key="i" class="row q-col-gutter-md q-mb-sm">
+        <div class="col">
+          <q-input v-model="ex.word" label="Word" outlined />
+        </div>
+        <div class="col">
+          <q-input v-model="ex.pinyin" label="Pinyin" outlined />
+        </div>
+        <div class="col">
+          <q-input v-model="ex.meaning" label="Meaning" outlined />
+        </div>
+        <div class="col-auto flex items-center">
+          <q-btn
+            v-if="i < similars.length - 1"
+            dense
+            flat
+            icon="delete"
+            color="negative"
+            @click="removeSimilar(i)"
+          />
+          <q-btn v-else dense flat icon="add" color="primary" @click="addSimilar(ex)" />
+        </div>
+      </div>
       <div class="text-center">
         <q-btn
           :label="isEditMode ? 'Update Character' : 'Save Character'"
@@ -143,6 +165,7 @@ const id = ref(null)
 const phonetic = ref('')
 const notes = ref('')
 const examples = ref([{ word: '', pinyin: '', meaning: '' }])
+const similars = ref([{ word: '', pinyin: '', meaning: '' }])
 const tones = ref([
   { label: '1st Tone (High & Flat)', word: '', pinyin: '', meaning: '' },
   { label: '2nd Tone (Rising)', word: '', pinyin: '', meaning: '' },
@@ -185,6 +208,7 @@ onMounted(() => {
         { label: '4th Tone (Sharp Falling)', word: '', pinyin: '', meaning: '' },
       ],
       examples: [{ word: '', pinyin: '', meaning: '' }],
+      similars: [{ word: '', pinyin: '', meaning: '' }],
     })
   }
 })
@@ -209,6 +233,9 @@ function fillForm(data) {
   examples.value = data.examples?.length
     ? JSON.parse(JSON.stringify(data.examples))
     : [{ word: '', pinyin: '', meaning: '' }]
+  similars.value = data.similars?.length
+    ? JSON.parse(JSON.stringify(data.similars))
+    : [{ word: '', pinyin: '', meaning: '' }]
 }
 
 // QEditor handlers
@@ -230,25 +257,21 @@ function addExample(item) {
   const hasEmptyField = !item.word.trim() || !item.pinyin.trim() || !item.meaning.trim()
   if (!hasEmptyField) examples.value.push({ word: '', pinyin: '', meaning: '' })
 }
+
+function addSimilar(item) {
+  const hasEmptyField = !item.word.trim() || !item.pinyin.trim() || !item.meaning.trim()
+  if (!hasEmptyField) similars.value.push({ word: '', pinyin: '', meaning: '' })
+}
+
 function removeExample(i) {
   examples.value.splice(i, 1)
 }
 
+function removeSimilar(i) {
+  examples.value.splice(i, 1)
+}
 // Save
 async function saveCharacter() {
-  console.log(
-    data,
-    'saving====',
-    symbol.value,
-    pinyin.value,
-    meaning.value,
-    phonetic.value,
-    notes.value,
-    tones.value,
-    examples.value,
-    '====chars==',
-    allChars.value,
-  )
   const index = allChars.findIndex((c) => c.symbol === symbol.value)
 
   const charData = {
@@ -262,6 +285,7 @@ async function saveCharacter() {
     notes: notes.value,
     tones: tones.value,
     examples: examples.value,
+    similars: similars.value,
   }
 
   if (route.query.symbol && route.query.editing) {

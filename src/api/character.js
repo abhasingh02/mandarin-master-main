@@ -44,31 +44,3 @@ export function updateCharacter(updatedChar) {
 
   saveCharacters(all)
 }
-
-export function convertCharacterToExcelRow(c) {
-  const row = {
-    Symbol: c.symbol,
-    Pinyin: c.pinyin,
-    Meaning: c.meaning,
-    Radical: c.radical,
-    Phonetic: c.phonetic,
-    Notes: c.notes,
-  }
-
-  // Tones
-  c.tones?.forEach((t, i) => {
-    row[`Tone${i + 1} Label`] = t.label
-    row[`Tone${i + 1} Word`] = t.word
-    row[`Tone${i + 1} Pinyin`] = t.pinyin
-    row[`Tone${i + 1} Meaning`] = t.meaning
-  })
-
-  // Examples
-  c.examples?.forEach((ex, i) => {
-    row[`Example${i + 1} Word`] = ex.word
-    row[`Example${i + 1} Pinyin`] = ex.pinyin
-    row[`Example${i + 1} Meaning`] = ex.meaning
-  })
-
-  return row
-}
