@@ -295,7 +295,7 @@ async function saveCharacter() {
     addCharacter(charData)
     $q.notify({ message: '✅ Character updated successfully!', color: 'positive' })
   }
-  router.push('/')
+  router.push('/home')
 }
 </script>
 
