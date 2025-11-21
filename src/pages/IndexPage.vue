@@ -25,7 +25,7 @@
       icon="save"
       class="q-mb-md q-ml-md"
       label="Update Excel"
-      @click="updateExcelFile"
+      @click="exportFile"
     />
     <q-btn color="primary" class="q-mb-md q-ml-md" label="Show All" @click="goToAllSymbols" />
 
@@ -79,11 +79,10 @@
 
 <script>
 import { useRouter } from 'vue-router'
-import { loadCharacters, showRadicals, convertCharacterToExcelRow } from 'src/api/character'
+import { loadCharacters, showRadicals } from 'src/api/character'
 import NewCharDialog from 'src/components/NewCharDialog.vue'
 import { ref, computed, onMounted, onBeforeUnmount } from 'vue'
 import { useQuasar } from 'quasar'
-import * as XLSX from 'xlsx'
 
 export default {
   name: 'IndexPage',
@@ -239,45 +238,19 @@ export default {
       router.push({ path: '/add', query: { symbol } })
     }
 
-    const updateExcelFile = () => {
-      const merged = characters.value.slice()
-      // loadExcel().then((workbook) => {
-      //   console.log('Workbook loaded:', workbook)
+    const exportFile = () => {
+      const filename = 'MandarinDictionary.json'
+      const jsonStr = JSON.stringify(characters.value, null, 2)
+      const blob = new Blob([jsonStr], { type: 'application/json' })
+      const url = URL.createObjectURL(blob)
 
-      //   const existingSheet = workbook.Sheets['Characters']
-      //   const existingData = XLSX.utils.sheet_to_json(existingSheet)
+      const a = document.createElement('a')
+      a.href = url
+      a.download = filename
+      a.click()
 
-      //   // Merge existing data with current characters
-      //   for (const existingChar of existingData) {
-      //     const exists = merged.some((c) => c.symbol === existingChar.symbol)
-      //     if (!exists) {
-      //       merged.push(existingChar)
-      //     }
-      //   }
-      //   console.log('existingData', existingData, characters.value)
-      //   console.log('merged', merged)
-      //   // Convert to Excel
-      //   const rows = merged.map((c) => convertCharacterToExcelRow(c))
-      //   const worksheet = XLSX.utils.json_to_sheet(rows)
-      //   const newWorkbook = XLSX.utils.book_new()
-
-      //   XLSX.utils.book_append_sheet(newWorkbook, worksheet, 'Characters')
-      //   XLSX.writeFile(newWorkbook, 'MandarinDictionary.xlsx')
-
-      //   $q.notify({ message: 'Excel Updated (Previous data preserved)', color: 'positive' })
-      // })
-      const rows = merged.map((c) => convertCharacterToExcelRow(c))
-      const worksheet = XLSX.utils.json_to_sheet(rows)
-      const workbook = XLSX.utils.book_new()
-
-      XLSX.utils.book_append_sheet(workbook, worksheet, 'Characters')
-      XLSX.writeFile(workbook, 'MandarinDictionary.xlsx')
+      URL.revokeObjectURL(url)
     }
-    // async function loadExcel() {
-    //   const res = await fetch('/MandarinDictionary.xlsx')
-    //   const buffer = await res.arrayBuffer()
-    //   return XLSX.read(buffer, { type: 'array' })
-    // }
 
     return {
       search,
@@ -289,8 +262,8 @@ export default {
       addSymbol,
       speakCharacter,
       showAddButtons,
-      updateExcelFile,
       goToAllSymbols,
+      exportFile,
     }
   },
 }
