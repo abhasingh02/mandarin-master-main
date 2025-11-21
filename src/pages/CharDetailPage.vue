@@ -225,7 +225,7 @@ function deleteSymbol() {
       if (index !== -1) {
         allChars.splice(index, 1)
         saveCharacters(allChars)
-        router.push('/')
+        router.push('/home')
         $q.notify({ type: 'positive', message: 'Symbol deleted successfully' })
       }
     })
