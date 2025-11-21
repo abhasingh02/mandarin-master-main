@@ -12,7 +12,7 @@
                 <q-item-section>Home</q-item-section>
               </q-item>
               <q-item clickable>
-                <q-btn flat round dense icon="style" />
+                <q-btn flat round dense icon="style" @click="$router.push('/flashcard')" />
                 <q-item-section>Flashcard</q-item-section>
               </q-item>
               <q-separator />

@@ -26,6 +26,11 @@ const routes = [
         component: () => import('src/pages/AllSymbolsPage.vue'),
         meta: { requiresAuth: true },
       },
+      {
+        path: 'flashcard',
+        component: () => import('src/pages/FlashcardPage.vue'),
+        meta: { requiresAuth: true },
+      },
     ],
   },
 ]
