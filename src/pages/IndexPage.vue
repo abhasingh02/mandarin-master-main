@@ -15,19 +15,24 @@
       </template>
     </q-input>
 
-    <q-btn color="primary" icon="add" label="Add New Symbol" class="q-mb-md" @click="addNew" />
-    <q-btn color="primary" icon="volume_up" class="q-mb-md q-ml-xl" @click="speakCharacter" />
+    <q-btn color="primary" icon="add" label="Add New Symbol" class="q-ma-sm" @click="addNew" />
+    <q-btn color="primary" icon="volume_up" class="q-ma-sm" @click="speakCharacter" />
+    <q-btn-dropdown class="q-ma-sm" color="primary" label="Import / Export">
+      <q-list>
+        <q-item clickable v-close-popup @click="exportFile">
+          <q-item-section>
+            <q-item-label>Export</q-item-label>
+          </q-item-section>
+        </q-item>
 
-    <!-- Excel -->
-
-    <q-btn
-      color="positive"
-      icon="save"
-      class="q-mb-md q-ml-md"
-      label="Update Excel"
-      @click="exportFile"
-    />
-    <q-btn color="primary" class="q-mb-md q-ml-md" label="Show All" @click="goToAllSymbols" />
+        <q-item clickable v-close-popup @click="onItemClick">
+          <q-item-section>
+            <q-item-label>Import</q-item-label>
+          </q-item-section>
+        </q-item>
+      </q-list>
+    </q-btn-dropdown>
+    <q-btn color="primary" class="q-ma-sm" label="Show All" @click="goToAllSymbols" />
 
     <br /><br />
 
