@@ -61,7 +61,7 @@
         @click="goToDetail(char.symbol)"
       >
         <q-card-section>
-          <div>{{ char.id || char.index }}</div>
+          <div>{{ char.index }}</div>
 
           <div class="text-h4">{{ char.symbol }}</div>
         </q-card-section>
