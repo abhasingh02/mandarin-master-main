@@ -11,13 +11,13 @@
                 <q-btn flat round dense icon="home" />
                 <q-item-section>Home</q-item-section>
               </q-item>
-              <!-- <q-item clickable>
-                <q-item-section>Crazy for transitions</q-item-section>
-              </q-item> -->
+              <q-item clickable>
+                <q-btn flat round dense icon="style" />
+                <q-item-section>Flashcard</q-item-section>
+              </q-item>
               <q-separator />
-              <q-item clickable @click="showLogoutDialog = true">
-                <q-btn flat round dense icon="logout" @click="showLogoutDialog = true" />
-
+              <q-item class="text-red" clickable @click="showLogoutDialog = true">
+                <q-btn flat round dense icon="logout" />
                 <q-item-section>Logout</q-item-section>
               </q-item>
             </q-list>
