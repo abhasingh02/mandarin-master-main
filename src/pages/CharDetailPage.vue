@@ -72,6 +72,22 @@
             </div>
           </div>
           <q-separator class="q-my-md" />
+          <span class="text-bold">Similar-looking Characters:</span>
+          <div v-if="details.similars?.length">
+            <div v-for="(sm, i) in details.similars" :key="i" class="q-my-xs">
+              <!-- clickable only for individual symbols -->
+              <span v-for="(char, j) in sm.word.split('')" :key="j">
+                <q-btn flat dense color="primary" class="q-mx-xs" @click="openChar(char)">
+                  {{ char }}
+                </q-btn>
+              </span>
+              <span class="q-ml-sm">
+                ( <span class="text-primary" @click="speakText(sm.word)"> {{ sm.pinyin }} </span>) —
+                {{ sm.meaning }}
+              </span>
+            </div>
+          </div>
+          <q-separator class="q-my-md" />
           <div>
             <span class="text-bold"> Summary: </span>
             {{ details.notes }}
