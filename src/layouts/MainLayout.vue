@@ -4,8 +4,25 @@
     <q-header elevated class="bg-primary text-white">
       <q-toolbar>
         <q-toolbar-title> Mandarin Master </q-toolbar-title>
-        <q-btn flat round dense icon="home" @click="goHome" />
-        <q-btn flat round dense icon="logout" @click="showLogoutDialog = true" />
+        <q-btn flat icon="menu">
+          <q-menu transition-show="jump-down" transition-hide="jump-up">
+            <q-list style="min-width: 100px">
+              <q-item clickable @click="goHome">
+                <q-btn flat round dense icon="home" />
+                <q-item-section>Home</q-item-section>
+              </q-item>
+              <!-- <q-item clickable>
+                <q-item-section>Crazy for transitions</q-item-section>
+              </q-item> -->
+              <q-separator />
+              <q-item clickable @click="showLogoutDialog = true">
+                <q-btn flat round dense icon="logout" @click="showLogoutDialog = true" />
+
+                <q-item-section>Logout</q-item-section>
+              </q-item>
+            </q-list>
+          </q-menu>
+        </q-btn>
       </q-toolbar>
       <!-- LOGOUT CONFIRMATION DIALOG -->
       <q-dialog v-model="showLogoutDialog">
