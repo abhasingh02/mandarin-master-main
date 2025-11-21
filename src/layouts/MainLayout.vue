@@ -5,7 +5,7 @@
       <q-toolbar>
         <q-toolbar-title> Mandarin Master </q-toolbar-title>
         <q-btn flat round dense icon="home" @click="goHome" />
-        <q-btn flat round dense icon="login" @click="showLogoutDialog = true" />
+        <q-btn flat round dense icon="logout" @click="showLogoutDialog = true" />
       </q-toolbar>
       <!-- LOGOUT CONFIRMATION DIALOG -->
       <q-dialog v-model="showLogoutDialog">
