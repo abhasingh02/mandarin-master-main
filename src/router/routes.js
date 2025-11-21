@@ -3,10 +3,29 @@ const routes = [
     path: '/',
     component: () => import('layouts/MainLayout.vue'),
     children: [
-      { path: '', component: () => import('pages/IndexPage.vue') },
-      { path: 'add', component: () => import('pages/AddCharacterPage.vue') },
-      { path: 'char/:symbol', component: () => import('pages/CharDetailPage.vue') },
-      { path: '/all-symbols', component: () => import('src/pages/AllSymbolsPage.vue') },
+      { path: 'login', component: () => import('pages/LoginPage.vue') },
+
+      // Protected pages
+      {
+        path: 'home',
+        component: () => import('pages/IndexPage.vue'),
+        meta: { requiresAuth: true },
+      },
+      {
+        path: 'add',
+        component: () => import('pages/AddCharacterPage.vue'),
+        meta: { requiresAuth: true },
+      },
+      {
+        path: 'char/:symbol',
+        component: () => import('pages/CharDetailPage.vue'),
+        meta: { requiresAuth: true },
+      },
+      {
+        path: 'all-symbols',
+        component: () => import('src/pages/AllSymbolsPage.vue'),
+        meta: { requiresAuth: true },
+      },
     ],
   },
 ]

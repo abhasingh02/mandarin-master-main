@@ -4,8 +4,22 @@
     <q-header elevated class="bg-primary text-white">
       <q-toolbar>
         <q-toolbar-title> Mandarin Master </q-toolbar-title>
-        <q-btn flat round dense icon="home" @click="$router.push('/')" />
+        <q-btn flat round dense icon="home" @click="goHome" />
+        <q-btn flat round dense icon="login" @click="showLogoutDialog = true" />
       </q-toolbar>
+      <!-- LOGOUT CONFIRMATION DIALOG -->
+      <q-dialog v-model="showLogoutDialog">
+        <q-card>
+          <q-card-section class="text-h6"> Confirm Logout </q-card-section>
+
+          <q-card-section> Are you sure you want to logout? </q-card-section>
+
+          <q-card-actions align="right">
+            <q-btn flat label="No" color="primary" v-close-popup />
+            <q-btn flat label="Yes" color="negative" @click="logout" />
+          </q-card-actions>
+        </q-card>
+      </q-dialog>
     </q-header>
 
     <!-- MAIN CONTENT -->
@@ -21,7 +35,66 @@
 </template>
 
 <script setup>
-// No extra JS needed here
+import { ref } from 'vue'
+import { useRouter } from 'vue-router'
+import { useQuasar } from 'quasar'
+import CryptoJS from 'crypto-js'
+
+const showLogoutDialog = ref(false)
+const router = useRouter()
+const $q = useQuasar()
+
+const SECRET_KEY = 'SUPER_SECRET_KEY_12345'
+
+// decrypt function (same as loginPage)
+function decrypt(cipher) {
+  try {
+    const bytes = CryptoJS.AES.decrypt(cipher, SECRET_KEY)
+    return JSON.parse(bytes.toString(CryptoJS.enc.Utf8))
+  } catch (e) {
+    console.log('e', e)
+
+    return null
+  }
+}
+
+// ⭐ Check login when Home button clicked
+function goHome() {
+  const encrypted = localStorage.getItem('user')
+
+  if (!encrypted) {
+    $q.notify({
+      type: 'warning',
+      message: 'You must log in first!',
+      top: true,
+    })
+    router.push('/login')
+    return
+  }
+
+  const user = decrypt(encrypted)
+
+  if (!user || !user.email) {
+    $q.notify({
+      type: 'negative',
+      message: 'Invalid session. Please log in again.',
+    })
+    localStorage.removeItem('user')
+    router.push('/login')
+    return
+  }
+
+  // User is logged in → go to home
+  router.push('/home')
+}
+
+function logout() {
+  showLogoutDialog.value = false
+  localStorage.removeItem('user')
+
+  $q.notify({ type: 'positive', message: 'Logged out successfully!' })
+  router.push('/login')
+}
 </script>
 
 <style>
