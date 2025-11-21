@@ -294,6 +294,7 @@ export default {
           const data = JSON.parse(ev.target.result)
           console.log('Imported JSON:', data)
           saveCharacters(data)
+          loadCharacters()
         } catch (err) {
           console.log('err', err)
         }
