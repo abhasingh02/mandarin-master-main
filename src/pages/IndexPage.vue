@@ -25,13 +25,21 @@
           </q-item-section>
         </q-item>
 
-        <q-item clickable v-close-popup @click="onItemClick">
+        <q-item clickable v-close-popup @click="triggerImport">
           <q-item-section>
             <q-item-label>Import</q-item-label>
           </q-item-section>
         </q-item>
       </q-list>
     </q-btn-dropdown>
+    <input
+      id="hidden-file-input"
+      type="file"
+      ref="fileInput"
+      accept="application/json"
+      @change="handleFile"
+      style="display: none"
+    />
     <q-btn color="primary" class="q-ma-sm" label="Show All" @click="goToAllSymbols" />
 
     <br /><br />
@@ -84,9 +92,9 @@
 
 <script>
 import { useRouter } from 'vue-router'
-import { loadCharacters, showRadicals } from 'src/api/character'
+import { loadCharacters, saveCharacters, showRadicals } from 'src/api/character'
 import NewCharDialog from 'src/components/NewCharDialog.vue'
-import { ref, computed, onMounted, onBeforeUnmount } from 'vue'
+import { ref, computed, onMounted, onBeforeUnmount, nextTick } from 'vue'
 import { useQuasar } from 'quasar'
 
 export default {
@@ -94,6 +102,7 @@ export default {
   components: { NewCharDialog },
 
   setup() {
+    const fileInput = ref(null)
     const $q = useQuasar()
     const router = useRouter()
     const search = ref('')
@@ -257,6 +266,41 @@ export default {
       URL.revokeObjectURL(url)
     }
 
+    const triggerImport = async () => {
+      try {
+        await nextTick()
+        await nextTick()
+        if (fileInput.value) {
+          fileInput.value.click()
+          return
+        }
+        const el = document.getElementById('hidden-file-input')
+        if (el) {
+          el.click()
+          return
+        }
+        console.warn('File input element not found; import canceled.')
+      } catch (err) {
+        console.error('Error when opening file picker:', err)
+      }
+    }
+
+    const handleFile = (e) => {
+      const file = e.target.files?.[0]
+      if (!file) return
+      const reader = new FileReader()
+      reader.onload = (ev) => {
+        try {
+          const data = JSON.parse(ev.target.result)
+          console.log('Imported JSON:', data)
+          saveCharacters(data)
+        } catch (err) {
+          console.log('err', err)
+        }
+      }
+      reader.readAsText(file)
+    }
+
     return {
       search,
       showDialog,
@@ -269,6 +313,8 @@ export default {
       showAddButtons,
       goToAllSymbols,
       exportFile,
+      triggerImport,
+      handleFile,
     }
   },
 }
