@@ -143,7 +143,7 @@
 <script setup>
 import { ref, onMounted, computed } from 'vue'
 import { useRouter, useRoute } from 'vue-router'
-import { addCharacter, updateCharacter, loadCharacters } from 'src/api/character'
+import { addCharacter, updateCharacter, loadCharacters, uniqueId } from 'src/api/character'
 import { useCharacterStore } from 'src/stores/characterStore'
 import { useQuasar } from 'quasar'
 const $q = useQuasar()
@@ -275,7 +275,7 @@ async function saveCharacter() {
   const index = allChars.findIndex((c) => c.symbol === symbol.value)
 
   const charData = {
-    id: id.value || null,
+    id: id.value || uniqueId(),
     index: index >= 214 ? index : index + 215,
     symbol: symbol.value,
     pinyin: pinyin.value,
