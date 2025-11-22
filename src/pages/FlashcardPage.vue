@@ -1,44 +1,38 @@
 <template>
   <div class="flashcard-page">
-    <h1>Flashcards</h1>
+    <h4>Flashcards</h4>
 
-    <section class="controls">
-      <div class="add-form">
-        <input v-model="newFront" placeholder="Front (term)" />
-        <input v-model="newBack" placeholder="Back (definition)" />
-        <button @click="addFlashcard">Add</button>
-        <button @click="clearInputs">Clear</button>
-      </div>
+    <div class="add-form">
+      <input v-model="newFront" placeholder="Front (term)" />
+      <input v-model="newBack" placeholder="Back (definition)" />
+      <button @click="addFlashcard">Add</button>
+      <button @click="clearInputs">Clear</button>
+    </div>
 
-      <div class="generate-area">
-        <label>Generate from lines (format: front|back). One per line:</label>
-        <textarea
-          v-model="generateText"
-          rows="4"
-          placeholder="你好|Hello\n谢谢|Thank you"
-        ></textarea>
-        <div class="generate-actions">
-          <button @click="generateFromText">Generate</button>
-          <button @click="appendGenerated">Append (keep existing)</button>
-          <button @click="importJSON">Import JSON</button>
-          <button @click="exportJSON">Export JSON</button>
-        </div>
+    <div class="generate-area">
+      <label>Generate from lines (format: front|back). One per line:</label>
+      <textarea v-model="generateText" rows="4" placeholder="你好|Hello\n谢谢|Thank you"></textarea>
+      <div class="generate-actions">
+        <button @click="generateFromText">Generate</button>
+        <button @click="appendGenerated">Append (keep existing)</button>
+        <button @click="importJSON">Import JSON</button>
+        <button @click="exportJSON">Export JSON</button>
       </div>
+    </div>
 
-      <div class="search-area">
-        <input v-model="query" placeholder="Search front/back..." />
-        <button @click="clearAll">Delete All</button>
-      </div>
-    </section>
+    <div class="search-area">
+      <input v-model="query" placeholder="Search front/back..." />
+      <button @click="clearAll">Delete All</button>
+    </div>
 
     <section class="list-and-view">
       <div class="list">
-        <h2>List ({{ filtered.length }})</h2>
+        <h5>List ({{ filtered.length }})</h5>
         <ul>
           <li v-for="card in filtered" :key="card.id" :class="{ active: card.id === activeId }">
             <div class="item-main" @click="selectCard(card.id)">
               <div class="front">{{ card.front }}</div>
-              <div class="back">{{ card.back }}</div>
+              <!-- <div class="back">{{ card.back }}</div> -->
             </div>
             <div class="item-actions">
               <button @click.stop="startEdit(card)">Edit</button>
@@ -49,11 +43,11 @@
       </div>
 
       <div class="viewer" v-if="active">
-        <h2>Viewer</h2>
+        <h5>Viewer</h5>
         <div class="flashcard" @click="flip">
           <div class="face" :class="{ flipped: flipped }">
             <div class="face-front">{{ active.front }}</div>
-            <div class="face-back">{{ active.back }}</div>
+            <div class="face-back" v-html="active.back"></div>
           </div>
         </div>
 
@@ -241,9 +235,9 @@ function importJSON() {
         const data = JSON.parse(reader.result)
         if (!Array.isArray(data)) throw new Error('Invalid format')
         const items = data.map((c) => ({
-          id: uid(),
-          front: c.front || '',
-          back: c.back || '',
+          id: c.id || uid(),
+          front: c.symbol || '',
+          back: c.pinyin + '<br/>(' + c.meaning + ')' || '',
           createdAt: Date.now(),
         }))
         flashcards.value = items.concat(flashcards.value)
@@ -300,8 +294,209 @@ function nextCard() {
   flipped.value = false
 }
 </script>
-
 <style scoped>
+/* ---------- Base ---------- */
+.flashcard-page {
+  margin: 16px;
+  font-family:
+    system-ui,
+    -apple-system,
+    'Segoe UI',
+    Roboto,
+    'Helvetica Neue',
+    Arial;
+  color: #222;
+}
+
+/* ---------- Inputs & Buttons ---------- */
+.add-form,
+.generate-actions,
+.search-area {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.add-form input {
+  flex: 1 1 120px;
+}
+
+.add-form button {
+  padding: 8px 12px;
+}
+
+/* ---------- Generate area ---------- */
+.generate-area textarea {
+  width: 100%;
+  padding: 8px;
+  margin-top: 6px;
+}
+
+.generate-actions button {
+  flex: 1;
+  min-width: 110px;
+}
+
+/* ---------- List + Viewer Wrapper ---------- */
+.list-and-view {
+  display: flex;
+  gap: 20px;
+  margin-top: 16px;
+}
+
+/* ---------- Force Mobile Layout ---------- */
+@media (max-width: 768px) {
+  .list-and-view {
+    flex-direction: column;
+  }
+
+  .list,
+  .viewer {
+    width: 100% !important;
+  }
+
+  /* Flashcard resize */
+  .flashcard {
+    max-width: 100%;
+    height: 320px; /* better for mobile */
+  }
+
+  .face-front,
+  .face-back {
+    font-size: 1.2rem;
+    padding: 12px;
+  }
+
+  .nav {
+    justify-content: space-between;
+  }
+
+  .item-actions button {
+    font-size: 0.8rem;
+    padding: 4px 8px;
+  }
+}
+
+/* ---------- List ---------- */
+.list {
+  width: 45%;
+  border: 1px solid #eee;
+  padding: 12px;
+  border-radius: 6px;
+  background: #fafafa;
+  max-height: 60vh;
+  overflow: auto;
+}
+
+.list ul {
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+
+.list li {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 8px;
+  border-bottom: 1px dashed #eee;
+  align-items: center;
+}
+
+.list li.active {
+  background: #f0f9ff;
+}
+
+.item-main {
+  flex: 1;
+  cursor: pointer;
+}
+
+.item-main .front {
+  font-weight: 600;
+}
+
+/* ---------- Viewer ---------- */
+.viewer {
+  width: 55%;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* ---------- Flashcard ---------- */
+.flashcard {
+  perspective: 1000px;
+  width: 100%;
+  max-width: 300px;
+  height: 500px;
+  margin: auto;
+}
+
+.face {
+  width: 100%;
+  height: 100%;
+  position: relative;
+  transform-style: preserve-3d;
+  transition: transform 0.5s;
+}
+
+.face.flipped {
+  transform: rotateY(180deg);
+}
+
+.face-front,
+.face-back {
+  position: absolute;
+  backface-visibility: hidden;
+  width: 100%;
+  height: 100%;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+  box-sizing: border-box;
+  font-size: 1.6rem;
+}
+
+.face-front {
+  background: linear-gradient(180deg, #fff, #f7fbff);
+  border: 1px solid #e6f0ff;
+}
+
+.face-back {
+  background: linear-gradient(180deg, #fff, #fff7f2);
+  transform: rotateY(180deg);
+  border: 1px solid #ffe6d6;
+}
+
+/* ---------- Modal ---------- */
+.edit-modal {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.35);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.modal-content {
+  background: white;
+  padding: 16px;
+  border-radius: 8px;
+  width: 90%;
+  max-width: 360px;
+}
+
+.modal-actions {
+  display: flex;
+  gap: 8px;
+  margin-top: 8px;
+}
+</style>
+
+<!-- <style scoped>
 .flashcard-page {
   max-width: 1000px;
   margin: 20px auto;
@@ -423,8 +618,8 @@ function nextCard() {
 .flashcard {
   perspective: 1000px;
   width: 100%;
-  max-width: 540px;
-  height: 180px;
+  max-width: 300px;
+  height: 500px;
 }
 
 .face {
@@ -493,4 +688,4 @@ function nextCard() {
   gap: 8px;
   margin-top: 8px;
 }
-</style>
+</style> -->
