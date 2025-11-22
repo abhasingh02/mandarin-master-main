@@ -1,8 +1,7 @@
 <template>
-  <div class="flashcard-page">
-    <h4>Flashcards</h4>
-
-    <div class="q-pa-md q-gutter-sm">
+  <q-page class="q-pa-md">
+    <h6>Flashcards</h6>
+    <div class="q-gutter-sm">
       <div row class="justify-center">
         <q-btn-toggle
           glossy
@@ -15,92 +14,176 @@
           ]"
         />
         <div>
-          <q-carousel animated v-model="slide" infinite>
+          <q-carousel animated v-model="slide" infinite height="60vh">
             <q-carousel-slide name="Create">
-              <div class="add-form">
-                <input v-model="newFront" placeholder="Front (term)" />
-                <input v-model="newBack" placeholder="Back (definition)" />
-                <button @click="addFlashcard">Add</button>
-                <button @click="clearInputs">Clear</button>
-              </div>
-              <br />
-              <div class="generate-area">
-                <label>Generate from lines (format: front|back). One per line:</label>
-                <textarea
-                  v-model="generateText"
-                  rows="4"
-                  placeholder="你好|Hello\n谢谢|Thank you"
-                ></textarea>
-                <div class="generate-actions">
-                  <button @click="generateFromText">Generate</button>
-                  <button @click="appendGenerated">Append (keep existing)</button>
-                  <button @click="importJSON">Import JSON</button>
-                  <button @click="exportJSON">Export JSON</button>
-                </div>
+              <div class="q-pa-md">
+                <!-- ADD FLASHCARD FORM -->
+                <q-card flat bordered class="q-pa-md q-mb-md">
+                  <q-card-section class="text-h6"> Add Flashcard </q-card-section>
+
+                  <q-card-section class="row q-col-gutter-md">
+                    <div class="col-12 col-sm-6">
+                      <q-input v-model="newFront" label="Front (term)" filled />
+                    </div>
+
+                    <div class="col-12 col-sm-6">
+                      <q-input v-model="newBack" label="Back (definition)" filled />
+                    </div>
+                  </q-card-section>
+
+                  <q-card-actions align="right">
+                    <q-btn color="primary" label="Add" @click="addFlashcard" />
+                    <q-btn color="secondary" label="Clear" flat @click="clearInputs" />
+                  </q-card-actions>
+                </q-card>
+
+                <!-- GENERATE AREA -->
+                <q-card flat bordered class="q-pa-md">
+                  <q-card-section class="text-h6"> Generate From Lines </q-card-section>
+
+                  <q-card-section>
+                    <q-input
+                      type="textarea"
+                      v-model="generateText"
+                      label="Format: front|back (one per line)"
+                      filled
+                      autogrow
+                    />
+                  </q-card-section>
+
+                  <q-card-actions align="right" class="q-gutter-sm">
+                    <q-btn color="primary" label="Generate" @click="generateFromText" />
+                    <q-btn color="primary" outline label="Append" @click="appendGenerated" />
+                    <q-btn color="accent" label="Import JSON" @click="importJSON" />
+                    <q-btn color="accent" outline label="Export JSON" @click="exportJSON" />
+                  </q-card-actions>
+                </q-card>
               </div>
             </q-carousel-slide>
             <q-carousel-slide name="List">
-              <div class="list list-and-view">
-                <h5>List ({{ filtered.length }})</h5>
-                <ul>
-                  <li
-                    v-for="card in filtered"
-                    :key="card.id"
-                    :class="{ active: card.id === activeId }"
-                  >
-                    <div class="item-main" @click="selectCard(card.id)">
-                      <div class="front">{{ card.front }}</div>
-                      <!-- <div class="back">{{ card.back }}</div> -->
-                    </div>
-                    <div class="item-actions">
-                      <button @click.stop="startEdit(card)">Edit</button>
-                      <button @click.stop="deleteFlashcard(card.id)">Delete</button>
-                    </div>
-                  </li>
-                </ul>
+              <div class="list-and-view q-gutter-md">
+                <q-card flat bordered class="list q-pa-sm">
+                  <q-card-section class="text-h6"> List ({{ filtered.length }}) </q-card-section>
+
+                  <q-list separator bordered>
+                    <q-item
+                      v-for="card in filtered"
+                      :key="card.id"
+                      clickable
+                      :active="card.id === activeId"
+                      active-class="bg-blue-1"
+                      @click="selectCard(card.id)"
+                    >
+                      <!-- MAIN TEXT -->
+                      <q-item-section>
+                        <div class="text-weight-medium">
+                          {{ card.front }}
+                        </div>
+                      </q-item-section>
+
+                      <!-- ACTIONS -->
+                      <q-item-section side class="q-gutter-xs">
+                        <q-btn
+                          size="sm"
+                          color="primary"
+                          flat
+                          label="Edit"
+                          @click.stop="startEdit(card)"
+                        />
+
+                        <q-btn
+                          size="sm"
+                          color="negative"
+                          flat
+                          label="Delete"
+                          @click.stop="deleteFlashcard(card.id)"
+                        />
+                      </q-item-section>
+                    </q-item>
+                  </q-list>
+                </q-card>
               </div>
             </q-carousel-slide>
             <q-carousel-slide name="View">
-              <div v-if="active">
-                <h5>Viewer</h5>
-                <div class="flashcard" @click="flip">
-                  <div class="face" :class="{ flipped: flipped }">
-                    <div class="face-front">{{ active.front }}</div>
-                    <div class="face-back" v-html="active.back"></div>
-                  </div>
+              <div>
+                <!-- NAV BUTTONS -->
+                <div class="nav-buttons">
+                  <q-btn color="primary" outline label="⟨ Prev" @click="prevCard" />
+                  <q-btn color="primary" outline label="Next ⟩" @click="nextCard" />
+                  <div class="text-caption">{{ activeIndex + 1 }} / {{ flashcards.length }}</div>
                 </div>
 
-                <div class="nav">
-                  <button @click="prevCard">&lt; Prev</button>
-                  <button @click="nextCard">Next &gt;</button>
-                  <span>{{ activeIndex + 1 }} / {{ flashcards.length }}</span>
+                <!-- FLASHCARD -->
+                <div class="flashcard" @click="flip">
+                  <div class="card-inner" :class="{ flipped: flipped }">
+                    <div class="card-face card-front">{{ active.front }}</div>
+                    <div class="card-face card-back text-pre-line" v-html="active.back"></div>
+                  </div>
                 </div>
               </div>
             </q-carousel-slide>
+
             <q-carousel-slide name="Edit">
-              <div class="list list-and-view">
-                <h5>List ({{ filtered.length }})</h5>
-                <ul>
-                  <li
-                    v-for="card in filtered"
-                    :key="card.id"
-                    :class="{ active: card.id === activeId }"
-                  >
-                    <div class="item-main" @click="selectCard(card.id)">
-                      <div class="front">{{ card.front }}</div>
-                      <!-- <div class="back">{{ card.back }}</div> -->
-                    </div>
-                    <div class="item-actions">
-                      <button @click.stop="startEdit(card)">Edit</button>
-                      <button @click.stop="deleteFlashcard(card.id)">Delete</button>
-                    </div>
-                  </li>
-                </ul>
+              <div class="list-and-view q-gutter-md">
+                <q-card flat bordered class="list q-pa-sm">
+                  <q-card-section class="text-h6"> List ({{ filtered.length }}) </q-card-section>
+
+                  <q-list separator bordered>
+                    <q-item
+                      v-for="card in filtered"
+                      :key="card.id"
+                      clickable
+                      :active="card.id === activeId"
+                      active-class="bg-blue-1"
+                      @click="selectCard(card.id)"
+                    >
+                      <!-- MAIN TEXT -->
+                      <q-item-section>
+                        <div class="text-weight-medium">
+                          {{ card.front }}
+                        </div>
+                      </q-item-section>
+
+                      <!-- ACTIONS -->
+                      <q-item-section side class="q-gutter-xs">
+                        <q-btn
+                          size="sm"
+                          color="primary"
+                          flat
+                          label="Edit"
+                          @click.stop="startEdit(card)"
+                        />
+
+                        <q-btn
+                          size="sm"
+                          color="negative"
+                          flat
+                          label="Delete"
+                          @click.stop="deleteFlashcard(card.id)"
+                        />
+                      </q-item-section>
+                    </q-item>
+                  </q-list>
+                </q-card>
               </div>
               <br />
-              <div class="search-area">
-                <input v-model="query" placeholder="Search front/back..." />
-                <button @click="clearAll">Delete All</button>
+              <div class="search-area q-pa-sm q-gutter-sm row items-center">
+                <!-- SEARCH INPUT -->
+                <div class="col">
+                  <q-input
+                    v-model="query"
+                    filled
+                    dense
+                    clearable
+                    placeholder="Search front/back..."
+                    prefix="🔍"
+                  />
+                </div>
+
+                <!-- DELETE ALL BUTTON -->
+                <div>
+                  <q-btn color="negative" flat label="Delete All" @click="clearAll" />
+                </div>
               </div>
             </q-carousel-slide>
           </q-carousel>
@@ -130,7 +213,7 @@
         </q-card-section>
       </q-card>
     </q-dialog>
-  </div>
+  </q-page>
 </template>
 
 <script setup>
@@ -355,179 +438,67 @@ function nextCard() {
 }
 </script>
 <style scoped>
-/* ---------- Base ---------- */
-.flashcard-page {
-  margin: 16px;
-  font-family:
-    system-ui,
-    -apple-system,
-    'Segoe UI',
-    Roboto,
-    'Helvetica Neue',
-    Arial;
-  color: #222;
-}
-
-/* ---------- Inputs & Buttons ---------- */
-.add-form,
-.generate-actions,
-.search-area {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
-}
-
-.add-form input {
-  flex: 1 1 120px;
-}
-
-.add-form button {
-  padding: 8px 12px;
-}
-
-/* ---------- Generate area ---------- */
-.generate-area textarea {
-  width: 100%;
-  padding: 8px;
-  margin-top: 6px;
-}
-
-.generate-actions button {
-  flex: 1;
-  min-width: 110px;
-}
-
-/* ---------- List + Viewer Wrapper ---------- */
-.list-and-view {
-  display: flex;
-  gap: 20px;
-  margin-top: 16px;
-}
-
-/* ---------- Force Mobile Layout ---------- */
-@media (max-width: 768px) {
-  .list-and-view {
-    flex-direction: column;
-  }
-
-  .list,
-  .viewer {
-    width: 100% !important;
-  }
-
-  /* Flashcard resize */
-  .flashcard {
-    max-width: 100%;
-    height: 320px; /* better for mobile */
-  }
-
-  .face-front,
-  .face-back {
-    font-size: 1.2rem;
-    padding: 12px;
-  }
-
-  .nav {
-    justify-content: space-between;
-  }
-
-  .item-actions button {
-    font-size: 0.8rem;
-    padding: 4px 8px;
-  }
-}
-
-/* ---------- List ---------- */
-.list {
-  width: 45%;
-  border: 1px solid #eee;
-  padding: 12px;
-  border-radius: 6px;
-  background: #fafafa;
-  max-height: 60vh;
-  overflow: auto;
-}
-
-.list ul {
-  padding: 0;
-  margin: 0;
-  list-style: none;
-}
-
-.list li {
-  display: flex;
-  justify-content: space-between;
-  gap: 8px;
-  padding: 8px;
-  border-bottom: 1px dashed #eee;
-  align-items: center;
-}
-
-.list li.active {
-  background: #f0f9ff;
-}
-
-.item-main {
-  flex: 1;
-  cursor: pointer;
-}
-
-.item-main .front {
-  font-weight: 600;
-}
-
-/* ---------- Viewer ---------- */
-.viewer {
-  width: 55%;
+/* full height slide */
+.view-full {
   display: flex;
   flex-direction: column;
-  gap: 12px;
+  align-items: center;
+  justify-content: center;
+
+  /* Removes scroll */
+  overflow: hidden;
 }
 
-/* ---------- Flashcard ---------- */
+/* navigation buttons */
+.nav-buttons {
+  margin-bottom: 50px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* Reduce flashcard height for mobile */
 .flashcard {
+  width: 30vh;
+  max-width: 2500px;
+  height: 400px; /* ↓ smaller so it fits screen */
   perspective: 1000px;
-  width: 100%;
-  max-width: 300px;
-  height: 500px;
   margin: auto;
 }
 
-.face {
+/* inner flip card */
+.card-inner {
   width: 100%;
   height: 100%;
   position: relative;
   transform-style: preserve-3d;
-  transition: transform 0.5s;
+  transition: transform 0.6s;
 }
 
-.face.flipped {
+.card-inner.flipped {
   transform: rotateY(180deg);
 }
 
-.face-front,
-.face-back {
+.card-face {
   position: absolute;
-  backface-visibility: hidden;
   width: 100%;
   height: 100%;
-  border-radius: 8px;
+  padding: 18px;
   display: flex;
   align-items: center;
   justify-content: center;
-  padding: 16px;
-  box-sizing: border-box;
-  font-size: 1.6rem;
+  font-size: 1.4rem; /* slightly smaller for mobile */
+  border-radius: 12px;
+  backface-visibility: hidden;
 }
 
-.face-front {
-  background: linear-gradient(180deg, #fff, #f7fbff);
+.card-front {
+  background: #d6e8fa;
   border: 1px solid #e6f0ff;
 }
 
-.face-back {
-  background: linear-gradient(180deg, #fff, #fff7f2);
+.card-back {
+  background: #fbe7db;
   transform: rotateY(180deg);
-  border: 1px solid #ffe6d6;
 }
 </style>
