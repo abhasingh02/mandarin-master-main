@@ -7,12 +7,12 @@
         <q-btn flat icon="menu">
           <q-menu transition-show="jump-down" transition-hide="jump-up">
             <q-list style="min-width: 100px">
-              <q-item clickable @click="goHome">
+              <q-item clickable @click="routePage('/home')">
                 <q-btn flat round dense icon="home" />
                 <q-item-section>Home</q-item-section>
               </q-item>
-              <q-item clickable>
-                <q-btn flat round dense icon="style" @click="$router.push('/flashcard')" />
+              <q-item clickable @click="routePage('/flashcard')">
+                <q-btn flat round dense icon="style" />
                 <q-item-section>Flashcard</q-item-section>
               </q-item>
               <q-separator />
@@ -76,7 +76,7 @@ function decrypt(cipher) {
 }
 
 // ⭐ Check login when Home button clicked
-function goHome() {
+function routePage(pageName) {
   const encrypted = localStorage.getItem('user')
 
   if (!encrypted) {
@@ -102,7 +102,9 @@ function goHome() {
   }
 
   // User is logged in → go to home
-  router.push('/home')
+  console.log('pageName', pageName)
+
+  router.push(pageName)
 }
 
 function logout() {
