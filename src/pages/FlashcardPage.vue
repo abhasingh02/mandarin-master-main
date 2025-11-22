@@ -16,49 +16,14 @@
         <div>
           <q-carousel animated v-model="slide" infinite height="60vh">
             <q-carousel-slide name="Create">
-              <div class="q-pa-md">
-                <!-- ADD FLASHCARD FORM -->
-                <q-card flat bordered class="q-pa-md q-mb-md">
-                  <q-card-section class="text-h6"> Add Flashcard </q-card-section>
-
-                  <q-card-section class="row q-col-gutter-md">
-                    <div class="col-12 col-sm-6">
-                      <q-input v-model="newFront" label="Front (term)" filled />
-                    </div>
-
-                    <div class="col-12 col-sm-6">
-                      <q-input v-model="newBack" label="Back (definition)" filled />
-                    </div>
-                  </q-card-section>
-
-                  <q-card-actions align="right">
-                    <q-btn color="primary" label="Add" @click="addFlashcard" />
-                    <q-btn color="secondary" label="Clear" flat @click="clearInputs" />
-                  </q-card-actions>
-                </q-card>
-
-                <!-- GENERATE AREA -->
-                <q-card flat bordered class="q-pa-md">
-                  <q-card-section class="text-h6"> Generate From Lines </q-card-section>
-
-                  <q-card-section>
-                    <q-input
-                      type="textarea"
-                      v-model="generateText"
-                      label="Format: front|back (one per line)"
-                      filled
-                      autogrow
-                    />
-                  </q-card-section>
-
-                  <q-card-actions align="right" class="q-gutter-sm">
-                    <q-btn color="primary" label="Generate" @click="generateFromText" />
-                    <q-btn color="primary" outline label="Append" @click="appendGenerated" />
-                    <q-btn color="accent" label="Import JSON" @click="importJSON" />
-                    <q-btn color="accent" outline label="Export JSON" @click="exportJSON" />
-                  </q-card-actions>
-                </q-card>
-              </div>
+              <FlashcardEditor
+                @add="addFlashcard"
+                @clear="clearInputs"
+                @generate="generateFromText"
+                @append="appendGenerated"
+                @import="importJSON"
+                @export="exportJSON"
+              />
             </q-carousel-slide>
             <q-carousel-slide name="List">
               <div class="list-and-view q-gutter-md">
@@ -218,6 +183,7 @@
 
 <script setup>
 import { ref, computed, watch } from 'vue'
+import FlashcardEditor from 'src/components/FlashcardAdd.vue'
 
 /*
   FlashcardPage.vue
