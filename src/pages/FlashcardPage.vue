@@ -8,15 +8,15 @@
           glossy
           v-model="slide"
           :options="[
-            { label: 'Create', value: 'soft-jazz' },
+            { label: 'Create', value: 'Create' },
             { label: 'List', value: 'List' },
-            { label: 'View', value: 'Rihanna' },
+            { label: 'View', value: 'View' },
             { label: 'Edit', value: 'Edit' },
           ]"
         />
         <div>
           <q-carousel animated v-model="slide" infinite>
-            <q-carousel-slide name="soft-jazz">
+            <q-carousel-slide name="Create">
               <div class="add-form">
                 <input v-model="newFront" placeholder="Front (term)" />
                 <input v-model="newBack" placeholder="Back (definition)" />
@@ -38,7 +38,6 @@
                   <button @click="exportJSON">Export JSON</button>
                 </div>
               </div>
-              <!-- <q-video class="absolute-full" src="https://www.youtube.com/embed/k3_tw44QsZQ" /> -->
             </q-carousel-slide>
             <q-carousel-slide name="List">
               <div class="list list-and-view">
@@ -61,7 +60,7 @@
                 </ul>
               </div>
             </q-carousel-slide>
-            <q-carousel-slide name="Rihanna">
+            <q-carousel-slide name="View">
               <div v-if="active">
                 <h5>Viewer</h5>
                 <div class="flashcard" @click="flip">
@@ -77,9 +76,7 @@
                   <span>{{ activeIndex + 1 }} / {{ flashcards.length }}</span>
                 </div>
               </div>
-              <!-- <q-video class="absolute-full" src="https://www.youtube.com/embed/kOkQ4T5WO9E" /> -->
             </q-carousel-slide>
-
             <q-carousel-slide name="Edit">
               <div class="list list-and-view">
                 <h5>List ({{ filtered.length }})</h5>
@@ -110,22 +107,29 @@
         </div>
       </div>
     </div>
-
-    <!-- <section class="list-and-view"> -->
-
-    <!-- </section> -->
-
-    <div class="edit-modal" v-if="editing">
-      <div class="modal-content">
-        <h3>Edit Card</h3>
-        <input v-model="editDraft.front" />
-        <input v-model="editDraft.back" />
-        <div class="modal-actions">
-          <button @click="applyEdit">Save</button>
-          <button @click="cancelEdit">Cancel</button>
-        </div>
-      </div>
-    </div>
+    <q-dialog v-model="editing">
+      <q-card class="q-pa-md" style="min-width: 350px; max-width: 500px">
+        <q-card-section class="bg-primary text-white text-center">
+          <div class="text-h6">Edit Flashcard</div>
+        </q-card-section>
+        <q-card-section class="q-gutter-md">
+          <q-input outlined v-model="editDraft.front" label="Front (Term)" dense />
+          <q-input
+            outlined
+            v-model="editDraft.back"
+            label="Back (Definition)"
+            type="textarea"
+            autogrow
+            dense
+          />
+        </q-card-section>
+        <q-separator />
+        <q-card-section class="row justify-end q-gutter-sm">
+          <q-btn color="primary" unelevated label="Save" @click="applyEdit" />
+          <q-btn color="negative" flat label="Cancel" @click="cancelEdit" />
+        </q-card-section>
+      </q-card>
+    </q-dialog>
   </div>
 </template>
 
@@ -525,29 +529,5 @@ function nextCard() {
   background: linear-gradient(180deg, #fff, #fff7f2);
   transform: rotateY(180deg);
   border: 1px solid #ffe6d6;
-}
-
-/* ---------- Modal ---------- */
-.edit-modal {
-  position: fixed;
-  inset: 0;
-  background: rgba(0, 0, 0, 0.35);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-}
-
-.modal-content {
-  background: white;
-  padding: 16px;
-  border-radius: 8px;
-  width: 90%;
-  max-width: 360px;
-}
-
-.modal-actions {
-  display: flex;
-  gap: 8px;
-  margin-top: 8px;
 }
 </style>
