@@ -3,7 +3,7 @@
     <!-- HEADER -->
     <q-header elevated class="bg-primary text-white">
       <q-toolbar>
-        <q-toolbar-title> Mandarin Master </q-toolbar-title>
+        <q-toolbar-title> VocabQuest </q-toolbar-title>
         <q-btn flat icon="menu">
           <q-menu transition-show="jump-down" transition-hide="jump-up">
             <q-list style="min-width: 100px">
@@ -45,8 +45,8 @@
     </q-page-container>
 
     <!-- FOOTER (optional) -->
-    <q-footer class="bg-grey-2 text-center text-grey-8">
-      <div class="q-pa-sm text-caption">© 2025 Mandarin Master</div>
+    <q-footer class="bg-primary text-center text-grey-8">
+      <div class="q-pa-sm text-caption">© 2025 VocabQuest</div>
     </q-footer>
   </q-layout>
 </template>
