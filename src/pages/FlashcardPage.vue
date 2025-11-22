@@ -112,7 +112,9 @@
                   <q-btn color="primary" outline label="Next ⟩" @click="nextCard" />
                   <div class="text-caption">{{ activeIndex + 1 }} / {{ flashcards.length }}</div>
                 </div>
-
+                <div class="text-bold text-red text-center q-mb-sm">
+                  {{ flipped ? 'Back side' : 'Front side' }}
+                </div>
                 <!-- FLASHCARD -->
                 <div class="flashcard" @click="flip">
                   <div class="card-inner" :class="{ flipped: flipped }">
@@ -451,7 +453,7 @@ function nextCard() {
 
 /* navigation buttons */
 .nav-buttons {
-  margin-bottom: 50px;
+  margin-bottom: 20px;
   display: flex;
   align-items: center;
   gap: 8px;
