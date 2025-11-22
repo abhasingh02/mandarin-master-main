@@ -1,0 +1,506 @@
+<template>
+  <q-page class="q-pa-md">
+    <h6>Flashcards</h6>
+    <div class="q-gutter-sm">
+      <div row class="justify-center">
+        <q-btn-toggle
+          glossy
+          v-model="slide"
+          :options="[
+            { label: 'Create', value: 'Create' },
+            { label: 'List', value: 'List' },
+            { label: 'View', value: 'View' },
+            { label: 'Edit', value: 'Edit' },
+          ]"
+        />
+        <div>
+          <q-carousel animated v-model="slide" infinite height="60vh">
+            <q-carousel-slide name="Create">
+              <div class="q-pa-md">
+                <!-- ADD FLASHCARD FORM -->
+                <q-card flat bordered class="q-pa-md q-mb-md">
+                  <q-card-section class="text-h6"> Add Flashcard </q-card-section>
+
+                  <q-card-section class="row q-col-gutter-md">
+                    <div class="col-12 col-sm-6">
+                      <q-input v-model="newFront" label="Front (term)" filled />
+                    </div>
+
+                    <div class="col-12 col-sm-6">
+                      <q-input v-model="newBack" label="Back (definition)" filled />
+                    </div>
+                  </q-card-section>
+
+                  <q-card-actions align="right">
+                    <q-btn color="primary" label="Add" @click="addFlashcard" />
+                    <q-btn color="secondary" label="Clear" flat @click="clearInputs" />
+                  </q-card-actions>
+                </q-card>
+
+                <!-- GENERATE AREA -->
+                <q-card flat bordered class="q-pa-md">
+                  <q-card-section class="text-h6"> Generate From Lines </q-card-section>
+
+                  <q-card-section>
+                    <q-input
+                      type="textarea"
+                      v-model="generateText"
+                      label="Format: front|back (one per line)"
+                      filled
+                      autogrow
+                    />
+                  </q-card-section>
+
+                  <q-card-actions align="right" class="q-gutter-sm">
+                    <q-btn color="primary" label="Generate" @click="generateFromText" />
+                    <q-btn color="primary" outline label="Append" @click="appendGenerated" />
+                    <q-btn color="accent" label="Import JSON" @click="importJSON" />
+                    <q-btn color="accent" outline label="Export JSON" @click="exportJSON" />
+                  </q-card-actions>
+                </q-card>
+              </div>
+            </q-carousel-slide>
+            <q-carousel-slide name="List">
+              <div class="list-and-view q-gutter-md">
+                <q-card flat bordered class="list q-pa-sm">
+                  <q-card-section class="text-h6"> List ({{ filtered.length }}) </q-card-section>
+
+                  <q-list separator bordered>
+                    <q-item
+                      v-for="card in filtered"
+                      :key="card.id"
+                      clickable
+                      :active="card.id === activeId"
+                      active-class="bg-blue-1"
+                      @click="selectCard(card.id)"
+                    >
+                      <!-- MAIN TEXT -->
+                      <q-item-section>
+                        <div class="text-weight-medium">
+                          {{ card.front }}
+                        </div>
+                      </q-item-section>
+
+                      <!-- ACTIONS -->
+                      <q-item-section side class="q-gutter-xs">
+                        <q-btn
+                          size="sm"
+                          color="primary"
+                          flat
+                          label="Edit"
+                          @click.stop="startEdit(card)"
+                        />
+
+                        <q-btn
+                          size="sm"
+                          color="negative"
+                          flat
+                          label="Delete"
+                          @click.stop="deleteFlashcard(card.id)"
+                        />
+                      </q-item-section>
+                    </q-item>
+                  </q-list>
+                </q-card>
+              </div>
+            </q-carousel-slide>
+            <q-carousel-slide name="View">
+              <div>
+                <!-- NAV BUTTONS -->
+                <div class="nav-buttons">
+                  <q-btn color="primary" outline label="⟨ Prev" @click="prevCard" />
+                  <q-btn color="primary" outline label="Next ⟩" @click="nextCard" />
+                  <div class="text-caption">{{ activeIndex + 1 }} / {{ flashcards.length }}</div>
+                </div>
+                <div class="text-bold text-red text-center q-mb-sm">
+                  {{ flipped ? 'Back side' : 'Front side' }}
+                </div>
+                <!-- FLASHCARD -->
+                <div class="flashcard" @click="flip">
+                  <div class="card-inner" :class="{ flipped: flipped }">
+                    <div class="card-face card-front">{{ active.front }}</div>
+                    <div class="card-face card-back text-pre-line" v-html="active.back"></div>
+                  </div>
+                </div>
+              </div>
+            </q-carousel-slide>
+
+            <q-carousel-slide name="Edit">
+              <div class="list-and-view q-gutter-md">
+                <q-card flat bordered class="list q-pa-sm">
+                  <q-card-section class="text-h6"> List ({{ filtered.length }}) </q-card-section>
+
+                  <q-list separator bordered>
+                    <q-item
+                      v-for="card in filtered"
+                      :key="card.id"
+                      clickable
+                      :active="card.id === activeId"
+                      active-class="bg-blue-1"
+                      @click="selectCard(card.id)"
+                    >
+                      <!-- MAIN TEXT -->
+                      <q-item-section>
+                        <div class="text-weight-medium">
+                          {{ card.front }}
+                        </div>
+                      </q-item-section>
+
+                      <!-- ACTIONS -->
+                      <q-item-section side class="q-gutter-xs">
+                        <q-btn
+                          size="sm"
+                          color="primary"
+                          flat
+                          label="Edit"
+                          @click.stop="startEdit(card)"
+                        />
+
+                        <q-btn
+                          size="sm"
+                          color="negative"
+                          flat
+                          label="Delete"
+                          @click.stop="deleteFlashcard(card.id)"
+                        />
+                      </q-item-section>
+                    </q-item>
+                  </q-list>
+                </q-card>
+              </div>
+              <br />
+              <div class="search-area q-pa-sm q-gutter-sm row items-center">
+                <!-- SEARCH INPUT -->
+                <div class="col">
+                  <q-input
+                    v-model="query"
+                    filled
+                    dense
+                    clearable
+                    placeholder="Search front/back..."
+                    prefix="🔍"
+                  />
+                </div>
+
+                <!-- DELETE ALL BUTTON -->
+                <div>
+                  <q-btn color="negative" flat label="Delete All" @click="clearAll" />
+                </div>
+              </div>
+            </q-carousel-slide>
+          </q-carousel>
+        </div>
+      </div>
+    </div>
+    <q-dialog v-model="editing">
+      <q-card class="q-pa-md" style="min-width: 350px; max-width: 500px">
+        <q-card-section class="bg-primary text-white text-center">
+          <div class="text-h6">Edit Flashcard</div>
+        </q-card-section>
+        <q-card-section class="q-gutter-md">
+          <q-input outlined v-model="editDraft.front" label="Front (Term)" dense />
+          <q-input
+            outlined
+            v-model="editDraft.back"
+            label="Back (Definition)"
+            type="textarea"
+            autogrow
+            dense
+          />
+        </q-card-section>
+        <q-separator />
+        <q-card-section class="row justify-end q-gutter-sm">
+          <q-btn color="primary" unelevated label="Save" @click="applyEdit" />
+          <q-btn color="negative" flat label="Cancel" @click="cancelEdit" />
+        </q-card-section>
+      </q-card>
+    </q-dialog>
+  </q-page>
+</template>
+
+<script setup>
+import { ref, computed, watch } from 'vue'
+
+/*
+  FlashcardPage.vue
+  - Simple CRUD for flashcards persisted to localStorage
+  - Generate from plain text (front|back per line)
+  - Export/import JSON
+  - Viewer with flip & navigation
+*/
+
+const STORAGE_KEY = 'flashcards.v1'
+
+const flashcards = ref(loadFromStorage())
+const newFront = ref('')
+const newBack = ref('')
+const generateText = ref('')
+const query = ref('')
+const activeId = ref(flashcards.value.length ? flashcards.value[0].id : null)
+const flipped = ref(false)
+const slide = ref('soft-jazz')
+const editing = ref(false)
+const editDraft = ref({ id: null, front: '', back: '' })
+
+watch(flashcards, (val) => saveToStorage(val), { deep: true })
+
+function loadFromStorage() {
+  try {
+    const raw = localStorage.getItem(STORAGE_KEY)
+    if (!raw) return []
+    return JSON.parse(raw)
+  } catch (e) {
+    console.warn('Failed to load flashcards', e)
+    return []
+  }
+}
+
+function saveToStorage(data) {
+  try {
+    localStorage.setItem(STORAGE_KEY, JSON.stringify(data))
+  } catch (e) {
+    console.warn('Failed to save flashcards', e)
+  }
+}
+
+function uid() {
+  return Date.now().toString(36) + Math.random().toString(36).slice(2, 8)
+}
+
+function addFlashcard() {
+  const front = (newFront.value || '').trim()
+  const back = (newBack.value || '').trim()
+  if (!front && !back) return
+  const card = { id: uid(), front, back, createdAt: Date.now() }
+  flashcards.value.unshift(card)
+  clearInputs()
+  activeId.value = card.id
+  flipped.value = false
+}
+
+function deleteFlashcard(id) {
+  if (!confirm('Delete this card?')) return
+  const idx = flashcards.value.findIndex((c) => c.id === id)
+  if (idx !== -1) {
+    flashcards.value.splice(idx, 1)
+    if (activeId.value === id) {
+      activeId.value = flashcards.value.length ? flashcards.value[0].id : null
+    }
+  }
+}
+
+function startEdit(card) {
+  editing.value = true
+  editDraft.value = { id: card.id, front: card.front, back: card.back }
+}
+
+function applyEdit() {
+  const draft = editDraft.value
+  const i = flashcards.value.findIndex((c) => c.id === draft.id)
+  if (i !== -1) {
+    flashcards.value[i].front = (draft.front || '').trim()
+    flashcards.value[i].back = (draft.back || '').trim()
+  }
+  editing.value = false
+}
+
+function cancelEdit() {
+  editing.value = false
+}
+
+function clearInputs() {
+  newFront.value = ''
+  newBack.value = ''
+}
+
+function clearAll() {
+  if (!confirm('Delete ALL flashcards? This cannot be undone.')) return
+  flashcards.value = []
+  activeId.value = null
+}
+
+function generateFromText() {
+  // Replace existing with generated
+  const generated = parseGenerateText(generateText.value)
+  if (!generated.length) return
+  flashcards.value = generated.map((c) => ({ ...c, id: uid(), createdAt: Date.now() }))
+  activeId.value = flashcards.value.length ? flashcards.value[0].id : null
+}
+
+function appendGenerated() {
+  const generated = parseGenerateText(generateText.value)
+  if (!generated.length) return
+  const items = generated.map((c) => ({ ...c, id: uid(), createdAt: Date.now() }))
+  flashcards.value = items.concat(flashcards.value)
+  activeId.value = items[0].id
+}
+
+function parseGenerateText(text) {
+  const lines = (text || '')
+    .split(/\r?\n/)
+    .map((l) => l.trim())
+    .filter(Boolean)
+  const out = []
+  for (const line of lines) {
+    // Accept "front|back" or "front - back" or tab-separated
+    let [front, back] = line.split('|')
+    if (back === undefined) [front, back] = line.split('\t')
+    if (back === undefined) [front, back] = line.split(' - ')
+    if (back === undefined) {
+      // if no separator, use whole line as front
+      front = line
+      back = ''
+    }
+    out.push({ front: front.trim(), back: (back || '').trim() })
+  }
+  return out
+}
+
+function exportJSON() {
+  const data = JSON.stringify(flashcards.value, null, 2)
+  const blob = new Blob([data], { type: 'application/json' })
+  const url = URL.createObjectURL(blob)
+  const a = document.createElement('a')
+  a.href = url
+  a.download = 'flashcards.json'
+  a.click()
+  URL.revokeObjectURL(url)
+}
+
+function importJSON() {
+  const inp = document.createElement('input')
+  inp.type = 'file'
+  inp.accept = 'application/json'
+  inp.onchange = (e) => {
+    const file = e.target.files[0]
+    if (!file) return
+    const reader = new FileReader()
+    reader.onload = () => {
+      try {
+        const data = JSON.parse(reader.result)
+        if (!Array.isArray(data)) throw new Error('Invalid format')
+        const items = data.map((c) => ({
+          id: c.id || uid(),
+          front: c.symbol || '',
+          back: c.pinyin + '<br/>(' + c.meaning + ')' || '',
+          createdAt: Date.now(),
+        }))
+        flashcards.value = items.concat(flashcards.value)
+        activeId.value = items[0].id
+      } catch (err) {
+        alert('Failed to import JSON: ' + err.message)
+      }
+    }
+    reader.readAsText(file)
+  }
+  inp.click()
+}
+
+const filtered = computed(() => {
+  const q = (query.value || '').toLowerCase().trim()
+  if (!q) return flashcards.value
+  return flashcards.value.filter(
+    (c) => (c.front || '').toLowerCase().includes(q) || (c.back || '').toLowerCase().includes(q),
+  )
+})
+
+const active = computed(() => flashcards.value.find((c) => c.id === activeId.value) || null)
+const activeIndex = computed(() => {
+  return Math.max(
+    0,
+    flashcards.value.findIndex(
+      (c) => c.id === (activeId.value || (flashcards.value[0] && flashcards.value[0].id)),
+    ),
+  )
+})
+
+function selectCard(id) {
+  activeId.value = id
+  flipped.value = false
+}
+
+function flip() {
+  flipped.value = !flipped.value
+}
+
+function prevCard() {
+  if (!flashcards.value.length) return
+  const idx = flashcards.value.findIndex((c) => c.id === activeId.value)
+  const nextIdx = idx <= 0 ? flashcards.value.length - 1 : idx - 1
+  activeId.value = flashcards.value[nextIdx].id
+  flipped.value = false
+}
+
+function nextCard() {
+  if (!flashcards.value.length) return
+  const idx = flashcards.value.findIndex((c) => c.id === activeId.value)
+  const nextIdx = idx === -1 || idx >= flashcards.value.length - 1 ? 0 : idx + 1
+  activeId.value = flashcards.value[nextIdx].id
+  flipped.value = false
+}
+</script>
+<style scoped>
+/* full height slide */
+.view-full {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  /* Removes scroll */
+  overflow: hidden;
+}
+
+/* navigation buttons */
+.nav-buttons {
+  margin-bottom: 20px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* Reduce flashcard height for mobile */
+.flashcard {
+  width: 30vh;
+  max-width: 2500px;
+  height: 400px; /* ↓ smaller so it fits screen */
+  perspective: 1000px;
+  margin: auto;
+}
+
+/* inner flip card */
+.card-inner {
+  width: 100%;
+  height: 100%;
+  position: relative;
+  transform-style: preserve-3d;
+  transition: transform 0.6s;
+}
+
+.card-inner.flipped {
+  transform: rotateY(180deg);
+}
+
+.card-face {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  padding: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.4rem; /* slightly smaller for mobile */
+  border-radius: 12px;
+  backface-visibility: hidden;
+}
+
+.card-front {
+  background: #d6e8fa;
+  border: 1px solid #e6f0ff;
+}
+
+.card-back {
+  background: #fbe7db;
+  transform: rotateY(180deg);
+}
+</style>

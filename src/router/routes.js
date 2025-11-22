@@ -3,6 +3,10 @@ const routes = [
     path: '/',
     component: () => import('layouts/MainLayout.vue'),
     children: [
+      {
+        path: '/',
+        redirect: '/login',
+      },
       { path: 'login', component: () => import('pages/LoginPage.vue') },
 
       // Protected pages
@@ -24,6 +28,11 @@ const routes = [
       {
         path: 'all-symbols',
         component: () => import('src/pages/AllSymbolsPage.vue'),
+        meta: { requiresAuth: true },
+      },
+      {
+        path: 'flashcard',
+        component: () => import('src/pages/FlashcardPage.vue'),
         meta: { requiresAuth: true },
       },
     ],

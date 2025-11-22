@@ -3,21 +3,21 @@
     <!-- HEADER -->
     <q-header elevated class="bg-primary text-white">
       <q-toolbar>
-        <q-toolbar-title> Mandarin Master </q-toolbar-title>
+        <q-toolbar-title> VocabQuest </q-toolbar-title>
         <q-btn flat icon="menu">
           <q-menu transition-show="jump-down" transition-hide="jump-up">
             <q-list style="min-width: 100px">
-              <q-item clickable @click="goHome">
+              <q-item clickable @click="routePage('/home')">
                 <q-btn flat round dense icon="home" />
                 <q-item-section>Home</q-item-section>
               </q-item>
-              <!-- <q-item clickable>
-                <q-item-section>Crazy for transitions</q-item-section>
-              </q-item> -->
+              <q-item clickable @click="routePage('/flashcard')">
+                <q-btn flat round dense icon="style" />
+                <q-item-section>Flashcard</q-item-section>
+              </q-item>
               <q-separator />
-              <q-item clickable @click="showLogoutDialog = true">
-                <q-btn flat round dense icon="logout" @click="showLogoutDialog = true" />
-
+              <q-item class="text-red" clickable @click="showLogoutDialog = true">
+                <q-btn flat round dense icon="logout" />
                 <q-item-section>Logout</q-item-section>
               </q-item>
             </q-list>
@@ -45,8 +45,8 @@
     </q-page-container>
 
     <!-- FOOTER (optional) -->
-    <q-footer class="bg-grey-2 text-center text-grey-8">
-      <div class="q-pa-sm text-caption">© 2025 Mandarin Master</div>
+    <q-footer class="bg-primary text-center text-grey-8">
+      <div class="q-pa-sm text-caption">© 2025 VocabQuest</div>
     </q-footer>
   </q-layout>
 </template>
@@ -76,7 +76,7 @@ function decrypt(cipher) {
 }
 
 // ⭐ Check login when Home button clicked
-function goHome() {
+function routePage(pageName) {
   const encrypted = localStorage.getItem('user')
 
   if (!encrypted) {
@@ -102,7 +102,9 @@ function goHome() {
   }
 
   // User is logged in → go to home
-  router.push('/home')
+  console.log('pageName', pageName)
+
+  router.push(pageName)
 }
 
 function logout() {
