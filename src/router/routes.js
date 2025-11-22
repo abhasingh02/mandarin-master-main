@@ -35,6 +35,10 @@ const routes = [
         component: () => import('src/pages/FlashcardPage.vue'),
         meta: { requiresAuth: true },
       },
+      {
+        path: '/vocabulary',
+        component: () => import('pages/VocabularyPage.vue'),
+      },
     ],
   },
 ]
