@@ -2,62 +2,118 @@
   <div class="flashcard-page">
     <h4>Flashcards</h4>
 
-    <div class="add-form">
-      <input v-model="newFront" placeholder="Front (term)" />
-      <input v-model="newBack" placeholder="Back (definition)" />
-      <button @click="addFlashcard">Add</button>
-      <button @click="clearInputs">Clear</button>
-    </div>
+    <div class="q-pa-md q-gutter-sm">
+      <div row class="justify-center">
+        <q-btn-toggle
+          glossy
+          v-model="slide"
+          :options="[
+            { label: 'Create', value: 'soft-jazz' },
+            { label: 'List', value: 'List' },
+            { label: 'View', value: 'Rihanna' },
+            { label: 'Edit', value: 'Edit' },
+          ]"
+        />
+        <div>
+          <q-carousel animated v-model="slide" infinite>
+            <q-carousel-slide name="soft-jazz">
+              <div class="add-form">
+                <input v-model="newFront" placeholder="Front (term)" />
+                <input v-model="newBack" placeholder="Back (definition)" />
+                <button @click="addFlashcard">Add</button>
+                <button @click="clearInputs">Clear</button>
+              </div>
+              <br />
+              <div class="generate-area">
+                <label>Generate from lines (format: front|back). One per line:</label>
+                <textarea
+                  v-model="generateText"
+                  rows="4"
+                  placeholder="你好|Hello\n谢谢|Thank you"
+                ></textarea>
+                <div class="generate-actions">
+                  <button @click="generateFromText">Generate</button>
+                  <button @click="appendGenerated">Append (keep existing)</button>
+                  <button @click="importJSON">Import JSON</button>
+                  <button @click="exportJSON">Export JSON</button>
+                </div>
+              </div>
+              <!-- <q-video class="absolute-full" src="https://www.youtube.com/embed/k3_tw44QsZQ" /> -->
+            </q-carousel-slide>
+            <q-carousel-slide name="List">
+              <div class="list list-and-view">
+                <h5>List ({{ filtered.length }})</h5>
+                <ul>
+                  <li
+                    v-for="card in filtered"
+                    :key="card.id"
+                    :class="{ active: card.id === activeId }"
+                  >
+                    <div class="item-main" @click="selectCard(card.id)">
+                      <div class="front">{{ card.front }}</div>
+                      <!-- <div class="back">{{ card.back }}</div> -->
+                    </div>
+                    <div class="item-actions">
+                      <button @click.stop="startEdit(card)">Edit</button>
+                      <button @click.stop="deleteFlashcard(card.id)">Delete</button>
+                    </div>
+                  </li>
+                </ul>
+              </div>
+            </q-carousel-slide>
+            <q-carousel-slide name="Rihanna">
+              <div v-if="active">
+                <h5>Viewer</h5>
+                <div class="flashcard" @click="flip">
+                  <div class="face" :class="{ flipped: flipped }">
+                    <div class="face-front">{{ active.front }}</div>
+                    <div class="face-back" v-html="active.back"></div>
+                  </div>
+                </div>
 
-    <div class="generate-area">
-      <label>Generate from lines (format: front|back). One per line:</label>
-      <textarea v-model="generateText" rows="4" placeholder="你好|Hello\n谢谢|Thank you"></textarea>
-      <div class="generate-actions">
-        <button @click="generateFromText">Generate</button>
-        <button @click="appendGenerated">Append (keep existing)</button>
-        <button @click="importJSON">Import JSON</button>
-        <button @click="exportJSON">Export JSON</button>
-      </div>
-    </div>
+                <div class="nav">
+                  <button @click="prevCard">&lt; Prev</button>
+                  <button @click="nextCard">Next &gt;</button>
+                  <span>{{ activeIndex + 1 }} / {{ flashcards.length }}</span>
+                </div>
+              </div>
+              <!-- <q-video class="absolute-full" src="https://www.youtube.com/embed/kOkQ4T5WO9E" /> -->
+            </q-carousel-slide>
 
-    <div class="search-area">
-      <input v-model="query" placeholder="Search front/back..." />
-      <button @click="clearAll">Delete All</button>
-    </div>
-
-    <section class="list-and-view">
-      <div class="list">
-        <h5>List ({{ filtered.length }})</h5>
-        <ul>
-          <li v-for="card in filtered" :key="card.id" :class="{ active: card.id === activeId }">
-            <div class="item-main" @click="selectCard(card.id)">
-              <div class="front">{{ card.front }}</div>
-              <!-- <div class="back">{{ card.back }}</div> -->
-            </div>
-            <div class="item-actions">
-              <button @click.stop="startEdit(card)">Edit</button>
-              <button @click.stop="deleteFlashcard(card.id)">Delete</button>
-            </div>
-          </li>
-        </ul>
-      </div>
-
-      <div class="viewer" v-if="active">
-        <h5>Viewer</h5>
-        <div class="flashcard" @click="flip">
-          <div class="face" :class="{ flipped: flipped }">
-            <div class="face-front">{{ active.front }}</div>
-            <div class="face-back" v-html="active.back"></div>
-          </div>
+            <q-carousel-slide name="Edit">
+              <div class="list list-and-view">
+                <h5>List ({{ filtered.length }})</h5>
+                <ul>
+                  <li
+                    v-for="card in filtered"
+                    :key="card.id"
+                    :class="{ active: card.id === activeId }"
+                  >
+                    <div class="item-main" @click="selectCard(card.id)">
+                      <div class="front">{{ card.front }}</div>
+                      <!-- <div class="back">{{ card.back }}</div> -->
+                    </div>
+                    <div class="item-actions">
+                      <button @click.stop="startEdit(card)">Edit</button>
+                      <button @click.stop="deleteFlashcard(card.id)">Delete</button>
+                    </div>
+                  </li>
+                </ul>
+              </div>
+              <br />
+              <div class="search-area">
+                <input v-model="query" placeholder="Search front/back..." />
+                <button @click="clearAll">Delete All</button>
+              </div>
+            </q-carousel-slide>
+          </q-carousel>
         </div>
-
-        <div class="nav">
-          <button @click="prevCard">&lt; Prev</button>
-          <button @click="nextCard">Next &gt;</button>
-          <span>{{ activeIndex + 1 }} / {{ flashcards.length }}</span>
-        </div>
       </div>
-    </section>
+    </div>
+
+    <!-- <section class="list-and-view"> -->
+
+    <!-- </section> -->
 
     <div class="edit-modal" v-if="editing">
       <div class="modal-content">
@@ -93,7 +149,7 @@ const generateText = ref('')
 const query = ref('')
 const activeId = ref(flashcards.value.length ? flashcards.value[0].id : null)
 const flipped = ref(false)
-
+const slide = ref('soft-jazz')
 const editing = ref(false)
 const editDraft = ref({ id: null, front: '', back: '' })
 
@@ -495,197 +551,3 @@ function nextCard() {
   margin-top: 8px;
 }
 </style>
-
-<!-- <style scoped>
-.flashcard-page {
-  max-width: 1000px;
-  margin: 20px auto;
-  font-family:
-    system-ui,
-    -apple-system,
-    'Segoe UI',
-    Roboto,
-    'Helvetica Neue',
-    Arial;
-  color: #222;
-}
-
-.controls {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 16px;
-  margin-bottom: 20px;
-}
-
-.add-form {
-  display: flex;
-  gap: 8px;
-  align-items: center;
-}
-
-.add-form input {
-  padding: 8px;
-  flex: 1;
-}
-
-.add-form button {
-  padding: 8px 12px;
-}
-
-.generate-area {
-  grid-column: 2;
-}
-
-.generate-area textarea {
-  width: 100%;
-  padding: 8px;
-  margin-top: 6px;
-}
-
-.generate-actions {
-  display: flex;
-  gap: 8px;
-  margin-top: 8px;
-}
-
-.search-area {
-  grid-column: 1 / -1;
-  display: flex;
-  gap: 8px;
-  margin-top: 8px;
-  align-items: center;
-}
-
-.list-and-view {
-  display: flex;
-  gap: 20px;
-}
-
-.list {
-  width: 45%;
-  border: 1px solid #eee;
-  padding: 12px;
-  border-radius: 6px;
-  background: #fafafa;
-  max-height: 60vh;
-  overflow: auto;
-}
-
-.list ul {
-  list-style: none;
-  padding: 0;
-  margin: 0;
-}
-
-.list li {
-  display: flex;
-  justify-content: space-between;
-  gap: 8px;
-  padding: 8px;
-  border-bottom: 1px dashed #eee;
-  align-items: center;
-}
-
-.list li.active {
-  background: #f0f9ff;
-}
-
-.item-main {
-  flex: 1;
-  cursor: pointer;
-}
-
-.item-main .front {
-  font-weight: 600;
-}
-
-.item-main .back {
-  font-size: 0.9em;
-  color: #555;
-}
-
-.item-actions button {
-  margin-left: 6px;
-}
-
-.viewer {
-  width: 55%;
-  display: flex;
-  flex-direction: column;
-  gap: 12px;
-}
-
-.flashcard {
-  perspective: 1000px;
-  width: 100%;
-  max-width: 300px;
-  height: 500px;
-}
-
-.face {
-  width: 100%;
-  height: 100%;
-  position: relative;
-  transform-style: preserve-3d;
-  transition: transform 0.5s;
-}
-
-.face.flipped {
-  transform: rotateY(180deg);
-}
-
-.face-front,
-.face-back {
-  position: absolute;
-  backface-visibility: hidden;
-  width: 100%;
-  height: 100%;
-  border-radius: 8px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  padding: 16px;
-  box-sizing: border-box;
-  font-size: 1.6rem;
-}
-
-.face-front {
-  background: linear-gradient(180deg, #fff, #f7fbff);
-  border: 1px solid #e6f0ff;
-}
-
-.face-back {
-  background: linear-gradient(180deg, #fff, #fff7f2);
-  transform: rotateY(180deg);
-  border: 1px solid #ffe6d6;
-  color: #222;
-}
-
-.nav {
-  display: flex;
-  gap: 8px;
-  align-items: center;
-}
-
-.edit-modal {
-  position: fixed;
-  inset: 0;
-  background: rgba(0, 0, 0, 0.35);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-}
-
-.modal-content {
-  background: white;
-  padding: 16px;
-  border-radius: 8px;
-  min-width: 320px;
-}
-
-.modal-actions {
-  display: flex;
-  gap: 8px;
-  margin-top: 8px;
-}
-</style> -->
