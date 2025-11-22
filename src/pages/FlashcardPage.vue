@@ -16,58 +16,16 @@
         <div>
           <q-carousel animated v-model="slide" infinite height="60vh">
             <q-carousel-slide name="Create">
-              <FlashcardEditor
-                @add="addFlashcard"
-                @clear="clearInputs"
-                @generate="generateFromText"
-                @append="appendGenerated"
-                @import="importJSON"
-                @export="exportJSON"
-              />
+              <FlashcardAdd />
             </q-carousel-slide>
             <q-carousel-slide name="List">
-              <div class="list-and-view q-gutter-md">
-                <q-card flat bordered class="list q-pa-sm">
-                  <q-card-section class="text-h6"> List ({{ filtered.length }}) </q-card-section>
-
-                  <q-list separator bordered>
-                    <q-item
-                      v-for="card in filtered"
-                      :key="card.id"
-                      clickable
-                      :active="card.id === activeId"
-                      active-class="bg-blue-1"
-                      @click="selectCard(card.id)"
-                    >
-                      <!-- MAIN TEXT -->
-                      <q-item-section>
-                        <div class="text-weight-medium">
-                          {{ card.front }}
-                        </div>
-                      </q-item-section>
-
-                      <!-- ACTIONS -->
-                      <q-item-section side class="q-gutter-xs">
-                        <q-btn
-                          size="sm"
-                          color="primary"
-                          flat
-                          label="Edit"
-                          @click.stop="startEdit(card)"
-                        />
-
-                        <q-btn
-                          size="sm"
-                          color="negative"
-                          flat
-                          label="Delete"
-                          @click.stop="deleteFlashcard(card.id)"
-                        />
-                      </q-item-section>
-                    </q-item>
-                  </q-list>
-                </q-card>
-              </div>
+              <FlashcardList
+                :cards="filtered"
+                :active-id="activeId"
+                @select="selectCard"
+                @edit="startEdit"
+                @delete="deleteFlashcard"
+              />
             </q-carousel-slide>
             <q-carousel-slide name="View">
               <div>
@@ -182,8 +140,9 @@
 </template>
 
 <script setup>
-import { ref, computed, watch } from 'vue'
-import FlashcardEditor from 'src/components/FlashcardAdd.vue'
+import { ref, computed } from 'vue'
+import FlashcardAdd from 'src/components/FlashcardAdd.vue'
+import FlashcardList from 'src/components/FlashcardList.vue'
 
 /*
   FlashcardPage.vue
@@ -193,20 +152,15 @@ import FlashcardEditor from 'src/components/FlashcardAdd.vue'
   - Viewer with flip & navigation
 */
 
+const flashcards = ref(loadFromStorage())
 const STORAGE_KEY = 'flashcards.v1'
 
-const flashcards = ref(loadFromStorage())
-const newFront = ref('')
-const newBack = ref('')
-const generateText = ref('')
 const query = ref('')
 const activeId = ref(flashcards.value.length ? flashcards.value[0].id : null)
 const flipped = ref(false)
 const slide = ref('soft-jazz')
 const editing = ref(false)
 const editDraft = ref({ id: null, front: '', back: '' })
-
-watch(flashcards, (val) => saveToStorage(val), { deep: true })
 
 function loadFromStorage() {
   try {
@@ -217,29 +171,6 @@ function loadFromStorage() {
     console.warn('Failed to load flashcards', e)
     return []
   }
-}
-
-function saveToStorage(data) {
-  try {
-    localStorage.setItem(STORAGE_KEY, JSON.stringify(data))
-  } catch (e) {
-    console.warn('Failed to save flashcards', e)
-  }
-}
-
-function uid() {
-  return Date.now().toString(36) + Math.random().toString(36).slice(2, 8)
-}
-
-function addFlashcard() {
-  const front = (newFront.value || '').trim()
-  const back = (newBack.value || '').trim()
-  if (!front && !back) return
-  const card = { id: uid(), front, back, createdAt: Date.now() }
-  flashcards.value.unshift(card)
-  clearInputs()
-  activeId.value = card.id
-  flipped.value = false
 }
 
 function deleteFlashcard(id) {
@@ -272,92 +203,10 @@ function cancelEdit() {
   editing.value = false
 }
 
-function clearInputs() {
-  newFront.value = ''
-  newBack.value = ''
-}
-
 function clearAll() {
   if (!confirm('Delete ALL flashcards? This cannot be undone.')) return
   flashcards.value = []
   activeId.value = null
-}
-
-function generateFromText() {
-  // Replace existing with generated
-  const generated = parseGenerateText(generateText.value)
-  if (!generated.length) return
-  flashcards.value = generated.map((c) => ({ ...c, id: uid(), createdAt: Date.now() }))
-  activeId.value = flashcards.value.length ? flashcards.value[0].id : null
-}
-
-function appendGenerated() {
-  const generated = parseGenerateText(generateText.value)
-  if (!generated.length) return
-  const items = generated.map((c) => ({ ...c, id: uid(), createdAt: Date.now() }))
-  flashcards.value = items.concat(flashcards.value)
-  activeId.value = items[0].id
-}
-
-function parseGenerateText(text) {
-  const lines = (text || '')
-    .split(/\r?\n/)
-    .map((l) => l.trim())
-    .filter(Boolean)
-  const out = []
-  for (const line of lines) {
-    // Accept "front|back" or "front - back" or tab-separated
-    let [front, back] = line.split('|')
-    if (back === undefined) [front, back] = line.split('\t')
-    if (back === undefined) [front, back] = line.split(' - ')
-    if (back === undefined) {
-      // if no separator, use whole line as front
-      front = line
-      back = ''
-    }
-    out.push({ front: front.trim(), back: (back || '').trim() })
-  }
-  return out
-}
-
-function exportJSON() {
-  const data = JSON.stringify(flashcards.value, null, 2)
-  const blob = new Blob([data], { type: 'application/json' })
-  const url = URL.createObjectURL(blob)
-  const a = document.createElement('a')
-  a.href = url
-  a.download = 'flashcards.json'
-  a.click()
-  URL.revokeObjectURL(url)
-}
-
-function importJSON() {
-  const inp = document.createElement('input')
-  inp.type = 'file'
-  inp.accept = 'application/json'
-  inp.onchange = (e) => {
-    const file = e.target.files[0]
-    if (!file) return
-    const reader = new FileReader()
-    reader.onload = () => {
-      try {
-        const data = JSON.parse(reader.result)
-        if (!Array.isArray(data)) throw new Error('Invalid format')
-        const items = data.map((c) => ({
-          id: c.id || uid(),
-          front: c.symbol || '',
-          back: c.pinyin + '<br/>(' + c.meaning + ')' || '',
-          createdAt: Date.now(),
-        }))
-        flashcards.value = items.concat(flashcards.value)
-        activeId.value = items[0].id
-      } catch (err) {
-        alert('Failed to import JSON: ' + err.message)
-      }
-    }
-    reader.readAsText(file)
-  }
-  inp.click()
 }
 
 const filtered = computed(() => {
