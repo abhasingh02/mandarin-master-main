@@ -1,41 +1,22 @@
 # helpers.py
 import re
-import subprocess
 import os
-from config import ICON_FILE
+import subprocess
 
-def clean_word_for_compare(word: str) -> str:
-    """
-    Lowercase and remove punctuation for word comparison.
-    Ignore text in [brackets].
-    """
-    # Remove text in brackets
-    word = re.sub(r"\[.*?\]", "", word)
-    # Remove punctuation and spaces
-    word = re.sub(r"[^\w\s]", "", word)
-    return word.strip().lower()
+def clean_word_for_compare(word):
+    # remove brackets content if full token, then non-alphanumeric
+    w = re.sub(r"[^\w]", "", word)
+    return w.lower()
 
 def close_excel_if_open():
-    """Close Excel on Windows using taskkill (safe ignore errors)."""
+    # Windows-friendly; ignore errors on other OS
     try:
-        # Kill all excel instances so file locks are released
         subprocess.call(["taskkill", "/f", "/im", "EXCEL.EXE"], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
     except Exception:
         pass
 
 def close_word_if_open():
-    """Close Word on Windows using taskkill (safe ignore errors)."""
     try:
         subprocess.call(["taskkill", "/f", "/im", "WINWORD.EXE"], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
     except Exception:
         pass
-
-def set_window_icon(root):
-    """Set tkinter window icon from ICON_FILE if exists."""
-    from config import ICON_FILE
-    if os.path.exists(ICON_FILE):
-        try:
-            root.iconbitmap(ICON_FILE)
-        except Exception:
-            # Some systems may not support ico or icon may be invalid
-            pass

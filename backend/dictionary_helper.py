@@ -1,31 +1,32 @@
 # dictionary_helper.py
-import os
-os.environ["TYPEGUARD_DISABLE"] = "1"  # 👈 Disable typeguard for PyInstaller build
-
 import inflect
 from nltk.corpus import wordnet
 import nltk
 
-nltk.download('wordnet', quiet=True)
+# download wordnet if not present; quiet to avoid console spam
+nltk.download("wordnet", quiet=True)
 
 p = inflect.engine()
 
-def get_explanation(word: str) -> str:
-    word = word.lower().strip()
-    explanation_parts = []
+def get_explanation(word):
+    w = word.lower().strip()
+    parts = []
 
-    plural = p.plural(word)
-    if plural and plural != word:
-        explanation_parts.append(f"Plural: {plural}")
+    # plural (if different)
+    try:
+        plural = p.plural(w)
+        if plural and plural != w:
+            parts.append(f"Plural: {plural}")
+    except Exception:
+        pass
 
-    # Simple verb forms
-    ing_form = word if word.endswith("ing") else word + "ing"
-    past_form = word if word.endswith("ed") else word + "ed"
-    third_form = word if word.endswith("s") else word + "s"
-    explanation_parts.append(f"Verb forms: {word}, {ing_form}, {past_form}, {third_form}")
+    # simple verb forms fallback
+    if len(w) > 2:
+        parts.append(f"Verb forms: {w}, {w}ing, {w}ed, {w}s")
 
-    synsets = wordnet.synsets(word)
+    # definition via WordNet (first sense)
+    synsets = wordnet.synsets(w)
     if synsets:
-        explanation_parts.append(f"Meaning: {synsets[0].definition()}")
+        parts.append(f"Meaning: {synsets[0].definition()}")
 
-    return " | ".join(explanation_parts)
+    return " | ".join(parts) if parts else ""

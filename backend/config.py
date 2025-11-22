@@ -1,6 +1,13 @@
 # config.py
-EXCEL_FILE = "SmartVocabularyNotes.xlsx"
-DOC_FILE = "HighlightedNotes.docx"
+import os
+
+BASE_DIR = os.path.dirname(os.path.abspath(__file__))
+
+EXCEL_FILE = os.path.join(BASE_DIR, "SmartVocabularyNotes.xlsx")
+TEMP_EXCEL = os.path.join(BASE_DIR, "SmartVocabularyNotes_temp.xlsx")
+DOC_FILE = os.path.join(BASE_DIR, "HighlightedNotes.docx")
 SHEET_NAME = "New Words"
-ICON_FILE = "icon.ico"   # optional icon file (place in same folder)
-TEMP_EXCEL = "._temp_smart_vocab.xlsx"
+
+# path to uploaded icon (the file you uploaded). We'll serve it via an endpoint.
+UPLOADED_ICON_PATH = "/mnt/data/A_flat_design_digital_icon_features_a_bold,_upperc.png"
+# (If you move the icon into backend folder, change path accordingly)

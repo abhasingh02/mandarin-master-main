@@ -15,7 +15,7 @@
                 <q-btn flat round dense icon="style" />
                 <q-item-section>Flashcard</q-item-section>
               </q-item>
-              <q-item to="/vocabulary">
+              <q-item clickable @click="routePage('/vocabulary')">
                 <q-item-section avatar><q-icon name="school" /></q-item-section>
                 <q-item-section>Vocabulary Builder</q-item-section>
               </q-item>
