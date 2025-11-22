@@ -238,7 +238,7 @@ const generateText = ref('')
 const query = ref('')
 const activeId = ref(flashcards.value.length ? flashcards.value[0].id : null)
 const flipped = ref(false)
-const slide = ref('soft-jazz')
+const slide = ref('List')
 const editing = ref(false)
 const editDraft = ref({ id: null, front: '', back: '' })
 
