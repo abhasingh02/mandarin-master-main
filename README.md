@@ -38,6 +38,12 @@ npm run format
 quasar build
 ```
 
+### to create electron exe
+
+```bash
+quasar build -m electron
+```
+
 ### Customize the configuration
 
 See [Configuring quasar.config.js](https://v2.quasar.dev/quasar-cli-vite/quasar-config-js).

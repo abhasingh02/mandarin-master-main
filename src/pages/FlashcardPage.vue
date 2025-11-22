@@ -105,7 +105,7 @@
               </div>
             </q-carousel-slide>
             <q-carousel-slide name="View">
-              <div>
+              <div v-if="active">
                 <!-- NAV BUTTONS -->
                 <div class="nav-buttons">
                   <q-btn color="primary" outline label="⟨ Prev" @click="prevCard" />
@@ -118,11 +118,12 @@
                 <!-- FLASHCARD -->
                 <div class="flashcard" @click="flip">
                   <div class="card-inner" :class="{ flipped: flipped }">
-                    <div class="card-face card-front">{{ active.front }}</div>
-                    <div class="card-face card-back text-pre-line" v-html="active.back"></div>
+                    <div class="card-face card-front">{{ active?.front }}</div>
+                    <div class="card-face card-back text-pre-line" v-html="active?.back"></div>
                   </div>
                 </div>
               </div>
+              <div v-else>No card to view</div>
             </q-carousel-slide>
 
             <q-carousel-slide name="Edit">
@@ -231,14 +232,14 @@ import { ref, computed, watch } from 'vue'
 
 const STORAGE_KEY = 'flashcards.v1'
 
-const flashcards = ref(loadFromStorage())
+const flashcards = ref(loadFromStorage()) || []
 const newFront = ref('')
 const newBack = ref('')
 const generateText = ref('')
 const query = ref('')
 const activeId = ref(flashcards.value.length ? flashcards.value[0].id : null)
 const flipped = ref(false)
-const slide = ref('soft-jazz')
+const slide = ref('List')
 const editing = ref(false)
 const editDraft = ref({ id: null, front: '', back: '' })
 

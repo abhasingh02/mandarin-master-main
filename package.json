@@ -1,8 +1,8 @@
 {
-  "name": "mandarin-master",
+  "name": "vocab-quest",
   "version": "0.0.1",
   "description": "Created by Abha singh (abhasingh.02@gmail.com)",
-  "productName": "to learn mandarin",
+  "productName": "VocabQuest",
   "author": "Abha Singh <abhasingh.02@gmail.com>",
   "type": "module",
   "private": true,
