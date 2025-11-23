@@ -24,11 +24,11 @@
           <q-separator class="q-my-md" />
           <div>
             <span class="text-bold"> Radical: </span>
-            {{ details.radical }}
+            <div class="text-body1 q-mb-md" v-html="details.radical"></div>
           </div>
           <div>
             <span class="text-bold"> Phonetic Component: </span>
-            {{ details.phonetic }}
+            <div class="text-body1 q-mb-md" v-html="details.phonetic"></div>
           </div>
 
           <q-separator class="q-my-md" />
@@ -90,7 +90,7 @@
           <q-separator class="q-my-md" />
           <div>
             <span class="text-bold"> Summary: </span>
-            {{ details.notes }}
+            <div class="text-body1 q-mb-md" v-html="details.notes"></div>
           </div>
         </div>
       </q-card>

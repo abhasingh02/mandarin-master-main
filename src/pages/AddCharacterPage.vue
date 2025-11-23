@@ -8,18 +8,27 @@
     <q-form @submit.prevent="saveCharacter" class="q-gutter-md">
       <q-input v-model="symbol" label="Symbol (汉字)" outlined required />
       <q-input v-model="pinyin" label="Pinyin" outlined />
+      <q-input v-model="meaning" label="Meaning" outlined />
       <q-input
-        v-model="meaningDisplay"
-        label="Meaning"
+        v-model="radical"
+        label="Radical and Structure"
+        placeholder="Click to edit Radical and Structure"
         outlined
         readonly
-        @click="openMeaningDialog"
-        autogrow
-        type="textarea"
+        @click="(openMeaningDialog(), (inputType = 'radical'))"
+        input-class="text-transparent"
+        style="caret-color: transparent"
       />
-      <q-input v-model="radical" label="Radical" outlined />
       <q-input v-model="phonetic" label="Phonetic Component" outlined />
-      <q-input v-model="notes" label="Notes" outlined />
+      <q-input
+        v-model="notes"
+        label="Notes"
+        outlined
+        readonly
+        @click="(openMeaningDialog(), (inputType = 'notes'))"
+        input-class="text-transparent"
+        style="caret-color: transparent"
+      />
       <div class="q-gutter-md">
         <div class="row q-col-gutter-md q-mb-sm" v-for="(tone, i) in tones" :key="i">
           <div class="col">
@@ -158,7 +167,7 @@ const allChars = loadCharacters()
 const symbol = ref(route.query.symbol || '')
 const pinyin = ref('')
 const meaning = ref('')
-const meaningDisplay = ref('')
+const inputType = ref('')
 const radical = ref('')
 const index = ref(null)
 const id = ref(null)
@@ -220,7 +229,6 @@ function fillForm(data) {
   symbol.value = data.symbol || ''
   pinyin.value = data.pinyin || ''
   meaning.value = data.meaning || ''
-  meaningDisplay.value = data.meaning?.replace(/<[^>]+>/g, '') || ''
   radical.value = data.radical || ''
   phonetic.value = data.phonetic || ''
   notes.value = data.notes || ''
@@ -240,15 +248,24 @@ function fillForm(data) {
 
 // QEditor handlers
 function openMeaningDialog() {
-  tempMeaning.value = meaning.value
+  if (inputType.value === 'notes') {
+    console.log('notes', notes)
+    tempMeaning.value = notes.value
+  } else if (inputType.value === 'radical') {
+    tempMeaning.value = radical.value
+  }
   showMeaningDialog.value = true
 }
 function closeMeaningDialog() {
   showMeaningDialog.value = false
 }
 function saveMeaning() {
-  meaning.value = tempMeaning.value
-  meaningDisplay.value = tempMeaning.value.replace(/<[^>]+>/g, '')
+  if (inputType.value === 'notes') {
+    console.log('notes', notes)
+    notes.value = tempMeaning.value
+  } else if (inputType.value === 'radical') {
+    radical.value = tempMeaning.value
+  }
   closeMeaningDialog()
 }
 

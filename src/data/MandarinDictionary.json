@@ -1737,5 +1737,225 @@
         "meaning": ""
       }
     ]
+  },
+  {
+    "id": 8,
+    "index": 244,
+    "symbol": "亠",
+    "pinyin": "tóu",
+    "meaning": "<div>亠 is a very simple component:<br>A short horizontal line <strong data-start=\"578\" data-end=\"583\">一<br></strong>A short downward stroke <strong data-start=\"610\" data-end=\"615\">丶</strong> above it<br>It visually resembles a <strong data-start=\"650\" data-end=\"677\">small lid placed on top</strong>, which is why it carries the meaning of “top/cover.”</div>\n\n",
+    "radical": "亠 is a very simple component:A short horizontal line 一A short downward stroke 丶 above itIt visually resembles a small lid placed on top, which is why it carries the meaning of “top/cover.”\n\n",
+    "phonetic": "",
+    "notes": "亠 is not a stand-alone character. It is a radical meaning “lid” or “top.” It appears above characters and historically represents a covering element. Its meaning contribution is often abstract or minimal, but it helps form many common characters such as 京 and 六. It is visually simple: a horizontal line with a dot above it.",
+    "tones": [
+      {
+        "label": "1st Tone (High & Flat)",
+        "word": "偷",
+        "pinyin": "tōu",
+        "meaning": "to steal"
+      },
+      {
+        "label": "2nd Tone (Rising)",
+        "word": "亠, 头",
+        "pinyin": "tóu",
+        "meaning": "head"
+      },
+      {
+        "label": "3rd Tone (Falling & Rising)",
+        "word": "",
+        "pinyin": "",
+        "meaning": ""
+      },
+      {
+        "label": "4th Tone (Sharp Falling)",
+        "word": "透",
+        "pinyin": "tòu",
+        "meaning": "transparent, penetrate"
+      }
+    ],
+    "examples": [
+      {
+        "word": "六",
+        "pinyin": "liù",
+        "meaning": "six"
+      },
+      {
+        "word": "亦",
+        "pinyin": "yì",
+        "meaning": "also"
+      },
+      {
+        "word": "交",
+        "pinyin": "jiāo",
+        "meaning": "to exchange"
+      }
+    ],
+    "similars": [
+      {
+        "word": "宀",
+        "pinyin": "mián",
+        "meaning": "house, shelter"
+      },
+      {
+        "word": "人, 亻",
+        "pinyin": "rén",
+        "meaning": "person"
+      },
+      {
+        "word": "丶",
+        "pinyin": "zhǔ",
+        "meaning": "dot component"
+      },
+      {
+        "word": "广",
+        "pinyin": "guǎng",
+        "meaning": "shelter"
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "index": 245,
+    "symbol": "几",
+    "pinyin": "jī, jǐ",
+    "meaning": "jī-small table, desk, machine,  jǐ- how many, several, a few",
+    "radical": "<li data-start=\"640\" data-end=\"683\"><div><strong data-start=\"642\" data-end=\"647\">几</strong> itself is a radical (Radical 16).<br>Radical meaning: <strong data-start=\"703\" data-end=\"712\">table</strong>, <strong data-start=\"714\" data-end=\"733\">machine-related</strong>, <strong data-start=\"735\" data-end=\"758\">small curved object</strong>.</div>\n</li>\n",
+    "phonetic": "",
+    "notes": "<li data-start=\"2016\" data-end=\"2104\"><div><strong data-start=\"2018\" data-end=\"2043\">Interrogative numeral</strong>: “how many”<br>你有<strong data-start=\"2064\" data-end=\"2069\">几</strong>本书？ (How many books do you have?)<br><strong data-start=\"2107\" data-end=\"2134\">Indefinite small number</strong>: “a few / several”<br>我认识<strong data-start=\"2163\" data-end=\"2168\">几</strong>个人。 (I know several people.)<br>Often combined with <strong data-start=\"2221\" data-end=\"2239\">几 + 个 / 些 / 量词</strong>.</div>\n\n</li>\n\n",
+    "tones": [
+      {
+        "label": "1st Tone (High & Flat)",
+        "word": "几",
+        "pinyin": "jī",
+        "meaning": "small table; a few ancient usages"
+      },
+      {
+        "label": "2nd Tone (Rising)",
+        "word": "急, 及, 集",
+        "pinyin": "jí",
+        "meaning": "urgent; to reach; to gather"
+      },
+      {
+        "label": "3rd Tone (Falling & Rising)",
+        "word": "几",
+        "pinyin": "jǐ",
+        "meaning": "how many; a few"
+      },
+      {
+        "label": "4th Tone (Sharp Falling)",
+        "word": "记, 计, 技, 季",
+        "pinyin": "jì",
+        "meaning": "to record; count; skill; season"
+      }
+    ],
+    "examples": [
+      {
+        "word": "几岁",
+        "pinyin": "jǐ suì",
+        "meaning": "how old (for children)"
+      },
+      {
+        "word": "几天",
+        "pinyin": "jǐ tiān",
+        "meaning": "several days"
+      },
+      {
+        "word": "几点",
+        "pinyin": "jǐ diǎn",
+        "meaning": "what time"
+      },
+      {
+        "word": "几十",
+        "pinyin": "jǐ shí",
+        "meaning": "tens of (20–90)"
+      },
+      {
+        "word": "几乎",
+        "pinyin": "jī hū",
+        "meaning": "almost, nearly"
+      },
+      {
+        "word": "几个",
+        "pinyin": "jǐ gè",
+        "meaning": "several / how many"
+      },
+      {
+        "word": "茶几",
+        "pinyin": "chá jī",
+        "meaning": "coffee table"
+      }
+    ],
+    "similars": [
+      {
+        "word": "",
+        "pinyin": "",
+        "meaning": ""
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "index": 214,
+    "symbol": "冂",
+    "pinyin": "jiōng",
+    "meaning": "down box",
+    "radical": "<li data-start=\"1459\" data-end=\"1524\"><div>冂 is <strong data-start=\"1466\" data-end=\"1480\">Radical 13</strong>, usually called <strong data-start=\"1497\" data-end=\"1521\">冂字框 (jiōng zì kuàng)</strong>.<br>As a component, it often appears on the <strong data-start=\"1567\" data-end=\"1578\">outside</strong> of a character to indicate:<br>“outer area”<br>“wide”, “broad”<br>something <strong data-start=\"1658\" data-end=\"1673\">surrounding</strong> or <strong data-start=\"1677\" data-end=\"1689\">covering</strong> (but not fully closed)</div>\n</li>\n",
+    "phonetic": "",
+    "notes": "<strong data-start=\"2677\" data-end=\"2690\">冂 (jiōng)</strong> is an ancient pictographic Chinese character meaning “outer border” or “open space.” Its shape represents a frame-like enclosure that is open on the bottom. It serves mainly as a radical in other characters to suggest surroundings, enclosure, or broad areas. It is not commonly used as an independent modern word.",
+    "tones": [
+      {
+        "label": "1st Tone (High & Flat)",
+        "word": "冂",
+        "pinyin": "jiōng",
+        "meaning": "an open border/outer region; a frame-like enclosure"
+      },
+      {
+        "label": "2nd Tone (Rising)",
+        "word": "",
+        "pinyin": "",
+        "meaning": ""
+      },
+      {
+        "label": "3rd Tone (Falling & Rising)",
+        "word": "囧,炯, 窘",
+        "pinyin": "jiǒng",
+        "meaning": "embarrassed, bright, distressed"
+      },
+      {
+        "label": "4th Tone (Sharp Falling)",
+        "word": "",
+        "pinyin": "",
+        "meaning": ""
+      }
+    ],
+    "examples": [
+      {
+        "word": "",
+        "pinyin": "",
+        "meaning": ""
+      }
+    ],
+    "similars": [
+      {
+        "word": "同",
+        "pinyin": "tóng",
+        "meaning": "same; together"
+      },
+      {
+        "word": "周",
+        "pinyin": "zhōu",
+        "meaning": "around; week"
+      },
+      {
+        "word": "岡 / 冈",
+        "pinyin": "jiǒng",
+        "meaning": "same shape origin as “bright, window-like” meanings"
+      },
+      {
+        "word": "冕",
+        "pinyin": "miǎn",
+        "meaning": "ceremonial crown"
+      }
+    ]
   }
 ]
