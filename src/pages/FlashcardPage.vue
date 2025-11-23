@@ -111,6 +111,9 @@
                   <q-btn color="primary" outline label="⟨ Prev" @click="prevCard" />
                   <q-btn color="primary" outline label="Next ⟩" @click="nextCard" />
                   <div class="text-caption">{{ activeIndex + 1 }} / {{ flashcards.length }}</div>
+                  <router-link class="q-ml-md text-center text-blue" :to="`/char/${active.front}`">
+                    {{ active?.front }}
+                  </router-link>
                 </div>
                 <div class="text-bold text-red text-center q-mb-sm">
                   {{ flipped ? 'Back side' : 'Front side' }}
@@ -221,6 +224,9 @@
 
 <script setup>
 import { ref, computed, watch } from 'vue'
+import { useRouter, useRoute } from 'vue-router'
+const router = useRouter()
+const route = useRoute()
 
 /*
   FlashcardPage.vue
@@ -239,7 +245,7 @@ const generateText = ref('')
 const query = ref('')
 const activeId = ref(flashcards.value.length ? flashcards.value[0].id : null)
 const flipped = ref(false)
-const slide = ref('List')
+const slide = route.params.id ? ref('View') : ref('List')
 const editing = ref(false)
 const editDraft = ref({ id: null, front: '', back: '' })
 
@@ -405,7 +411,11 @@ const filtered = computed(() => {
   )
 })
 
-const active = computed(() => flashcards.value.find((c) => c.id === activeId.value) || null)
+const active = computed(() => {
+  const symbolView = flashcards.value.find((c) => c.id === activeId.value)
+  if (activeId.value) router.replace(`/flashcard/${activeId.value}`)
+  return symbolView || null
+})
 const activeIndex = computed(() => {
   return Math.max(
     0,
