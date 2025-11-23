@@ -111,6 +111,9 @@
                   <q-btn color="primary" outline label="⟨ Prev" @click="prevCard" />
                   <q-btn color="primary" outline label="Next ⟩" @click="nextCard" />
                   <div class="text-caption">{{ activeIndex + 1 }} / {{ flashcards.length }}</div>
+                  <router-link class="q-ml-md text-center text-blue" :to="`/char/${active.front}`">
+                    {{ active?.front }}
+                  </router-link>
                 </div>
                 <div class="text-bold text-red text-center q-mb-sm">
                   {{ flipped ? 'Back side' : 'Front side' }}
