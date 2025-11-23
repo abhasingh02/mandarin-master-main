@@ -31,6 +31,11 @@ const routes = [
         meta: { requiresAuth: true },
       },
       {
+        path: 'flashcard/:id',
+        component: () => import('src/pages/FlashcardPage.vue'),
+        meta: { requiresAuth: true },
+      },
+      {
         path: 'flashcard',
         component: () => import('src/pages/FlashcardPage.vue'),
         meta: { requiresAuth: true },
