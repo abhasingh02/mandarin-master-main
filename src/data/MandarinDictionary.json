@@ -685,12 +685,12 @@
     ]
   },
   {
-    "id": null,
+    "id": "mic3j6ft359h3ioha",
     "index": 227,
     "symbol": "不",
     "pinyin": "bù",
-    "meaning": "<p data-start=\"388\" data-end=\"485\">Primary meaning: <strong data-start=\"405\" data-end=\"430\">“not / no / negative”</strong><br data-start=\"430\" data-end=\"433\">\nIt is the most common negation particle in Mandarin.</p>\n<p data-start=\"487\" data-end=\"502\">Used to negate:</p>\n<ul data-start=\"503\" data-end=\"624\">\n<li data-start=\"503\" data-end=\"527\">\n<p data-start=\"505\" data-end=\"527\">verbs: <strong data-start=\"512\" data-end=\"518\">不去</strong> “not go”</p>\n</li>\n<li data-start=\"528\" data-end=\"559\">\n<p data-start=\"530\" data-end=\"559\">adjectives: <strong data-start=\"542\" data-end=\"548\">不好</strong> “not good”</p>\n</li>\n<li data-start=\"560\" data-end=\"624\">\n<p data-start=\"562\" data-end=\"624\">habitual actions: <strong data-start=\"580\" data-end=\"589\">我不喝咖啡</strong> “I don’t drink coffee (generally)”</p></li></ul>",
-    "radical": "一 (yī – “one”) is considered the radical.",
+    "meaning": "not / no / negative",
+    "radical": "<div style=\"font-size: 16px; letter-spacing: 0.5px;\">Primary meaning:&nbsp;<strong data-start=\"405\" data-end=\"430\">“not / no / negative”<br></strong>It is the most common negation particle in Mandarin.<br>Used to negate:<br>verbs:&nbsp;<strong data-start=\"512\" data-end=\"518\">不去</strong>&nbsp;“not go”<br>adjectives:&nbsp;<strong data-start=\"542\" data-end=\"548\">不好</strong>&nbsp;“not good”<br>habitual actions:&nbsp;<strong data-start=\"580\" data-end=\"589\">我不喝咖啡</strong>&nbsp;“I don’t drink coffee (generally)”</div>",
     "phonetic": "",
     "notes": "",
     "tones": [
@@ -734,6 +734,13 @@
         "word": "不会",
         "pinyin": "bú huì",
         "meaning": "cannot / will not"
+      }
+    ],
+    "similars": [
+      {
+        "word": "",
+        "pinyin": "",
+        "meaning": ""
       }
     ]
   },
