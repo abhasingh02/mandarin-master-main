@@ -237,12 +237,13 @@
 </template>
 
 <script setup>
-import { ref, computed, watch } from 'vue'
+import { ref, computed, watch, onMounted, onBeforeUnmount } from 'vue'
 import { useRouter, useRoute } from 'vue-router'
-import { onMounted, onBeforeUnmount } from 'vue'
+import { useQuasar } from 'quasar'
 
 const router = useRouter()
 const route = useRoute()
+const $q = useQuasar()
 
 /*
   FlashcardPage.vue
@@ -304,6 +305,7 @@ const speakCharacter = () => {
   utterance.pitch = 1
   utterance.rate = 0.5
   speechSynthesis.speak(utterance)
+  $q.notify({ type: 'positive', color: 'blue', message: 'Speaking ' + active.value.front })
 }
 
 function saveToStorage(data) {
