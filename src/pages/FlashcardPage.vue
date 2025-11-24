@@ -336,15 +336,19 @@ const speakCharacter = (doublePress) => {
         flipped.value = false
       }
     }, 1000)
+
+    $q.notify({
+      type: 'positive',
+      color: 'blue',
+      message: `Speaking: ${hanzi} → ${pinyin}`,
+    })
   } else {
     speechSynthesis.speak(utterHanzi)
+    $q.notify({
+      type: 'info',
+      message: 'Double press for english',
+    })
   }
-
-  $q.notify({
-    type: 'positive',
-    color: 'blue',
-    message: `Speaking: ${hanzi} → ${pinyin}`,
-  })
 }
 
 function saveToStorage(data) {
