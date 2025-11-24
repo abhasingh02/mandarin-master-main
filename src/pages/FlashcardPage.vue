@@ -111,12 +111,26 @@
                   <q-btn color="primary" outline label="⟨ Prev" @click="prevCard" />
                   <q-btn color="primary" outline label="Next ⟩" @click="nextCard" />
                   <div class="text-caption">{{ activeIndex + 1 }} / {{ flashcards.length }}</div>
-                  <router-link class="q-ml-md text-center text-blue" :to="`/char/${active.front}`">
+                </div>
+                <div class="text-center q-mb-sm">
+                  <router-link class="q-mx-md text-center text-blue" :to="`/char/${active.front}`">
                     {{ active?.front }}
                   </router-link>
-                </div>
-                <div class="text-bold text-red text-center q-mb-sm">
-                  {{ flipped ? 'Back side' : 'Front side' }}
+                  <span>
+                    {{ active.pinyin }}
+                  </span>
+                  <span>
+                    <q-btn
+                      color="primary"
+                      icon="volume_up"
+                      class="q-ma-sm"
+                      flat
+                      @click="speakCharacter"
+                    />
+                  </span>
+                  <div class="text-bold text-red">
+                    {{ flipped ? 'Back side' : 'Front side' }}
+                  </div>
                 </div>
                 <!-- FLASHCARD -->
                 <div class="flashcard" @click="flip">
@@ -261,6 +275,14 @@ function loadFromStorage() {
     return []
   }
 }
+const speakCharacter = () => {
+  console.log('active.value', active.value)
+  const utterance = new SpeechSynthesisUtterance(active.value.front)
+  utterance.lang = 'zh-CN'
+  utterance.pitch = 1
+  utterance.rate = 0.5
+  speechSynthesis.speak(utterance)
+}
 
 function saveToStorage(data) {
   try {
@@ -389,7 +411,8 @@ function importJSON() {
         const items = data.map((c) => ({
           id: c.id || uid(),
           front: c.symbol || '',
-          back: c.pinyin + '<br/>(' + c.meaning + ')' || '',
+          back: c.meaning || '',
+          pinyin: c.pinyin,
           createdAt: Date.now(),
         }))
         flashcards.value = items.concat(flashcards.value)
