@@ -239,6 +239,8 @@
 <script setup>
 import { ref, computed, watch } from 'vue'
 import { useRouter, useRoute } from 'vue-router'
+import { onMounted, onBeforeUnmount } from 'vue'
+
 const router = useRouter()
 const route = useRoute()
 
@@ -262,6 +264,26 @@ const flipped = ref(false)
 const slide = route.params.id ? ref('View') : ref('List')
 const editing = ref(false)
 const editDraft = ref({ id: null, front: '', back: '' })
+
+onMounted(() => {
+  window.addEventListener('keydown', handleArrow)
+})
+
+onBeforeUnmount(() => {
+  window.removeEventListener('keydown', handleArrow)
+})
+
+function handleArrow(e) {
+  if (e.key === 'ArrowLeft') {
+    prevCard()
+  }
+  if (e.key === 'ArrowRight') {
+    nextCard()
+  }
+  if (e.key === 'ArrowDown') {
+    speakCharacter()
+  }
+}
 
 watch(flashcards, (val) => saveToStorage(val), { deep: true })
 
