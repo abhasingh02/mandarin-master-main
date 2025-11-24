@@ -111,12 +111,26 @@
                   <q-btn color="primary" outline label="⟨ Prev" @click="prevCard" />
                   <q-btn color="primary" outline label="Next ⟩" @click="nextCard" />
                   <div class="text-caption">{{ activeIndex + 1 }} / {{ flashcards.length }}</div>
-                  <router-link class="q-ml-md text-center text-blue" :to="`/char/${active.front}`">
+                </div>
+                <div class="text-center q-mb-sm">
+                  <router-link class="q-mx-md text-center text-blue" :to="`/char/${active.front}`">
                     {{ active?.front }}
                   </router-link>
-                </div>
-                <div class="text-bold text-red text-center q-mb-sm">
-                  {{ flipped ? 'Back side' : 'Front side' }}
+                  <span>
+                    {{ active.pinyin }}
+                  </span>
+                  <span>
+                    <q-btn
+                      color="primary"
+                      icon="volume_up"
+                      class="q-ma-sm"
+                      flat
+                      @click="speakCharacter"
+                    />
+                  </span>
+                  <div class="text-bold text-red">
+                    {{ flipped ? 'Back side' : 'Front side' }}
+                  </div>
                 </div>
                 <!-- FLASHCARD -->
                 <div class="flashcard" @click="flip">
@@ -223,10 +237,13 @@
 </template>
 
 <script setup>
-import { ref, computed, watch } from 'vue'
+import { ref, computed, watch, onMounted, onBeforeUnmount } from 'vue'
 import { useRouter, useRoute } from 'vue-router'
+import { useQuasar } from 'quasar'
+
 const router = useRouter()
 const route = useRoute()
+const $q = useQuasar()
 
 /*
   FlashcardPage.vue
@@ -249,6 +266,29 @@ const slide = route.params.id ? ref('View') : ref('List')
 const editing = ref(false)
 const editDraft = ref({ id: null, front: '', back: '' })
 
+onMounted(() => {
+  window.addEventListener('keydown', handleArrow)
+})
+
+onBeforeUnmount(() => {
+  window.removeEventListener('keydown', handleArrow)
+})
+
+function handleArrow(e) {
+  if (e.key === 'ArrowLeft') {
+    prevCard()
+  }
+  if (e.key === 'ArrowRight') {
+    nextCard()
+  }
+  if (e.key === 'ArrowDown') {
+    flipped.value = !flipped.value
+  }
+  if (e.key === 'ArrowUp') {
+    speakCharacter()
+  }
+}
+
 watch(flashcards, (val) => saveToStorage(val), { deep: true })
 
 function loadFromStorage() {
@@ -260,6 +300,14 @@ function loadFromStorage() {
     console.warn('Failed to load flashcards', e)
     return []
   }
+}
+const speakCharacter = () => {
+  const utterance = new SpeechSynthesisUtterance(active.value.front)
+  utterance.lang = 'zh-CN'
+  utterance.pitch = 1
+  utterance.rate = 0.5
+  speechSynthesis.speak(utterance)
+  $q.notify({ type: 'positive', color: 'blue', message: 'Speaking ' + active.value.front })
 }
 
 function saveToStorage(data) {
@@ -389,7 +437,8 @@ function importJSON() {
         const items = data.map((c) => ({
           id: c.id || uid(),
           front: c.symbol || '',
-          back: c.pinyin + '<br/>(' + c.meaning + ')' || '',
+          back: c.meaning || '',
+          pinyin: c.pinyin,
           createdAt: Date.now(),
         }))
         flashcards.value = items.concat(flashcards.value)
