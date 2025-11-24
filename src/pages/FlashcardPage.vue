@@ -282,6 +282,9 @@ function handleArrow(e) {
     nextCard()
   }
   if (e.key === 'ArrowDown') {
+    flipped.value = !flipped.value
+  }
+  if (e.key === 'ArrowUp') {
     speakCharacter()
   }
 }
@@ -299,7 +302,6 @@ function loadFromStorage() {
   }
 }
 const speakCharacter = () => {
-  console.log('active.value', active.value)
   const utterance = new SpeechSynthesisUtterance(active.value.front)
   utterance.lang = 'zh-CN'
   utterance.pitch = 1
