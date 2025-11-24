@@ -274,7 +274,12 @@ onBeforeUnmount(() => {
   window.removeEventListener('keydown', handleArrow)
 })
 
+let lastPress = 0
+const doublePressDelay = 300 // ms
+
 function handleArrow(e) {
+  const now = Date.now()
+
   if (e.key === 'ArrowLeft') {
     prevCard()
   }
@@ -285,7 +290,14 @@ function handleArrow(e) {
     flipped.value = !flipped.value
   }
   if (e.key === 'ArrowUp') {
-    speakCharacter()
+    if (now - lastPress < doublePressDelay) {
+      // 🔥 DOUBLE PRESS
+      speakCharacter(true)
+    } else {
+      // 🔹 SINGLE PRESS
+      speakCharacter()
+    }
+    lastPress = now
   }
 }
 
@@ -301,13 +313,38 @@ function loadFromStorage() {
     return []
   }
 }
-const speakCharacter = () => {
-  const utterance = new SpeechSynthesisUtterance(active.value.front)
-  utterance.lang = 'zh-CN'
-  utterance.pitch = 1
-  utterance.rate = 0.5
-  speechSynthesis.speak(utterance)
-  $q.notify({ type: 'positive', color: 'blue', message: 'Speaking ' + active.value.front })
+const speakCharacter = (doublePress) => {
+  const hanzi = active.value.front
+  const pinyin = active.value.back
+
+  // Speak Hanzi
+  const utterHanzi = new SpeechSynthesisUtterance(hanzi)
+  utterHanzi.lang = 'zh-CN'
+  utterHanzi.pitch = 1
+  utterHanzi.rate = 0.5
+  const utterPinyin = new SpeechSynthesisUtterance(pinyin)
+  utterPinyin.lang = 'en-US' // pinyin uses English alphabet
+  utterPinyin.pitch = 1
+  utterPinyin.rate = 0.9
+
+  if (doublePress === true) {
+    const intervalId = setInterval(() => {
+      clearInterval(intervalId)
+      flipped.value = true
+      speechSynthesis.speak(utterPinyin)
+      utterPinyin.onend = () => {
+        flipped.value = false
+      }
+    }, 1000)
+  } else {
+    speechSynthesis.speak(utterHanzi)
+  }
+
+  $q.notify({
+    type: 'positive',
+    color: 'blue',
+    message: `Speaking: ${hanzi} → ${pinyin}`,
+  })
 }
 
 function saveToStorage(data) {
