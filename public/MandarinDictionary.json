@@ -1,0 +1,1823 @@
+[
+  {
+    "id": null,
+    "index": 215,
+    "symbol": "菜",
+    "pinyin": "cài",
+    "meaning": "<p data-start=\"111\" data-end=\"125\"><strong data-start=\"111\" data-end=\"123\">Meaning:</strong></p>\n<ol data-start=\"128\" data-end=\"216\">\n<li data-start=\"128\" data-end=\"150\">\n<p data-start=\"131\" data-end=\"150\">Vegetable, greens</p>\n</li>\n<li data-start=\"153\" data-end=\"185\">\n<p data-start=\"156\" data-end=\"185\">Dish (a prepared food item)</p>\n</li>\n<li data-start=\"188\" data-end=\"216\">\n<p data-start=\"191\" data-end=\"216\">Cuisine or type of food</p></li></ol>",
+    "radical": "艹 (cǎo) — “grass” or “plant” radical, often found in characters related to plants or vegetation.   采 (cǎi) means “to pick” or “to gather.”",
+    "phonetic": "",
+    "notes": "",
+    "tones": [
+      {
+        "label": "1st Tone (High & Flat)",
+        "word": "",
+        "pinyin": "",
+        "meaning": ""
+      },
+      {
+        "label": "2nd Tone (Rising)",
+        "word": "",
+        "pinyin": "",
+        "meaning": ""
+      },
+      {
+        "label": "3rd Tone (Falling & Rising)",
+        "word": "",
+        "pinyin": "",
+        "meaning": ""
+      },
+      {
+        "label": "4th Tone (Sharp Falling)",
+        "word": "",
+        "pinyin": "",
+        "meaning": ""
+      }
+    ],
+    "examples": [
+      {
+        "word": "青菜",
+        "pinyin": "qīngcài",
+        "meaning": "green vegetables"
+      }
+    ]
+  },
+  {
+    "id": null,
+    "index": 216,
+    "symbol": "木",
+    "pinyin": "mù",
+    "meaning": "wood, tree",
+    "radical": "木",
+    "phonetic": "",
+    "notes": "",
+    "tones": [
+      {
+        "label": "1st Tone (High & Flat)",
+        "word": "",
+        "pinyin": "",
+        "meaning": ""
+      },
+      {
+        "label": "2nd Tone (Rising)",
+        "word": "",
+        "pinyin": "",
+        "meaning": ""
+      },
+      {
+        "label": "3rd Tone (Falling & Rising)",
+        "word": "",
+        "pinyin": "",
+        "meaning": ""
+      },
+      {
+        "label": "4th Tone (Sharp Falling)",
+        "word": "",
+        "pinyin": "",
+        "meaning": ""
+      }
+    ],
+    "examples": [
+      {
+        "word": "林",
+        "pinyin": "lín",
+        "meaning": "forest"
+      },
+      {
+        "word": "果",
+        "pinyin": "guǒ",
+        "meaning": "fruit"
+      }
+    ]
+  },
+  {
+    "id": null,
+    "index": 217,
+    "symbol": "女",
+    "pinyin": "nǚ",
+    "meaning": "woman, female",
+    "radical": "女",
+    "phonetic": "",
+    "notes": "",
+    "tones": [
+      {
+        "label": "1st Tone (High & Flat)",
+        "word": "",
+        "pinyin": "",
+        "meaning": ""
+      },
+      {
+        "label": "2nd Tone (Rising)",
+        "word": "",
+        "pinyin": "",
+        "meaning": ""
+      },
+      {
+        "label": "3rd Tone (Falling & Rising)",
+        "word": "",
+        "pinyin": "",
+        "meaning": ""
+      },
+      {
+        "label": "4th Tone (Sharp Falling)",
+        "word": "",
+        "pinyin": "",
+        "meaning": ""
+      }
+    ],
+    "examples": [
+      {
+        "word": "妈",
+        "pinyin": "mā",
+        "meaning": "mother"
+      },
+      {
+        "word": "她",
+        "pinyin": "tā",
+        "meaning": "she"
+      },
+      {
+        "word": "姐",
+        "pinyin": "jiě",
+        "meaning": "sister"
+      }
+    ]
+  },
+  {
+    "id": null,
+    "index": 218,
+    "symbol": "日",
+    "pinyin": "rì",
+    "meaning": "sun, day",
+    "radical": "日",
+    "phonetic": "",
+    "notes": "",
+    "tones": [
+      {
+        "label": "1st Tone (High & Flat)",
+        "word": "",
+        "pinyin": "",
+        "meaning": ""
+      },
+      {
+        "label": "2nd Tone (Rising)",
+        "word": "",
+        "pinyin": "",
+        "meaning": ""
+      },
+      {
+        "label": "3rd Tone (Falling & Rising)",
+        "word": "",
+        "pinyin": "",
+        "meaning": ""
+      },
+      {
+        "label": "4th Tone (Sharp Falling)",
+        "word": "",
+        "pinyin": "",
+        "meaning": ""
+      }
+    ],
+    "examples": [
+      {
+        "word": "明",
+        "pinyin": "míng",
+        "meaning": "bright"
+      },
+      {
+        "word": "早",
+        "pinyin": "zǎo",
+        "meaning": "morning"
+      },
+      {
+        "word": "时",
+        "pinyin": "shí",
+        "meaning": "time"
+      }
+    ]
+  },
+  {
+    "id": null,
+    "index": 219,
+    "symbol": "口",
+    "pinyin": "kǒu",
+    "meaning": "mouth, speech",
+    "radical": "口",
+    "phonetic": "",
+    "notes": "",
+    "tones": [
+      {
+        "label": "1st Tone (High & Flat)",
+        "word": "",
+        "pinyin": "",
+        "meaning": ""
+      },
+      {
+        "label": "2nd Tone (Rising)",
+        "word": "",
+        "pinyin": "",
+        "meaning": ""
+      },
+      {
+        "label": "3rd Tone (Falling & Rising)",
+        "word": "",
+        "pinyin": "",
+        "meaning": ""
+      },
+      {
+        "label": "4th Tone (Sharp Falling)",
+        "word": "",
+        "pinyin": "",
+        "meaning": ""
+      }
+    ],
+    "examples": [
+      {
+        "word": "吃",
+        "pinyin": "chī",
+        "meaning": "eat"
+      },
+      {
+        "word": "喝",
+        "pinyin": "hē",
+        "meaning": "drink"
+      },
+      {
+        "word": "叫",
+        "pinyin": "jiào",
+        "meaning": "call"
+      }
+    ]
+  },
+  {
+    "id": null,
+    "index": 220,
+    "symbol": "人",
+    "pinyin": "rén",
+    "meaning": "person",
+    "radical": "人",
+    "phonetic": "",
+    "notes": "",
+    "tones": [
+      {
+        "label": "1st Tone (High & Flat)",
+        "word": "",
+        "pinyin": "",
+        "meaning": ""
+      },
+      {
+        "label": "2nd Tone (Rising)",
+        "word": "",
+        "pinyin": "",
+        "meaning": ""
+      },
+      {
+        "label": "3rd Tone (Falling & Rising)",
+        "word": "",
+        "pinyin": "",
+        "meaning": ""
+      },
+      {
+        "label": "4th Tone (Sharp Falling)",
+        "word": "",
+        "pinyin": "",
+        "meaning": ""
+      }
+    ],
+    "examples": [
+      {
+        "word": "你",
+        "pinyin": "nǐ",
+        "meaning": "you"
+      },
+      {
+        "word": "他",
+        "pinyin": "tā",
+        "meaning": "he"
+      },
+      {
+        "word": "休",
+        "pinyin": "xiū",
+        "meaning": "rest"
+      }
+    ],
+    "similars": [
+      {
+        "word": "",
+        "pinyin": "",
+        "meaning": ""
+      }
+    ]
+  },
+  {
+    "id": null,
+    "index": 221,
+    "symbol": "宀",
+    "pinyin": "mián",
+    "meaning": "roof, house",
+    "radical": "宀",
+    "phonetic": "",
+    "notes": "",
+    "tones": [
+      {
+        "label": "1st Tone (High & Flat)",
+        "word": "",
+        "pinyin": "",
+        "meaning": ""
+      },
+      {
+        "label": "2nd Tone (Rising)",
+        "word": "",
+        "pinyin": "",
+        "meaning": ""
+      },
+      {
+        "label": "3rd Tone (Falling & Rising)",
+        "word": "",
+        "pinyin": "",
+        "meaning": ""
+      },
+      {
+        "label": "4th Tone (Sharp Falling)",
+        "word": "",
+        "pinyin": "",
+        "meaning": ""
+      }
+    ],
+    "examples": [
+      {
+        "word": "家",
+        "pinyin": "jiā",
+        "meaning": "home"
+      },
+      {
+        "word": "安",
+        "pinyin": "ān",
+        "meaning": "peace"
+      },
+      {
+        "word": "客",
+        "pinyin": "kè",
+        "meaning": "guest"
+      }
+    ]
+  },
+  {
+    "id": "mif5zp62js2ueag09",
+    "index": 222,
+    "symbol": "姐",
+    "pinyin": "jiě",
+    "meaning": "Older sister",
+    "radical": "<div><strong data-start=\"244\" data-end=\"273\">3. Origin &amp; Etymology（字源）<br></strong>姐 is a <strong data-start=\"285\" data-end=\"312\">phono-semantic compound</strong>（形声字）.<br><strong data-start=\"323\" data-end=\"328\">女</strong> (woman/female) is the <strong data-start=\"351\" data-end=\"373\">semantic component</strong>.<br><strong data-start=\"379\" data-end=\"384\">且</strong> provides the <strong data-start=\"398\" data-end=\"407\">sound</strong> (qiě → jiě, sound-shift over time).<br>Early script forms show a woman and a sound component indicating relation/identity.<br><strong data-start=\"533\" data-end=\"547\">4. Radical<br></strong><strong data-start=\"552\" data-end=\"558\">女部</strong> (“female/woman” radical) — common in words referring to women, femininity, family relations.</div>\n\n\n",
+    "phonetic": "",
+    "notes": "<li data-start=\"1562\" data-end=\"1615\"><div><strong data-start=\"1564\" data-end=\"1569\">姐</strong> itself is <strong data-start=\"1580\" data-end=\"1598\">not a particle</strong>; it is a noun.<br>Often appears doubled as <strong data-start=\"1643\" data-end=\"1649\">姐姐</strong>, which is more natural in spoken Chinese.</div>\n</li>\n",
+    "tones": [
+      {
+        "label": "1st Tone (High & Flat)",
+        "word": "",
+        "pinyin": "",
+        "meaning": ""
+      },
+      {
+        "label": "2nd Tone (Rising)",
+        "word": "",
+        "pinyin": "",
+        "meaning": ""
+      },
+      {
+        "label": "3rd Tone (Falling & Rising)",
+        "word": "",
+        "pinyin": "",
+        "meaning": ""
+      },
+      {
+        "label": "4th Tone (Sharp Falling)",
+        "word": "",
+        "pinyin": "",
+        "meaning": ""
+      }
+    ],
+    "examples": [
+      {
+        "word": "姐姐",
+        "pinyin": "jiějie",
+        "meaning": "elder sister"
+      },
+      {
+        "word": "姐夫",
+        "pinyin": "jiěfu",
+        "meaning": "elder sister’s husband"
+      },
+      {
+        "word": "大姐",
+        "pinyin": "dàjiě",
+        "meaning": "eldest sister; also a polite term for a slightly older woman"
+      },
+      {
+        "word": "小姐",
+        "pinyin": "xiǎojiě",
+        "meaning": "young lady (polite), also used in modern Chinese with more nuanced meanings depending on region"
+      }
+    ],
+    "similars": [
+      {
+        "word": "",
+        "pinyin": "",
+        "meaning": ""
+      }
+    ]
+  },
+  {
+    "id": null,
+    "index": 223,
+    "symbol": "火",
+    "pinyin": "huǒ",
+    "meaning": "fire",
+    "radical": "火",
+    "phonetic": "",
+    "notes": "",
+    "tones": [
+      {
+        "label": "1st Tone (High & Flat)",
+        "word": "",
+        "pinyin": "",
+        "meaning": ""
+      },
+      {
+        "label": "2nd Tone (Rising)",
+        "word": "",
+        "pinyin": "",
+        "meaning": ""
+      },
+      {
+        "label": "3rd Tone (Falling & Rising)",
+        "word": "",
+        "pinyin": "",
+        "meaning": ""
+      },
+      {
+        "label": "4th Tone (Sharp Falling)",
+        "word": "",
+        "pinyin": "",
+        "meaning": ""
+      }
+    ],
+    "examples": [
+      {
+        "word": "热",
+        "pinyin": "rè",
+        "meaning": "hot"
+      },
+      {
+        "word": "烧",
+        "pinyin": "shāo",
+        "meaning": "burn"
+      },
+      {
+        "word": "照",
+        "pinyin": "zhào",
+        "meaning": "shine"
+      },
+      {
+        "word": "火车",
+        "pinyin": "huǒ chē",
+        "meaning": "train (literally \"fire vehicle\")"
+      },
+      {
+        "word": "火山",
+        "pinyin": "huǒ shān",
+        "meaning": "volcano"
+      },
+      {
+        "word": "生火",
+        "pinyin": "shēng huǒ",
+        "meaning": "to make a fire"
+      },
+      {
+        "word": "火焰",
+        "pinyin": "huǒ yàn",
+        "meaning": "flame"
+      }
+    ]
+  },
+  {
+    "id": "mi901n5j99hs7abbw",
+    "index": 224,
+    "symbol": "腿",
+    "pinyin": "tuǐ",
+    "meaning": "Leg, thigh",
+    "radical": "<div><strong data-start=\"255\" data-end=\"266\">Origin:<br></strong>“腿” is a <strong data-start=\"280\" data-end=\"303\">pictophonetic (形声字)</strong> character.<br>The <strong data-start=\"323\" data-end=\"331\">left</strong> component <strong data-start=\"342\" data-end=\"347\">月</strong> is actually derived from <strong data-start=\"373\" data-end=\"388\">“肉” (flesh)</strong> and indicates that the character is related to the body.<br>The <strong data-start=\"454\" data-end=\"463\">right</strong> component <strong data-start=\"474\" data-end=\"485\">退 (tuì)</strong> provides the <strong data-start=\"499\" data-end=\"508\">sound</strong>.<br><strong data-start=\"935\" data-end=\"946\">Radical:<br></strong><strong data-start=\"949\" data-end=\"970\">月 (flesh radical)</strong> on the left<br>\n→ indicates body part<br><strong data-start=\"1014\" data-end=\"1036\">Phonetic Component:<br></strong><strong data-start=\"1039\" data-end=\"1044\">退</strong> on the right<br>\n→ contributes pronunciation <em data-start=\"1090\" data-end=\"1095\">tuǐ</em> (historically related)</div>\n",
+    "phonetic": "退 on the right → contributes pronunciation tuǐ (historically related)",
+    "notes": "“腿” means <strong data-start=\"1883\" data-end=\"1890\">leg</strong> and is written using the flesh radical “月” to show it is a body part. The right side “退” gives the sound. The character is read <strong data-start=\"2019\" data-end=\"2026\">tuǐ</strong> with a <strong data-start=\"2034\" data-end=\"2048\">third tone</strong>. It commonly appears in body-related vocabulary such as 大腿 (thigh), 小腿 (calf), and 腿疼 (leg pain).",
+    "tones": [
+      {
+        "label": "1st Tone (High & Flat)",
+        "word": "1. 推, 2. 忒 3. 炊",
+        "pinyin": "tuī",
+        "meaning": "1. to push, 2.extremely, too (dialect), 3. to cook (steam)"
+      },
+      {
+        "label": "2nd Tone (Rising)",
+        "word": "1.颓, 2. 隤, 3. 魋",
+        "pinyin": "tuí",
+        "meaning": "1. to decay, to decline, 2. to fall down, 3. shaggy-headed"
+      },
+      {
+        "label": "3rd Tone (Falling & Rising)",
+        "word": " 腿",
+        "pinyin": "tuǐ",
+        "meaning": "leg; thigh"
+      },
+      {
+        "label": "4th Tone (Sharp Falling)",
+        "word": "1. 退,2. 褪",
+        "pinyin": "tuì",
+        "meaning": "1. retreat, withdraw, 2. fade; take off (clothes)"
+      }
+    ],
+    "examples": [
+      {
+        "word": "大腿",
+        "pinyin": "dàtuǐ",
+        "meaning": "thigh"
+      },
+      {
+        "word": "小腿",
+        "pinyin": "xiǎotuǐ",
+        "meaning": "lower leg, calf"
+      },
+      {
+        "word": "腿部",
+        "pinyin": "tuǐbù",
+        "meaning": "leg area"
+      },
+      {
+        "word": "腿疼",
+        "pinyin": "tuǐténg",
+        "meaning": "leg pain"
+      },
+      {
+        "word": "腿软",
+        "pinyin": "tuǐruǎn",
+        "meaning": "legs feel weak"
+      },
+      {
+        "word": "瘸腿",
+        "pinyin": "quétuǐ",
+        "meaning": "limping, crippled leg"
+      },
+      {
+        "word": "脾",
+        "pinyin": "pí",
+        "meaning": "spleen"
+      },
+      {
+        "word": "胳",
+        "pinyin": "tuì",
+        "meaning": "retreat"
+      }
+    ],
+    "similars": [
+      {
+        "word": "",
+        "pinyin": "",
+        "meaning": ""
+      }
+    ]
+  },
+  {
+    "id": null,
+    "index": 225,
+    "symbol": "城",
+    "pinyin": "chéng",
+    "meaning": "<div><strong data-start=\"95\" data-end=\"118\"><font size=\"3\">Meaning &amp; Origin<br></font></strong><strong data-start=\"119\" data-end=\"124\">城</strong> means <strong data-start=\"131\" data-end=\"139\">city</strong>, <strong data-start=\"141\" data-end=\"149\">town</strong>, or <strong data-start=\"154\" data-end=\"183\">city wall / fortification</strong>.<br>\nIt originally referred to the <strong data-start=\"217\" data-end=\"255\">walls built to protect settlements</strong> in ancient China.<br><strong data-start=\"279\" data-end=\"311\">Origin (Character Etymology)<br></strong><strong data-start=\"314\" data-end=\"347\">Phono-semantic compound (形声字)<br></strong><strong data-start=\"354\" data-end=\"359\">土</strong> (earth, soil) = semantic component → city walls made of packed earth<br><strong data-start=\"435\" data-end=\"440\">成</strong> (chéng, to complete) = phonetic component → gives pronunciation<br>So the symbol literally conveys <strong data-start=\"540\" data-end=\"598\">“earth that forms a completed structure → city walls.”</strong></div>\n\n\n\n",
+    "radical": "土 (earth)          This radical appears in many characters related to earth, place, buildings, such as:  地 (dì) — earth  址 (zhǐ) — site  堡 (bǎo) — fort",
+    "phonetic": "成 (This is a typical semantic–phonetic compound.)",
+    "notes": "城 is a phono-semantic Chinese character meaning \"city\" or \"city wall.\" It combines 土 (earth) for meaning and 成 (chéng) for sound. Pronounced chéng (rising tone), it forms many common words related to cities and urban areas.",
+    "tones": [
+      {
+        "label": "1st Tone (High & Flat)",
+        "word": "撑 / 称",
+        "pinyin": "chēng",
+        "meaning": "to support; to weigh"
+      },
+      {
+        "label": "2nd Tone (Rising)",
+        "word": "城",
+        "pinyin": "chéng",
+        "meaning": "city, walls"
+      },
+      {
+        "label": "3rd Tone (Falling & Rising)",
+        "word": "NA",
+        "pinyin": "chěng",
+        "meaning": "NA"
+      },
+      {
+        "label": "4th Tone (Sharp Falling)",
+        "word": "乘/称",
+        "pinyin": "chèng",
+        "meaning": "to ride / to call; not common pronunciation"
+      }
+    ],
+    "examples": [
+      {
+        "word": "城市",
+        "pinyin": "chéng shì",
+        "meaning": "city"
+      },
+      {
+        "word": "城墙",
+        "pinyin": "chéng qiáng",
+        "meaning": "city wall"
+      },
+      {
+        "word": "城门",
+        "pinyin": "chéng mén",
+        "meaning": "city gate"
+      },
+      {
+        "word": "古城",
+        "pinyin": "gǔ chéng",
+        "meaning": "ancient city"
+      },
+      {
+        "word": "城镇",
+        "pinyin": "chéng zhèn",
+        "meaning": "towns and cities"
+      }
+    ]
+  },
+  {
+    "id": null,
+    "index": 226,
+    "symbol": "京",
+    "pinyin": "jīng",
+    "meaning": "<p data-start=\"171\" data-end=\"195\">Common meanings include:</p>\n<ul data-start=\"196\" data-end=\"352\">\n<li data-start=\"196\" data-end=\"249\">\n<p data-start=\"198\" data-end=\"249\"><strong data-start=\"198\" data-end=\"214\">capital city</strong> (e.g., 北京 <em data-start=\"225\" data-end=\"234\">Běijīng</em>, 南京 <em data-start=\"239\" data-end=\"248\">Nánjīng</em>)</p>\n</li>\n<li data-start=\"250\" data-end=\"291\">\n<p data-start=\"252\" data-end=\"291\"><strong data-start=\"252\" data-end=\"273\">big / high / tall</strong> (archaic meaning)</p>\n</li>\n<li data-start=\"292\" data-end=\"308\">\n<p data-start=\"294\" data-end=\"308\"><strong data-start=\"294\" data-end=\"308\">metropolis</strong></p>\n</li>\n<li data-start=\"309\" data-end=\"352\">\n<p data-start=\"311\" data-end=\"352\">In some contexts: <strong data-start=\"329\" data-end=\"352\">“brilliant, bright”</strong></p></li></ul>",
+    "radical": "亠 (tóu) “lid/head” — radical / classifier",
+    "phonetic": "Upper part: 亠 — “lid, head, top”  Lower part: 小 or 冋 shape — representing an enclosed/raised area  Overall: phono-semantic structure with semantic meaning of “large, elevated place.”",
+    "notes": "“京” originally represented a tall or large elevated structure. Over time, it took on the meaning capital city, the central elevated and important place of a country. It carries the idea of greatness, height, or importance.",
+    "tones": [
+      {
+        "label": "1st Tone (High & Flat)",
+        "word": "",
+        "pinyin": "",
+        "meaning": ""
+      },
+      {
+        "label": "2nd Tone (Rising)",
+        "word": "",
+        "pinyin": "",
+        "meaning": ""
+      },
+      {
+        "label": "3rd Tone (Falling & Rising)",
+        "word": "",
+        "pinyin": "",
+        "meaning": ""
+      },
+      {
+        "label": "4th Tone (Sharp Falling)",
+        "word": "",
+        "pinyin": "",
+        "meaning": ""
+      }
+    ],
+    "examples": [
+      {
+        "word": "",
+        "pinyin": "",
+        "meaning": ""
+      }
+    ]
+  },
+  {
+    "id": null,
+    "index": 227,
+    "symbol": "不",
+    "pinyin": "bù",
+    "meaning": "<p data-start=\"388\" data-end=\"485\">Primary meaning: <strong data-start=\"405\" data-end=\"430\">“not / no / negative”</strong><br data-start=\"430\" data-end=\"433\">\nIt is the most common negation particle in Mandarin.</p>\n<p data-start=\"487\" data-end=\"502\">Used to negate:</p>\n<ul data-start=\"503\" data-end=\"624\">\n<li data-start=\"503\" data-end=\"527\">\n<p data-start=\"505\" data-end=\"527\">verbs: <strong data-start=\"512\" data-end=\"518\">不去</strong> “not go”</p>\n</li>\n<li data-start=\"528\" data-end=\"559\">\n<p data-start=\"530\" data-end=\"559\">adjectives: <strong data-start=\"542\" data-end=\"548\">不好</strong> “not good”</p>\n</li>\n<li data-start=\"560\" data-end=\"624\">\n<p data-start=\"562\" data-end=\"624\">habitual actions: <strong data-start=\"580\" data-end=\"589\">我不喝咖啡</strong> “I don’t drink coffee (generally)”</p></li></ul>",
+    "radical": "一 (yī – “one”) is considered the radical.",
+    "phonetic": "",
+    "notes": "",
+    "tones": [
+      {
+        "label": "1st Tone (High & Flat)",
+        "word": "",
+        "pinyin": "",
+        "meaning": ""
+      },
+      {
+        "label": "2nd Tone (Rising)",
+        "word": "",
+        "pinyin": "",
+        "meaning": ""
+      },
+      {
+        "label": "3rd Tone (Falling & Rising)",
+        "word": "",
+        "pinyin": "",
+        "meaning": ""
+      },
+      {
+        "label": "4th Tone (Sharp Falling)",
+        "word": "不",
+        "pinyin": "bù",
+        "meaning": "不 (not), 布 (cloth)"
+      }
+    ],
+    "examples": [
+      {
+        "word": "不是",
+        "pinyin": "bù shì",
+        "meaning": "is not"
+      },
+      {
+        "word": "不要",
+        "pinyin": "bú yào",
+        "meaning": "don’t want / don’t"
+      },
+      {
+        "word": "不会",
+        "pinyin": "bú huì",
+        "meaning": "cannot / will not"
+      }
+    ]
+  },
+  {
+    "id": null,
+    "index": 228,
+    "symbol": "电",
+    "pinyin": "diàn",
+    "meaning": "<p data-start=\"493\" data-end=\"515\"><strong data-start=\"493\" data-end=\"513\">Primary meaning:</strong></p>\n<ul data-start=\"516\" data-end=\"547\">\n<li data-start=\"516\" data-end=\"547\">\n<p data-start=\"518\" data-end=\"547\"><strong data-start=\"518\" data-end=\"533\">electricity</strong>, <strong data-start=\"535\" data-end=\"547\">electric</strong></p>\n</li>\n</ul>\n<p data-start=\"549\" data-end=\"591\"><strong data-start=\"549\" data-end=\"589\">Extended meanings in modern Chinese:</strong></p>\n<ul data-start=\"592\" data-end=\"659\">\n<li data-start=\"592\" data-end=\"629\">\n<p data-start=\"594\" data-end=\"629\">electrical/electronic (as a prefix)</p>\n</li>\n<li data-start=\"630\" data-end=\"659\">\n<p data-start=\"632\" data-end=\"659\">lightning (ancient meaning)</p></li></ul>",
+    "radical": "田 (radical #102 when used in 电)",
+    "phonetic": "",
+    "notes": "",
+    "tones": [
+      {
+        "label": "1st Tone (High & Flat)",
+        "word": "癫",
+        "pinyin": "diān",
+        "meaning": "crazy; insane"
+      },
+      {
+        "label": "2nd Tone (Rising)",
+        "word": "",
+        "pinyin": "dián",
+        "meaning": ""
+      },
+      {
+        "label": "3rd Tone (Falling & Rising)",
+        "word": "点",
+        "pinyin": "diǎn",
+        "meaning": "dot; point; to order (food)"
+      },
+      {
+        "label": "4th Tone (Sharp Falling)",
+        "word": "电",
+        "pinyin": "diàn",
+        "meaning": "electricity; electric"
+      }
+    ],
+    "examples": [
+      {
+        "word": "电脑",
+        "pinyin": "diànnǎo",
+        "meaning": "computer"
+      },
+      {
+        "word": "电话",
+        "pinyin": "diànhuà",
+        "meaning": "telephone"
+      },
+      {
+        "word": "电影",
+        "pinyin": "diànyǐng",
+        "meaning": "movie"
+      },
+      {
+        "word": "电子",
+        "pinyin": "diànzǐ",
+        "meaning": "electronic"
+      },
+      {
+        "word": "电力",
+        "pinyin": "diànlì",
+        "meaning": "electric power"
+      },
+      {
+        "word": "电池",
+        "pinyin": "diànchí",
+        "meaning": "battery"
+      },
+      {
+        "word": "电梯",
+        "pinyin": "diàntī",
+        "meaning": "elevator"
+      }
+    ]
+  },
+  {
+    "id": null,
+    "index": 229,
+    "symbol": "力",
+    "pinyin": "lì",
+    "meaning": "<strong data-start=\"101\" data-end=\"106\">力</strong> means <strong data-start=\"113\" data-end=\"156\">strength, power, force, ability, effort</strong>.<br data-start=\"157\" data-end=\"160\">\nIt is often used both literally (physical strength) and metaphorically (ability, effort).",
+    "radical": "力 (same as the character itself)",
+    "phonetic": "",
+    "notes": "Often used as a suffix to indicate capability:  记忆力 — memory ability  创造力 — creativity  影响力 — influence  Frequently appears in compound words related to energy, force, or effort.",
+    "tones": [
+      {
+        "label": "1st Tone (High & Flat)",
+        "word": "",
+        "pinyin": "",
+        "meaning": ""
+      },
+      {
+        "label": "2nd Tone (Rising)",
+        "word": "",
+        "pinyin": "",
+        "meaning": ""
+      },
+      {
+        "label": "3rd Tone (Falling & Rising)",
+        "word": "",
+        "pinyin": "",
+        "meaning": ""
+      },
+      {
+        "label": "4th Tone (Sharp Falling)",
+        "word": "",
+        "pinyin": "",
+        "meaning": ""
+      }
+    ],
+    "examples": [
+      {
+        "word": "力气",
+        "pinyin": "lìqi",
+        "meaning": "physical strength"
+      }
+    ]
+  },
+  {
+    "id": null,
+    "index": 230,
+    "symbol": "早",
+    "pinyin": "zǎo",
+    "meaning": "<ul data-start=\"47\" data-end=\"119\"><li data-start=\"47\" data-end=\"71\"><p data-start=\"49\" data-end=\"71\"><strong data-start=\"49\" data-end=\"58\">early</strong>, <strong data-start=\"60\" data-end=\"71\">morning</strong></p>\n</li>\n<li data-start=\"72\" data-end=\"119\">\n<p data-start=\"74\" data-end=\"119\">Used in greetings such as <strong data-start=\"100\" data-end=\"106\">早！</strong> (“Morning!”)</p>\n</li>\n</ul>",
+    "radical": "Radical: 日 (sun/day radical)  This radical often relates to time, sun, or daylight.",
+    "phonetic": "Top part 日 = “sun”  Bottom part originally resembled a shape indicating rising or early appearance",
+    "notes": "6. Similar-looking Characters Character\tPinyin\tMeaning\tHow to distinguish 旱\thàn\tdrought\tbottom is 干, not 十 旨\tzhǐ\tintention\tmiddle has 匕-like component 昌\tchāng\tprosperous\ttwo 日 stacked, not 日 above 十",
+    "tones": [
+      {
+        "label": "1st Tone (High & Flat)",
+        "word": "糟",
+        "pinyin": "zāo",
+        "meaning": "rotten, bad"
+      },
+      {
+        "label": "2nd Tone (Rising)",
+        "word": "凿",
+        "pinyin": "záo",
+        "meaning": "to chisel"
+      },
+      {
+        "label": "3rd Tone (Falling & Rising)",
+        "word": "早",
+        "pinyin": "zǎo",
+        "meaning": "early, morning"
+      },
+      {
+        "label": "4th Tone (Sharp Falling)",
+        "word": "灶",
+        "pinyin": "zào",
+        "meaning": "stove; kitchen hearth"
+      }
+    ],
+    "examples": [
+      {
+        "word": "早上 (",
+        "pinyin": "zǎoshang",
+        "meaning": "morning"
+      },
+      {
+        "word": "早点",
+        "pinyin": "zǎodiǎn",
+        "meaning": "breakfast; earlier"
+      },
+      {
+        "word": "早饭",
+        "pinyin": "zǎofàn",
+        "meaning": "breakfast"
+      },
+      {
+        "word": "早安",
+        "pinyin": "zǎo’ān",
+        "meaning": "good morning"
+      },
+      {
+        "word": "早期",
+        "pinyin": "zǎoqī",
+        "meaning": "early period"
+      },
+      {
+        "word": "提早",
+        "pinyin": "tízǎo",
+        "meaning": "to shift earlier"
+      }
+    ],
+    "similars": [
+      {
+        "word": "",
+        "pinyin": "",
+        "meaning": ""
+      }
+    ]
+  },
+  {
+    "id": null,
+    "index": 231,
+    "symbol": "点",
+    "pinyin": "diǎn (third tone)",
+    "meaning": "<div>Common meanings of <strong data-start=\"183\" data-end=\"195\">点 (diǎn)</strong>:<br><strong data-start=\"199\" data-end=\"219\">dot; point; spot<br></strong><strong data-start=\"222\" data-end=\"248\">a small amount / a bit<br></strong><strong data-start=\"251\" data-end=\"270\">to order (food)<br></strong><strong data-start=\"273\" data-end=\"297\">to select; to choose<br></strong><strong data-start=\"300\" data-end=\"332\">to light (a lamp); to ignite<br></strong><strong data-start=\"335\" data-end=\"346\">o’clock</strong> (time)</div>\n",
+    "radical": "丶 (zhǔ) “dot” → Kangxi radical 3 The radical is on the left side.",
+    "phonetic": "Left: 灬-like component simplified into 丶 or a short stroke (represents fire or sparks in ancient forms).  Right: 占 (zhàn) meaning “to divine, to observe”.",
+    "notes": "Core idea: a divining sign 占 + sparks/fire 点 → to mark a small point or ignite.",
+    "tones": [
+      {
+        "label": "1st Tone (High & Flat)",
+        "word": "",
+        "pinyin": "",
+        "meaning": ""
+      },
+      {
+        "label": "2nd Tone (Rising)",
+        "word": "",
+        "pinyin": "",
+        "meaning": ""
+      },
+      {
+        "label": "3rd Tone (Falling & Rising)",
+        "word": "",
+        "pinyin": "",
+        "meaning": ""
+      },
+      {
+        "label": "4th Tone (Sharp Falling)",
+        "word": "",
+        "pinyin": "",
+        "meaning": ""
+      }
+    ],
+    "examples": [
+      {
+        "word": "一点儿 / 一点",
+        "pinyin": "yì diǎnr / yì diǎn",
+        "meaning": "a little"
+      },
+      {
+        "word": "几点",
+        "pinyin": "jǐ diǎn",
+        "meaning": "what time"
+      },
+      {
+        "word": "打点",
+        "pinyin": "dǎ diǎn",
+        "meaning": "to arrange; to take care of"
+      },
+      {
+        "word": "点心",
+        "pinyin": "diǎn xīn",
+        "meaning": "dim sum; pastry"
+      },
+      {
+        "word": "点头",
+        "pinyin": "diǎn tóu",
+        "meaning": "to nod"
+      },
+      {
+        "word": "点名",
+        "pinyin": "diǎn míng",
+        "meaning": "roll call"
+      },
+      {
+        "word": "节点",
+        "pinyin": "jié diǎn",
+        "meaning": "node (tech/structure)"
+      }
+    ]
+  },
+  {
+    "id": null,
+    "index": 232,
+    "symbol": "名",
+    "pinyin": "míng",
+    "meaning": "<p data-start=\"81\" data-end=\"103\"><strong data-start=\"81\" data-end=\"86\">名</strong> primarily means:</p>\n<ul data-start=\"104\" data-end=\"157\">\n<li data-start=\"104\" data-end=\"130\">\n<p data-start=\"106\" data-end=\"130\"><strong data-start=\"106\" data-end=\"114\">name</strong>, <strong data-start=\"116\" data-end=\"130\">given name</strong></p>\n</li>\n<li data-start=\"131\" data-end=\"157\">\n<p data-start=\"133\" data-end=\"157\"><strong data-start=\"133\" data-end=\"141\">fame</strong>, <strong data-start=\"143\" data-end=\"157\">reputation</strong></p></li></ul>",
+    "radical": "夕 (radical 36 in some dictionaries, but sometimes categorized under 口 depending on structure)",
+    "phonetic": "The semantic component is 夕, the phonetic/hinting component is 口 in early forms.",
+    "notes": "名 means \"name\" or \"reputation.\" It is formed from 夕 (evening) + 口 (mouth), symbolizing calling someone's name in the evening. Pronounced míng, it appears in many common words related to names and fame.",
+    "tones": [
+      {
+        "label": "1st Tone (High & Flat)",
+        "word": "",
+        "pinyin": "",
+        "meaning": ""
+      },
+      {
+        "label": "2nd Tone (Rising)",
+        "word": "1. 名, 2. 明",
+        "pinyin": "míng",
+        "meaning": "1. name, 2. bright, clear"
+      },
+      {
+        "label": "3rd Tone (Falling & Rising)",
+        "word": "冥",
+        "pinyin": "mǐng",
+        "meaning": "dark, obscure"
+      },
+      {
+        "label": "4th Tone (Sharp Falling)",
+        "word": "命",
+        "pinyin": "mìng",
+        "meaning": "life, fate"
+      }
+    ],
+    "examples": [
+      {
+        "word": "名字",
+        "pinyin": "míngzi",
+        "meaning": "name"
+      },
+      {
+        "word": "姓名",
+        "pinyin": "xìngmíng",
+        "meaning": "surname + given name"
+      },
+      {
+        "word": "名片",
+        "pinyin": "míngpiàn",
+        "meaning": "business card"
+      },
+      {
+        "word": "著名",
+        "pinyin": "zhùmíng",
+        "meaning": "famous"
+      },
+      {
+        "word": "名气",
+        "pinyin": "míngqì",
+        "meaning": "eputation, fame"
+      },
+      {
+        "word": "名人",
+        "pinyin": "míngrén",
+        "meaning": "famous person"
+      }
+    ]
+  },
+  {
+    "id": null,
+    "index": 233,
+    "symbol": "节",
+    "pinyin": "jié",
+    "meaning": "<div><strong data-start=\"275\" data-end=\"305\"><font size=\"3\">jié (primary tone/meaning)<br></font></strong><font size=\"1\"><strong data-start=\"308\" data-end=\"330\" style=\"\">festival / holiday</strong> — e.g., 节日 (jiérì)<br></font><font size=\"1\"><strong data-start=\"352\" data-end=\"373\">section / segment</strong> — e.g., 段落的节 (a part/section)<br></font><font size=\"1\"><strong data-start=\"406\" data-end=\"425\">moral integrity</strong> — e.g., 气节 (moral character)<br></font><font size=\"1\"><strong data-start=\"457\" data-end=\"495\">joint / node (in plants or bamboo)</strong> — e.g., 竹节 (bamboo joint)<br></font><font size=\"1\"><strong data-start=\"524\" data-end=\"547\">to economize / save</strong> — as in 节约 (to save)<br></font><font size=\"1\"><strong data-start=\"571\" data-end=\"605\" style=\"\">measure word for class periods</strong> — e.g., 一节课<br></font><strong data-start=\"623\" data-end=\"637\"><font size=\"3\">jiē (rare)<br></font></strong><font size=\"1\">Means <strong data-start=\"646\" data-end=\"661\">to regulate</strong> or <strong data-start=\"665\" data-end=\"677\">clean up</strong>, mostly classical.<br></font><font size=\"1\">Not used in modern Mandarin.</font></div>\n\n\n",
+    "radical": "⺮ (竹字头) — bamboo radical, at the top",
+    "phonetic": "",
+    "notes": "",
+    "tones": [
+      {
+        "label": "1st Tone (High & Flat)",
+        "word": "",
+        "pinyin": "",
+        "meaning": ""
+      },
+      {
+        "label": "2nd Tone (Rising)",
+        "word": "",
+        "pinyin": "",
+        "meaning": ""
+      },
+      {
+        "label": "3rd Tone (Falling & Rising)",
+        "word": "",
+        "pinyin": "",
+        "meaning": ""
+      },
+      {
+        "label": "4th Tone (Sharp Falling)",
+        "word": "",
+        "pinyin": "",
+        "meaning": ""
+      }
+    ],
+    "examples": [
+      {
+        "word": "关节",
+        "pinyin": "jiérì",
+        "meaning": "joint (body)"
+      },
+      {
+        "word": "春节",
+        "pinyin": "Chūnjié",
+        "meaning": "Spring Festiva"
+      },
+      {
+        "word": "中秋节",
+        "pinyin": "Zhōngqiūjié",
+        "meaning": "Mid-Autumn Festival"
+      },
+      {
+        "word": "季节",
+        "pinyin": "jìjié",
+        "meaning": "season"
+      },
+      {
+        "word": "节省",
+        "pinyin": "jiéshěng",
+        "meaning": "to save, economize"
+      },
+      {
+        "word": "节约",
+        "pinyin": "jiéyuē",
+        "meaning": "to conserve, to save"
+      },
+      {
+        "word": "竹节",
+        "pinyin": "zhújié",
+        "meaning": "bamboo joint"
+      },
+      {
+        "word": "关节",
+        "pinyin": "guānjié",
+        "meaning": "joint (in the body)"
+      },
+      {
+        "word": "调节",
+        "pinyin": "tiáojié",
+        "meaning": "to regulate, adjust"
+      },
+      {
+        "word": "节制",
+        "pinyin": "jiézhì",
+        "meaning": "to control, restrain"
+      }
+    ]
+  },
+  {
+    "id": null,
+    "index": 234,
+    "symbol": "丶",
+    "pinyin": "zhǔ",
+    "meaning": "dot",
+    "radical": "",
+    "phonetic": "",
+    "notes": "",
+    "tones": [
+      {
+        "label": "1st Tone (High & Flat)",
+        "word": "",
+        "pinyin": "",
+        "meaning": ""
+      },
+      {
+        "label": "2nd Tone (Rising)",
+        "word": "",
+        "pinyin": "",
+        "meaning": ""
+      },
+      {
+        "label": "3rd Tone (Falling & Rising)",
+        "word": "",
+        "pinyin": "",
+        "meaning": ""
+      },
+      {
+        "label": "4th Tone (Sharp Falling)",
+        "word": "",
+        "pinyin": "",
+        "meaning": ""
+      }
+    ],
+    "examples": [
+      {
+        "word": "",
+        "pinyin": "",
+        "meaning": ""
+      }
+    ]
+  },
+  {
+    "id": 1,
+    "index": 214,
+    "symbol": "一",
+    "pinyin": "yī",
+    "meaning": "one",
+    "radical": "",
+    "phonetic": "",
+    "notes": "",
+    "tones": [
+      {
+        "label": "1st Tone (High & Flat)",
+        "word": "",
+        "pinyin": "",
+        "meaning": ""
+      },
+      {
+        "label": "2nd Tone (Rising)",
+        "word": "",
+        "pinyin": "",
+        "meaning": ""
+      },
+      {
+        "label": "3rd Tone (Falling & Rising)",
+        "word": "",
+        "pinyin": "",
+        "meaning": ""
+      },
+      {
+        "label": "4th Tone (Sharp Falling)",
+        "word": "",
+        "pinyin": "",
+        "meaning": ""
+      }
+    ],
+    "examples": [
+      {
+        "word": "",
+        "pinyin": "",
+        "meaning": ""
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "index": 214,
+    "symbol": "丨",
+    "pinyin": "gǔn",
+    "meaning": "line",
+    "radical": "",
+    "phonetic": "",
+    "notes": "",
+    "tones": [
+      {
+        "label": "1st Tone (High & Flat)",
+        "word": "",
+        "pinyin": "",
+        "meaning": ""
+      },
+      {
+        "label": "2nd Tone (Rising)",
+        "word": "",
+        "pinyin": "",
+        "meaning": ""
+      },
+      {
+        "label": "3rd Tone (Falling & Rising)",
+        "word": "",
+        "pinyin": "",
+        "meaning": ""
+      },
+      {
+        "label": "4th Tone (Sharp Falling)",
+        "word": "",
+        "pinyin": "",
+        "meaning": ""
+      }
+    ],
+    "examples": [
+      {
+        "word": "",
+        "pinyin": "",
+        "meaning": ""
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "index": 237,
+    "symbol": "丿",
+    "pinyin": "piě",
+    "meaning": "slash",
+    "radical": "",
+    "phonetic": "",
+    "notes": "",
+    "tones": [
+      {
+        "label": "1st Tone (High & Flat)",
+        "word": "",
+        "pinyin": "",
+        "meaning": ""
+      },
+      {
+        "label": "2nd Tone (Rising)",
+        "word": "",
+        "pinyin": "",
+        "meaning": ""
+      },
+      {
+        "label": "3rd Tone (Falling & Rising)",
+        "word": "",
+        "pinyin": "",
+        "meaning": ""
+      },
+      {
+        "label": "4th Tone (Sharp Falling)",
+        "word": "",
+        "pinyin": "",
+        "meaning": ""
+      }
+    ],
+    "examples": [
+      {
+        "word": "",
+        "pinyin": "",
+        "meaning": ""
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "index": 214,
+    "symbol": "乙",
+    "pinyin": "yǐ",
+    "meaning": "second",
+    "radical": "",
+    "phonetic": "",
+    "notes": "",
+    "tones": [
+      {
+        "label": "1st Tone (High & Flat)",
+        "word": "",
+        "pinyin": "",
+        "meaning": ""
+      },
+      {
+        "label": "2nd Tone (Rising)",
+        "word": "",
+        "pinyin": "",
+        "meaning": ""
+      },
+      {
+        "label": "3rd Tone (Falling & Rising)",
+        "word": "",
+        "pinyin": "",
+        "meaning": ""
+      },
+      {
+        "label": "4th Tone (Sharp Falling)",
+        "word": "",
+        "pinyin": "",
+        "meaning": ""
+      }
+    ],
+    "examples": [
+      {
+        "word": "",
+        "pinyin": "",
+        "meaning": ""
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "index": 214,
+    "symbol": "亅",
+    "pinyin": "jué",
+    "meaning": "hook",
+    "radical": "",
+    "phonetic": "",
+    "notes": "",
+    "tones": [
+      {
+        "label": "1st Tone (High & Flat)",
+        "word": "",
+        "pinyin": "",
+        "meaning": ""
+      },
+      {
+        "label": "2nd Tone (Rising)",
+        "word": "",
+        "pinyin": "",
+        "meaning": ""
+      },
+      {
+        "label": "3rd Tone (Falling & Rising)",
+        "word": "",
+        "pinyin": "",
+        "meaning": ""
+      },
+      {
+        "label": "4th Tone (Sharp Falling)",
+        "word": "",
+        "pinyin": "",
+        "meaning": ""
+      }
+    ],
+    "examples": [
+      {
+        "word": "",
+        "pinyin": "",
+        "meaning": ""
+      }
+    ]
+  },
+  {
+    "id": 155,
+    "index": 240,
+    "symbol": "走",
+    "pinyin": "zǒu",
+    "meaning": "<div>Primary meanings:</div>\n<ul data-start=\"176\" data-end=\"262\">\n<li data-start=\"176\" data-end=\"189\">\n<p data-start=\"178\" data-end=\"189\"><strong data-start=\"178\" data-end=\"189\">to walk</strong></p>\n</li>\n<li data-start=\"190\" data-end=\"212\">\n<p data-start=\"192\" data-end=\"212\"><strong data-start=\"192\" data-end=\"212\">to go / to leave</strong></p>\n</li>\n<li data-start=\"213\" data-end=\"262\">\n<p data-start=\"215\" data-end=\"262\"><strong data-start=\"215\" data-end=\"262\">to move / to run (of machines or processes)</strong></p>\n</li>\n</ul>\n<p data-start=\"264\" data-end=\"293\">Extended/figurative meanings:</p>\n<ul data-start=\"294\" data-end=\"357\">\n<li data-start=\"294\" data-end=\"309\">\n<p data-start=\"296\" data-end=\"309\">“to run away”</p>\n</li>\n<li data-start=\"310\" data-end=\"338\">\n<p data-start=\"312\" data-end=\"338\">“to proceed / to function”</p>\n</li>\n<li data-start=\"339\" data-end=\"357\">\n<p data-start=\"341\" data-end=\"357\">“to pass (time)”</p></li></ul>",
+    "radical": "Radical: 走 (walk/running radical) . Kangxi radical #156.",
+    "phonetic": "Components:  Upper part: 土 (earth/ground) — originally represents the place where movement happens.  Lower part: 止 (foot/stop) — a foot symbol, related to movement.",
+    "notes": "",
+    "tones": [
+      {
+        "label": "1st Tone (High & Flat)",
+        "word": "走",
+        "pinyin": "",
+        "meaning": ""
+      },
+      {
+        "label": "2nd Tone (Rising)",
+        "word": "",
+        "pinyin": "",
+        "meaning": ""
+      },
+      {
+        "label": "3rd Tone (Falling & Rising)",
+        "word": "",
+        "pinyin": "",
+        "meaning": ""
+      },
+      {
+        "label": "4th Tone (Sharp Falling)",
+        "word": "",
+        "pinyin": "",
+        "meaning": ""
+      }
+    ],
+    "examples": [
+      {
+        "word": "走路",
+        "pinyin": "zǒu lù",
+        "meaning": "to walk"
+      },
+      {
+        "word": "走开",
+        "pinyin": "zǒu kāi",
+        "meaning": "go away"
+      },
+      {
+        "word": "走了",
+        "pinyin": "zǒu le",
+        "meaning": "(someone) left"
+      },
+      {
+        "word": "走进",
+        "pinyin": "zǒu jìn",
+        "meaning": "to walk into"
+      },
+      {
+        "word": "走运",
+        "pinyin": "zǒu yùn",
+        "meaning": "to be lucky (“luck walks with you”)"
+      },
+      {
+        "word": "走神 (",
+        "pinyin": "zǒu shén",
+        "meaning": "to zone out / mind wanders"
+      },
+      {
+        "word": "走红",
+        "pinyin": "zǒu hóng",
+        "meaning": "to become popular"
+      },
+      {
+        "word": "走私",
+        "pinyin": "zǒu sī",
+        "meaning": "smuggling"
+      },
+      {
+        "word": "起",
+        "pinyin": "qǐ",
+        "meaning": "to rise(走 + 己)"
+      },
+      {
+        "word": "超",
+        "pinyin": "chāo",
+        "meaning": "surpas(走 + 召)"
+      },
+      {
+        "word": "赶",
+        "pinyin": "gǎn",
+        "meaning": "to hurry(走 + 干)"
+      },
+      {
+        "word": "趋",
+        "pinyin": "qū",
+        "meaning": "to hasten, move toward (走 + 区)"
+      }
+    ],
+    "similars": [
+      {
+        "word": "",
+        "pinyin": "",
+        "meaning": ""
+      }
+    ]
+  },
+  {
+    "id": 118,
+    "index": 214,
+    "symbol": "米",
+    "pinyin": "mǐ",
+    "meaning": "<div><strong data-start=\"190\" data-end=\"195\">米</strong> primarily means:<br><strong data-start=\"215\" data-end=\"223\">rice</strong> (uncooked)<br><strong data-start=\"237\" data-end=\"246\">grain<br></strong>also used as a <strong data-start=\"266\" data-end=\"289\">measure word/suffix</strong> for <strong data-start=\"294\" data-end=\"307\">meter (m)</strong> in the metric system, e.g., <strong data-start=\"336\" data-end=\"342\">厘米</strong> (centimeter), <strong data-start=\"357\" data-end=\"363\">公里</strong> (kilometer)</div>",
+    "radical": "米 is both a full character and a radical. Radical name: 米字旁 (mǐzìpáng).  This radical often relates to:  grain, rice  food  powdery or granular things",
+    "phonetic": "",
+    "notes": "In daily conversation, 米 almost always refers to uncooked rice.  Cooked rice is 饭 (fàn) or 米饭 (mǐfàn).  The character is very stable in form from ancient scripts due to its pictographic nature.",
+    "tones": [
+      {
+        "label": "1st Tone (High & Flat)",
+        "word": "咪",
+        "pinyin": "mī",
+        "meaning": "meow”, used in sound imitation"
+      },
+      {
+        "label": "2nd Tone (Rising)",
+        "word": "迷",
+        "pinyin": "mí",
+        "meaning": "to be lost, to be fascinated"
+      },
+      {
+        "label": "3rd Tone (Falling & Rising)",
+        "word": "米",
+        "pinyin": "mǐ",
+        "meaning": "rice"
+      },
+      {
+        "label": "4th Tone (Sharp Falling)",
+        "word": "密",
+        "pinyin": "mì",
+        "meaning": "dense, secret"
+      }
+    ],
+    "examples": [
+      {
+        "word": "米饭",
+        "pinyin": "mǐfàn",
+        "meaning": "cooked rice"
+      },
+      {
+        "word": "大米",
+        "pinyin": "dàmǐ",
+        "meaning": "rice grain"
+      },
+      {
+        "word": "小米",
+        "pinyin": "xiǎomǐ",
+        "meaning": "millet"
+      },
+      {
+        "word": "米粉",
+        "pinyin": "mǐfěn",
+        "meaning": "rice noodles; rice flour"
+      },
+      {
+        "word": "米粒",
+        "pinyin": "mǐlì",
+        "meaning": "rice grain"
+      },
+      {
+        "word": "米",
+        "pinyin": "mǐ",
+        "meaning": "meter"
+      },
+      {
+        "word": "厘米",
+        "pinyin": "límǐ",
+        "meaning": "centimeter"
+      },
+      {
+        "word": "公里",
+        "pinyin": "gōnglǐ",
+        "meaning": ""
+      }
+    ]
+  },
+  {
+    "id": "mi902i2fxx5v996kg",
+    "index": 242,
+    "symbol": "山",
+    "pinyin": "shān",
+    "meaning": "<strong data-start=\"125\" data-end=\"137\">山 (shān)</strong> means <strong data-start=\"144\" data-end=\"194\">“mountain,” “hill,” or “mountainous landform.”</strong><br data-start=\"194\" data-end=\"197\">\nIt often conveys height, stability, or ruggedness.",
+    "radical": "山部 (mountain radical) → 山 itself is the radical.",
+    "phonetic": "",
+    "notes": "Often used as a radical to indicate something related to mountains, rocks, terrain, or places (e.g., 岩, 峡, 峰, 岭).  Very basic and common in both modern Chinese and classical texts.",
+    "tones": [
+      {
+        "label": "1st Tone (High & Flat)",
+        "word": "山",
+        "pinyin": "shān",
+        "meaning": "mountain"
+      },
+      {
+        "label": "2nd Tone (Rising)",
+        "word": "",
+        "pinyin": "",
+        "meaning": ""
+      },
+      {
+        "label": "3rd Tone (Falling & Rising)",
+        "word": "陕 / 閃 / 伞",
+        "pinyin": "shǎn",
+        "meaning": "narrow; flash; dodge"
+      },
+      {
+        "label": "4th Tone (Sharp Falling)",
+        "word": "善 / 扇 / 擅 / 汕",
+        "pinyin": "shàn",
+        "meaning": "good; fan; be skilled at; name of a place"
+      }
+    ],
+    "examples": [
+      {
+        "word": "山水",
+        "pinyin": "shānshuǐ",
+        "meaning": "landscape / scenery"
+      },
+      {
+        "word": "爬山",
+        "pinyin": "páshān",
+        "meaning": "to climb a mountain"
+      },
+      {
+        "word": "山脉",
+        "pinyin": "shānmài",
+        "meaning": "mountain range"
+      },
+      {
+        "word": "火山",
+        "pinyin": "huǒshān",
+        "meaning": "volcano"
+      },
+      {
+        "word": "山洞",
+        "pinyin": "shāndòng",
+        "meaning": "mountain cave"
+      },
+      {
+        "word": "山顶",
+        "pinyin": "shāndǐng",
+        "meaning": "mountaintop"
+      }
+    ],
+    "similars": [
+      {
+        "word": "出",
+        "pinyin": "NA",
+        "meaning": "to go out"
+      },
+      {
+        "word": "仙",
+        "pinyin": "NA",
+        "meaning": "immortal"
+      },
+      {
+        "word": "屮",
+        "pinyin": "NA",
+        "meaning": "sprout"
+      },
+      {
+        "word": "凵",
+        "pinyin": "NA",
+        "meaning": "open container"
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "index": 243,
+    "symbol": "入",
+    "pinyin": "rù",
+    "meaning": "enter",
+    "radical": "",
+    "phonetic": "",
+    "notes": "",
+    "tones": [
+      {
+        "label": "1st Tone (High & Flat)",
+        "word": "",
+        "pinyin": "",
+        "meaning": ""
+      },
+      {
+        "label": "2nd Tone (Rising)",
+        "word": "",
+        "pinyin": "",
+        "meaning": ""
+      },
+      {
+        "label": "3rd Tone (Falling & Rising)",
+        "word": "",
+        "pinyin": "",
+        "meaning": ""
+      },
+      {
+        "label": "4th Tone (Sharp Falling)",
+        "word": "",
+        "pinyin": "",
+        "meaning": ""
+      }
+    ],
+    "examples": [
+      {
+        "word": "",
+        "pinyin": "",
+        "meaning": ""
+      }
+    ],
+    "similars": [
+      {
+        "word": "",
+        "pinyin": "",
+        "meaning": ""
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "index": 214,
+    "symbol": "亠",
+    "pinyin": "tóu",
+    "meaning": "“lid,” “cover,” or “top.”",
+    "radical": "<p data-start=\"522\" data-end=\"551\">亠 is a very simple component:</p>\n<ul data-start=\"552\" data-end=\"624\">\n<li data-start=\"552\" data-end=\"583\">\n<p data-start=\"554\" data-end=\"583\">A short horizontal line <strong data-start=\"578\" data-end=\"583\">一</strong></p>\n</li>\n<li data-start=\"584\" data-end=\"624\">\n<p data-start=\"586\" data-end=\"624\">A short downward stroke <strong data-start=\"610\" data-end=\"615\">丶</strong> above it</p>\n</li>\n</ul>\n<p data-start=\"626\" data-end=\"730\">It visually resembles a <strong data-start=\"650\" data-end=\"677\">small lid placed on top</strong>, which is why it carries the meaning of “top/cover.”</p>",
+    "phonetic": "",
+    "notes": "亠 is not a stand-alone character. It is a radical meaning “lid” or “top.” It appears above characters and historically represents a covering element. Its meaning contribution is often abstract or minimal, but it helps form many common characters such as 京 and 六. It is visually simple: a horizontal line with a dot above it.",
+    "tones": [
+      {
+        "label": "1st Tone (High & Flat)",
+        "word": "偷",
+        "pinyin": "tōu",
+        "meaning": "to steal"
+      },
+      {
+        "label": "2nd Tone (Rising)",
+        "word": "亠, 头",
+        "pinyin": "tóu",
+        "meaning": "head"
+      },
+      {
+        "label": "3rd Tone (Falling & Rising)",
+        "word": "",
+        "pinyin": "",
+        "meaning": ""
+      },
+      {
+        "label": "4th Tone (Sharp Falling)",
+        "word": "透",
+        "pinyin": "tòu",
+        "meaning": "transparent, penetrate"
+      }
+    ],
+    "examples": [
+      {
+        "word": "六",
+        "pinyin": "liù",
+        "meaning": "six"
+      },
+      {
+        "word": "亦",
+        "pinyin": "yì",
+        "meaning": "also"
+      },
+      {
+        "word": "交",
+        "pinyin": "jiāo",
+        "meaning": "to exchange"
+      }
+    ],
+    "similars": [
+      {
+        "word": "宀",
+        "pinyin": "mián",
+        "meaning": "house, shelter"
+      },
+      {
+        "word": "人, 亻",
+        "pinyin": "rén",
+        "meaning": "person"
+      },
+      {
+        "word": "丶",
+        "pinyin": "zhǔ",
+        "meaning": "dot component"
+      },
+      {
+        "word": "广",
+        "pinyin": "guǎng",
+        "meaning": "shelter"
+      }
+    ]
+  }
+]
