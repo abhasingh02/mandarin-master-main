@@ -341,7 +341,7 @@ function addFlashcard() {
 function deleteSelected() {
   $q.dialog({
     title: 'Confirm Delete',
-    message: 'Delete this card?',
+    message: selectedIds.value.length > 1 ? 'Delete these cards?' : 'Delete this card?',
     ok: { label: 'Delete', color: 'negative' },
     cancel: { label: 'Cancel' },
     persistent: true,
