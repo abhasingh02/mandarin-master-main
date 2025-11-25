@@ -110,6 +110,7 @@ export default {
     const radicals = ref(showRadicals())
     const showDialog = ref(false)
     const visibleItems = ref([])
+    const filenameInput = ref('mandarin-dictionary.json')
     const goToAllSymbols = () => {
       router.push('/all-symbols')
     }
@@ -253,17 +254,30 @@ export default {
     }
 
     const exportFile = () => {
-      const filename = 'MandarinDictionary.json'
-      const jsonStr = JSON.stringify(characters.value, null, 2)
-      const blob = new Blob([jsonStr], { type: 'application/json' })
-      const url = URL.createObjectURL(blob)
+      $q.dialog({
+        title: 'Export Dictionary',
+        message: 'Enter file name',
+        prompt: {
+          model: filenameInput.value,
+          type: 'text',
+        },
+        cancel: true,
+        persistent: true,
+      }).onOk((filename) => {
+        const finalName = filename.endsWith('.json') ? filename : filename + '.json'
 
-      const a = document.createElement('a')
-      a.href = url
-      a.download = filename
-      a.click()
+        const jsonStr = JSON.stringify(characters.value, null, 2)
+        const blob = new Blob([jsonStr], { type: 'application/json' })
+        const url = URL.createObjectURL(blob)
 
-      URL.revokeObjectURL(url)
+        const a = document.createElement('a')
+        a.href = url
+        a.download = finalName
+        a.click()
+
+        URL.revokeObjectURL(url)
+        $q.notify({ type: 'positive', message: `Exported as ${finalName}` })
+      })
     }
 
     const triggerImport = async () => {
