@@ -91,13 +91,13 @@
                           @click.stop="startEdit(card)"
                         />
 
-                        <q-btn
+                        <!-- <q-btn
                           size="sm"
                           color="negative"
                           flat
                           label="Delete"
                           @click.stop="deleteFlashcard(card.id)"
-                        />
+                        /> -->
                       </q-item-section>
                     </q-item>
                   </q-list>
@@ -144,49 +144,6 @@
             </q-carousel-slide>
 
             <q-carousel-slide name="Edit">
-              <div class="list-and-view q-gutter-md">
-                <q-card flat bordered class="list q-pa-sm">
-                  <q-card-section class="text-h6"> List ({{ filtered.length }}) </q-card-section>
-
-                  <q-list separator bordered>
-                    <q-item
-                      v-for="card in filtered"
-                      :key="card.id"
-                      clickable
-                      :active="card.id === activeId"
-                      active-class="bg-blue-1"
-                      @click="selectCard(card.id)"
-                    >
-                      <!-- MAIN TEXT -->
-                      <q-item-section>
-                        <div class="text-weight-medium">
-                          {{ card.front }}
-                        </div>
-                      </q-item-section>
-
-                      <!-- ACTIONS -->
-                      <q-item-section side class="q-gutter-xs">
-                        <q-btn
-                          size="sm"
-                          color="primary"
-                          flat
-                          label="Edit"
-                          @click.stop="startEdit(card)"
-                        />
-
-                        <q-btn
-                          size="sm"
-                          color="negative"
-                          flat
-                          label="Delete"
-                          @click.stop="deleteFlashcard(card.id)"
-                        />
-                      </q-item-section>
-                    </q-item>
-                  </q-list>
-                </q-card>
-              </div>
-              <br />
               <div class="search-area q-pa-sm q-gutter-sm row items-center">
                 <!-- SEARCH INPUT -->
                 <div class="col">
@@ -204,6 +161,53 @@
                 <div>
                   <q-btn color="negative" flat label="Delete All" @click="clearAll" />
                 </div>
+              </div>
+              <br />
+              <div class="list-and-view q-gutter-md">
+                <q-card flat bordered class="list q-pa-sm">
+                  <q-card-section class="row items-center justify-between">
+                    <div class="text-h6">List ({{ filtered.length }})</div>
+
+                    <q-btn
+                      size="sm"
+                      color="negative"
+                      label="Delete Selected"
+                      @click.stop="deleteSelected"
+                    />
+                  </q-card-section>
+
+                  <q-list separator bordered>
+                    <q-item
+                      v-for="card in filtered"
+                      :key="card.id"
+                      clickable
+                      :active="card.id === activeId"
+                      active-class="bg-blue-1"
+                      @click="selectCard(card.id)"
+                    >
+                      <q-item-section side class="q-pa-xs">
+                        <q-checkbox v-model="selectedIds" :val="card.id" dense @click.stop />
+                      </q-item-section>
+                      <!-- MAIN TEXT -->
+                      <q-item-section>
+                        <div class="text-weight-medium">
+                          {{ card.front }}
+                        </div>
+                      </q-item-section>
+
+                      <!-- ACTIONS -->
+                      <q-item-section side class="q-gutter-xs">
+                        <q-btn
+                          size="sm"
+                          color="primary"
+                          flat
+                          label="Edit"
+                          @click.stop="startEdit(card)"
+                        />
+                      </q-item-section>
+                    </q-item>
+                  </q-list>
+                </q-card>
               </div>
             </q-carousel-slide>
           </q-carousel>
@@ -265,6 +269,7 @@ const flipped = ref(false)
 const slide = route.params.id ? ref('View') : ref('List')
 const editing = ref(false)
 const editDraft = ref({ id: null, front: '', back: '' })
+const selectedIds = ref([])
 
 onMounted(() => {
   window.addEventListener('keydown', handleArrow)
@@ -333,15 +338,27 @@ function addFlashcard() {
   flipped.value = false
 }
 
-function deleteFlashcard(id) {
-  if (!confirm('Delete this card?')) return
-  const idx = flashcards.value.findIndex((c) => c.id === id)
-  if (idx !== -1) {
-    flashcards.value.splice(idx, 1)
-    if (activeId.value === id) {
-      activeId.value = flashcards.value.length ? flashcards.value[0].id : null
-    }
-  }
+function deleteSelected() {
+  $q.dialog({
+    title: 'Confirm Delete',
+    message: 'Delete this card?',
+    ok: { label: 'Delete', color: 'negative' },
+    cancel: { label: 'Cancel' },
+    persistent: true,
+  }).onOk(() => {
+    selectedIds.value.forEach((id) => {
+      const idx = flashcards.value.findIndex((c) => c.id === id)
+      if (idx !== -1) {
+        flashcards.value.splice(idx, 1)
+
+        // If deleted card was active, set next active card (or null)
+        if (activeId.value === id) {
+          activeId.value = flashcards.value.length ? flashcards.value[0].id : null
+        }
+      }
+    })
+    selectedIds.value = [] // Clear selected IDs after deletion
+  })
 }
 
 function startEdit(card) {
@@ -367,13 +384,24 @@ function clearInputs() {
   newFront.value = ''
   newBack.value = ''
 }
-
 function clearAll() {
-  if (!confirm('Delete ALL flashcards? This cannot be undone.')) return
-  flashcards.value = []
-  activeId.value = null
+  $q.dialog({
+    title: 'Confirm Delete',
+    message: 'Delete ALL flashcards? This cannot be undone.',
+    ok: {
+      label: 'Delete',
+      color: 'negative',
+    },
+    cancel: {
+      label: 'Cancel',
+    },
+    persistent: true,
+  }).onOk(() => {
+    // user confirmed
+    flashcards.value = []
+    activeId.value = null
+  })
 }
-
 function generateFromText() {
   // Replace existing with generated
   const generated = parseGenerateText(generateText.value)
