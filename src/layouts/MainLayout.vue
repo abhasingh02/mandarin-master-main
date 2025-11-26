@@ -6,7 +6,7 @@
         <q-toolbar-title> VocabQuest </q-toolbar-title>
         <q-btn flat icon="menu">
           <q-menu transition-show="jump-down" transition-hide="jump-up">
-            <q-list style="min-width: 100px">
+            <q-list class="text-secondary" style="min-width: 100px">
               <q-item clickable @click="routePage('/home')">
                 <q-btn flat round dense icon="home" />
                 <q-item-section>Home</q-item-section>
@@ -16,16 +16,20 @@
                 <q-item-section>Flashcard</q-item-section>
               </q-item>
               <q-item clickable @click="triggerImport()">
-                <q-item-section avatar><q-icon name="upload" /> </q-item-section>
+                <q-btn flat round dense icon="upload" />
                 <q-item-section>Import</q-item-section>
               </q-item>
               <q-item clickable @click="exportFile()">
-                <q-item-section avatar><q-icon name="download" /> </q-item-section>
+                <q-btn flat round dense icon="download" />
                 <q-item-section>Export</q-item-section>
               </q-item>
               <q-item clickable @click="routePage('/vocabulary')">
-                <q-item-section avatar><q-icon name="school" /></q-item-section>
-                <q-item-section>Vocabulary Builder</q-item-section>
+                <q-btn flat round dense icon="school" />
+                <q-item-section>Vocab Builder</q-item-section>
+              </q-item>
+              <q-item clickable @click="exportToJSONBin()">
+                <q-btn flat round dense icon="sync" />
+                <q-item-section>Cloud</q-item-section>
               </q-item>
               <q-separator />
               <q-item class="text-red" clickable @click="showLogoutDialog = true">
@@ -72,7 +76,7 @@ import ImportExportMixin from '../mixins/import-export-mixin.js'
 const showLogoutDialog = ref(false)
 const router = useRouter()
 const $q = useQuasar()
-const { exportFile, triggerImport } = ImportExportMixin()
+const { exportFile, triggerImport, exportToJSONBin } = ImportExportMixin()
 
 const SECRET_KEY = 'SUPER_SECRET_KEY_12345'
 
