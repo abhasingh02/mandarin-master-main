@@ -1,6 +1,6 @@
 <template>
   <q-page class="q-pa-md">
-    <h6>Flashcards</h6>
+    <p class="text-h6">Flashcards</p>
     <div class="q-gutter-sm">
       <div row class="justify-center">
         <q-btn-toggle
