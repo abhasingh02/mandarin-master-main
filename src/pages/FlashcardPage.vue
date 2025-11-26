@@ -278,6 +278,11 @@ function handleArrow(e) {
 }
 
 watch(flashcards, (val) => saveToStorage(val), { deep: true })
+watch(slide, (val) => {
+  if (val === 'List') {
+    store.setFlashcards()
+  }
+})
 
 function loadFromStorage() {
   try {
