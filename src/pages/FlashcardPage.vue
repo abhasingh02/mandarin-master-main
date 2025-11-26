@@ -55,7 +55,7 @@
                     <q-btn color="primary" label="Generate" @click="generateFromText" />
                     <q-btn color="primary" outline label="Append" @click="appendGenerated" />
                     <q-btn color="accent" label="Import JSON" @click="importJSON" />
-                    <q-btn color="accent" outline label="Export JSON" @click="exportJSON" />
+                    <q-btn color="accent" outline label="Save" @click="saveCardsAndExport" />
                   </q-card-actions>
                 </q-card>
               </div>
@@ -244,7 +244,12 @@
 import { ref, computed, watch, onMounted, onBeforeUnmount } from 'vue'
 import { useRouter, useRoute } from 'vue-router'
 import { useQuasar } from 'quasar'
+import { useCharacterStore } from 'src/stores/characterStore'
+import ImportExportMixin from 'src/mixins/import-export-mixin.js'
+import { loadCharacters } from 'src/api/character'
+const { exportFile } = ImportExportMixin()
 
+const store = useCharacterStore()
 const router = useRouter()
 const route = useRoute()
 const $q = useQuasar()
@@ -439,15 +444,13 @@ function parseGenerateText(text) {
   return out
 }
 
-function exportJSON() {
-  const data = JSON.stringify(flashcards.value, null, 2)
-  const blob = new Blob([data], { type: 'application/json' })
-  const url = URL.createObjectURL(blob)
-  const a = document.createElement('a')
-  a.href = url
-  a.download = 'flashcards.json'
-  a.click()
-  URL.revokeObjectURL(url)
+function saveCardsAndExport() {
+  const savedData = loadCharacters()
+  const filteredData = savedData.filter((item) => {
+    return flashcards.value.some((flashcard) => flashcard.front === item.symbol)
+  })
+  store.saveNewList(filteredData)
+  exportFile(filteredData)
 }
 
 function importJSON() {
@@ -469,7 +472,7 @@ function importJSON() {
           pinyin: c.pinyin,
           createdAt: Date.now(),
         }))
-        flashcards.value = items.concat(flashcards.value)
+        flashcards.value = items
         activeId.value = items[0].id
       } catch (err) {
         alert('Failed to import JSON: ' + err.message)

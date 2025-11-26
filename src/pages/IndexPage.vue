@@ -17,21 +17,6 @@
 
     <q-btn color="primary" icon="add" label="Add New Symbol" class="q-ma-sm" @click="addNew" />
     <q-btn color="primary" icon="volume_up" class="q-ma-sm" @click="speakCharacter" />
-    <q-btn-dropdown class="q-ma-sm" color="primary" label="Import / Export">
-      <q-list>
-        <q-item clickable v-close-popup @click="exportFile">
-          <q-item-section>
-            <q-item-label>Export</q-item-label>
-          </q-item-section>
-        </q-item>
-
-        <q-item clickable v-close-popup @click="triggerImport">
-          <q-item-section>
-            <q-item-label>Import</q-item-label>
-          </q-item-section>
-        </q-item>
-      </q-list>
-    </q-btn-dropdown>
     <input
       id="hidden-file-input"
       type="file"
@@ -92,17 +77,18 @@
 
 <script>
 import { useRouter } from 'vue-router'
-import { loadCharacters, saveCharacters, showRadicals } from 'src/api/character'
+import { loadCharacters, showRadicals } from 'src/api/character'
 import NewCharDialog from 'src/components/NewCharDialog.vue'
-import { ref, computed, onMounted, onBeforeUnmount, nextTick } from 'vue'
+import { ref, computed, onMounted, onBeforeUnmount } from 'vue'
 import { useQuasar } from 'quasar'
+import ImportExportMixin from 'src/mixins/import-export-mixin.js'
 
 export default {
   name: 'IndexPage',
   components: { NewCharDialog },
 
   setup() {
-    const fileInput = ref(null)
+    const { exportFile, triggerImport, handleFile } = ImportExportMixin()
     const $q = useQuasar()
     const router = useRouter()
     const search = ref('')
@@ -250,56 +236,6 @@ export default {
       const symbol = addNew || search.value.trim()
       showDialog.value = false
       router.push({ path: '/add', query: { symbol } })
-    }
-
-    const exportFile = () => {
-      const filename = 'MandarinDictionary.json'
-      const jsonStr = JSON.stringify(characters.value, null, 2)
-      const blob = new Blob([jsonStr], { type: 'application/json' })
-      const url = URL.createObjectURL(blob)
-
-      const a = document.createElement('a')
-      a.href = url
-      a.download = filename
-      a.click()
-
-      URL.revokeObjectURL(url)
-    }
-
-    const triggerImport = async () => {
-      try {
-        await nextTick()
-        await nextTick()
-        if (fileInput.value) {
-          fileInput.value.click()
-          return
-        }
-        const el = document.getElementById('hidden-file-input')
-        if (el) {
-          el.click()
-          return
-        }
-        console.warn('File input element not found; import canceled.')
-      } catch (err) {
-        console.error('Error when opening file picker:', err)
-      }
-    }
-
-    const handleFile = (e) => {
-      const file = e.target.files?.[0]
-      if (!file) return
-      const reader = new FileReader()
-      reader.onload = (ev) => {
-        try {
-          const data = JSON.parse(ev.target.result)
-          console.log('Imported JSON:', data)
-          saveCharacters(data)
-          loadCharacters()
-        } catch (err) {
-          console.log('err', err)
-        }
-      }
-      reader.readAsText(file)
     }
 
     return {

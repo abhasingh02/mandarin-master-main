@@ -5,6 +5,7 @@ export const useCharacterStore = defineStore('character', {
   state: () => ({
     characters: loadCharacters(),
     editChar: null, // currently editing character
+    newList: [],
   }),
 
   actions: {
@@ -32,6 +33,10 @@ export const useCharacterStore = defineStore('character', {
     saveCharacter(data) {
       updateCharacter(data)
       this.refresh()
+    },
+    saveNewList(newList) {
+      this.newList = newList
+      // console.log('saveNewList(fileContents)', this.newList)
     },
   },
 })
