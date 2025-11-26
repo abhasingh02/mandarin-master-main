@@ -32,8 +32,8 @@ export default function useFileMixin() {
       },
       cancel: true,
       persistent: true,
-    }).onOk((filenameInput) => {
-      const finalName = filenameInput.endsWith('.json') ? filenameInput : filenameInput + '.json'
+    }).onOk((filename) => {
+      const finalName = filename.endsWith('.json') ? filename : filename + '.json'
       const jsonStr = JSON.stringify(data, null, 2)
       const blob = new Blob([jsonStr], { type: 'application/json' })
       const url = URL.createObjectURL(blob)
@@ -44,7 +44,13 @@ export default function useFileMixin() {
       a.click()
 
       URL.revokeObjectURL(url)
-      store.setFlashcards({ finalName: finalName, path: url })
+      const newFile = {
+        name: finalName,
+        filename,
+        path: '/src/data/' + finalName,
+        createdAt: Date.now(),
+      }
+      store.setFlashcards(newFile)
       $q.notify({ type: 'positive', message: `Exported as ${finalName}` })
     })
   }
@@ -68,8 +74,8 @@ export default function useFileMixin() {
             pinyin: c.pinyin,
             createdAt: Date.now(),
           }))
-          flashcards.value = items.concat(flashcards.value)
-          activeId.value = items[0].id
+          flashcards.value = items
+          activeId.value = items[0]?.id || null
         } catch (err) {
           alert('Failed to import JSON: ' + err.message)
         }

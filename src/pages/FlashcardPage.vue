@@ -71,11 +71,11 @@
             <q-carousel-slide name="List">
               <div class="list-and-view q-gutter-md">
                 <q-card flat bordered class="list q-pa-sm">
-                  <q-card-section class="text-h6"> List ({{ filtered.length }}) </q-card-section>
+                  <q-card-section class="text-h6"> List ({{ showCards?.length }}) </q-card-section>
 
-                  <q-list separator bordered>
+                  <q-list v-if="showCards?.length" separator bordered>
                     <q-item
-                      v-for="card in filtered"
+                      v-for="card in showCards"
                       :key="card.id"
                       clickable
                       :active="card.id === activeId"
@@ -84,20 +84,9 @@
                     >
                       <!-- MAIN TEXT -->
                       <q-item-section>
-                        <div class="text-weight-medium">
-                          {{ card.front }}
+                        <div class="text-weight-medium" @click.stop="openCard(card)">
+                          {{ card.filename }}
                         </div>
-                      </q-item-section>
-
-                      <!-- ACTIONS -->
-                      <q-item-section side class="q-gutter-xs">
-                        <q-btn
-                          size="sm"
-                          color="primary"
-                          flat
-                          label="Edit"
-                          @click.stop="startEdit(card)"
-                        />
                       </q-item-section>
                     </q-item>
                   </q-list>
@@ -265,6 +254,7 @@ const editDraft = ref({ id: null, front: '', back: '' })
 const selectedIds = ref([])
 
 onMounted(() => {
+  store.setFlashcards()
   window.addEventListener('keydown', handleArrow)
 })
 
@@ -307,6 +297,12 @@ const speakCharacter = () => {
   speechSynthesis.speak(utterance)
   $q.notify({ type: 'positive', color: 'blue', message: 'Speaking ' + active.value.front })
 }
+
+const showCards = computed(() => {
+  const selectCards = store.savedFlashcards
+  const cards = selectCards && selectCards.length ? selectCards : []
+  return cards
+})
 
 function saveToStorage(data) {
   try {
@@ -475,6 +471,7 @@ function openCard() {
     reader.readAsText(file)
   }
   inp.click()
+  $q.notify({ type: 'positive', color: 'blue', message: 'Flashcard file imported' })
 }
 
 const filtered = computed(() => {
