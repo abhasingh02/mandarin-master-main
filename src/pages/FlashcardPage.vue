@@ -448,7 +448,36 @@ function saveCardsAndExport() {
   exportFile(filteredData)
 }
 
-function openCard() {
+function openCard(selected) {
+  console.log('selected', selected.path)
+
+  // If "selected" contains a predefined path, load JSON directly
+  if (selected && selected.path) {
+    fetch(selected.path)
+      .then((res) => {
+        if (!res.ok) throw new Error('File not found: ' + selected.path)
+        return res.json()
+      })
+      .then((data) => {
+        if (!Array.isArray(data)) throw new Error('Invalid JSON format')
+
+        const items = data.map((c) => ({
+          id: c.id || uid(),
+          front: c.symbol || '',
+          back: c.meaning || '',
+          pinyin: c.pinyin,
+          createdAt: Date.now(),
+        }))
+
+        flashcards.value = items
+        activeId.value = items[0]?.id || null
+      })
+      .catch((err) => {
+        alert('Failed to load JSON: ' + err.message)
+      })
+
+    return // Stop here—do not trigger file input
+  }
   const inp = document.createElement('input')
   inp.type = 'file'
   inp.accept = 'application/json'
