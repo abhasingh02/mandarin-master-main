@@ -19,6 +19,16 @@
               <div class="q-pa-md">
                 <!-- ADD FLASHCARD FORM -->
                 <q-card flat bordered class="q-pa-md q-mb-md">
+                  <q-card-section>
+                    <q-btn class="q-mx-sm" color="accent" label="Open" @click="openCard" />
+                    <q-btn
+                      class="q-mx-sm"
+                      color="accent"
+                      outline
+                      label="Save"
+                      @click="saveCardsAndExport"
+                    />
+                  </q-card-section>
                   <q-card-section class="text-h6"> Add Flashcard </q-card-section>
 
                   <q-card-section class="row q-col-gutter-md">
@@ -54,8 +64,6 @@
                   <q-card-actions align="right" class="q-gutter-sm">
                     <q-btn color="primary" label="Generate" @click="generateFromText" />
                     <q-btn color="primary" outline label="Append" @click="appendGenerated" />
-                    <q-btn color="accent" label="Import JSON" @click="importJSON" />
-                    <q-btn color="accent" outline label="Save" @click="saveCardsAndExport" />
                   </q-card-actions>
                 </q-card>
               </div>
@@ -90,14 +98,6 @@
                           label="Edit"
                           @click.stop="startEdit(card)"
                         />
-
-                        <!-- <q-btn
-                          size="sm"
-                          color="negative"
-                          flat
-                          label="Delete"
-                          @click.stop="deleteFlashcard(card.id)"
-                        /> -->
                       </q-item-section>
                     </q-item>
                   </q-list>
@@ -144,28 +144,24 @@
             </q-carousel-slide>
 
             <q-carousel-slide name="Edit">
-              <div class="search-area q-pa-sm q-gutter-sm row items-center">
-                <!-- SEARCH INPUT -->
-                <div class="col">
-                  <q-input
-                    v-model="query"
-                    filled
-                    dense
-                    clearable
-                    placeholder="Search front/back..."
-                    prefix="🔍"
-                  />
-                </div>
-
-                <!-- DELETE ALL BUTTON -->
-                <div>
-                  <q-btn color="negative" flat label="Delete All" @click="clearAll" />
-                </div>
-              </div>
-              <br />
+              <q-card flat bordered class="list search-area q-pa-sm q-gutter-sm row items-center">
+                <q-input
+                  v-model="query"
+                  filled
+                  class="col"
+                  dense
+                  clearable
+                  placeholder="Search front/back..."
+                  prefix="🔍"
+                />
+                <q-btn color="negative" flat label="Delete All" @click="clearAll" />
+              </q-card>
               <div class="list-and-view q-gutter-md">
                 <q-card flat bordered class="list q-pa-sm">
-                  <q-card-section class="row items-center justify-between">
+                  <q-card-section
+                    style="position: sticky; top: 0; z-index: 10"
+                    class="row items-center justify-between q-pa-sm bg-grey-2"
+                  >
                     <div class="text-h6">List ({{ filtered.length }})</div>
 
                     <q-btn
@@ -446,14 +442,18 @@ function parseGenerateText(text) {
 
 function saveCardsAndExport() {
   const savedData = loadCharacters()
+  console.log('savedData', savedData, '==', store.newList, flashcards.value)
+
   const filteredData = savedData.filter((item) => {
     return flashcards.value.some((flashcard) => flashcard.front === item.symbol)
   })
+  console.log('filteredData', filteredData)
+
   store.saveNewList(filteredData)
   exportFile(filteredData)
 }
 
-function importJSON() {
+function openCard() {
   const inp = document.createElement('input')
   inp.type = 'file'
   inp.accept = 'application/json'
