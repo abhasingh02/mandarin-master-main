@@ -2,9 +2,9 @@
 import { ref, nextTick } from 'vue'
 import { useQuasar } from 'quasar'
 import { loadCharacters, saveCharacters } from 'src/api/character'
-
+import { useCharacterStore } from 'src/stores/characterStore'
 // const $q = useQuasar();
-
+const store = useCharacterStore()
 const BIN_ID = '69265642d0ea881f400062d8' // replace with your bin
 const API_KEY = '$2a$10$lfWsE2xzXWvxtfqWhqFICuErdKOvW2tOmunO2OoSG35dB08WJnmkG' // replace with your key
 
@@ -20,8 +20,8 @@ export default function useFileMixin() {
   const flashcards = ref(characters.value)
   const activeId = ref(null)
 
-  const exportFile = (data, defaultName = 'ExportedData') => {
-    const filenameInput = ref(defaultName)
+  const exportFile = (data) => {
+    const filenameInput = ref('')
 
     $q.dialog({
       title: 'Export File',
@@ -44,6 +44,13 @@ export default function useFileMixin() {
       a.click()
 
       URL.revokeObjectURL(url)
+      const newFile = {
+        name: finalName,
+        filename,
+        path: '/src/data/' + finalName,
+        createdAt: Date.now(),
+      }
+      store.setFlashcards(newFile)
       $q.notify({ type: 'positive', message: `Exported as ${finalName}` })
     })
   }
@@ -67,8 +74,8 @@ export default function useFileMixin() {
             pinyin: c.pinyin,
             createdAt: Date.now(),
           }))
-          flashcards.value = items.concat(flashcards.value)
-          activeId.value = items[0].id
+          flashcards.value = items
+          activeId.value = items[0]?.id || null
         } catch (err) {
           alert('Failed to import JSON: ' + err.message)
         }

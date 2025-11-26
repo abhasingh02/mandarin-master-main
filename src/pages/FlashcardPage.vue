@@ -1,6 +1,6 @@
 <template>
   <q-page class="q-pa-md">
-    <h6>Flashcards</h6>
+    <p class="text-h6">Flashcards</p>
     <div class="q-gutter-sm">
       <div row class="justify-center">
         <q-btn-toggle
@@ -19,6 +19,16 @@
               <div class="q-pa-md">
                 <!-- ADD FLASHCARD FORM -->
                 <q-card flat bordered class="q-pa-md q-mb-md">
+                  <q-card-section>
+                    <q-btn class="q-mx-sm" color="accent" label="Open" @click="openCard" />
+                    <q-btn
+                      class="q-mx-sm"
+                      color="accent"
+                      outline
+                      label="Save"
+                      @click="saveCardsAndExport"
+                    />
+                  </q-card-section>
                   <q-card-section class="text-h6"> Add Flashcard </q-card-section>
 
                   <q-card-section class="row q-col-gutter-md">
@@ -54,8 +64,6 @@
                   <q-card-actions align="right" class="q-gutter-sm">
                     <q-btn color="primary" label="Generate" @click="generateFromText" />
                     <q-btn color="primary" outline label="Append" @click="appendGenerated" />
-                    <q-btn color="accent" label="Import JSON" @click="importJSON" />
-                    <q-btn color="accent" outline label="Save" @click="saveCardsAndExport" />
                   </q-card-actions>
                 </q-card>
               </div>
@@ -63,11 +71,11 @@
             <q-carousel-slide name="List">
               <div class="list-and-view q-gutter-md">
                 <q-card flat bordered class="list q-pa-sm">
-                  <q-card-section class="text-h6"> List ({{ filtered.length }}) </q-card-section>
+                  <q-card-section class="text-h6"> List ({{ showCards?.length }}) </q-card-section>
 
-                  <q-list separator bordered>
+                  <q-list v-if="showCards?.length" separator bordered>
                     <q-item
-                      v-for="card in filtered"
+                      v-for="card in showCards"
                       :key="card.id"
                       clickable
                       :active="card.id === activeId"
@@ -76,28 +84,9 @@
                     >
                       <!-- MAIN TEXT -->
                       <q-item-section>
-                        <div class="text-weight-medium">
-                          {{ card.front }}
+                        <div class="text-weight-medium" @click.stop="openCard(card)">
+                          {{ card.filename }}
                         </div>
-                      </q-item-section>
-
-                      <!-- ACTIONS -->
-                      <q-item-section side class="q-gutter-xs">
-                        <q-btn
-                          size="sm"
-                          color="primary"
-                          flat
-                          label="Edit"
-                          @click.stop="startEdit(card)"
-                        />
-
-                        <!-- <q-btn
-                          size="sm"
-                          color="negative"
-                          flat
-                          label="Delete"
-                          @click.stop="deleteFlashcard(card.id)"
-                        /> -->
                       </q-item-section>
                     </q-item>
                   </q-list>
@@ -144,28 +133,24 @@
             </q-carousel-slide>
 
             <q-carousel-slide name="Edit">
-              <div class="search-area q-pa-sm q-gutter-sm row items-center">
-                <!-- SEARCH INPUT -->
-                <div class="col">
-                  <q-input
-                    v-model="query"
-                    filled
-                    dense
-                    clearable
-                    placeholder="Search front/back..."
-                    prefix="🔍"
-                  />
-                </div>
-
-                <!-- DELETE ALL BUTTON -->
-                <div>
-                  <q-btn color="negative" flat label="Delete All" @click="clearAll" />
-                </div>
-              </div>
-              <br />
+              <q-card flat bordered class="list search-area q-pa-sm q-gutter-sm row items-center">
+                <q-input
+                  v-model="query"
+                  filled
+                  class="col"
+                  dense
+                  clearable
+                  placeholder="Search front/back..."
+                  prefix="🔍"
+                />
+                <q-btn color="negative" flat label="Delete All" @click="clearAll" />
+              </q-card>
               <div class="list-and-view q-gutter-md">
                 <q-card flat bordered class="list q-pa-sm">
-                  <q-card-section class="row items-center justify-between">
+                  <q-card-section
+                    style="position: sticky; top: 0; z-index: 10"
+                    class="row items-center justify-between q-pa-sm bg-grey-2"
+                  >
                     <div class="text-h6">List ({{ filtered.length }})</div>
 
                     <q-btn
@@ -246,21 +231,13 @@ import { useRouter, useRoute } from 'vue-router'
 import { useQuasar } from 'quasar'
 import { useCharacterStore } from 'src/stores/characterStore'
 import ImportExportMixin from 'src/mixins/import-export-mixin.js'
-import { loadCharacters } from 'src/api/character'
+import { loadCharacters, showRadicals } from 'src/api/character'
 const { exportFile } = ImportExportMixin()
 
 const store = useCharacterStore()
 const router = useRouter()
 const route = useRoute()
 const $q = useQuasar()
-
-/*
-  FlashcardPage.vue
-  - Simple CRUD for flashcards persisted to localStorage
-  - Generate from plain text (front|back per line)
-  - Export/import JSON
-  - Viewer with flip & navigation
-*/
 
 const STORAGE_KEY = 'flashcards.v1'
 
@@ -277,6 +254,7 @@ const editDraft = ref({ id: null, front: '', back: '' })
 const selectedIds = ref([])
 
 onMounted(() => {
+  store.setFlashcards()
   window.addEventListener('keydown', handleArrow)
 })
 
@@ -300,6 +278,11 @@ function handleArrow(e) {
 }
 
 watch(flashcards, (val) => saveToStorage(val), { deep: true })
+watch(slide, (val) => {
+  if (val === 'List') {
+    store.setFlashcards()
+  }
+})
 
 function loadFromStorage() {
   try {
@@ -319,6 +302,12 @@ const speakCharacter = () => {
   speechSynthesis.speak(utterance)
   $q.notify({ type: 'positive', color: 'blue', message: 'Speaking ' + active.value.front })
 }
+
+const showCards = computed(() => {
+  const selectCards = store.savedFlashcards
+  const cards = selectCards && selectCards.length ? selectCards : []
+  return cards
+})
 
 function saveToStorage(data) {
   try {
@@ -446,14 +435,49 @@ function parseGenerateText(text) {
 
 function saveCardsAndExport() {
   const savedData = loadCharacters()
-  const filteredData = savedData.filter((item) => {
-    return flashcards.value.some((flashcard) => flashcard.front === item.symbol)
-  })
+  const radicals = showRadicals()
+  let filteredData = flashcards.value
+    .map((fc) => {
+      const saved = savedData.find((item) => item.symbol === fc.front)
+      if (saved) return saved
+      const rad = radicals.find((item) => item.symbol === fc.front)
+      return rad || null
+    })
+    .filter(Boolean) // remove nulls if any
   store.saveNewList(filteredData)
   exportFile(filteredData)
 }
 
-function importJSON() {
+function openCard(selected) {
+  console.log('selected', selected.path)
+
+  // If "selected" contains a predefined path, load JSON directly
+  if (selected && selected.path) {
+    fetch(selected.path)
+      .then((res) => {
+        if (!res.ok) throw new Error('File not found: ' + selected.path)
+        return res.json()
+      })
+      .then((data) => {
+        if (!Array.isArray(data)) throw new Error('Invalid JSON format')
+
+        const items = data.map((c) => ({
+          id: c.id || uid(),
+          front: c.symbol || '',
+          back: c.meaning || '',
+          pinyin: c.pinyin,
+          createdAt: Date.now(),
+        }))
+
+        flashcards.value = items
+        activeId.value = items[0]?.id || null
+      })
+      .catch((err) => {
+        alert('Failed to load JSON: ' + err.message)
+      })
+
+    return // Stop here—do not trigger file input
+  }
   const inp = document.createElement('input')
   inp.type = 'file'
   inp.accept = 'application/json'
@@ -481,6 +505,7 @@ function importJSON() {
     reader.readAsText(file)
   }
   inp.click()
+  $q.notify({ type: 'positive', color: 'blue', message: 'Flashcard file imported' })
 }
 
 const filtered = computed(() => {
