@@ -1,12 +1,27 @@
 // src/mixins/fileMixin.js
 import { ref, nextTick } from 'vue'
 import { useQuasar } from 'quasar'
+import { loadCharacters, saveCharacters } from 'src/api/character'
+
+// const $q = useQuasar();
+
+const BIN_ID = '69265642d0ea881f400062d8' // replace with your bin
+const API_KEY = '$2a$10$lfWsE2xzXWvxtfqWhqFICuErdKOvW2tOmunO2OoSG35dB08WJnmkG' // replace with your key
+
+const READ_URL = `https://api.jsonbin.io/v3/b/${BIN_ID}/latest`
+const UPDATE_URL = `https://api.jsonbin.io/v3/b/${BIN_ID}`
+
+const localData = ref([]) // your local JSON data (can be any structure)
 
 export default function useFileMixin() {
   const $q = useQuasar()
   const fileInput = ref(null)
+  const characters = ref(loadCharacters())
+  const flashcards = ref(characters.value)
+  const activeId = ref(null)
 
   const exportFile = (data, defaultName = 'ExportedData') => {
+    alert('Exporting data...')
     const filenameInput = ref(defaultName)
 
     $q.dialog({
@@ -34,7 +49,40 @@ export default function useFileMixin() {
     })
   }
 
+  function importFile() {
+    const inp = document.createElement('input')
+    inp.type = 'file'
+    inp.accept = 'application/json'
+    inp.onchange = (e) => {
+      const file = e.target.files[0]
+      if (!file) return
+      const reader = new FileReader()
+      reader.onload = () => {
+        try {
+          const data = JSON.parse(reader.result)
+          if (!Array.isArray(data)) throw new Error('Invalid format')
+          const items = data.map((c) => ({
+            id: c.id || uid(),
+            front: c.symbol || '',
+            back: c.meaning || '',
+            pinyin: c.pinyin,
+            createdAt: Date.now(),
+          }))
+          flashcards.value = items.concat(flashcards.value)
+          activeId.value = items[0].id
+        } catch (err) {
+          alert('Failed to import JSON: ' + err.message)
+        }
+      }
+      reader.readAsText(file)
+    }
+    inp.click()
+  }
+  function uid() {
+    return Date.now().toString(36) + Math.random().toString(36).slice(2, 8)
+  }
   const triggerImport = async () => {
+    alert('Importing data...')
     try {
       await nextTick()
       await nextTick()
@@ -43,6 +91,8 @@ export default function useFileMixin() {
         return
       }
       const el = document.getElementById('hidden-file-input')
+      console.log('el', el)
+
       if (el) {
         el.click()
         return
@@ -52,10 +102,85 @@ export default function useFileMixin() {
       console.error('Error when opening file picker:', err)
     }
   }
+  const handleFile = (e) => {
+    const file = e.target.files?.[0]
+    if (!file) return
+    const reader = new FileReader()
+    reader.onload = (ev) => {
+      try {
+        const data = JSON.parse(ev.target.result)
+        console.log('Imported JSON:', data)
+        saveCharacters(data)
+        loadCharacters()
+      } catch (err) {
+        console.log('err', err)
+      }
+    }
+    reader.readAsText(file)
+  }
+
+  const exportToJSONBin = async () => {
+    console.log('localData', localData, characters)
+
+    try {
+      const response = await fetch(UPDATE_URL, {
+        method: 'PUT',
+        headers: {
+          'Content-Type': 'application/json',
+          'X-Master-Key': API_KEY,
+        },
+        body: JSON.stringify(localData.value),
+      })
+
+      if (!response.ok) throw new Error('Upload failed')
+
+      $q.notify({
+        type: 'positive',
+        message: 'Exported to cloud successfully!',
+      })
+    } catch (error) {
+      $q.notify({
+        type: 'negative',
+        message: 'Export failed: ' + error,
+      })
+    }
+  }
+
+  const importFromJSONBin = async () => {
+    try {
+      const response = await fetch(READ_URL, {
+        method: 'GET',
+        headers: {
+          'X-Master-Key': API_KEY,
+        },
+      })
+
+      if (!response.ok) throw new Error('Fetch error')
+
+      const json = await response.json()
+      localData.value = json.record // JSONBin stores actual data under "record"
+      console.log('localData', localData)
+      characters.value = localData.value
+      saveCharacters(characters.value)
+      $q.notify({
+        type: 'positive',
+        message: 'Imported from cloud successfully!',
+      })
+    } catch (error) {
+      $q.notify({
+        type: 'negative',
+        message: 'Import failed: ' + error,
+      })
+    }
+  }
 
   return {
     fileInput,
     exportFile,
+    importFile,
     triggerImport,
+    handleFile,
+    exportToJSONBin,
+    importFromJSONBin,
   }
 }

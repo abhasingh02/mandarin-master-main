@@ -17,6 +17,14 @@
 
     <q-btn color="primary" icon="add" label="Add New Symbol" class="q-ma-sm" @click="addNew" />
     <q-btn color="primary" icon="volume_up" class="q-ma-sm" @click="speakCharacter" />
+    <input
+      id="hidden-file-input"
+      type="file"
+      ref="fileInput"
+      accept="application/json"
+      @change="handleFile"
+      style="display: none"
+    />
     <q-btn color="primary" class="q-ma-sm" label="Show All" @click="goToAllSymbols" />
 
     <br /><br />
@@ -69,7 +77,7 @@
 
 <script>
 import { useRouter } from 'vue-router'
-import { loadCharacters, saveCharacters, showRadicals } from 'src/api/character'
+import { loadCharacters, showRadicals } from 'src/api/character'
 import NewCharDialog from 'src/components/NewCharDialog.vue'
 import { ref, computed, onMounted, onBeforeUnmount } from 'vue'
 import { useQuasar } from 'quasar'
@@ -80,7 +88,7 @@ export default {
   components: { NewCharDialog },
 
   setup() {
-    const { exportFile, triggerImport } = ImportExportMixin()
+    const { exportFile, triggerImport, handleFile } = ImportExportMixin()
     const $q = useQuasar()
     const router = useRouter()
     const search = ref('')
@@ -228,23 +236,6 @@ export default {
       const symbol = addNew || search.value.trim()
       showDialog.value = false
       router.push({ path: '/add', query: { symbol } })
-    }
-
-    const handleFile = (e) => {
-      const file = e.target.files?.[0]
-      if (!file) return
-      const reader = new FileReader()
-      reader.onload = (ev) => {
-        try {
-          const data = JSON.parse(ev.target.result)
-          console.log('Imported JSON:', data)
-          saveCharacters(data)
-          loadCharacters()
-        } catch (err) {
-          console.log('err', err)
-        }
-      }
-      reader.readAsText(file)
     }
 
     return {
