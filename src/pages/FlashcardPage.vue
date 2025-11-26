@@ -242,21 +242,13 @@ import { useRouter, useRoute } from 'vue-router'
 import { useQuasar } from 'quasar'
 import { useCharacterStore } from 'src/stores/characterStore'
 import ImportExportMixin from 'src/mixins/import-export-mixin.js'
-import { loadCharacters } from 'src/api/character'
+import { loadCharacters, showRadicals } from 'src/api/character'
 const { exportFile } = ImportExportMixin()
 
 const store = useCharacterStore()
 const router = useRouter()
 const route = useRoute()
 const $q = useQuasar()
-
-/*
-  FlashcardPage.vue
-  - Simple CRUD for flashcards persisted to localStorage
-  - Generate from plain text (front|back per line)
-  - Export/import JSON
-  - Viewer with flip & navigation
-*/
 
 const STORAGE_KEY = 'flashcards.v1'
 
@@ -442,13 +434,15 @@ function parseGenerateText(text) {
 
 function saveCardsAndExport() {
   const savedData = loadCharacters()
-  console.log('savedData', savedData, '==', store.newList, flashcards.value)
-
-  const filteredData = savedData.filter((item) => {
-    return flashcards.value.some((flashcard) => flashcard.front === item.symbol)
-  })
-  console.log('filteredData', filteredData)
-
+  const radicals = showRadicals()
+  let filteredData = flashcards.value
+    .map((fc) => {
+      const saved = savedData.find((item) => item.symbol === fc.front)
+      if (saved) return saved
+      const rad = radicals.find((item) => item.symbol === fc.front)
+      return rad || null
+    })
+    .filter(Boolean) // remove nulls if any
   store.saveNewList(filteredData)
   exportFile(filteredData)
 }
