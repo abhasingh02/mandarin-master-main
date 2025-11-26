@@ -1,7 +1,6 @@
 <template>
   <q-page class="q-pa-md">
     <div class="text-h5 q-mb-md text-center">📘 Mandarin Dictionary Builder</div>
-
     <q-input
       v-model="search"
       label="Search or type a Chinese symbol (汉字)"
@@ -25,50 +24,8 @@
       @change="handleFile"
       style="display: none"
     />
-    <q-btn color="primary" class="q-ma-sm" label="Show All" @click="goToAllSymbols" />
-
-    <br /><br />
-
-    <!-- No characters yet -->
-    <div v-if="combined.filteredChars.length === 0 && !search">
-      <div class="text-grey text-center q-mt-xl">
-        No characters yet.<br />
-        Click <b>Add New Symbol</b> to start.
-      </div>
-    </div>
-
-    <!-- Filtered characters -->
-    <div class="row q-col-gutter-md justify-center" v-if="combined.filteredChars.length > 0">
-      <q-card
-        v-for="char in combined.filteredChars"
-        :key="char.symbol"
-        class="col-3 col-sm-2 text-center cursor-pointer hover-shadow"
-        @click="goToDetail(char.symbol)"
-      >
-        <q-card-section>
-          <div>{{ char.index }}</div>
-
-          <div class="text-h4">{{ char.symbol }}</div>
-        </q-card-section>
-      </q-card>
-    </div>
-    <br /><br />
-    <br /><br />
-    <p style="text-decoration-color: blue">Radicals:</p>
-    <!-- Radicals -->
-    <div class="row q-col-gutter-md justify-center">
-      <q-card
-        v-for="rad in combined.filteredRads"
-        :key="rad.symbol"
-        class="col-3 col-sm-2 text-center cursor-pointer hover-shadow"
-        @click="goToDetail(rad.symbol)"
-      >
-        <q-card-section>
-          <div>{{ rad.id }}</div>
-          <div class="text-h4">{{ rad.symbol }}</div>
-        </q-card-section>
-      </q-card>
-    </div>
+    <q-btn color="primary" class="q-ma-sm" label="Show All" @click="goToAllSymbols(false)" />
+    <q-btn color="primary" class="q-ma-sm" label="Kangxi Radicals" @click="goToAllSymbols(true)" />
 
     <!-- Dialog -->
     <NewCharDialog v-model="showDialog" :symbol="search" @confirm="addSymbol" />
@@ -79,7 +36,7 @@
 import { useRouter } from 'vue-router'
 import { loadCharacters, showRadicals } from 'src/api/character'
 import NewCharDialog from 'src/components/NewCharDialog.vue'
-import { ref, computed, onMounted, onBeforeUnmount } from 'vue'
+import { ref } from 'vue'
 import { useQuasar } from 'quasar'
 import ImportExportMixin from 'src/mixins/import-export-mixin.js'
 
@@ -95,53 +52,9 @@ export default {
     const characters = ref(loadCharacters())
     const radicals = ref(showRadicals())
     const showDialog = ref(false)
-    const visibleItems = ref([])
-    const goToAllSymbols = () => {
-      router.push('/all-symbols')
+    const goToAllSymbols = (data) => {
+      router.push({ name: 'all-symbols', query: { kangxi: data } })
     }
-
-    const updateVisibleItems = () => {
-      const reversed = [...characters.value].reverse()
-      const screenWidth = window.innerWidth
-      const itemsPerRow = Math.floor(screenWidth / 120)
-      visibleItems.value = reversed.slice(0, itemsPerRow)
-    }
-
-    onMounted(() => {
-      updateVisibleItems()
-      window.addEventListener('resize', updateVisibleItems)
-    })
-
-    onBeforeUnmount(() => {
-      window.removeEventListener('resize', updateVisibleItems)
-    })
-
-    // ✅ Combined Computed
-    const combined = computed(() => {
-      // --- Character filtering ---
-      let filteredChars
-      if (!search.value) {
-        const reversed = [...characters.value].reverse()
-        const screenWidth = window.innerWidth
-        const itemsPerRow = Math.floor(screenWidth / 120)
-        filteredChars = reversed.slice(0, itemsPerRow)
-      } else {
-        filteredChars = characters.value.filter(
-          (c) =>
-            c.symbol.includes(search.value) ||
-            c.meaning?.includes(search.value) ||
-            c.pinyin?.includes(search.value),
-        )
-      }
-
-      // --- Radicals filtering (can later apply search filter) ---
-      const filteredRads = radicals.value
-
-      return {
-        filteredChars,
-        filteredRads,
-      }
-    })
 
     // 🔹 Navigation and actions
     const addNew = () => router.push('/add')
@@ -241,7 +154,6 @@ export default {
     return {
       search,
       showDialog,
-      combined,
       addNew,
       goToDetail,
       searchSymbol,

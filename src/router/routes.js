@@ -27,6 +27,8 @@ const routes = [
       },
       {
         path: 'all-symbols',
+        name: 'all-symbols',
+        params: { list: [] },
         component: () => import('src/pages/AllSymbolsPage.vue'),
         meta: { requiresAuth: true },
       },

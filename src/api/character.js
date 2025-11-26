@@ -1,5 +1,5 @@
 const STORAGE_KEY = 'mandarin_characters'
-import radicals from 'src/data/characters.json'
+import radicals from 'src/data/kangxi-radicals-ready-only.json'
 
 export function showRadicals() {
   return radicals
