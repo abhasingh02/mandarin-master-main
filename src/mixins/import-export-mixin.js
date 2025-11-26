@@ -21,7 +21,6 @@ export default function useFileMixin() {
   const activeId = ref(null)
 
   const exportFile = (data, defaultName = 'ExportedData') => {
-    alert('Exporting data...')
     const filenameInput = ref(defaultName)
 
     $q.dialog({
@@ -82,7 +81,6 @@ export default function useFileMixin() {
     return Date.now().toString(36) + Math.random().toString(36).slice(2, 8)
   }
   const triggerImport = async () => {
-    alert('Importing data...')
     try {
       await nextTick()
       await nextTick()
@@ -120,30 +118,37 @@ export default function useFileMixin() {
   }
 
   const exportToJSONBin = async () => {
-    console.log('localData', localData, characters)
+    $q.dialog({
+      title: 'Export File',
+      message:
+        'Are you sure you want to export your data to the cloud? This will overwrite existing data.',
+      cancel: true,
+      persistent: true,
+    }).onOk(async (filename) => {
+      // ← make this async
+      try {
+        const response = await fetch(UPDATE_URL, {
+          method: 'PUT',
+          headers: {
+            'Content-Type': 'application/json',
+            'X-Master-Key': API_KEY,
+          },
+          body: JSON.stringify(characters.value),
+        })
 
-    try {
-      const response = await fetch(UPDATE_URL, {
-        method: 'PUT',
-        headers: {
-          'Content-Type': 'application/json',
-          'X-Master-Key': API_KEY,
-        },
-        body: JSON.stringify(localData.value),
-      })
+        if (!response.ok) throw new Error('Upload failed')
 
-      if (!response.ok) throw new Error('Upload failed')
-
-      $q.notify({
-        type: 'positive',
-        message: 'Exported to cloud successfully!',
-      })
-    } catch (error) {
-      $q.notify({
-        type: 'negative',
-        message: 'Export failed: ' + error,
-      })
-    }
+        $q.notify({
+          type: 'positive',
+          message: `Exported "${filename}" to cloud successfully!`,
+        })
+      } catch (error) {
+        $q.notify({
+          type: 'negative',
+          message: 'Export failed: ' + error,
+        })
+      }
+    })
   }
 
   const importFromJSONBin = async () => {
