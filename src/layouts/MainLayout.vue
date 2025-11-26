@@ -15,6 +15,14 @@
                 <q-btn flat round dense icon="style" />
                 <q-item-section>Flashcard</q-item-section>
               </q-item>
+              <q-item clickable @click="triggerImport()">
+                <q-item-section avatar><q-icon name="upload" /> </q-item-section>
+                <q-item-section>Import</q-item-section>
+              </q-item>
+              <q-item clickable @click="exportFile()">
+                <q-item-section avatar><q-icon name="download" /> </q-item-section>
+                <q-item-section>Export</q-item-section>
+              </q-item>
               <q-item clickable @click="routePage('/vocabulary')">
                 <q-item-section avatar><q-icon name="school" /></q-item-section>
                 <q-item-section>Vocabulary Builder</q-item-section>
@@ -60,10 +68,11 @@ import { ref } from 'vue'
 import { useRouter } from 'vue-router'
 import { useQuasar } from 'quasar'
 import CryptoJS from 'crypto-js'
-
+import ImportExportMixin from '../mixins/import-export-mixin.js'
 const showLogoutDialog = ref(false)
 const router = useRouter()
 const $q = useQuasar()
+const { exportFile, triggerImport } = ImportExportMixin()
 
 const SECRET_KEY = 'SUPER_SECRET_KEY_12345'
 

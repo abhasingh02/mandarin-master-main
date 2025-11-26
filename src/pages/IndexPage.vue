@@ -94,15 +94,16 @@
 import { useRouter } from 'vue-router'
 import { loadCharacters, saveCharacters, showRadicals } from 'src/api/character'
 import NewCharDialog from 'src/components/NewCharDialog.vue'
-import { ref, computed, onMounted, onBeforeUnmount, nextTick } from 'vue'
+import { ref, computed, onMounted, onBeforeUnmount } from 'vue'
 import { useQuasar } from 'quasar'
+import ImportExportMixin from 'src/mixins/import-export-mixin.js'
 
 export default {
   name: 'IndexPage',
   components: { NewCharDialog },
 
   setup() {
-    const fileInput = ref(null)
+    const { exportFile, triggerImport } = ImportExportMixin()
     const $q = useQuasar()
     const router = useRouter()
     const search = ref('')
@@ -110,7 +111,6 @@ export default {
     const radicals = ref(showRadicals())
     const showDialog = ref(false)
     const visibleItems = ref([])
-    const filenameInput = ref('mandarin-dictionary.json')
     const goToAllSymbols = () => {
       router.push('/all-symbols')
     }
@@ -251,52 +251,6 @@ export default {
       const symbol = addNew || search.value.trim()
       showDialog.value = false
       router.push({ path: '/add', query: { symbol } })
-    }
-
-    const exportFile = () => {
-      $q.dialog({
-        title: 'Export Dictionary',
-        message: 'Enter file name',
-        prompt: {
-          model: filenameInput.value,
-          type: 'text',
-        },
-        cancel: true,
-        persistent: true,
-      }).onOk((filename) => {
-        const finalName = filename.endsWith('.json') ? filename : filename + '.json'
-
-        const jsonStr = JSON.stringify(characters.value, null, 2)
-        const blob = new Blob([jsonStr], { type: 'application/json' })
-        const url = URL.createObjectURL(blob)
-
-        const a = document.createElement('a')
-        a.href = url
-        a.download = finalName
-        a.click()
-
-        URL.revokeObjectURL(url)
-        $q.notify({ type: 'positive', message: `Exported as ${finalName}` })
-      })
-    }
-
-    const triggerImport = async () => {
-      try {
-        await nextTick()
-        await nextTick()
-        if (fileInput.value) {
-          fileInput.value.click()
-          return
-        }
-        const el = document.getElementById('hidden-file-input')
-        if (el) {
-          el.click()
-          return
-        }
-        console.warn('File input element not found; import canceled.')
-      } catch (err) {
-        console.error('Error when opening file picker:', err)
-      }
     }
 
     const handleFile = (e) => {
