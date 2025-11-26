@@ -17,29 +17,6 @@
 
     <q-btn color="primary" icon="add" label="Add New Symbol" class="q-ma-sm" @click="addNew" />
     <q-btn color="primary" icon="volume_up" class="q-ma-sm" @click="speakCharacter" />
-    <q-btn-dropdown class="q-ma-sm" color="primary" label="Import / Export">
-      <q-list>
-        <q-item clickable v-close-popup @click="exportFile">
-          <q-item-section>
-            <q-item-label>Export</q-item-label>
-          </q-item-section>
-        </q-item>
-
-        <q-item clickable v-close-popup @click="triggerImport">
-          <q-item-section>
-            <q-item-label>Import</q-item-label>
-          </q-item-section>
-        </q-item>
-      </q-list>
-    </q-btn-dropdown>
-    <input
-      id="hidden-file-input"
-      type="file"
-      ref="fileInput"
-      accept="application/json"
-      @change="handleFile"
-      style="display: none"
-    />
     <q-btn color="primary" class="q-ma-sm" label="Show All" @click="goToAllSymbols" />
 
     <br /><br />
