@@ -2,7 +2,7 @@
   <q-page class="q-pa-md">
     <q-btn flat icon="arrow_back" label="Back" @click="$router.back()" class="q-mb-md" />
 
-    <div class="text-h5 q-mb-md">All Symbols</div>
+    <div class="text-h5 q-mb-md">{{ kangxi ? 'Kangxi Radicals' : 'All Symbols' }}</div>
     <br />
     <div class="row q-col-gutter-md">
       <q-card
@@ -12,7 +12,7 @@
         @click="goToDetail(char.symbol)"
       >
         <q-card-section>
-          <div>{{ char.index }}</div>
+          <div>{{ char.index || char.id }}</div>
           <div class="text-h4">{{ char.symbol }}</div>
         </q-card-section>
       </q-card>
@@ -22,14 +22,20 @@
 
 <script setup>
 import { ref, onMounted } from 'vue'
-import { loadCharacters } from 'src/api/character'
-import { useRouter } from 'vue-router'
+import { loadCharacters, showRadicals } from 'src/api/character'
+import { useRouter, useRoute } from 'vue-router'
 
 const router = useRouter()
+const route = useRoute()
 const allChars = ref([])
+const kangxi = route.query.kangxi === 'true'
 
 onMounted(() => {
-  allChars.value = loadCharacters()
+  if (kangxi) {
+    allChars.value = showRadicals()
+  } else {
+    allChars.value = loadCharacters()
+  }
 })
 
 const goToDetail = (symbol) => router.push(`/char/${symbol}`)
