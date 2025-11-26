@@ -6,9 +6,19 @@ export const useCharacterStore = defineStore('character', {
     characters: loadCharacters(),
     editChar: null, // currently editing character
     newList: [],
+    savedFlashcards: [],
   }),
 
   actions: {
+    getFlashcards() {
+      this.savedFlashcards = JSON.parse(localStorage.getItem('list-of-file')) || []
+      return this.savedFlashcards
+    },
+    setFlashcards(flashcards) {
+      this.savedFlashcards.push(flashcards)
+      localStorage.setItem('list-of-file', JSON.stringify(this.savedFlashcards))
+    },
+
     refresh() {
       this.characters = loadCharacters()
     },
