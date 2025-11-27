@@ -205,24 +205,53 @@
             </q-carousel-slide>
 
             <q-carousel-slide name="Edit">
-              <q-card flat bordered class="list search-area q-pa-sm q-gutter-sm row items-center">
-                <q-input
-                  v-model="query"
-                  filled
-                  class="col"
-                  dense
-                  clearable
-                  placeholder="Search front/back..."
-                  prefix="🔍"
-                />
-                <q-btn color="negative" flat label="Delete All" @click="clearAll" />
-              </q-card>
+              <div class="list-and-view q-gutter-md">
+                <q-card flat bordered class="list">
+                  <q-card-section>
+                    <div class="row items-center q-gutter-md">
+                      <!-- SEARCH INPUT -->
+                      <q-input
+                        v-model="query"
+                        filled
+                        class="col"
+                        dense
+                        clearable
+                        placeholder="Search front/back..."
+                        prefix="🔍"
+                      />
+                      <q-btn
+                        size="sm"
+                        color="negative"
+                        class="col-auto"
+                        label="Delete All"
+                        @click="clearAll"
+                      />
+
+                      <!-- VIEW BUTTON -->
+                      <q-btn
+                        size="sm"
+                        color="positive"
+                        class="col-auto"
+                        label="View"
+                        @click="viewSelected"
+                      />
+                    </div>
+                  </q-card-section>
+                </q-card>
+              </div>
               <div class="list-and-view q-gutter-md">
                 <q-card flat bordered class="list q-pa-sm">
                   <q-card-section
                     style="position: sticky; top: 0; z-index: 10"
                     class="row items-center justify-between q-pa-sm bg-grey-2"
                   >
+                    <q-checkbox
+                      v-model="selectAll"
+                      class="q-pl-md m-0"
+                      :val="filtered"
+                      dense
+                      @click="toggleSelectAll"
+                    />
                     <div class="text-h6">List ({{ filtered.length }})</div>
 
                     <q-btn
@@ -350,6 +379,7 @@ const route = useRoute()
 const $q = useQuasar()
 
 const STORAGE_KEY = 'flashcards.v1'
+const selectAll = ref(false)
 const excelFileInput = ref(null)
 const excelData = ref([]) // parsed Excel rows
 const excelColumns = ref([]) // column names from Excel
@@ -583,6 +613,15 @@ function addFlashcard() {
   flipped.value = false
 }
 
+function toggleSelectAll() {
+  console.log('selectAll', selectAll, selectedIds.value.length, filtered.value.length)
+  if (selectAll.value) {
+    selectedIds.value = filtered.value.map((c) => c.id)
+  } else {
+    selectedIds.value = []
+  }
+}
+
 function deleteSelected() {
   $q.dialog({
     title: 'Confirm Delete',
@@ -604,6 +643,32 @@ function deleteSelected() {
     })
     selectedIds.value = [] // Clear selected IDs after deletion
   })
+  selectAll.value = false
+}
+
+function viewSelected() {
+  if (selectedIds.value.length === 0) {
+    $q.notify({ type: 'warning', message: 'No card selected to view' })
+    return
+  } else {
+    $q.dialog({
+      title: 'Cards to View',
+      message: selectedIds.value.length + ' card(s) are selected. View only these cards?',
+      ok: { label: 'View', color: 'positive' },
+      cancel: { label: 'Cancel' },
+      persistent: true,
+    }).onOk(() => {
+      const selectedCards = flashcards.value.filter((c) => selectedIds.value.includes(c.id))
+      if (selectedCards.length === 0) {
+        $q.notify({ type: 'warning', message: 'Selected cards not found' })
+        return
+      }
+      flashcards.value = selectedCards
+      activeId.value = selectedCards[0].id
+      slide.value = 'View'
+    })
+  }
+  selectAll.value = false
 }
 
 function startEdit(card) {
