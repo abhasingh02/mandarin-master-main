@@ -66,6 +66,61 @@
                     <q-btn color="primary" outline label="Append" @click="appendGenerated" />
                   </q-card-actions>
                 </q-card>
+                <q-card flat bordered class="q-pa-md">
+                  <q-card-section class="text-h6"> Generate Flashcards From Table </q-card-section>
+                  <q-card-section>
+                    <q-input
+                      v-model="excelPaste"
+                      type="textarea"
+                      filled
+                      autogrow
+                      label="Paste rows from Excel (Front | Back)"
+                      placeholder="Copy rows from Excel and paste here..."
+                      @paste="handleExcelPaste"
+                    />
+                  </q-card-section>
+                  <q-card-section style="max-height: 600px; overflow-y: auto">
+                    <q-table
+                      :rows="tableRows"
+                      :columns="columns"
+                      row-key="id"
+                      flat
+                      bordered
+                      hide-bottom
+                      separator="cell"
+                    >
+                      <template #body-cell-front="props">
+                        <q-td>
+                          <q-input v-model="props.row.front" dense filled placeholder="Front" />
+                        </q-td>
+                      </template>
+                      <template #body-cell-back="props">
+                        <q-td>
+                          <q-input v-model="props.row.back" dense filled placeholder="Back" />
+                        </q-td>
+                      </template>
+                      <template #body-cell-actions="props">
+                        <q-td>
+                          <q-btn
+                            dense
+                            flat
+                            round
+                            icon="delete"
+                            color="negative"
+                            @click="deleteRow(props.row.id)"
+                          />
+                        </q-td>
+                      </template>
+                    </q-table>
+                    <div class="q-mt-sm">
+                      <q-btn color="primary" flat icon="add" label="Add Row" @click="addRow" />
+                    </div>
+                  </q-card-section>
+                  <q-card-actions align="right" class="q-gutter-sm">
+                    <q-btn color="primary" label="Generate" @click="generateFromTable" />
+                    <q-btn color="primary" outline label="Append" @click="appendFromTable" />
+                  </q-card-actions>
+                </q-card>
               </div>
             </q-carousel-slide>
             <q-carousel-slide name="List">
@@ -245,6 +300,7 @@ const flashcards = ref(loadFromStorage()) || []
 const newFront = ref('')
 const newBack = ref('')
 const generateText = ref('')
+const excelPaste = ref('')
 const query = ref('')
 const activeId = ref(flashcards.value.length ? flashcards.value[0].id : null)
 const flipped = ref(false)
@@ -252,7 +308,12 @@ const slide = route.params.id ? ref('View') : ref('List')
 const editing = ref(false)
 const editDraft = ref({ id: null, front: '', back: '' })
 const selectedIds = ref([])
-
+const tableRows = ref([{ id: uid(), front: '', back: '' }])
+const columns = [
+  { name: 'front', label: 'Front', field: 'front', align: 'left' },
+  { name: 'back', label: 'Back', field: 'back', align: 'left' },
+  { name: 'actions', label: '', field: 'actions', align: 'center' },
+]
 onMounted(() => {
   store.setFlashcards()
   window.addEventListener('keydown', handleArrow)
@@ -261,6 +322,60 @@ onMounted(() => {
 onBeforeUnmount(() => {
   window.removeEventListener('keydown', handleArrow)
 })
+function addRow() {
+  tableRows.value.push({ id: uid(), front: '', back: '' })
+}
+function deleteRow(id) {
+  tableRows.value = tableRows.value.filter((r) => r.id !== id)
+}
+function handleExcelPaste() {
+  setTimeout(() => {
+    convertExcelToRows(excelPaste.value)
+    excelPaste.value = ''
+  }, 30)
+}
+function convertExcelToRows(text) {
+  if (!text.trim()) return
+
+  const lines = text
+    .split(/\r?\n/)
+    .map((l) => l.trim())
+    .filter(Boolean)
+  for (const line of lines) {
+    const [front, back] = line.split('\t') // Excel uses TAB separator
+    tableRows.value.push({
+      id: uid(),
+      front: (front || '').trim(),
+      back: (back || '').trim(),
+    })
+  }
+}
+function generateFromTable() {
+  const list = tableRows.value
+    .filter((r) => r.front.trim() !== '')
+    .map((r) => ({
+      id: uid(),
+      createdAt: Date.now(),
+      front: r.front.trim(),
+      back: r.back.trim(),
+    }))
+  if (!list.length) return
+  flashcards.value = list
+  activeId.value = flashcards.value[0].id
+}
+function appendFromTable() {
+  const list = tableRows.value
+    .filter((r) => r.front.trim() !== '')
+    .map((r) => ({
+      id: uid(),
+      createdAt: Date.now(),
+      front: r.front.trim(),
+      back: r.back.trim(),
+    }))
+  if (!list.length) return
+  flashcards.value = list.concat(flashcards.value)
+  activeId.value = list[0].id
+}
 
 function handleArrow(e) {
   if (e.key === 'ArrowLeft') {
