@@ -205,32 +205,54 @@
             </q-carousel-slide>
 
             <q-carousel-slide name="Edit">
-              <q-card flat bordered class="list search-area q-pa-sm q-gutter-sm row items-center">
-                <q-input
-                  v-model="query"
-                  filled
-                  class="col"
-                  dense
-                  clearable
-                  placeholder="Search front/back..."
-                  prefix="🔍"
-                />
-                <q-btn color="negative" flat label="Delete All" @click="clearAll" />
-              </q-card>
               <div class="list-and-view q-gutter-md">
                 <q-card flat bordered class="list q-pa-sm">
+                  <q-card-section class="row items-center justify-between q-pa-sm bg-grey-2">
+                    <section class="col q-ml-lg text-purple items-center">
+                      <div class="text-h6">List ({{ filtered.length }})</div>
+                    </section>
+                    <section>
+                      <div class="col">
+                        <q-input
+                          v-model="query"
+                          filled
+                          dense
+                          clearable
+                          placeholder="Search front/back..."
+                          prefix="🔍"
+                        />
+                      </div>
+                    </section>
+                  </q-card-section>
                   <q-card-section
                     style="position: sticky; top: 0; z-index: 10"
                     class="row items-center justify-between q-pa-sm bg-grey-2"
                   >
-                    <div class="text-h6">List ({{ filtered.length }})</div>
-
-                    <q-btn
-                      size="sm"
-                      color="negative"
-                      label="Delete Selected"
-                      @click.stop="deleteSelected"
-                    />
+                    <div class="row items-center">
+                      <q-checkbox
+                        v-model="selectAll"
+                        class="q-mx-md"
+                        :val="filtered"
+                        dense
+                        @click="toggleSelectAll"
+                      />
+                    </div>
+                    <div v-if="selectAll" class="text-italic">----All cards selected----</div>
+                    <div>
+                      <q-btn
+                        size="sm"
+                        color="positive"
+                        class="col q-mx-lg"
+                        label="View"
+                        @click="viewSelected"
+                      />
+                      <q-btn
+                        size="sm"
+                        color="negative"
+                        label="Delete Selected"
+                        @click.stop="deleteSelected"
+                      />
+                    </div>
                   </q-card-section>
 
                   <q-list separator bordered>
@@ -350,6 +372,7 @@ const route = useRoute()
 const $q = useQuasar()
 
 const STORAGE_KEY = 'flashcards.v1'
+const selectAll = ref(false)
 const excelFileInput = ref(null)
 const excelData = ref([]) // parsed Excel rows
 const excelColumns = ref([]) // column names from Excel
@@ -528,6 +551,14 @@ function handleArrow(e) {
   }
 }
 
+watch(selectedIds, () => {
+  if (selectedIds.value.length === filtered.value.length) {
+    selectAll.value = true
+  } else {
+    selectAll.value = false
+  }
+})
+
 watch(flashcards, (val) => saveToStorage(val), { deep: true })
 watch(slide, (val) => {
   if (val === 'List') {
@@ -583,27 +614,85 @@ function addFlashcard() {
   flipped.value = false
 }
 
-function deleteSelected() {
-  $q.dialog({
-    title: 'Confirm Delete',
-    message: selectedIds.value.length > 1 ? 'Delete these cards?' : 'Delete this card?',
-    ok: { label: 'Delete', color: 'negative' },
-    cancel: { label: 'Cancel' },
-    persistent: true,
-  }).onOk(() => {
-    selectedIds.value.forEach((id) => {
-      const idx = flashcards.value.findIndex((c) => c.id === id)
-      if (idx !== -1) {
-        flashcards.value.splice(idx, 1)
+function toggleSelectAll() {
+  console.log('selectAll', selectAll, selectedIds.value.length, filtered.value.length)
+  if (selectAll.value) {
+    selectedIds.value = filtered.value.map((c) => c.id)
+  } else {
+    selectedIds.value = []
+  }
+}
 
-        // If deleted card was active, set next active card (or null)
-        if (activeId.value === id) {
-          activeId.value = flashcards.value.length ? flashcards.value[0].id : null
-        }
-      }
+function deleteSelected() {
+  if (selectedIds.value.length === 0) {
+    $q.notify({ type: 'warning', message: 'No card selected to delete' })
+    return
+  } else if (selectedIds.value.length === filtered.value.length) {
+    $q.dialog({
+      title: 'Confirm Delete',
+      message: `Delete <span style="color: red; font-weight: bold;">ALL</span> flashcards? This cannot be undone.`,
+      html: true,
+      ok: {
+        label: 'Delete',
+        color: 'negative',
+      },
+      cancel: {
+        label: 'Cancel',
+      },
+      persistent: true,
+    }).onOk(() => {
+      flashcards.value = []
+      activeId.value = null
+      selectAll.value = false
     })
-    selectedIds.value = [] // Clear selected IDs after deletion
-  })
+  } else {
+    $q.dialog({
+      title: 'Confirm Delete',
+      message: selectedIds.value.length + ' card(s) will be deleted. This cannot be undone.',
+      ok: { label: 'Delete', color: 'negative' },
+      cancel: { label: 'Cancel' },
+      persistent: true,
+    }).onOk(() => {
+      selectedIds.value.forEach((id) => {
+        const idx = flashcards.value.findIndex((c) => c.id === id)
+        if (idx !== -1) {
+          flashcards.value.splice(idx, 1)
+
+          // If deleted card was active, set next active card (or null)
+          if (activeId.value === id) {
+            activeId.value = flashcards.value.length ? flashcards.value[0].id : null
+          }
+        }
+      })
+      selectedIds.value = [] // Clear selected IDs after deletion
+      selectAll.value = false
+    })
+  }
+}
+
+function viewSelected() {
+  if (selectedIds.value.length === 0) {
+    $q.notify({ type: 'warning', message: 'No card selected to view' })
+    return
+  } else {
+    $q.dialog({
+      title: 'Cards to View',
+      message: selectedIds.value.length + ' card(s) are selected. View only these cards?',
+      ok: { label: 'View', color: 'positive' },
+      cancel: { label: 'Cancel' },
+      persistent: true,
+    }).onOk(() => {
+      const selectedCards = flashcards.value.filter((c) => selectedIds.value.includes(c.id))
+      if (selectedCards.length === 0) {
+        $q.notify({ type: 'warning', message: 'Selected cards not found' })
+        return
+      }
+      flashcards.value = selectedCards
+      activeId.value = selectedCards[0].id
+      slide.value = 'View'
+    })
+  }
+  selectAll.value = false
 }
 
 function startEdit(card) {
@@ -629,24 +718,7 @@ function clearInputs() {
   newFront.value = ''
   newBack.value = ''
 }
-function clearAll() {
-  $q.dialog({
-    title: 'Confirm Delete',
-    message: 'Delete ALL flashcards? This cannot be undone.',
-    ok: {
-      label: 'Delete',
-      color: 'negative',
-    },
-    cancel: {
-      label: 'Cancel',
-    },
-    persistent: true,
-  }).onOk(() => {
-    // user confirmed
-    flashcards.value = []
-    activeId.value = null
-  })
-}
+
 function generateFromText() {
   // Replace existing with generated
   const generated = parseGenerateText(generateText.value)
@@ -695,8 +767,14 @@ function saveCardsAndExport() {
       return rad || null
     })
     .filter(Boolean) // remove nulls if any
-  store.saveNewList(filteredData)
-  exportFile(filteredData)
+  if (!filteredData.length) {
+    $q.notify({ type: 'negative', color: 'red', message: 'No matching characters to save' })
+    return
+  } else {
+    store.saveNewList(filteredData)
+    exportFile(filteredData)
+    $q.notify({ type: 'positive', color: 'red', message: 'Saved' })
+  }
 }
 
 function openCard(selected) {
