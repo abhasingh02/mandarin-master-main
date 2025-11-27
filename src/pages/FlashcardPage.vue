@@ -193,12 +193,29 @@
                     {{ flipped ? 'Back side' : 'Front side' }}
                   </div>
                 </div>
-                <!-- FLASHCARD -->
-                <div class="flashcard" @click="flip">
-                  <div class="card-inner" :class="{ flipped: flipped }">
-                    <div class="card-face card-front">{{ active?.front }}</div>
-                    <div class="card-face card-back text-pre-line" v-html="active?.back"></div>
+                <div class="row items-center justify-center">
+                  <q-btn
+                    size="xl"
+                    flat
+                    icon="arrow_left"
+                    color="accent"
+                    class="q-mr-md"
+                    @click="prevCard"
+                  />
+                  <div class="flashcard" @click="flip">
+                    <div class="card-inner" :class="{ flipped: flipped }">
+                      <div class="card-face card-front">{{ active?.front }}</div>
+                      <div class="card-face card-back text-pre-line" v-html="active?.back"></div>
+                    </div>
                   </div>
+                  <q-btn
+                    size="xl"
+                    color="accent"
+                    flat
+                    icon="arrow_right"
+                    class="q-ml-md"
+                    @click="nextCard"
+                  />
                 </div>
               </div>
               <div v-else>No card to view</div>
