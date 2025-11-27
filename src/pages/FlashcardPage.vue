@@ -237,7 +237,7 @@
                         @click="toggleSelectAll"
                       />
                     </div>
-                    <div v-if="selectAll">All cards selected</div>
+                    <div v-if="selectAll" class="text-italic">----All cards selected----</div>
                     <div>
                       <q-btn
                         size="sm"
