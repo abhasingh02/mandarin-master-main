@@ -16,14 +16,6 @@
 
     <q-btn color="primary" icon="add" label="Add New Symbol" class="q-ma-sm" @click="addNew" />
     <q-btn color="primary" icon="volume_up" class="q-ma-sm" @click="speakCharacter" />
-    <input
-      id="hidden-file-input"
-      type="file"
-      ref="fileInput"
-      accept="application/json"
-      @change="handleFile"
-      style="display: none"
-    />
     <q-btn color="primary" class="q-ma-sm" label="Show All" @click="goToAllSymbols(false)" />
     <q-btn color="primary" class="q-ma-sm" label="Kangxi Radicals" @click="goToAllSymbols(true)" />
 
@@ -38,14 +30,12 @@ import { loadCharacters, showRadicals } from 'src/api/character'
 import NewCharDialog from 'src/components/NewCharDialog.vue'
 import { ref } from 'vue'
 import { useQuasar } from 'quasar'
-import ImportExportMixin from 'src/mixins/import-export-mixin.js'
 
 export default {
   name: 'IndexPage',
   components: { NewCharDialog },
 
   setup() {
-    const { exportFile, triggerImport, handleFile } = ImportExportMixin()
     const $q = useQuasar()
     const router = useRouter()
     const search = ref('')
@@ -161,9 +151,6 @@ export default {
       speakCharacter,
       showAddButtons,
       goToAllSymbols,
-      exportFile,
-      triggerImport,
-      handleFile,
     }
   },
 }

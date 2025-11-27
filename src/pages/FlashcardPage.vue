@@ -16,9 +16,8 @@
         <div>
           <q-carousel animated v-model="slide" infinite height="60vh">
             <q-carousel-slide name="Create">
-              <div class="q-pa-md">
-                <!-- ADD FLASHCARD FORM -->
-                <q-card flat bordered class="q-pa-md q-mb-md">
+              <div>
+                <q-card flat bordered>
                   <q-card-section>
                     <q-btn class="q-mx-sm" color="accent" label="Open" @click="openCard" />
                     <q-btn
@@ -29,15 +28,14 @@
                       @click="saveCardsAndExport"
                     />
                   </q-card-section>
-                  <q-card-section class="text-h6"> Add Flashcard </q-card-section>
-
-                  <q-card-section class="row q-col-gutter-md">
+                  <q-card-section class="text-h6">Add Flashcard </q-card-section>
+                  <q-card-section>
                     <div class="col-12 col-sm-6">
-                      <q-input v-model="newFront" label="Front (term)" filled />
+                      <q-input v-model="newFront" label="Front (term)" filled bordered />
                     </div>
 
                     <div class="col-12 col-sm-6">
-                      <q-input v-model="newBack" label="Back (definition)" filled />
+                      <q-input v-model="newBack" label="Back (definition)" filled bordered />
                     </div>
                   </q-card-section>
 
@@ -46,27 +44,7 @@
                     <q-btn color="secondary" label="Clear" flat @click="clearInputs" />
                   </q-card-actions>
                 </q-card>
-
-                <!-- GENERATE AREA -->
-                <q-card flat bordered class="q-pa-md">
-                  <q-card-section class="text-h6"> Generate From Lines </q-card-section>
-
-                  <q-card-section>
-                    <q-input
-                      type="textarea"
-                      v-model="generateText"
-                      label="Format: front|back (one per line)"
-                      filled
-                      autogrow
-                    />
-                  </q-card-section>
-
-                  <q-card-actions align="right" class="q-gutter-sm">
-                    <q-btn color="primary" label="Generate" @click="generateFromText" />
-                    <q-btn color="primary" outline label="Append" @click="appendGenerated" />
-                  </q-card-actions>
-                </q-card>
-                <q-card flat bordered class="q-pa-md">
+                <q-card flat bordered>
                   <q-card-section class="text-h6"> Generate Flashcards From Table </q-card-section>
                   <q-card-section>
                     <q-input
@@ -79,64 +57,24 @@
                       @paste="handleExcelPaste"
                     />
                   </q-card-section>
-                  <q-card-section style="max-height: 600px; overflow-y: auto">
-                    <q-table
-                      :rows="tableRows"
-                      :columns="columns"
-                      row-key="id"
-                      flat
-                      bordered
-                      hide-bottom
-                      separator="cell"
-                    >
-                      <template #body-cell-front="props">
-                        <q-td>
-                          <q-input v-model="props.row.front" dense filled placeholder="Front" />
-                        </q-td>
-                      </template>
-                      <template #body-cell-back="props">
-                        <q-td>
-                          <q-input v-model="props.row.back" dense filled placeholder="Back" />
-                        </q-td>
-                      </template>
-                      <template #body-cell-actions="props">
-                        <q-td>
-                          <q-btn
-                            dense
-                            flat
-                            round
-                            icon="delete"
-                            color="negative"
-                            @click="deleteRow(props.row.id)"
-                          />
-                        </q-td>
-                      </template>
-                    </q-table>
-                    <div class="q-mt-sm">
-                      <q-btn color="primary" flat icon="add" label="Add Row" @click="addRow" />
-                    </div>
-                  </q-card-section>
                   <q-card-actions align="right" class="q-gutter-sm">
+                    <q-btn
+                      color="primary"
+                      icon="upload"
+                      label="Upload Excel"
+                      @click="triggerFile"
+                      flat
+                    />
+                    <input
+                      type="file"
+                      ref="excelFileInput"
+                      accept=".xlsx,.xls"
+                      style="display: none"
+                      @change="handleExcelFile"
+                    />
                     <q-btn color="primary" label="Generate" @click="generateFromTable" />
                     <q-btn color="primary" outline label="Append" @click="appendFromTable" />
                   </q-card-actions>
-                </q-card>
-                <q-card>
-                  <q-btn
-                    color="primary"
-                    icon="upload"
-                    label="Upload Excel"
-                    @click="triggerFile"
-                    flat
-                  />
-
-                  <input
-                    type="file"
-                    ref="excelFileInput"
-                    accept=".xlsx,.xls"
-                    style="display: none"
-                    @change="handleExcelFile"
-                  />
                 </q-card>
               </div>
             </q-carousel-slide>
@@ -400,7 +338,6 @@ const excelColumnOptions = ref([]) // Quasar select-friendly options
 const flashcards = ref(loadFromStorage()) || []
 const newFront = ref('')
 const newBack = ref('')
-const generateText = ref('')
 const excelPaste = ref('')
 const query = ref('')
 const activeId = ref(flashcards.value.length ? flashcards.value[0].id : null)
@@ -410,11 +347,6 @@ const editing = ref(false)
 const editDraft = ref({ id: null, front: '', back: '' })
 const selectedIds = ref([])
 const tableRows = ref([{ id: uid(), front: '', back: '' }])
-const columns = [
-  { name: 'front', label: 'Front', field: 'front', align: 'left' },
-  { name: 'back', label: 'Back', field: 'back', align: 'left' },
-  { name: 'actions', label: '', field: 'actions', align: 'center' },
-]
 const columnDialog = ref(false)
 const frontCol = ref(null)
 const backCol = ref(null)
@@ -428,12 +360,6 @@ onMounted(() => {
 onBeforeUnmount(() => {
   window.removeEventListener('keydown', handleArrow)
 })
-function addRow() {
-  tableRows.value.push({ id: uid(), front: '', back: '' })
-}
-function deleteRow(id) {
-  tableRows.value = tableRows.value.filter((r) => r.id !== id)
-}
 function triggerFile() {
   excelFileInput.value.click()
 }
@@ -742,43 +668,6 @@ function cancelEdit() {
 function clearInputs() {
   newFront.value = ''
   newBack.value = ''
-}
-
-function generateFromText() {
-  // Replace existing with generated
-  const generated = parseGenerateText(generateText.value)
-  if (!generated.length) return
-  flashcards.value = generated.map((c) => ({ ...c, id: uid(), createdAt: Date.now() }))
-  activeId.value = flashcards.value.length ? flashcards.value[0].id : null
-}
-
-function appendGenerated() {
-  const generated = parseGenerateText(generateText.value)
-  if (!generated.length) return
-  const items = generated.map((c) => ({ ...c, id: uid(), createdAt: Date.now() }))
-  flashcards.value = items.concat(flashcards.value)
-  activeId.value = items[0].id
-}
-
-function parseGenerateText(text) {
-  const lines = (text || '')
-    .split(/\r?\n/)
-    .map((l) => l.trim())
-    .filter(Boolean)
-  const out = []
-  for (const line of lines) {
-    // Accept "front|back" or "front - back" or tab-separated
-    let [front, back] = line.split('|')
-    if (back === undefined) [front, back] = line.split('\t')
-    if (back === undefined) [front, back] = line.split(' - ')
-    if (back === undefined) {
-      // if no separator, use whole line as front
-      front = line
-      back = ''
-    }
-    out.push({ front: front.trim(), back: (back || '').trim() })
-  }
-  return out
 }
 
 function saveCardsAndExport() {
