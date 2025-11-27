@@ -66,6 +66,78 @@
                     <q-btn color="primary" outline label="Append" @click="appendGenerated" />
                   </q-card-actions>
                 </q-card>
+                <q-card flat bordered class="q-pa-md">
+                  <q-card-section class="text-h6"> Generate Flashcards From Table </q-card-section>
+                  <q-card-section>
+                    <q-input
+                      v-model="excelPaste"
+                      type="textarea"
+                      filled
+                      autogrow
+                      label="Paste rows from Excel (Front | Back)"
+                      placeholder="Copy rows from Excel and paste here..."
+                      @paste="handleExcelPaste"
+                    />
+                  </q-card-section>
+                  <q-card-section style="max-height: 600px; overflow-y: auto">
+                    <q-table
+                      :rows="tableRows"
+                      :columns="columns"
+                      row-key="id"
+                      flat
+                      bordered
+                      hide-bottom
+                      separator="cell"
+                    >
+                      <template #body-cell-front="props">
+                        <q-td>
+                          <q-input v-model="props.row.front" dense filled placeholder="Front" />
+                        </q-td>
+                      </template>
+                      <template #body-cell-back="props">
+                        <q-td>
+                          <q-input v-model="props.row.back" dense filled placeholder="Back" />
+                        </q-td>
+                      </template>
+                      <template #body-cell-actions="props">
+                        <q-td>
+                          <q-btn
+                            dense
+                            flat
+                            round
+                            icon="delete"
+                            color="negative"
+                            @click="deleteRow(props.row.id)"
+                          />
+                        </q-td>
+                      </template>
+                    </q-table>
+                    <div class="q-mt-sm">
+                      <q-btn color="primary" flat icon="add" label="Add Row" @click="addRow" />
+                    </div>
+                  </q-card-section>
+                  <q-card-actions align="right" class="q-gutter-sm">
+                    <q-btn color="primary" label="Generate" @click="generateFromTable" />
+                    <q-btn color="primary" outline label="Append" @click="appendFromTable" />
+                  </q-card-actions>
+                </q-card>
+                <q-card>
+                  <q-btn
+                    color="primary"
+                    icon="upload"
+                    label="Upload Excel"
+                    @click="triggerFile"
+                    flat
+                  />
+
+                  <input
+                    type="file"
+                    ref="excelFileInput"
+                    accept=".xlsx,.xls"
+                    style="display: none"
+                    @change="handleExcelFile"
+                  />
+                </q-card>
               </div>
             </q-carousel-slide>
             <q-carousel-slide name="List">
@@ -222,6 +294,43 @@
         </q-card-section>
       </q-card>
     </q-dialog>
+    <q-dialog v-model="columnDialog">
+      <q-card style="min-width: 350px">
+        <q-card-section>
+          <div class="text-h6">Select Columns</div>
+          <div>Choose column for Front and Back</div>
+        </q-card-section>
+
+        <q-card-section class="q-gutter-md">
+          <!-- FRONT -->
+          <q-select
+            v-model="frontCol"
+            :options="columnOptions"
+            label="Front Column"
+            outlined
+            dense
+            emit-value
+            map-options
+          />
+
+          <!-- BACK -->
+          <q-select
+            v-model="backCol"
+            :options="columnOptions"
+            label="Back Column"
+            outlined
+            dense
+            emit-value
+            map-options
+          />
+        </q-card-section>
+
+        <q-card-actions align="right">
+          <q-btn flat label="Cancel" v-close-popup />
+          <q-btn flat label="OK" color="primary" @click="confirmColumnSelection" />
+        </q-card-actions>
+      </q-card>
+    </q-dialog>
   </q-page>
 </template>
 
@@ -229,6 +338,7 @@
 import { ref, computed, watch, onMounted, onBeforeUnmount } from 'vue'
 import { useRouter, useRoute } from 'vue-router'
 import { useQuasar } from 'quasar'
+import * as XLSX from 'xlsx'
 import { useCharacterStore } from 'src/stores/characterStore'
 import ImportExportMixin from 'src/mixins/import-export-mixin.js'
 import { loadCharacters, showRadicals } from 'src/api/character'
@@ -240,11 +350,15 @@ const route = useRoute()
 const $q = useQuasar()
 
 const STORAGE_KEY = 'flashcards.v1'
-
+const excelFileInput = ref(null)
+const excelData = ref([]) // parsed Excel rows
+const excelColumns = ref([]) // column names from Excel
+const excelColumnOptions = ref([]) // Quasar select-friendly options
 const flashcards = ref(loadFromStorage()) || []
 const newFront = ref('')
 const newBack = ref('')
 const generateText = ref('')
+const excelPaste = ref('')
 const query = ref('')
 const activeId = ref(flashcards.value.length ? flashcards.value[0].id : null)
 const flipped = ref(false)
@@ -252,6 +366,16 @@ const slide = route.params.id ? ref('View') : ref('List')
 const editing = ref(false)
 const editDraft = ref({ id: null, front: '', back: '' })
 const selectedIds = ref([])
+const tableRows = ref([{ id: uid(), front: '', back: '' }])
+const columns = [
+  { name: 'front', label: 'Front', field: 'front', align: 'left' },
+  { name: 'back', label: 'Back', field: 'back', align: 'left' },
+  { name: 'actions', label: '', field: 'actions', align: 'center' },
+]
+const columnDialog = ref(false)
+const frontCol = ref(null)
+const backCol = ref(null)
+const columnOptions = ref([]) // your [{label, value}, ...]
 
 onMounted(() => {
   store.setFlashcards()
@@ -261,6 +385,133 @@ onMounted(() => {
 onBeforeUnmount(() => {
   window.removeEventListener('keydown', handleArrow)
 })
+function addRow() {
+  tableRows.value.push({ id: uid(), front: '', back: '' })
+}
+function deleteRow(id) {
+  tableRows.value = tableRows.value.filter((r) => r.id !== id)
+}
+function triggerFile() {
+  excelFileInput.value.click()
+}
+
+function handleExcelFile(e) {
+  const file = e.target.files[0]
+  if (!file) return
+
+  const reader = new FileReader()
+  reader.onload = (evt) => {
+    const data = new Uint8Array(evt.target.result)
+    const workbook = XLSX.read(data, { type: 'array' })
+
+    const sheet = workbook.Sheets[workbook.SheetNames[0]]
+    const json = XLSX.utils.sheet_to_json(sheet, { header: 1 })
+
+    excelColumns.value = json[0] // ["Simplified", "Traditional", "Pinyin", "English"]
+    excelData.value = json.slice(1)
+
+    excelColumnOptions.value = json[0].map((h) => ({
+      label: String(h),
+      value: String(h),
+    }))
+
+    askColumnSelection()
+  }
+
+  reader.readAsArrayBuffer(file)
+}
+
+function askColumnSelection() {
+  columnOptions.value = excelColumns.value.map((h) => ({
+    label: String(h),
+    value: String(h),
+  }))
+
+  columnDialog.value = true
+}
+function confirmColumnSelection() {
+  if (!frontCol.value || !backCol.value) {
+    $q.notify({ type: 'warning', message: 'Please select both columns' })
+    return
+  }
+
+  createFlashcardsFromExcel(frontCol.value, backCol.value)
+  columnDialog.value = false
+}
+
+function createFlashcardsFromExcel(frontCol, backCol) {
+  const frontIndex = excelColumns.value.indexOf(frontCol)
+  const backIndex = excelColumns.value.indexOf(backCol)
+
+  if (frontIndex === -1) return
+  if (backIndex === -1) return
+
+  const list = excelData.value
+    .map((row) => ({
+      id: uid(),
+      createdAt: Date.now(),
+      front: String(row[frontIndex] || '').trim(),
+      back: String(row[backIndex] || '').trim(),
+    }))
+    .filter((r) => r.front !== '')
+
+  flashcards.value = list
+  activeId.value = list.length ? list[0].id : null
+
+  $q.notify({
+    type: 'positive',
+    message: `Imported ${list.length} flashcards`,
+  })
+}
+
+function handleExcelPaste() {
+  setTimeout(() => {
+    convertExcelToRows(excelPaste.value)
+    excelPaste.value = ''
+  }, 30)
+}
+function convertExcelToRows(text) {
+  if (!text.trim()) return
+
+  const lines = text
+    .split(/\r?\n/)
+    .map((l) => l.trim())
+    .filter(Boolean)
+  for (const line of lines) {
+    const [front, back] = line.split('\t') // Excel uses TAB separator
+    tableRows.value.push({
+      id: uid(),
+      front: (front || '').trim(),
+      back: (back || '').trim(),
+    })
+  }
+}
+function generateFromTable() {
+  const list = tableRows.value
+    .filter((r) => r.front.trim() !== '')
+    .map((r) => ({
+      id: uid(),
+      createdAt: Date.now(),
+      front: r.front.trim(),
+      back: r.back.trim(),
+    }))
+  if (!list.length) return
+  flashcards.value = list
+  activeId.value = flashcards.value[0].id
+}
+function appendFromTable() {
+  const list = tableRows.value
+    .filter((r) => r.front.trim() !== '')
+    .map((r) => ({
+      id: uid(),
+      createdAt: Date.now(),
+      front: r.front.trim(),
+      back: r.back.trim(),
+    }))
+  if (!list.length) return
+  flashcards.value = list.concat(flashcards.value)
+  activeId.value = list[0].id
+}
 
 function handleArrow(e) {
   if (e.key === 'ArrowLeft') {
