@@ -21,7 +21,7 @@ export default function useFileMixin() {
   const activeId = ref(null)
 
   const exportFile = (data) => {
-    const filenameInput = ref('')
+    const filenameInput = ref('MandarinDictionary')
 
     $q.dialog({
       title: 'Export File',
@@ -32,9 +32,10 @@ export default function useFileMixin() {
       },
       cancel: true,
       persistent: true,
-    }).onOk((filename) => {
-      const finalName = filename.endsWith('.json') ? filename : filename + '.json'
-      const jsonStr = JSON.stringify(data, null, 2)
+    }).onOk((inputName) => {
+      const name = inputName?.trim() || 'MandarinDictionary'
+      const finalName = name.endsWith('.json') ? name : name + '.json'
+      const jsonStr = JSON.stringify(data ? data : characters.value, null, 2)
       const blob = new Blob([jsonStr], { type: 'application/json' })
       const url = URL.createObjectURL(blob)
 
@@ -46,8 +47,8 @@ export default function useFileMixin() {
       URL.revokeObjectURL(url)
       const newFile = {
         name: finalName,
-        filename,
-        path: '/src/data/' + finalName,
+        filename: name,
+        path: 'src/data/' + finalName,
         createdAt: Date.now(),
       }
       store.setFlashcards(newFile)

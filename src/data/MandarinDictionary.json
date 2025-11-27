@@ -1,37 +1,36 @@
 [
   {
-    "id": null,
+    "id": "mih17deaf2utnspi7",
     "index": 215,
     "symbol": "菜",
     "pinyin": "cài",
-    "meaning": "<p data-start=\"111\" data-end=\"125\"><strong data-start=\"111\" data-end=\"123\">Meaning:</strong></p>\n<ol data-start=\"128\" data-end=\"216\">\n<li data-start=\"128\" data-end=\"150\">\n<p data-start=\"131\" data-end=\"150\">Vegetable, greens</p>\n</li>\n<li data-start=\"153\" data-end=\"185\">\n<p data-start=\"156\" data-end=\"185\">Dish (a prepared food item)</p>\n</li>\n<li data-start=\"188\" data-end=\"216\">\n<p data-start=\"191\" data-end=\"216\">Cuisine or type of food</p></li></ol>",
-    "radical": "艹 (cǎo) — “grass” or “plant” radical, often found in characters related to plants or vegetation.   采 (cǎi) means “to pick” or “to gather.”",
-    "phonetic": "",
-    "notes": "",
+    "meaning": "1. vegetable  2. dish / course of a meal  3. cuisine",
+    "radical": "<div><strong data-start=\"397\" data-end=\"402\">菜</strong> is a <strong data-start=\"408\" data-end=\"431\">pictophonetic (形声字)</strong> character.<br><strong data-start=\"448\" data-end=\"459\">Radical<br></strong><strong data-start=\"462\" data-end=\"473\">艹 (草字头)</strong> on top → relates to <strong data-start=\"494\" data-end=\"523\">plants, grass, vegetables<br></strong><strong data-start=\"528\" data-end=\"539\">采 (cǎi)</strong> on bottom → gives <strong data-start=\"558\" data-end=\"567\">sound</strong>, originally meaning “to pick”<br><strong data-start=\"603\" data-end=\"620\">Original idea<br></strong>Combining:<br><strong data-start=\"634\" data-end=\"639\">艹</strong> = “plant”<br><strong data-start=\"652\" data-end=\"657\">采</strong> = “to pick”<br>→ <strong data-start=\"673\" data-end=\"711\">vegetables or plants that you pick</strong> → <em data-start=\"714\" data-end=\"717\">菜<br></em>This matches the meaning very directly.</div>\n\n\n\n\n\n\n",
+    "notes": "<li data-start=\"1140\" data-end=\"1177\"><div><strong data-start=\"1142\" data-end=\"1153\">采 (cǎi)</strong> → root component of 菜<br><strong data-start=\"1180\" data-end=\"1191\">菜 (cài)</strong> → derived meaning “vegetable”</div>\n</li>\n<li data-start=\"1178\" data-end=\"1221\"><p data-start=\"1180\" data-end=\"1221\"><br></p></li>",
     "tones": [
       {
         "label": "1st Tone (High & Flat)",
-        "word": "",
-        "pinyin": "",
-        "meaning": ""
+        "word": "猜",
+        "pinyin": "cāi",
+        "meaning": "to guess"
       },
       {
         "label": "2nd Tone (Rising)",
-        "word": "",
-        "pinyin": "",
-        "meaning": ""
+        "word": "才",
+        "pinyin": "cái",
+        "meaning": "talent; just now"
       },
       {
         "label": "3rd Tone (Falling & Rising)",
-        "word": "",
-        "pinyin": "",
-        "meaning": ""
+        "word": "采 / 彩",
+        "pinyin": "cǎi",
+        "meaning": "to pick / color"
       },
       {
         "label": "4th Tone (Sharp Falling)",
-        "word": "",
-        "pinyin": "",
-        "meaning": ""
+        "word": "菜",
+        "pinyin": "cài",
+        "meaning": "vegetable; dish"
       }
     ],
     "examples": [
@@ -39,6 +38,58 @@
         "word": "青菜",
         "pinyin": "qīngcài",
         "meaning": "green vegetables"
+      },
+      {
+        "word": "蔬菜",
+        "pinyin": "shūcài",
+        "meaning": "vegetables"
+      },
+      {
+        "word": "白菜",
+        "pinyin": "báicài",
+        "meaning": "Chinese cabbage"
+      },
+      {
+        "word": "菜市场",
+        "pinyin": "càishìchǎng",
+        "meaning": "food market"
+      },
+      {
+        "word": "菜单",
+        "pinyin": "càidān",
+        "meaning": "menu"
+      },
+      {
+        "word": "家常菜",
+        "pinyin": "jiāchángcài",
+        "meaning": "home-style dishes"
+      },
+      {
+        "word": "素菜",
+        "pinyin": "sùcài",
+        "meaning": "vegetarian dishes"
+      },
+      {
+        "word": "菜鸟",
+        "pinyin": "càiniǎo",
+        "meaning": "slang-newbie"
+      },
+      {
+        "word": "我很菜",
+        "pinyin": "wǒ hěn cài",
+        "meaning": "slang-I’m terrible at this"
+      },
+      {
+        "word": "太菜了",
+        "pinyin": "tài cài le!",
+        "meaning": "So bad / so weak!"
+      }
+    ],
+    "similars": [
+      {
+        "word": "",
+        "pinyin": "",
+        "meaning": ""
       }
     ]
   },
@@ -250,13 +301,12 @@
     ]
   },
   {
-    "id": null,
+    "id": "mihhxek1q4lhw1eb6",
     "index": 220,
     "symbol": "人",
     "pinyin": "rén",
     "meaning": "person",
-    "radical": "人",
-    "phonetic": "",
+    "radical": "<div><strong data-start=\"1048\" data-end=\"1059\">Radical<br></strong><strong data-start=\"1062\" data-end=\"1073\">人 (rén)</strong> itself is also a <strong data-start=\"1091\" data-end=\"1102\">radical</strong>.<br>When used as a radical on the left side, it becomes <strong data-start=\"1158\" data-end=\"1163\">亻</strong> (called 偏旁 “person-side radical”).<br><strong data-start=\"1204\" data-end=\"1217\">Structure<br></strong><strong data-start=\"1220\" data-end=\"1233\">2 strokes<br></strong>Stroke order:<br>Left falling stroke<br>Right falling stroke<br>Structure type: <strong data-start=\"1325\" data-end=\"1345\">single-component</strong> character (独体字)</div>\n\n\n",
     "notes": "",
     "tones": [
       {
@@ -310,13 +360,11 @@
     ]
   },
   {
-    "id": null,
     "index": 221,
     "symbol": "宀",
     "pinyin": "mián",
     "meaning": "roof, house",
     "radical": "宀",
-    "phonetic": "",
     "notes": "",
     "tones": [
       {
@@ -359,6 +407,13 @@
         "word": "客",
         "pinyin": "kè",
         "meaning": "guest"
+      }
+    ],
+    "similars": [
+      {
+        "word": "",
+        "pinyin": "",
+        "meaning": ""
       }
     ]
   },
@@ -579,14 +634,13 @@
     ]
   },
   {
-    "id": null,
+    "id": "mihhjeciz5ftkmngj",
     "index": 225,
     "symbol": "城",
     "pinyin": "chéng",
-    "meaning": "<div><strong data-start=\"95\" data-end=\"118\"><font size=\"3\">Meaning &amp; Origin<br></font></strong><strong data-start=\"119\" data-end=\"124\">城</strong> means <strong data-start=\"131\" data-end=\"139\">city</strong>, <strong data-start=\"141\" data-end=\"149\">town</strong>, or <strong data-start=\"154\" data-end=\"183\">city wall / fortification</strong>.<br>\nIt originally referred to the <strong data-start=\"217\" data-end=\"255\">walls built to protect settlements</strong> in ancient China.<br><strong data-start=\"279\" data-end=\"311\">Origin (Character Etymology)<br></strong><strong data-start=\"314\" data-end=\"347\">Phono-semantic compound (形声字)<br></strong><strong data-start=\"354\" data-end=\"359\">土</strong> (earth, soil) = semantic component → city walls made of packed earth<br><strong data-start=\"435\" data-end=\"440\">成</strong> (chéng, to complete) = phonetic component → gives pronunciation<br>So the symbol literally conveys <strong data-start=\"540\" data-end=\"598\">“earth that forms a completed structure → city walls.”</strong></div>\n\n\n\n",
-    "radical": "土 (earth)          This radical appears in many characters related to earth, place, buildings, such as:  地 (dì) — earth  址 (zhǐ) — site  堡 (bǎo) — fort",
-    "phonetic": "成 (This is a typical semantic–phonetic compound.)",
-    "notes": "城 is a phono-semantic Chinese character meaning \"city\" or \"city wall.\" It combines 土 (earth) for meaning and 成 (chéng) for sound. Pronounced chéng (rising tone), it forms many common words related to cities and urban areas.",
+    "meaning": "city, town, or city wall / fortification ",
+    "radical": "<div><strong data-start=\"95\" data-end=\"118\">Meaning &amp; Origin<br></strong><div><strong data-start=\"119\" data-end=\"124\">城</strong> means <strong data-start=\"131\" data-end=\"139\">city</strong>, <strong data-start=\"141\" data-end=\"149\">town</strong>, or <strong data-start=\"154\" data-end=\"183\">city wall / fortification</strong>.<br>\nIt originally referred to the <strong data-start=\"217\" data-end=\"255\">walls built to protect settlements</strong> in ancient China.<br><strong data-start=\"279\" data-end=\"311\">Origin (Character Etymology)</strong><br><strong data-start=\"314\" data-end=\"347\">Phono-semantic compound (形声字)</strong><br><strong data-start=\"354\" data-end=\"359\">土</strong> (earth, soil) = semantic component → city walls made of packed earth<br><strong data-start=\"435\" data-end=\"440\">成</strong> (chéng, to complete) = phonetic component → gives pronunciation<br>So the symbol literally conveys <strong data-start=\"540\" data-end=\"598\">“earth that forms a completed structure → city walls.”<br></strong><strong data-start=\"1164\" data-end=\"1178\"><br></strong><strong data-start=\"1181\" data-end=\"1193\">Radical:</strong> <strong data-start=\"1194\" data-end=\"1199\">土</strong> (earth)<br>\nThis radical appears in many characters related to <strong data-start=\"1263\" data-end=\"1290\">earth, place, buildings</strong>, such as:<br>地 (dì) — earth<br>址 (zhǐ) — site<br>堡 (bǎo) — fort</div><div><br><strong data-start=\"1367\" data-end=\"1397\">Structure of the Symbol</strong><br><strong data-start=\"1400\" data-end=\"1431\">Left-right structure (左右结构)</strong><br>Left: <strong data-start=\"1442\" data-end=\"1447\">土</strong> → meaning component (earth, soil)<br>Right: <strong data-start=\"1493\" data-end=\"1498\">成</strong> → phonetic component<br>This is a typical <strong data-start=\"1539\" data-end=\"1569\">semantic–phonetic compound</strong>.</div></div><div><br></div><div><br></div>",
+    "notes": "<strong data-start=\"1824\" data-end=\"1829\">城</strong> is a phono-semantic Chinese character meaning \"city\" or \"city wall.\"<br data-start=\"1898\" data-end=\"1901\">\nIt combines <strong data-start=\"1913\" data-end=\"1926\">土 (earth)</strong> for meaning and <strong data-start=\"1943\" data-end=\"1956\">成 (chéng)</strong> for sound.<br data-start=\"1967\" data-end=\"1970\">\nPronounced <strong data-start=\"1981\" data-end=\"2004\">chéng (rising tone)</strong>, it forms many common words related to cities and urban areas.",
     "tones": [
       {
         "label": "1st Tone (High & Flat)",
@@ -638,6 +692,13 @@
         "word": "城镇",
         "pinyin": "chéng zhèn",
         "meaning": "towns and cities"
+      }
+    ],
+    "similars": [
+      {
+        "word": "",
+        "pinyin": "",
+        "meaning": ""
       }
     ]
   },
@@ -818,13 +879,11 @@
     ]
   },
   {
-    "id": null,
     "index": 229,
     "symbol": "力",
     "pinyin": "lì",
     "meaning": "<strong data-start=\"101\" data-end=\"106\">力</strong> means <strong data-start=\"113\" data-end=\"156\">strength, power, force, ability, effort</strong>.<br data-start=\"157\" data-end=\"160\">\nIt is often used both literally (physical strength) and metaphorically (ability, effort).",
     "radical": "力 (same as the character itself)",
-    "phonetic": "",
     "notes": "Often used as a suffix to indicate capability:  记忆力 — memory ability  创造力 — creativity  影响力 — influence  Frequently appears in compound words related to energy, force, or effort.",
     "tones": [
       {
@@ -857,6 +916,13 @@
         "word": "力气",
         "pinyin": "lìqi",
         "meaning": "physical strength"
+      }
+    ],
+    "similars": [
+      {
+        "word": "",
+        "pinyin": "",
+        "meaning": ""
       }
     ]
   },

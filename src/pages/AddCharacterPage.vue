@@ -288,7 +288,7 @@ async function saveCharacter() {
   const index = allChars.findIndex((c) => c.symbol === symbol.value)
 
   const charData = {
-    id: id.value || uniqueId(),
+    id: id.value ? id.value : uniqueId(),
     index: index >= 214 ? index : index + 215,
     symbol: symbol.value,
     pinyin: pinyin.value,
