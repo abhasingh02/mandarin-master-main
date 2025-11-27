@@ -15,10 +15,6 @@
                 <q-btn flat round dense icon="style" />
                 <q-item-section>Flashcard</q-item-section>
               </q-item>
-              <q-item clickable @click="triggerImport()">
-                <q-btn flat round dense icon="upload" />
-                <q-item-section>Import</q-item-section>
-              </q-item>
               <q-item clickable @click="exportFile()">
                 <q-btn flat round dense icon="download" />
                 <q-item-section>Export</q-item-section>
@@ -76,7 +72,7 @@ import ImportExportMixin from '../mixins/import-export-mixin.js'
 const showLogoutDialog = ref(false)
 const router = useRouter()
 const $q = useQuasar()
-const { exportFile, triggerImport, exportToJSONBin } = ImportExportMixin()
+const { exportFile, exportToJSONBin } = ImportExportMixin()
 
 const SECRET_KEY = 'SUPER_SECRET_KEY_12345'
 

@@ -1,5 +1,5 @@
 // src/mixins/fileMixin.js
-import { ref, nextTick } from 'vue'
+import { ref } from 'vue'
 import { useQuasar } from 'quasar'
 import { loadCharacters, saveCharacters } from 'src/api/character'
 import { useCharacterStore } from 'src/stores/characterStore'
@@ -15,10 +15,7 @@ const localData = ref([]) // your local JSON data (can be any structure)
 
 export default function useFileMixin() {
   const $q = useQuasar()
-  const fileInput = ref(null)
   const characters = ref(loadCharacters())
-  const flashcards = ref(characters.value)
-  const activeId = ref(null)
 
   const exportFile = (data) => {
     const filenameInput = ref('MandarinDictionary')
@@ -54,75 +51,6 @@ export default function useFileMixin() {
       store.setFlashcards(newFile)
       $q.notify({ type: 'positive', message: `Exported as ${finalName}` })
     })
-  }
-
-  function importFile() {
-    const inp = document.createElement('input')
-    inp.type = 'file'
-    inp.accept = 'application/json'
-    inp.onchange = (e) => {
-      const file = e.target.files[0]
-      if (!file) return
-      const reader = new FileReader()
-      reader.onload = () => {
-        try {
-          const data = JSON.parse(reader.result)
-          if (!Array.isArray(data)) throw new Error('Invalid format')
-          const items = data.map((c) => ({
-            id: c.id || uid(),
-            front: c.symbol || '',
-            back: c.meaning || '',
-            pinyin: c.pinyin,
-            createdAt: Date.now(),
-          }))
-          flashcards.value = items
-          activeId.value = items[0]?.id || null
-        } catch (err) {
-          alert('Failed to import JSON: ' + err.message)
-        }
-      }
-      reader.readAsText(file)
-    }
-    inp.click()
-  }
-  function uid() {
-    return Date.now().toString(36) + Math.random().toString(36).slice(2, 8)
-  }
-  const triggerImport = async () => {
-    try {
-      await nextTick()
-      await nextTick()
-      if (fileInput.value) {
-        fileInput.value.click()
-        return
-      }
-      const el = document.getElementById('hidden-file-input')
-      console.log('el', el)
-
-      if (el) {
-        el.click()
-        return
-      }
-      console.warn('File input element not found; import canceled.')
-    } catch (err) {
-      console.error('Error when opening file picker:', err)
-    }
-  }
-  const handleFile = (e) => {
-    const file = e.target.files?.[0]
-    if (!file) return
-    const reader = new FileReader()
-    reader.onload = (ev) => {
-      try {
-        const data = JSON.parse(ev.target.result)
-        console.log('Imported JSON:', data)
-        saveCharacters(data)
-        loadCharacters()
-      } catch (err) {
-        console.log('err', err)
-      }
-    }
-    reader.readAsText(file)
   }
 
   const exportToJSONBin = async () => {
@@ -188,11 +116,7 @@ export default function useFileMixin() {
   }
 
   return {
-    fileInput,
     exportFile,
-    importFile,
-    triggerImport,
-    handleFile,
     exportToJSONBin,
     importFromJSONBin,
   }
