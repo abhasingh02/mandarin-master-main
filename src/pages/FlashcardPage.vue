@@ -420,38 +420,7 @@ function handleExcelFile(e) {
 
   reader.readAsArrayBuffer(file)
 }
-// function askColumnSelection() {
-//   const plainOptions = excelColumnOptions.value.map((o) => ({
-//     label: o.label,
-//     value: o.value,
-//   }))
 
-//   $q.dialog({
-//     title: 'Select Columns',
-//     message: 'Choose which columns to use:',
-//     options: {
-//       type: 'form',
-//       items: [
-//         {
-//           label: 'Front Column',
-//           type: 'select',
-//           model: 'front',
-//           options: plainOptions,
-//         },
-//         {
-//           label: 'Back Column',
-//           type: 'select',
-//           model: 'back',
-//           options: plainOptions,
-//         },
-//       ],
-//     },
-//     cancel: true,
-//     persistent: true,
-//   }).onOk((data) => {
-//     createFlashcardsFromExcel(data.front, data.back)
-//   })
-// }
 function askColumnSelection() {
   columnOptions.value = excelColumns.value.map((h) => ({
     label: String(h),
