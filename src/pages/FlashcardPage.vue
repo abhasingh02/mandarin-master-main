@@ -558,6 +558,14 @@ function handleArrow(e) {
   }
 }
 
+watch(selectedIds, () => {
+  if (selectedIds.value.length === filtered.value.length) {
+    selectAll.value = true
+  } else {
+    selectAll.value = false
+  }
+})
+
 watch(flashcards, (val) => saveToStorage(val), { deep: true })
 watch(slide, (val) => {
   if (val === 'List') {
