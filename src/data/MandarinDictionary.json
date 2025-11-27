@@ -418,14 +418,13 @@
     ]
   },
   {
-    "id": null,
+    "id": "mihjf6pwhsfgj46pb",
     "index": 222,
     "symbol": "姐",
     "pinyin": "jiě",
-    "meaning": "<li data-start=\"59\" data-end=\"137\"><p data-start=\"61\" data-end=\"137\">\"Older sister,” specifically <strong data-start=\"90\" data-end=\"134\">elder sister (sister older than oneself)</strong>.</p>\n</li>\n<li data-start=\"138\" data-end=\"242\">\n<p data-start=\"140\" data-end=\"242\">Used both literally (family) and metaphorically (informal: a woman slightly older / senior in status).</p></li>",
-    "radical": "女部 (“female/woman” radical) — common in words referring to women, femininity, family relations.",
-    "phonetic": "",
-    "notes": "",
+    "meaning": "elder sister",
+    "radical": "<div><strong data-start=\"42\" data-end=\"56\">Meaning<br></strong>“Older sister,” specifically <strong data-start=\"90\" data-end=\"134\">elder sister (sister older than oneself)</strong>.<br>Used both literally (family) and metaphorically (informal: a woman slightly older / senior in status).<br><strong data-start=\"244\" data-end=\"273\">Origin &amp; Etymology（字源）<br></strong>姐 is a <strong data-start=\"285\" data-end=\"312\">phono-semantic compound</strong>（形声字）.<br><strong data-start=\"323\" data-end=\"328\">女</strong> (woman/female) is the <strong data-start=\"351\" data-end=\"373\">semantic component</strong>.<br><strong data-start=\"379\" data-end=\"384\">且</strong> provides the <strong data-start=\"398\" data-end=\"407\">sound</strong> (qiě → jiě, sound-shift over time).<br>Early script forms show a woman and a sound component indicating relation/identity.<br><strong data-start=\"533\" data-end=\"547\">&nbsp;Radical<br></strong><strong data-start=\"552\" data-end=\"558\">女部</strong> (“female/woman” radical) — common in words referring to women, femininity, family relations.</div>\n\n\n\n\n",
+    "notes": "<div><strong data-start=\"1419\" data-end=\"1439\">Contrast with 妹:<br></strong><strong data-start=\"1444\" data-end=\"1464\">姐 (older sister)</strong> → jiě, 3rd tone<br><strong data-start=\"1485\" data-end=\"1507\">妹 (younger sister)</strong> → mèi, 4th tone<br><strong data-start=\"1527\" data-end=\"1559\">7. Grammar Notes / Particles<br></strong><strong data-start=\"1564\" data-end=\"1569\">姐</strong> itself is <strong data-start=\"1580\" data-end=\"1598\">not a particle</strong>; it is a noun.<br>Often appears doubled as <strong data-start=\"1643\" data-end=\"1649\">姐姐</strong>, which is more natural in spoken Chinese.</div>\n\n\n",
     "tones": [
       {
         "label": "1st Tone (High & Flat)",
@@ -441,9 +440,9 @@
       },
       {
         "label": "3rd Tone (Falling & Rising)",
-        "word": "",
-        "pinyin": "",
-        "meaning": ""
+        "word": "解",
+        "pinyin": "jiě",
+        "meaning": "to loosen, solve, understand"
       },
       {
         "label": "4th Tone (Sharp Falling)",
@@ -472,6 +471,23 @@
         "word": "小姐",
         "pinyin": "xiǎojiě",
         "meaning": "young lady (polite), also used in modern Chinese with more nuanced meanings depending on region"
+      }
+    ],
+    "similars": [
+      {
+        "word": "妹",
+        "pinyin": "mèi",
+        "meaning": "younger sister"
+      },
+      {
+        "word": "姑",
+        "pinyin": "gū",
+        "meaning": "paternal aunt"
+      },
+      {
+        "word": "姨",
+        "pinyin": "yí",
+        "meaning": "maternal aunt"
       }
     ]
   },
