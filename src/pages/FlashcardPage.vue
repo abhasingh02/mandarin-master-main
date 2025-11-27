@@ -221,15 +221,6 @@
                       />
                       <q-btn
                         size="sm"
-                        color="negative"
-                        class="col-auto"
-                        label="Delete All"
-                        @click="clearAll"
-                      />
-
-                      <!-- VIEW BUTTON -->
-                      <q-btn
-                        size="sm"
                         color="positive"
                         class="col-auto"
                         label="View"
@@ -631,27 +622,50 @@ function toggleSelectAll() {
 }
 
 function deleteSelected() {
-  $q.dialog({
-    title: 'Confirm Delete',
-    message: selectedIds.value.length > 1 ? 'Delete these cards?' : 'Delete this card?',
-    ok: { label: 'Delete', color: 'negative' },
-    cancel: { label: 'Cancel' },
-    persistent: true,
-  }).onOk(() => {
-    selectedIds.value.forEach((id) => {
-      const idx = flashcards.value.findIndex((c) => c.id === id)
-      if (idx !== -1) {
-        flashcards.value.splice(idx, 1)
-
-        // If deleted card was active, set next active card (or null)
-        if (activeId.value === id) {
-          activeId.value = flashcards.value.length ? flashcards.value[0].id : null
-        }
-      }
+  if (selectedIds.value.length === 0) {
+    $q.notify({ type: 'warning', message: 'No card selected to delete' })
+    return
+  } else if (selectedIds.value.length === filtered.value.length) {
+    $q.dialog({
+      title: 'Confirm Delete',
+      message: `Delete <span style="color: red; font-weight: bold;">ALL</span> flashcards? This cannot be undone.`,
+      html: true,
+      ok: {
+        label: 'Delete',
+        color: 'negative',
+      },
+      cancel: {
+        label: 'Cancel',
+      },
+      persistent: true,
+    }).onOk(() => {
+      flashcards.value = []
+      activeId.value = null
+      selectAll.value = false
     })
-    selectedIds.value = [] // Clear selected IDs after deletion
-  })
-  selectAll.value = false
+  } else {
+    $q.dialog({
+      title: 'Confirm Delete',
+      message: selectedIds.value.length + ' card(s) will be deleted. This cannot be undone.',
+      ok: { label: 'Delete', color: 'negative' },
+      cancel: { label: 'Cancel' },
+      persistent: true,
+    }).onOk(() => {
+      selectedIds.value.forEach((id) => {
+        const idx = flashcards.value.findIndex((c) => c.id === id)
+        if (idx !== -1) {
+          flashcards.value.splice(idx, 1)
+
+          // If deleted card was active, set next active card (or null)
+          if (activeId.value === id) {
+            activeId.value = flashcards.value.length ? flashcards.value[0].id : null
+          }
+        }
+      })
+      selectedIds.value = [] // Clear selected IDs after deletion
+      selectAll.value = false
+    })
+  }
 }
 
 function viewSelected() {
@@ -702,24 +716,7 @@ function clearInputs() {
   newFront.value = ''
   newBack.value = ''
 }
-function clearAll() {
-  $q.dialog({
-    title: 'Confirm Delete',
-    message: 'Delete ALL flashcards? This cannot be undone.',
-    ok: {
-      label: 'Delete',
-      color: 'negative',
-    },
-    cancel: {
-      label: 'Cancel',
-    },
-    persistent: true,
-  }).onOk(() => {
-    // user confirmed
-    flashcards.value = []
-    activeId.value = null
-  })
-}
+
 function generateFromText() {
   // Replace existing with generated
   const generated = parseGenerateText(generateText.value)
