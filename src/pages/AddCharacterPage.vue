@@ -19,7 +19,6 @@
         input-class="text-transparent"
         style="caret-color: transparent"
       />
-      <q-input v-model="phonetic" label="Phonetic Component" outlined />
       <q-input
         v-model="notes"
         label="Notes"
@@ -171,7 +170,6 @@ const inputType = ref('')
 const radical = ref('')
 const index = ref(null)
 const id = ref(null)
-const phonetic = ref('')
 const notes = ref('')
 const examples = ref([{ word: '', pinyin: '', meaning: '' }])
 const similars = ref([{ word: '', pinyin: '', meaning: '' }])
@@ -206,7 +204,6 @@ onMounted(() => {
       pinyin: '',
       meaning: '',
       radical: '',
-      phonetic: '',
       notes: '',
       id: null,
       index: null,
@@ -230,7 +227,6 @@ function fillForm(data) {
   pinyin.value = data.pinyin || ''
   meaning.value = data.meaning || ''
   radical.value = data.radical || ''
-  phonetic.value = data.phonetic || ''
   notes.value = data.notes || ''
   tones.value = (data.tones && JSON.parse(JSON.stringify(data.tones))) || [
     { label: '1st Tone (High & Flat)', word: '', pinyin: '', meaning: '' },
@@ -298,7 +294,6 @@ async function saveCharacter() {
     pinyin: pinyin.value,
     meaning: meaning.value,
     radical: radical.value,
-    phonetic: phonetic.value,
     notes: notes.value,
     tones: tones.value,
     examples: examples.value,
