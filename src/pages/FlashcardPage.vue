@@ -206,50 +206,53 @@
 
             <q-carousel-slide name="Edit">
               <div class="list-and-view q-gutter-md">
-                <q-card flat bordered class="list">
-                  <q-card-section>
-                    <div class="row items-center q-gutter-md">
-                      <!-- SEARCH INPUT -->
-                      <q-input
-                        v-model="query"
-                        filled
-                        class="col"
-                        dense
-                        clearable
-                        placeholder="Search front/back..."
-                        prefix="🔍"
-                      />
-                    </div>
-                  </q-card-section>
-                </q-card>
-              </div>
-              <div class="list-and-view q-gutter-md">
                 <q-card flat bordered class="list q-pa-sm">
+                  <q-card-section class="row items-center justify-between q-pa-sm bg-grey-2">
+                    <section class="col q-ml-lg text-purple items-center">
+                      <div class="text-h6">List ({{ filtered.length }})</div>
+                    </section>
+                    <section>
+                      <div class="col">
+                        <q-input
+                          v-model="query"
+                          filled
+                          dense
+                          clearable
+                          placeholder="Search front/back..."
+                          prefix="🔍"
+                        />
+                      </div>
+                    </section>
+                  </q-card-section>
                   <q-card-section
                     style="position: sticky; top: 0; z-index: 10"
                     class="row items-center justify-between q-pa-sm bg-grey-2"
                   >
-                    <q-checkbox
-                      v-model="selectAll"
-                      class="q-pl-md m-0"
-                      :val="filtered"
-                      dense
-                      @click="toggleSelectAll"
-                    />
-                    <div class="text-h6">List ({{ filtered.length }})</div>
-                    <q-btn
-                      size="sm"
-                      color="positive"
-                      class="col-auto"
-                      label="View"
-                      @click="viewSelected"
-                    />
-                    <q-btn
-                      size="sm"
-                      color="negative"
-                      label="Delete Selected"
-                      @click.stop="deleteSelected"
-                    />
+                    <div class="row items-center">
+                      <q-checkbox
+                        v-model="selectAll"
+                        class="q-mx-md"
+                        :val="filtered"
+                        dense
+                        @click="toggleSelectAll"
+                      />
+                    </div>
+                    <div v-if="selectAll">All cards selected</div>
+                    <div>
+                      <q-btn
+                        size="sm"
+                        color="positive"
+                        class="col q-mx-lg"
+                        label="View"
+                        @click="viewSelected"
+                      />
+                      <q-btn
+                        size="sm"
+                        color="negative"
+                        label="Delete Selected"
+                        @click.stop="deleteSelected"
+                      />
+                    </div>
                   </q-card-section>
 
                   <q-list separator bordered>
