@@ -695,8 +695,14 @@ function saveCardsAndExport() {
       return rad || null
     })
     .filter(Boolean) // remove nulls if any
-  store.saveNewList(filteredData)
-  exportFile(filteredData)
+  if (!filteredData.length) {
+    $q.notify({ type: 'negative', color: 'red', message: 'No matching characters to save' })
+    return
+  } else {
+    store.saveNewList(filteredData)
+    exportFile(filteredData)
+    $q.notify({ type: 'positive', color: 'red', message: 'Saved' })
+  }
 }
 
 function openCard(selected) {
