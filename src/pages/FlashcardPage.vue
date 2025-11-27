@@ -16,9 +16,8 @@
         <div>
           <q-carousel animated v-model="slide" infinite height="60vh">
             <q-carousel-slide name="Create">
-              <div class="q-pa-md">
-                <!-- ADD FLASHCARD FORM -->
-                <q-card flat bordered class="q-pa-md q-mb-md">
+              <div>
+                <q-card flat bordered>
                   <q-card-section>
                     <q-btn class="q-mx-sm" color="accent" label="Open" @click="openCard" />
                     <q-btn
@@ -29,15 +28,14 @@
                       @click="saveCardsAndExport"
                     />
                   </q-card-section>
-                  <q-card-section class="text-h6"> Add Flashcard </q-card-section>
-
-                  <q-card-section class="row q-col-gutter-md">
+                  <q-card-section class="text-h6">Add Flashcard </q-card-section>
+                  <q-card-section>
                     <div class="col-12 col-sm-6">
-                      <q-input v-model="newFront" label="Front (term)" filled />
+                      <q-input v-model="newFront" label="Front (term)" filled bordered />
                     </div>
 
                     <div class="col-12 col-sm-6">
-                      <q-input v-model="newBack" label="Back (definition)" filled />
+                      <q-input v-model="newBack" label="Back (definition)" filled bordered />
                     </div>
                   </q-card-section>
 
@@ -46,7 +44,7 @@
                     <q-btn color="secondary" label="Clear" flat @click="clearInputs" />
                   </q-card-actions>
                 </q-card>
-                <q-card flat bordered class="q-pa-md">
+                <q-card flat bordered>
                   <q-card-section class="text-h6"> Generate Flashcards From Table </q-card-section>
                   <q-card-section>
                     <q-input
@@ -60,26 +58,23 @@
                     />
                   </q-card-section>
                   <q-card-actions align="right" class="q-gutter-sm">
+                    <q-btn
+                      color="primary"
+                      icon="upload"
+                      label="Upload Excel"
+                      @click="triggerFile"
+                      flat
+                    />
+                    <input
+                      type="file"
+                      ref="excelFileInput"
+                      accept=".xlsx,.xls"
+                      style="display: none"
+                      @change="handleExcelFile"
+                    />
                     <q-btn color="primary" label="Generate" @click="generateFromTable" />
                     <q-btn color="primary" outline label="Append" @click="appendFromTable" />
                   </q-card-actions>
-                </q-card>
-                <q-card>
-                  <q-btn
-                    color="primary"
-                    icon="upload"
-                    label="Upload Excel"
-                    @click="triggerFile"
-                    flat
-                  />
-
-                  <input
-                    type="file"
-                    ref="excelFileInput"
-                    accept=".xlsx,.xls"
-                    style="display: none"
-                    @change="handleExcelFile"
-                  />
                 </q-card>
               </div>
             </q-carousel-slide>
