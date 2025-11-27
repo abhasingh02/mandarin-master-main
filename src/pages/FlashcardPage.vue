@@ -219,13 +219,6 @@
                         placeholder="Search front/back..."
                         prefix="🔍"
                       />
-                      <q-btn
-                        size="sm"
-                        color="positive"
-                        class="col-auto"
-                        label="View"
-                        @click="viewSelected"
-                      />
                     </div>
                   </q-card-section>
                 </q-card>
@@ -244,7 +237,13 @@
                       @click="toggleSelectAll"
                     />
                     <div class="text-h6">List ({{ filtered.length }})</div>
-
+                    <q-btn
+                      size="sm"
+                      color="positive"
+                      class="col-auto"
+                      label="View"
+                      @click="viewSelected"
+                    />
                     <q-btn
                       size="sm"
                       color="negative"
