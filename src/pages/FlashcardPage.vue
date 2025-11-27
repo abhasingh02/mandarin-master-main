@@ -121,6 +121,23 @@
                     <q-btn color="primary" outline label="Append" @click="appendFromTable" />
                   </q-card-actions>
                 </q-card>
+                <q-card>
+                  <q-btn
+                    color="primary"
+                    icon="upload"
+                    label="Upload Excel"
+                    @click="triggerFile"
+                    flat
+                  />
+
+                  <input
+                    type="file"
+                    ref="excelFileInput"
+                    accept=".xlsx,.xls"
+                    style="display: none"
+                    @change="handleExcelFile"
+                  />
+                </q-card>
               </div>
             </q-carousel-slide>
             <q-carousel-slide name="List">
@@ -277,6 +294,43 @@
         </q-card-section>
       </q-card>
     </q-dialog>
+    <q-dialog v-model="columnDialog">
+      <q-card style="min-width: 350px">
+        <q-card-section>
+          <div class="text-h6">Select Columns</div>
+          <div>Choose column for Front and Back</div>
+        </q-card-section>
+
+        <q-card-section class="q-gutter-md">
+          <!-- FRONT -->
+          <q-select
+            v-model="frontCol"
+            :options="columnOptions"
+            label="Front Column"
+            outlined
+            dense
+            emit-value
+            map-options
+          />
+
+          <!-- BACK -->
+          <q-select
+            v-model="backCol"
+            :options="columnOptions"
+            label="Back Column"
+            outlined
+            dense
+            emit-value
+            map-options
+          />
+        </q-card-section>
+
+        <q-card-actions align="right">
+          <q-btn flat label="Cancel" v-close-popup />
+          <q-btn flat label="OK" color="primary" @click="confirmColumnSelection" />
+        </q-card-actions>
+      </q-card>
+    </q-dialog>
   </q-page>
 </template>
 
@@ -284,6 +338,7 @@
 import { ref, computed, watch, onMounted, onBeforeUnmount } from 'vue'
 import { useRouter, useRoute } from 'vue-router'
 import { useQuasar } from 'quasar'
+import * as XLSX from 'xlsx'
 import { useCharacterStore } from 'src/stores/characterStore'
 import ImportExportMixin from 'src/mixins/import-export-mixin.js'
 import { loadCharacters, showRadicals } from 'src/api/character'
@@ -295,7 +350,10 @@ const route = useRoute()
 const $q = useQuasar()
 
 const STORAGE_KEY = 'flashcards.v1'
-
+const excelFileInput = ref(null)
+const excelData = ref([]) // parsed Excel rows
+const excelColumns = ref([]) // column names from Excel
+const excelColumnOptions = ref([]) // Quasar select-friendly options
 const flashcards = ref(loadFromStorage()) || []
 const newFront = ref('')
 const newBack = ref('')
@@ -314,6 +372,11 @@ const columns = [
   { name: 'back', label: 'Back', field: 'back', align: 'left' },
   { name: 'actions', label: '', field: 'actions', align: 'center' },
 ]
+const columnDialog = ref(false)
+const frontCol = ref(null)
+const backCol = ref(null)
+const columnOptions = ref([]) // your [{label, value}, ...]
+
 onMounted(() => {
   store.setFlashcards()
   window.addEventListener('keydown', handleArrow)
@@ -328,6 +391,110 @@ function addRow() {
 function deleteRow(id) {
   tableRows.value = tableRows.value.filter((r) => r.id !== id)
 }
+function triggerFile() {
+  excelFileInput.value.click()
+}
+
+function handleExcelFile(e) {
+  const file = e.target.files[0]
+  if (!file) return
+
+  const reader = new FileReader()
+  reader.onload = (evt) => {
+    const data = new Uint8Array(evt.target.result)
+    const workbook = XLSX.read(data, { type: 'array' })
+
+    const sheet = workbook.Sheets[workbook.SheetNames[0]]
+    const json = XLSX.utils.sheet_to_json(sheet, { header: 1 })
+
+    excelColumns.value = json[0] // ["Simplified", "Traditional", "Pinyin", "English"]
+    excelData.value = json.slice(1)
+
+    excelColumnOptions.value = json[0].map((h) => ({
+      label: String(h),
+      value: String(h),
+    }))
+
+    askColumnSelection()
+  }
+
+  reader.readAsArrayBuffer(file)
+}
+// function askColumnSelection() {
+//   const plainOptions = excelColumnOptions.value.map((o) => ({
+//     label: o.label,
+//     value: o.value,
+//   }))
+
+//   $q.dialog({
+//     title: 'Select Columns',
+//     message: 'Choose which columns to use:',
+//     options: {
+//       type: 'form',
+//       items: [
+//         {
+//           label: 'Front Column',
+//           type: 'select',
+//           model: 'front',
+//           options: plainOptions,
+//         },
+//         {
+//           label: 'Back Column',
+//           type: 'select',
+//           model: 'back',
+//           options: plainOptions,
+//         },
+//       ],
+//     },
+//     cancel: true,
+//     persistent: true,
+//   }).onOk((data) => {
+//     createFlashcardsFromExcel(data.front, data.back)
+//   })
+// }
+function askColumnSelection() {
+  columnOptions.value = excelColumns.value.map((h) => ({
+    label: String(h),
+    value: String(h),
+  }))
+
+  columnDialog.value = true
+}
+function confirmColumnSelection() {
+  if (!frontCol.value || !backCol.value) {
+    $q.notify({ type: 'warning', message: 'Please select both columns' })
+    return
+  }
+
+  createFlashcardsFromExcel(frontCol.value, backCol.value)
+  columnDialog.value = false
+}
+
+function createFlashcardsFromExcel(frontCol, backCol) {
+  const frontIndex = excelColumns.value.indexOf(frontCol)
+  const backIndex = excelColumns.value.indexOf(backCol)
+
+  if (frontIndex === -1) return
+  if (backIndex === -1) return
+
+  const list = excelData.value
+    .map((row) => ({
+      id: uid(),
+      createdAt: Date.now(),
+      front: String(row[frontIndex] || '').trim(),
+      back: String(row[backIndex] || '').trim(),
+    }))
+    .filter((r) => r.front !== '')
+
+  flashcards.value = list
+  activeId.value = list.length ? list[0].id : null
+
+  $q.notify({
+    type: 'positive',
+    message: `Imported ${list.length} flashcards`,
+  })
+}
+
 function handleExcelPaste() {
   setTimeout(() => {
     convertExcelToRows(excelPaste.value)
