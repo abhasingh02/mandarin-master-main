@@ -23,12 +23,8 @@
           <div class="text-body1 q-mb-md" v-html="details.meaning"></div>
           <q-separator class="q-my-md" />
           <div>
-            <span class="text-bold"> Radical: </span>
+            <span class="text-bold"> Radical and Structure: </span>
             <div class="text-body1 q-mb-md" v-html="details.radical"></div>
-          </div>
-          <div>
-            <span class="text-bold"> Phonetic Component: </span>
-            <div class="text-body1 q-mb-md" v-html="details.phonetic"></div>
           </div>
 
           <q-separator class="q-my-md" />
