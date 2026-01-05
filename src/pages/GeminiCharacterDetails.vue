@@ -18,6 +18,7 @@
         />
 
         <div v-if="result" class="markdown-content q-mt-xl" v-html="parsedResult"></div>
+        <q-btn v-if="result.length > 0" @click="SaveDetails">Edit</q-btn>
       </q-card>
     </div>
   </q-page>
@@ -26,7 +27,11 @@
 <script setup>
 import { ref, computed } from 'vue'
 import { marked } from 'marked'
-import { fetchCharacterInfo } from 'src/services/dictionary'
+import { useRouter } from 'vue-router'
+import { useCharacterStore } from 'src/stores/characterStore'
+import { fetchCharacterInfo, fetchCharacterInfoJson } from 'src/services/dictionary'
+const router = useRouter()
+const store = useCharacterStore()
 
 const char = ref('')
 const result = ref('')
@@ -47,6 +52,23 @@ async function search() {
     result.value = 'Error fetching data. Check your API key and connection.'
   } finally {
     loading.value = false
+  }
+}
+
+async function SaveDetails() {
+  // Placeholder for save functionality
+  try {
+    await fetchCharacterInfoJson(char.value).then((data) => {
+      const charDetails = JSON.parse(data)
+      console.log('SaveDetails called with result:', charDetails)
+      store.setEditCharacter(charDetails)
+      router.push({
+        path: '/add',
+        query: { symbol: charDetails.symbol, editing: true },
+      })
+    })
+  } catch (error) {
+    console.log('Error saving character details:', error)
   }
 }
 </script>

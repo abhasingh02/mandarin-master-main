@@ -43,7 +43,67 @@ export async function fetchCharacterInfo(character) {
         temperature: 0.1,
       },
     })
-    console.log('response.text', response.text)
+    return response.text
+  } catch (error) {
+    console.error('API Error:', error)
+    return 'Error: Could not fetch data. Please check your connection.'
+  }
+}
+
+export async function fetchCharacterInfoJson(character) {
+  try {
+    const prompt = `Provide the Mandarin learning profile for the character: "${character}".
+  MANDATORY: All values must be in English.
+  For the 'tones' array, provide words that share the same base pinyin but different tones.
+  Example for '木' (mù): find words for 1st tone (mū), 2nd tone (mú), etc.
+  If a tone is extremely rare, leave those fields empty string.`
+
+    const response = await ai.models.generateContent({
+      model: 'gemini-2.5-flash-lite',
+      config: {
+        temperature: 0.1,
+        responseMimeType: 'application/json',
+        // We pass the structure as part of the config to enforce the JSON schema
+        responseJsonSchema: {
+          type: 'object',
+          properties: {
+            id: { type: 'null' },
+            index: { type: 'number' },
+            symbol: { type: 'string' },
+            pinyin: { type: 'string' },
+            meaning: { type: 'string' },
+            radical: { type: 'string' },
+            phonetic: { type: 'string' },
+            notes: { type: 'string' },
+            tones: {
+              type: 'array',
+              items: {
+                type: 'object',
+                properties: {
+                  label: { type: 'string' },
+                  word: { type: 'string' },
+                  pinyin: { type: 'string' },
+                  meaning: { type: 'string' },
+                },
+              },
+            },
+            examples: {
+              type: 'array',
+              items: {
+                type: 'object',
+                properties: {
+                  word: { type: 'string' },
+                  pinyin: { type: 'string' },
+                  meaning: { type: 'string' },
+                },
+              },
+            },
+          },
+        },
+      },
+      contents: prompt,
+    })
+    // console.log('response.text', JSON.parse(response.text))
 
     return response.text
   } catch (error) {
