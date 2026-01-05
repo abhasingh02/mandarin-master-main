@@ -1,4 +1,5 @@
 <template>
+  <q-spinner v-if="!result" size="50px" />
   <q-page class="flex flex-center q-pa-md">
     <div style="max-width: 500px; width: 100%">
       <q-card flat bordered class="q-pa-lg">
