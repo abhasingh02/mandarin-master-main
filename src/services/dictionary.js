@@ -52,18 +52,18 @@ export async function fetchCharacterInfo(character) {
 
 export async function fetchCharacterInfoJson(character) {
   try {
-    const prompt = `Provide the Mandarin learning profile for the character: "${character}".
-  MANDATORY: All values must be in English.
-  For the 'tones' array, provide words that share the same base pinyin but different tones.
-  Example for '木' (mù): find words for 1st tone (mū), 2nd tone (mú), etc.
-  If a tone is extremely rare, leave those fields empty string.`
+    const prompt = `Act as a Mandarin tutor for English speakers. Provide a learning profile for "${character}".
+  RULES:
+  - Language: All definitions and notes MUST be in English.
+  - Tones: Provide a word for each of the 4 tones if common words exist.
+  - Similars: Identify characters visually similar to "${character}".
+  - Examples: Provide common compound words using "${character}".`
 
     const response = await ai.models.generateContent({
       model: 'gemini-2.5-flash-lite',
       config: {
         temperature: 0.1,
         responseMimeType: 'application/json',
-        // We pass the structure as part of the config to enforce the JSON schema
         responseJsonSchema: {
           type: 'object',
           properties: {
@@ -72,15 +72,17 @@ export async function fetchCharacterInfoJson(character) {
             symbol: { type: 'string' },
             pinyin: { type: 'string' },
             meaning: { type: 'string' },
-            radical: { type: 'string' },
-            phonetic: { type: 'string' },
-            notes: { type: 'string' },
+            radical: {
+              type: 'string',
+              description: 'The radical and its English meaning/significance',
+            },
+            notes: { type: 'string', description: 'A brief summary or mnemonic for the character' },
             tones: {
               type: 'array',
               items: {
                 type: 'object',
                 properties: {
-                  label: { type: 'string' },
+                  label: { type: 'string', description: 'e.g., 1st Tone (High & Flat)' },
                   word: { type: 'string' },
                   pinyin: { type: 'string' },
                   meaning: { type: 'string' },
@@ -98,12 +100,32 @@ export async function fetchCharacterInfoJson(character) {
                 },
               },
             },
+            similars: {
+              type: 'array',
+              items: {
+                type: 'object',
+                properties: {
+                  word: { type: 'string' },
+                  pinyin: { type: 'string' },
+                  meaning: { type: 'string' },
+                },
+              },
+            },
           },
+          required: [
+            'symbol',
+            'pinyin',
+            'meaning',
+            'radical',
+            'tones',
+            'examples',
+            'similars',
+            'notes',
+          ],
         },
       },
       contents: prompt,
     })
-    // console.log('response.text', JSON.parse(response.text))
 
     return response.text
   } catch (error) {

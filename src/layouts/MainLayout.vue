@@ -23,10 +23,6 @@
                 <q-btn flat round dense icon="school" />
                 <q-item-section>Vocab Builder</q-item-section>
               </q-item>
-              <q-item clickable @click="routePage('/newchardetails')">
-                <q-btn flat round dense icon="school" />
-                <q-item-section>New character</q-item-section>
-              </q-item>
               <q-item clickable @click="exportToJSONBin()">
                 <q-btn flat round dense icon="sync" />
                 <q-item-section>Cloud</q-item-section>

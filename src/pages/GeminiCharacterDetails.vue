@@ -2,40 +2,36 @@
   <q-page class="flex flex-center q-pa-md">
     <div style="max-width: 500px; width: 100%">
       <q-card flat bordered class="q-pa-lg">
-        <q-input
-          v-model="char"
-          label="Enter Chinese Character"
-          outlined
-          @keyup.enter="search"
-          placeholder="e.g. 男"
-        />
-        <q-btn
-          label="Search"
-          color="primary"
-          @click="search"
-          class="full-width q-mt-md"
-          :loading="loading"
-        />
-
         <div v-if="result" class="markdown-content q-mt-xl" v-html="parsedResult"></div>
-        <q-btn v-if="result.length > 0" @click="SaveDetails">Edit</q-btn>
+        <q-btn v-if="result" @click="SaveDetails">Edit</q-btn>
       </q-card>
     </div>
   </q-page>
 </template>
 
 <script setup>
-import { ref, computed } from 'vue'
+import { ref, computed, onMounted } from 'vue'
 import { marked } from 'marked'
-import { useRouter } from 'vue-router'
+import { useRouter, useRoute } from 'vue-router'
 import { useCharacterStore } from 'src/stores/characterStore'
 import { fetchCharacterInfo, fetchCharacterInfoJson } from 'src/services/dictionary'
 const router = useRouter()
+const route = useRoute()
+
 const store = useCharacterStore()
 
 const char = ref('')
 const result = ref('')
 const loading = ref(false)
+
+onMounted(() => {
+  if (route.query.symbol) {
+    char.value = route.query.symbol
+    search()
+  }
+  // Optionally, you can pre-fill the character input for testing
+  // char.value = '男'
+})
 
 // This converts the raw Markdown text from Gemini into HTML
 const parsedResult = computed(() => {
@@ -50,6 +46,13 @@ async function search() {
   } catch (error) {
     console.error('API Error:', error)
     result.value = 'Error fetching data. Check your API key and connection.'
+    if (route.query.symbol) {
+      // If there was an error during initial load, clear the query param
+      router.push({
+        path: '/add',
+        query: { symbol: char.value, editing: false },
+      })
+    }
   } finally {
     loading.value = false
   }
