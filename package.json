@@ -15,10 +15,12 @@
     "postinstall": "quasar prepare"
   },
   "dependencies": {
+    "@google/genai": "^1.34.0",
     "@quasar/extras": "^1.16.4",
     "axios": "^1.13.2",
     "crypto-js": "^4.2.0",
     "file-saver": "^2.0.5",
+    "marked": "^17.0.1",
     "pinia": "^3.0.4",
     "quasar": "^2.16.0",
     "vue": "^3.5.22",
@@ -29,6 +31,7 @@
     "@electron/packager": "^18.4.4",
     "@eslint/js": "^9.14.0",
     "@quasar/app-vite": "^2.1.0",
+    "@quasar/quasar-app-extension-qmarkdown": "^2.0.5",
     "@vue/eslint-config-prettier": "^10.1.0",
     "autoprefixer": "^10.4.2",
     "electron": "^39.1.1",

@@ -46,6 +46,10 @@ const routes = [
         path: '/vocabulary',
         component: () => import('pages/VocabularyPage.vue'),
       },
+      {
+        path: '/newchardetails',
+        component: () => import('pages/GeminiCharacterDetails.vue'),
+      },
     ],
   },
 ]

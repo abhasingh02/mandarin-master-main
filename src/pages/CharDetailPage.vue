@@ -174,8 +174,8 @@ function loadCharacter(symbol) {
 function addSymbol() {
   showDialog.value = false
   router.push({
-    path: '/add',
-    query: { symbol: pendingChar.value, editing: false },
+    path: '/newchardetails',
+    query: { symbol: pendingChar.value },
   })
 }
 

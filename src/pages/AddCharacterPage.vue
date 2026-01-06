@@ -151,7 +151,7 @@
 <script setup>
 import { ref, onMounted, computed } from 'vue'
 import { useRouter, useRoute } from 'vue-router'
-import { addCharacter, updateCharacter, loadCharacters, uniqueId } from 'src/api/character'
+import { addCharacter, updateCharacter, loadCharacters, showRadicals } from 'src/api/character'
 import { useCharacterStore } from 'src/stores/characterStore'
 import { useQuasar } from 'quasar'
 const $q = useQuasar()
@@ -161,9 +161,11 @@ const store = useCharacterStore()
 const router = useRouter()
 const route = useRoute()
 const allChars = loadCharacters()
+const kangxiRadicals = showRadicals()
 
 // form fields
 const symbol = ref(route.query.symbol || '')
+const edited = ref(false)
 const pinyin = ref('')
 const meaning = ref('')
 const inputType = ref('')
@@ -171,6 +173,7 @@ const radical = ref('')
 const index = ref(null)
 const id = ref(null)
 const notes = ref('')
+const created = ref('')
 const examples = ref([{ word: '', pinyin: '', meaning: '' }])
 const similars = ref([{ word: '', pinyin: '', meaning: '' }])
 const tones = ref([
@@ -190,8 +193,16 @@ const data = store.editChar || store.getCharacter(route.query.symbol)
 onMounted(() => {
   // const edtiMode = route.query.editing === 'true' ? true : false
   if (isEditMode.value && data) {
-    console.log('data', data)
-
+    console.log(data.symbol, 'data', data)
+    if (data.edited === undefined) {
+      data.edited = false
+    }
+    if (!data.edited && !data.radical) {
+      router.push({
+        path: '/newchardetails',
+        query: { symbol: data.symbol },
+      })
+    }
     fillForm(data)
   } else if (route.query.symbol && !isEditMode.value) {
     fillForm({
@@ -201,12 +212,14 @@ onMounted(() => {
     // New character mode: ensure form is empty
     fillForm({
       symbol: '',
+      edited: false,
       pinyin: '',
       meaning: '',
       radical: '',
       notes: '',
       id: null,
       index: null,
+      created: Date.now(),
       tones: [
         { label: '1st Tone (High & Flat)', word: '', pinyin: '', meaning: '' },
         { label: '2nd Tone (Rising)', word: '', pinyin: '', meaning: '' },
@@ -224,10 +237,12 @@ function fillForm(data) {
   id.value = data.id || ''
   index.value = data.index || ''
   symbol.value = data.symbol || ''
+  edited.value = data.edited || false
   pinyin.value = data.pinyin || ''
   meaning.value = data.meaning || ''
   radical.value = data.radical || ''
   notes.value = data.notes || ''
+  created.value = data.created || Date.now()
   tones.value = (data.tones && JSON.parse(JSON.stringify(data.tones))) || [
     { label: '1st Tone (High & Flat)', word: '', pinyin: '', meaning: '' },
     { label: '2nd Tone (Rising)', word: '', pinyin: '', meaning: '' },
@@ -285,19 +300,31 @@ function removeSimilar(i) {
 }
 // Save
 async function saveCharacter() {
-  const index = allChars.findIndex((c) => c.symbol === symbol.value)
-
+  allChars.sort((a, b) => a.index - b.index)
+  const lastIndex = allChars[allChars.length - 3].index
+  let index
+  index = kangxiRadicals.findIndex((c) => c.symbol === symbol.value)
+  const isRadical = index !== -1
+  if (!isRadical) {
+    index = allChars.findIndex((c) => c.symbol === symbol.value)
+    if (index === -1) {
+      index = lastIndex + 1
+    }
+  }
   const charData = {
-    id: id.value ? id.value : uniqueId(),
-    index: index >= 214 ? index : index + 215,
+    id: id.value ? id.value : store.uniqueId(),
+    index: index,
     symbol: symbol.value,
+    isRadical: isRadical,
     pinyin: pinyin.value,
     meaning: meaning.value,
     radical: radical.value,
     notes: notes.value,
+    created: created.value ?? Date.now(),
     tones: tones.value,
     examples: examples.value,
     similars: similars.value,
+    edited: true,
   }
 
   if (route.query.symbol && route.query.editing) {
