@@ -1,8 +1,8 @@
 <template>
-  <q-spinner v-if="!result" size="50px" />
   <q-page class="flex flex-center q-pa-md">
     <div style="max-width: 500px; width: 100%">
       <q-card flat bordered class="q-pa-lg">
+        <q-spinner v-if="!result" size="50px" />
         <div v-if="result" class="markdown-content q-mt-xl" v-html="parsedResult"></div>
         <q-btn v-if="result" @click="SaveDetails">Edit</q-btn>
       </q-card>
@@ -65,6 +65,9 @@ async function SaveDetails() {
     await fetchCharacterInfoJson(char.value).then((data) => {
       const charDetails = JSON.parse(data)
       console.log('SaveDetails called with result:', charDetails)
+      charDetails.id = store.uniqueId()
+      charDetails.created = new Date().toISOString()
+      charDetails.edited = true
       store.setEditCharacter(charDetails)
       router.push({
         path: '/add',
