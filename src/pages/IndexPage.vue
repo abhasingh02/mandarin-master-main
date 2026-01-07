@@ -28,6 +28,7 @@
 import { useRouter } from 'vue-router'
 import { loadCharacters, showRadicals } from 'src/api/character'
 import NewCharDialog from 'src/components/NewCharDialog.vue'
+import { GoogleGenerativeAI } from '@google/generative-ai'
 import { ref } from 'vue'
 import { useQuasar } from 'quasar'
 
@@ -42,6 +43,7 @@ export default {
     const characters = ref(loadCharacters())
     const radicals = ref(showRadicals())
     const showDialog = ref(false)
+    const isTranslating = ref(false)
     const goToAllSymbols = (data) => {
       router.push({ name: 'all-symbols', query: { kangxi: data } })
     }
@@ -88,19 +90,47 @@ export default {
       })
     }
 
-    const searchSymbol = () => {
-      const trimmed = (search.value || '').trim()
+    const searchSymbol = async () => {
+      let trimmed = (search.value || '').trim()
       if (!trimmed) return
+
+      // 1. Check if input is English (Latin characters)
+      const isEnglish = /^[A-Za-z\s]+$/.test(trimmed)
+
+      if (isEnglish) {
+        isTranslating.value = true
+        try {
+          // Setup Gemini (Replace with your actual API key)
+          const genAI = new GoogleGenerativeAI('AIzaSyCjCMY6zFDRHaqHF5Di9x71HD69NL31bAM')
+          const model = genAI.getGenerativeModel({ model: 'gemini-2.5-flash' })
+
+          const prompt = `Translate the English word "${trimmed}" into a single Chinese Hanzi character. Output ONLY the character, no pinyin, no explanation.`
+          const result = await model.generateContent(prompt)
+          const translatedChar = result.response.text().trim()
+
+          if (translatedChar) {
+            // Update the search value and proceed with the new character
+            search.value = translatedChar
+            trimmed = translatedChar
+          }
+        } catch (error) {
+          console.log('error', error)
+
+          $q.notify({ color: 'negative', message: 'Translation failed' })
+          return
+        } finally {
+          isTranslating.value = false
+        }
+      }
+
+      // 2. YOUR ORIGINAL LOGIC (Now using the translated or original Chinese symbol)
       const numberOfChars = trimmed.split('').map((ch) => ({ symbol: ch }))
-      console.log('numberOfChars', numberOfChars)
 
       const existed = []
       const newChars = []
 
-      // 🔁 loop for numberOfChars
       for (const item of numberOfChars) {
         const sym = item.symbol
-
         const existsInCharacters = characters.value.some((c) => c.symbol === sym)
         const existsInRadicals = radicals.value.some((r) => r.symbol === sym)
 
@@ -111,34 +141,34 @@ export default {
         }
       }
 
-      // If duplicates found → show in console and STOP
+      // 3. Handle Dialogs/Navigation
       if (numberOfChars.length > 1) {
-        console.log('more than one', trimmed)
         if (existed.length === numberOfChars.length) {
           $q.dialog({
             message: `These symbols already existed: ${existed.join(', ')}`,
             ok: true,
           })
         } else {
-          console.log('newChars', newChars)
-
           showAddButtons(newChars, existed)
         }
       } else if (numberOfChars.length === 1) {
-        console.log('Single character', trimmed)
         const match =
           characters.value.find((c) => c.symbol === trimmed) ||
           radicals.value.find((r) => r.symbol === trimmed)
 
-        if (match) goToDetail(trimmed)
-        else showDialog.value = true
+        if (match) {
+          goToDetail(trimmed)
+        } else {
+          // NEW SYMBOL CASE: Show your "Add New Symbol" dialog
+          showDialog.value = true
+        }
       }
     }
 
     const addSymbol = (addNew) => {
       const symbol = addNew || search.value.trim()
       showDialog.value = false
-      router.push({ path: '/add', query: { symbol } })
+      router.push({ path: '/newchardetails', query: { symbol } })
     }
 
     return {
