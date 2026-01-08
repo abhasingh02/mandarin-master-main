@@ -5,9 +5,9 @@
     </div>
     <h6 class="text-purple">Writing Symbol</h6>
 
-    <q-btn color="primary" class="q-ma-sm" @click="renderCharacter">Practice </q-btn>
+    <q-btn color="primary" class="q-ma-sm" @click="renderCharacter">Show </q-btn>
     <q-btn color="primary" class="q-ma-sm" @click="animateStroke">Animate </q-btn>
-    <q-btn color="primary" class="q-ma-sm" @click="quizUser">Quiz Me</q-btn>
+    <q-btn color="primary" class="q-ma-sm" @click="quizUser">Practice</q-btn>
     <div id="character-target" class="drawing-board"></div>
 
     <p v-if="message">{{ message }}</p>

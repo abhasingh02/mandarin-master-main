@@ -25,12 +25,16 @@
 </template>
 
 <script>
+import { ref } from 'vue'
+import { useQuasar } from 'quasar'
 import { useRouter } from 'vue-router'
+import { useCharacterStore } from 'src/stores/characterStore'
 import { loadCharacters, showRadicals } from 'src/api/character'
 import NewCharDialog from 'src/components/NewCharDialog.vue'
 import { GoogleGenerativeAI } from '@google/generative-ai'
-import { ref } from 'vue'
-import { useQuasar } from 'quasar'
+import { fetchCharacterInfoJson } from 'src/services/dictionary'
+
+const store = useCharacterStore()
 
 export default {
   name: 'IndexPage',
@@ -181,10 +185,27 @@ export default {
       }
     }
 
-    const addSymbol = (addNew) => {
+    async function addSymbol(addNew) {
       const symbol = addNew || search.value.trim()
       showDialog.value = false
-      router.push({ path: '/newchardetails', query: { symbol } })
+      // Placeholder for save functionality
+      try {
+        await fetchCharacterInfoJson(symbol).then((data) => {
+          const charDetails = JSON.parse(data)
+          console.log('SaveDetails called with result:', charDetails)
+          charDetails.id = store.uniqueId()
+          charDetails.created = new Date().toISOString()
+          charDetails.edited = true
+          store.setEditCharacter(charDetails)
+          router.push({
+            path: '/add',
+            query: { symbol: symbol, editing: true },
+          })
+        })
+      } catch (error) {
+        console.log('Error saving character details:', error)
+      }
+      // router.push({ path: '/newchardetails', query: { symbol } })
     }
 
     return {

@@ -31,12 +31,26 @@ const allChars = ref([])
 const kangxi = route.query.kangxi === 'true'
 
 onMounted(() => {
+  updateList()
+})
+
+function updateList() {
   if (kangxi) {
     allChars.value = showRadicals()
   } else {
-    allChars.value = loadCharacters()
+    const saved = loadCharacters()
+    const kangxiRadicals = showRadicals()
+    // Create a Set of radical symbols for fast lookup
+    const radicalSymbols = new Set(kangxiRadicals.map((r) => r.symbol))
+    // Filter out symbols that exist in kangxiRadicals
+    const updatedSaved = saved
+      .filter((item) => !radicalSymbols.has(item.symbol))
+      .map((item, index) => ({
+        ...item,
+        index: index + 214, // reassign index based on new array position
+      }))
+    allChars.value = updatedSaved
   }
-})
-
+}
 const goToDetail = (symbol) => router.push(`/char/${symbol}`)
 </script>
