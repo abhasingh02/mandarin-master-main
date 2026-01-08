@@ -4438,5 +4438,149 @@
       }
     ],
     "edited": true
+  },
+  {
+    "id": "mk5srvus1lzh46coj",
+    "index": 240,
+    "symbol": "字",
+    "isRadical": false,
+    "pinyin": "zì",
+    "meaning": "character, word, writing",
+    "radical": "宀 (mián) - roof, house",
+    "notes": "The character '字' depicts a house (宀) with a child (子) inside. This visual metaphor suggests that a child learns to speak and write within the home, hence the meaning 'character' or 'word'.",
+    "created": "2026-01-08T18:45:17.956Z",
+    "tones": [
+      {
+        "label": "1st Tone (High & Flat)",
+        "word": "字",
+        "pinyin": "zì",
+        "meaning": "character"
+      },
+      {
+        "label": "2nd Tone (Rising)",
+        "word": "字",
+        "pinyin": "zì",
+        "meaning": "character"
+      },
+      {
+        "label": "3rd Tone (Falling-Rising)",
+        "word": "字",
+        "pinyin": "zì",
+        "meaning": "character"
+      },
+      {
+        "label": "4th Tone (Falling)",
+        "word": "字",
+        "pinyin": "zì",
+        "meaning": "character"
+      }
+    ],
+    "examples": [
+      {
+        "word": "文字",
+        "pinyin": "wénzì",
+        "meaning": "written language, script"
+      },
+      {
+        "word": "名字",
+        "pinyin": "míngzi",
+        "meaning": "name"
+      },
+      {
+        "word": "字词",
+        "pinyin": "zìcí",
+        "meaning": "words and characters"
+      },
+      {
+        "word": "写字",
+        "pinyin": "xiězì",
+        "meaning": "to write characters"
+      }
+    ],
+    "similars": [
+      {
+        "word": "子",
+        "pinyin": "zǐ",
+        "meaning": "child, seed"
+      },
+      {
+        "word": "存",
+        "pinyin": "cún",
+        "meaning": "to exist, to live, to store"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "mk5swqhosvdb0i374",
+    "index": 67,
+    "symbol": "文",
+    "isRadical": true,
+    "pinyin": "wén",
+    "meaning": "language, culture, writing, literature, gentle",
+    "radical": "X (cross)",
+    "notes": "The character '文' depicts a person with patterns or tattoos on their chest, symbolizing civilization and culture. It's a fundamental character related to writing and the arts.",
+    "created": "2026-01-08T18:49:04.284Z",
+    "tones": [
+      {
+        "label": "1st Tone (High & Flat)",
+        "word": "文",
+        "pinyin": "wén",
+        "meaning": "culture"
+      },
+      {
+        "label": "2nd Tone (Rising)",
+        "word": "闻",
+        "pinyin": "wén",
+        "meaning": "to hear"
+      },
+      {
+        "label": "3rd Tone (Falling-Rising)",
+        "word": "问",
+        "pinyin": "wèn",
+        "meaning": "to ask"
+      },
+      {
+        "label": "4th Tone (Falling)",
+        "word": "吻",
+        "pinyin": "wěn",
+        "meaning": "to kiss"
+      }
+    ],
+    "examples": [
+      {
+        "word": "文化",
+        "pinyin": "wénhuà",
+        "meaning": "culture"
+      },
+      {
+        "word": "文字",
+        "pinyin": "wénzì",
+        "meaning": "writing, characters"
+      },
+      {
+        "word": "文学",
+        "pinyin": "wénxué",
+        "meaning": "literature"
+      },
+      {
+        "word": "天文",
+        "pinyin": "tiānwén",
+        "meaning": "astronomy"
+      }
+    ],
+    "similars": [
+      {
+        "word": "乂",
+        "pinyin": "yì",
+        "meaning": "govern, manage"
+      },
+      {
+        "word": "父",
+        "pinyin": "fù",
+        "meaning": "father"
+      }
+    ],
+    "edited": true
   }
 ]
