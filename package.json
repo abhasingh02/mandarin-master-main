@@ -21,6 +21,7 @@
     "axios": "^1.13.2",
     "crypto-js": "^4.2.0",
     "file-saver": "^2.0.5",
+    "hanzi-writer": "^3.7.3",
     "marked": "^17.0.1",
     "pinia": "^3.0.4",
     "quasar": "^2.16.0",

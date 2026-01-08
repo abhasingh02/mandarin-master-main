@@ -14,10 +14,25 @@
     <div v-else>
       <q-card>
         <!-- Title Row -->
-        <div class="text-h2">{{ details.symbol }}</div>
+        <div
+          class="text-h2"
+          @click="$router.push({ name: 'writing', params: { symbol: details.symbol } })"
+        >
+          {{ details.symbol }}
+        </div>
+
         <div class="text-h5 text-primary" @click="speakText(details.symbol)">
           {{ details.pinyin }}
           <!-- <q-btn icon="volume_up" flat size="md" @click="speakText(details.symbol)"> </q-btn> -->
+        </div>
+        <div>
+          <q-btn
+            icon="draw"
+            flat
+            color="primary"
+            size="md"
+            @click="$router.push({ name: 'writing', params: { symbol: details.symbol } })"
+          />
         </div>
         <div class="text-left q-pa-md">
           <div class="text-body1 q-mb-md" v-html="details.meaning"></div>
