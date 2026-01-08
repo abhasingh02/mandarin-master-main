@@ -50,6 +50,12 @@ const routes = [
         path: '/newchardetails',
         component: () => import('pages/GeminiCharacterDetails.vue'),
       },
+      {
+        path: '/writing/:symbol',
+        name: 'writing',
+        component: () => import('pages/WritingSymbol.vue'),
+        meta: { requiresAuth: true },
+      },
     ],
   },
 ]

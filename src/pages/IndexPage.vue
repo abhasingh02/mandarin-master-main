@@ -115,9 +115,25 @@ export default {
           }
         } catch (error) {
           console.log('error', error)
+          ;async (text) => {
+            try {
+              // Check if the browser supports the native translator
+              const canTranslate = await window.ai.translator.capabilities()
 
-          $q.notify({ color: 'negative', message: 'Translation failed' })
-          return
+              if (canTranslate.available !== 'no') {
+                const translator = await window.ai.translator.create({
+                  sourceLanguage: 'en',
+                  targetLanguage: 'zh', // Mandarin
+                })
+                return await translator.translate(text)
+              }
+            } catch (err) {
+              console.error('Native AI failed, falling back to Gemini...', err)
+              $q.notify({ color: 'negative', message: 'Translation failed' })
+
+              return null
+            }
+          }
         } finally {
           isTranslating.value = false
         }
