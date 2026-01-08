@@ -5,12 +5,8 @@ export function showRadicals() {
   return radicals
 }
 export function loadCharacters() {
-  const data = localStorage.getItem(STORAGE_KEY)
-  return data ? JSON.parse(data) : []
-}
-
-export function loadSavedSymbols() {
-  return savedSymbols
+  const data = savedSymbols || JSON.parse(localStorage.getItem(STORAGE_KEY)) || []
+  return data
 }
 
 export function saveCharacters(characters) {
@@ -20,7 +16,7 @@ export function saveCharacters(characters) {
 }
 
 export function getCharDetails(symbol) {
-  const all = loadSavedSymbols() ?? loadCharacters()
+  const all = loadCharacters()
   return all?.find((c) => c.symbol === symbol) || null
 }
 export function getRadDetails(symbol) {
@@ -29,14 +25,14 @@ export function getRadDetails(symbol) {
 }
 
 export function addCharacter(newChar) {
-  const all = loadSavedSymbols() ?? loadCharacters()
+  const all = loadCharacters()
   all.push(newChar)
   saveCharacters(all)
 }
 
 // 🔹 Update an existing character
 export function updateCharacter(updatedChar) {
-  const all = loadSavedSymbols() ?? loadCharacters()
+  const all = loadCharacters()
   const index = all.findIndex((c) => c.symbol === updatedChar.symbol)
 
   if (index !== -1) {

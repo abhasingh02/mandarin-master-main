@@ -22,7 +22,7 @@
 
 <script setup>
 import { ref, onMounted } from 'vue'
-import { loadCharacters, showRadicals } from 'src/api/character'
+import { loadCharacters, saveCharacters, showRadicals } from 'src/api/character'
 import { useRouter, useRoute } from 'vue-router'
 
 const router = useRouter()
@@ -35,22 +35,37 @@ onMounted(() => {
 })
 
 function updateList() {
+  const kangxiRadicals = showRadicals()
+  const saved = loadCharacters() || []
+
+  // Build fast-lookup maps
+  const radicalMap = new Map(kangxiRadicals.map((r) => [r.symbol, r.id]))
+
+  let indexCounter = 215
+
+  // Assign index in ONE pass
+  const updatedSaved = saved.map((item) => {
+    const radicalIndex = radicalMap.get(item.symbol)
+
+    return {
+      ...item,
+      index: radicalIndex ?? indexCounter++,
+      isRadical: radicalIndex !== undefined,
+    }
+  })
+
+  // Sort once
+  updatedSaved.sort((a, b) => a.index - b.index)
+
+  saveCharacters(updatedSaved)
+
+  // Final list
   if (kangxi) {
-    allChars.value = showRadicals()
+    allChars.value = kangxiRadicals
   } else {
-    const saved = loadCharacters()
-    const kangxiRadicals = showRadicals()
-    // Create a Set of radical symbols for fast lookup
-    const radicalSymbols = new Set(kangxiRadicals.map((r) => r.symbol))
-    // Filter out symbols that exist in kangxiRadicals
-    const updatedSaved = saved
-      .filter((item) => !radicalSymbols.has(item.symbol))
-      .map((item, index) => ({
-        ...item,
-        index: index + 214, // reassign index based on new array position
-      }))
-    allChars.value = updatedSaved
+    allChars.value = updatedSaved.filter((item) => !radicalMap.has(item.symbol))
   }
 }
+
 const goToDetail = (symbol) => router.push(`/char/${symbol}`)
 </script>
