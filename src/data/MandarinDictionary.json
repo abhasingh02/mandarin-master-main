@@ -1021,14 +1021,15 @@
     ]
   },
   {
-    "id": null,
+    "id": "mk5nsyz61lokmxazs",
     "index": 231,
     "symbol": "点",
+    "isRadical": false,
     "pinyin": "diǎn (third tone)",
     "meaning": "<div>Common meanings of <strong data-start=\"183\" data-end=\"195\">点 (diǎn)</strong>:<br><strong data-start=\"199\" data-end=\"219\">dot; point; spot<br></strong><strong data-start=\"222\" data-end=\"248\">a small amount / a bit<br></strong><strong data-start=\"251\" data-end=\"270\">to order (food)<br></strong><strong data-start=\"273\" data-end=\"297\">to select; to choose<br></strong><strong data-start=\"300\" data-end=\"332\">to light (a lamp); to ignite<br></strong><strong data-start=\"335\" data-end=\"346\">o’clock</strong> (time)</div>\n",
     "radical": "丶 (zhǔ) “dot” → Kangxi radical 3 The radical is on the left side.",
-    "phonetic": "Left: 灬-like component simplified into 丶 or a short stroke (represents fire or sparks in ancient forms).  Right: 占 (zhàn) meaning “to divine, to observe”.",
     "notes": "Core idea: a divining sign 占 + sparks/fire 点 → to mark a small point or ignite.",
+    "created": 1767889559530,
     "tones": [
       {
         "label": "1st Tone (High & Flat)",
@@ -1091,7 +1092,15 @@
         "pinyin": "jié diǎn",
         "meaning": "node (tech/structure)"
       }
-    ]
+    ],
+    "similars": [
+      {
+        "word": "",
+        "pinyin": "",
+        "meaning": ""
+      }
+    ],
+    "edited": true
   },
   {
     "id": null,
@@ -3552,6 +3561,227 @@
         "word": "返",
         "pinyin": "fǎn",
         "meaning": "to return"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "mk5mob5rtqrzjroix",
+    "index": 37,
+    "symbol": "大",
+    "isRadical": true,
+    "pinyin": "dà",
+    "meaning": "big, large, great, tall",
+    "radical": "大 (dà) - big, great",
+    "notes": "The character 大 depicts a person with arms outstretched, symbolizing 'big' or 'great'. It's a fundamental character and often appears in compound words.",
+    "created": "2026-01-08T15:54:33.471Z",
+    "tones": [
+      {
+        "label": "1st Tone (High & Flat)",
+        "word": "大",
+        "pinyin": "dā",
+        "meaning": "This tone is less common for the standalone character '大' but can appear in specific contexts or names. For example, in some dialects or as part of a name."
+      },
+      {
+        "label": "2nd Tone (Rising)",
+        "word": "大",
+        "pinyin": "dá",
+        "meaning": "This tone is also less common for the standalone character '大'. It might appear in specific regional pronunciations or as part of a less common word."
+      },
+      {
+        "label": "3rd Tone (Falling-Rising)",
+        "word": "大",
+        "pinyin": "dǎ",
+        "meaning": "This tone is not typically used for the standalone character '大'. The character '打' (dǎ) means 'to hit' or 'to play' and is a common example of the 3rd tone."
+      },
+      {
+        "label": "4th Tone (Falling)",
+        "word": "大",
+        "pinyin": "dà",
+        "meaning": "This is the most common tone for '大' when used as an adjective meaning 'big' or 'large'."
+      }
+    ],
+    "examples": [
+      {
+        "word": "大小",
+        "pinyin": "dà xiǎo",
+        "meaning": "size (literally 'big small')"
+      },
+      {
+        "word": "大家",
+        "pinyin": "dà jiā",
+        "meaning": "everyone (literally 'big family')"
+      },
+      {
+        "word": "大学",
+        "pinyin": "dà xué",
+        "meaning": "university (literally 'big study')"
+      },
+      {
+        "word": "大夫",
+        "pinyin": "dài fu",
+        "meaning": "doctor (note the tone change on 大 to dài in this specific word)"
+      }
+    ],
+    "similars": [
+      {
+        "word": "太",
+        "pinyin": "tài",
+        "meaning": "too, very, extremely (visually similar with an extra stroke on top)"
+      },
+      {
+        "word": "夫",
+        "pinyin": "fū",
+        "meaning": "man, husband (visually similar, looks like a person with arms outstretched)"
+      },
+      {
+        "word": "天",
+        "pinyin": "tiān",
+        "meaning": "sky, heaven (visually similar with a horizontal stroke on top)"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "mk5npbtfqyvk554kq",
+    "index": 52,
+    "symbol": "幺",
+    "isRadical": true,
+    "pinyin": "yāo",
+    "meaning": "small, tiny;幺 (in Peking Opera) young male role",
+    "radical": "幺 (yāo) - small, tiny",
+    "notes": "This character is often confused with '么' (me). '幺' is primarily used in specific contexts like numbers (e.g., 'one' in phone numbers) and in Peking Opera. It's less common in everyday vocabulary compared to '么'. Think of the 'y' sound in 'yāo' as representing something 'young' or 'tiny'.",
+    "created": "2026-01-08T16:23:20.595Z",
+    "tones": [
+      {
+        "label": "1st Tone (High & Flat)",
+        "word": "幺",
+        "pinyin": "yāo",
+        "meaning": "small, tiny"
+      },
+      {
+        "label": "2nd Tone (Rising)",
+        "word": "摇",
+        "pinyin": "yáo",
+        "meaning": "to shake, to rock"
+      },
+      {
+        "label": "3rd Tone (Falling-Rising)",
+        "word": "咬",
+        "pinyin": "yǎo",
+        "meaning": "to bite"
+      },
+      {
+        "label": "4th Tone (Falling)",
+        "word": "要",
+        "pinyin": "yào",
+        "meaning": "to want, to need, will"
+      }
+    ],
+    "examples": [
+      {
+        "word": "幺儿",
+        "pinyin": "yāo'ér",
+        "meaning": "youngest child (often a son), baby"
+      },
+      {
+        "word": "幺妹",
+        "pinyin": "yāo mèi",
+        "meaning": "youngest sister"
+      },
+      {
+        "word": "幺鸡",
+        "pinyin": "yāo jī",
+        "meaning": "ace (in card games); a type of mahjong tile"
+      }
+    ],
+    "similars": [
+      {
+        "word": "么",
+        "pinyin": "me / yāo",
+        "meaning": "particle; what; how; (yāo) same as 幺"
+      },
+      {
+        "word": "么",
+        "pinyin": "me",
+        "meaning": "interrogative particle; what"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "mk5nuaduzqwprp3r7",
+    "index": 272,
+    "symbol": "约",
+    "isRadical": false,
+    "pinyin": "yuē",
+    "meaning": "approximately, to make an appointment, to invite, to reduce",
+    "radical": "约 (yāo - to bind, to tie)",
+    "notes": "The character '约' visually combines '纟' (silk, thread) on the left with '勺' (spoon) on the right. The 'silk' radical suggests something being tied or bound, while 'spoon' might hint at a measured amount or a specific action. Together, they form the concept of making an appointment or setting a limit.",
+    "created": "2026-01-08T16:27:12.018Z",
+    "tones": [
+      {
+        "label": "1st Tone (High & Flat)",
+        "word": "约",
+        "pinyin": "yuē",
+        "meaning": "to invite"
+      },
+      {
+        "label": "2nd Tone (Rising)",
+        "word": "阅",
+        "pinyin": "yuè",
+        "meaning": "to read, to review"
+      },
+      {
+        "label": "3rd Tone (Falling-Rising)",
+        "word": "岳",
+        "pinyin": "yuè",
+        "meaning": "high mountain"
+      },
+      {
+        "label": "4th Tone (Falling)",
+        "word": "跃",
+        "pinyin": "yuè",
+        "meaning": "to jump, to leap"
+      }
+    ],
+    "examples": [
+      {
+        "word": "约定",
+        "pinyin": "yuēdìng",
+        "meaning": "agreement, to agree upon"
+      },
+      {
+        "word": "大约",
+        "pinyin": "dàyuē",
+        "meaning": "approximately, about"
+      },
+      {
+        "word": "约会",
+        "pinyin": "yuēhuì",
+        "meaning": "appointment, date"
+      },
+      {
+        "word": "节约",
+        "pinyin": "jiéyuē",
+        "meaning": "to save, to economize"
+      }
+    ],
+    "similars": [
+      {
+        "word": "功",
+        "pinyin": "gōng",
+        "meaning": "merit, achievement"
+      },
+      {
+        "word": "功",
+        "pinyin": "gōng",
+        "meaning": "merit, achievement"
+      },
+      {
+        "word": "功",
+        "pinyin": "gōng",
+        "meaning": "merit, achievement"
       }
     ],
     "edited": true

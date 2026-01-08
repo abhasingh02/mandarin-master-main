@@ -1,5 +1,9 @@
 <template>
-  <q-page class="q-pa-md">
+  <!-- Loader -->
+  <div v-if="loading" class="flex flex-center q-my-xl">
+    <q-spinner color="primary" size="50px" />
+  </div>
+  <q-page v-else class="q-pa-md">
     <q-btn flat icon="arrow_back" label="Back" @click="$router.back()" />
     <div class="text-h5 q-my-md text-center">
       {{ isEditMode ? '✏️ Edit Character' : '➕ Add New Character' }}
@@ -167,6 +171,7 @@ const kangxiRadicals = showRadicals()
 
 // form fields
 const symbol = ref(route.query.symbol || '')
+const loading = ref(false)
 const edited = ref(false)
 const pinyin = ref('')
 const meaning = ref('')
@@ -204,6 +209,7 @@ onMounted(() => {
       //   path: '/newchardetails',
       //   query: { symbol: data.symbol },
       // })
+      loading.value = true
       SaveDetails(data.symbol)
     }
     fillForm(data)
@@ -245,10 +251,12 @@ async function SaveDetails(char) {
       charDetails.created = new Date().toISOString()
       charDetails.edited = true
       store.setEditCharacter(charDetails)
-      router.push({
-        path: '/add',
-        query: { symbol: charDetails.symbol, editing: true },
-      })
+      fillForm(charDetails)
+      loading.value = false
+      // router.push({
+      //   path: '/add',
+      //   query: { symbol: charDetails.symbol, editing: true },
+      // })
     })
   } catch (error) {
     console.log('Error saving character details:', error)
