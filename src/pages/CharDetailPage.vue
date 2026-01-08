@@ -132,6 +132,8 @@ import { useRoute, useRouter } from 'vue-router'
 import { getCharDetails, getRadDetails, loadCharacters, saveCharacters } from 'src/api/character'
 import NewCharDialog from 'src/components/NewCharDialog.vue'
 import { useCharacterStore } from 'src/stores/characterStore'
+import { fetchCharacterInfoJson } from 'src/services/dictionary'
+
 import { useQuasar } from 'quasar'
 const $q = useQuasar()
 
@@ -188,12 +190,32 @@ function loadCharacter(symbol) {
 // function: add missing symbol
 function addSymbol() {
   showDialog.value = false
-  router.push({
-    path: '/newchardetails',
-    query: { symbol: pendingChar.value },
-  })
+  // router.push({
+  //   path: '/newchardetails',
+  //   query: { symbol: pendingChar.value },
+  // })
+  SaveDetails(pendingChar.value)
 }
 
+async function SaveDetails(char) {
+  // Placeholder for save functionality
+  try {
+    await fetchCharacterInfoJson(char).then((response) => {
+      const charDetails = JSON.parse(response)
+      console.log('SaveDetails called with result:', charDetails)
+      charDetails.id = store.uniqueId()
+      charDetails.created = new Date().toISOString()
+      charDetails.edited = true
+      store.setEditCharacter(charDetails)
+      router.push({
+        path: '/add',
+        query: { symbol: charDetails.symbol, editing: true },
+      })
+    })
+  } catch (error) {
+    console.log('Error saving character details:', error)
+  }
+}
 function goToEditPage() {
   store.setEditCharacter(details.value)
   confirmEdit.value = false

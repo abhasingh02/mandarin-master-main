@@ -3,10 +3,12 @@
     "id": "mih17deaf2utnspi7",
     "index": 215,
     "symbol": "菜",
+    "isRadical": false,
     "pinyin": "cài",
     "meaning": "1. vegetable  2. dish / course of a meal  3. cuisine",
     "radical": "<div><strong data-start=\"397\" data-end=\"402\">菜</strong> is a <strong data-start=\"408\" data-end=\"431\">pictophonetic (形声字)</strong> character.<br><strong data-start=\"448\" data-end=\"459\">Radical<br></strong><strong data-start=\"462\" data-end=\"473\">艹 (草字头)</strong> on top → relates to <strong data-start=\"494\" data-end=\"523\">plants, grass, vegetables<br></strong><strong data-start=\"528\" data-end=\"539\">采 (cǎi)</strong> on bottom → gives <strong data-start=\"558\" data-end=\"567\">sound</strong>, originally meaning “to pick”<br><strong data-start=\"603\" data-end=\"620\">Original idea<br></strong>Combining:<br><strong data-start=\"634\" data-end=\"639\">艹</strong> = “plant”<br><strong data-start=\"652\" data-end=\"657\">采</strong> = “to pick”<br>→ <strong data-start=\"673\" data-end=\"711\">vegetables or plants that you pick</strong> → <em data-start=\"714\" data-end=\"717\">菜<br></em>This matches the meaning very directly.</div>\n\n\n\n\n\n\n",
     "notes": "<li data-start=\"1140\" data-end=\"1177\"><div><strong data-start=\"1142\" data-end=\"1153\">采 (cǎi)</strong> → root component of 菜<br><strong data-start=\"1180\" data-end=\"1191\">菜 (cài)</strong> → derived meaning “vegetable”</div>\n</li>\n<li data-start=\"1178\" data-end=\"1221\"><p data-start=\"1180\" data-end=\"1221\"><br></p></li>",
+    "created": 1767715464755,
     "tones": [
       {
         "label": "1st Tone (High & Flat)",
@@ -91,7 +93,8 @@
         "pinyin": "",
         "meaning": ""
       }
-    ]
+    ],
+    "edited": true
   },
   {
     "id": null,
@@ -1290,47 +1293,81 @@
     ]
   },
   {
-    "id": 1,
-    "index": 214,
+    "id": "mk3v6gighsvgckw1p",
+    "index": 0,
     "symbol": "一",
+    "isRadical": true,
     "pinyin": "yī",
-    "meaning": "one",
-    "radical": "",
-    "phonetic": "",
-    "notes": "",
+    "meaning": "one; a single; the first",
+    "radical": "一 (yī) - one; horizontal stroke",
+    "notes": "The simplest character, representing a single horizontal stroke. It's the foundation for many other characters and is used as a numeral.",
+    "created": "2026-01-07T10:17:04.792Z",
     "tones": [
       {
         "label": "1st Tone (High & Flat)",
-        "word": "",
-        "pinyin": "",
-        "meaning": ""
+        "word": "一",
+        "pinyin": "yī",
+        "meaning": "one"
       },
       {
         "label": "2nd Tone (Rising)",
-        "word": "",
-        "pinyin": "",
-        "meaning": ""
+        "word": "姨",
+        "pinyin": "yí",
+        "meaning": "aunt (maternal)"
       },
       {
-        "label": "3rd Tone (Falling & Rising)",
-        "word": "",
-        "pinyin": "",
-        "meaning": ""
+        "label": "3rd Tone (Falling-Rising)",
+        "word": "椅",
+        "pinyin": "yǐ",
+        "meaning": "chair"
       },
       {
-        "label": "4th Tone (Sharp Falling)",
-        "word": "",
-        "pinyin": "",
-        "meaning": ""
+        "label": "4th Tone (Falling)",
+        "word": "意",
+        "pinyin": "yì",
+        "meaning": "meaning; idea"
       }
     ],
     "examples": [
       {
-        "word": "",
-        "pinyin": "",
-        "meaning": ""
+        "word": "一共",
+        "pinyin": "yīgòng",
+        "meaning": "altogether; in total"
+      },
+      {
+        "word": "第一",
+        "pinyin": "dì yī",
+        "meaning": "first"
+      },
+      {
+        "word": "一天",
+        "pinyin": "yī tiān",
+        "meaning": "one day"
+      },
+      {
+        "word": "十一",
+        "pinyin": "shí yī",
+        "meaning": "eleven"
       }
-    ]
+    ],
+    "similars": [
+      {
+        "word": "三",
+        "pinyin": "sān",
+        "meaning": "three"
+      },
+      {
+        "word": "二",
+        "pinyin": "èr",
+        "meaning": "two"
+      },
+      {
+        "word": "丁",
+        "pinyin": "dīng",
+        "meaning": "a surname; fourth heavenly stem"
+      }
+    ],
+    "edited": true
   },
   {
     "id": 2,
@@ -3304,6 +3341,217 @@
         "word": "刚",
         "pinyin": "gāng",
         "meaning": "hard, firm, just now"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "mk3uqtggncbmarygf",
+    "index": 267,
+    "symbol": "祈",
+    "isRadical": false,
+    "pinyin": "qí",
+    "meaning": "to pray, to beseech, to implore",
+    "radical": "礻(shì) - spirit, altar",
+    "notes": "The character combines '礻' (spirit/altar) with '斤' (axe). Imagine using an axe at an altar to make a spiritual request or prayer.",
+    "created": "2026-01-07T10:04:55.072Z",
+    "tones": [
+      {
+        "label": "1st Tone (High & Flat)",
+        "word": "祈祷",
+        "pinyin": "qídǎo",
+        "meaning": "to pray (religious context)"
+      },
+      {
+        "label": "2nd Tone (Rising)",
+        "word": "祈求",
+        "pinyin": "qíqiú",
+        "meaning": "to plead, to beg"
+      },
+      {
+        "label": "3rd Tone (Falling-Rising)",
+        "word": "祈愿",
+        "pinyin": "qíyuàn",
+        "meaning": "to pray for a wish"
+      },
+      {
+        "label": "4th Tone (Falling)",
+        "word": "祈请",
+        "pinyin": "qǐng",
+        "meaning": "to request, to invite (often in formal or religious settings)"
+      }
+    ],
+    "examples": [
+      {
+        "word": "祈祷",
+        "pinyin": "qídǎo",
+        "meaning": "to pray"
+      },
+      {
+        "word": "祈求",
+        "pinyin": "qíqiú",
+        "meaning": "to implore, to beg"
+      },
+      {
+        "word": "祈福",
+        "pinyin": "qífú",
+        "meaning": "to pray for blessings"
+      }
+    ],
+    "similars": [
+      {
+        "word": "祁",
+        "pinyin": "qí",
+        "meaning": "large, surname"
+      },
+      {
+        "word": "祥",
+        "pinyin": "xiáng",
+        "meaning": "auspicious, lucky"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "mk3v5h2kvpsmozb49",
+    "index": 268,
+    "symbol": "舞",
+    "isRadical": false,
+    "pinyin": "wǔ",
+    "meaning": "to dance",
+    "radical": "舛 (chuǎn) - to tread, to step",
+    "notes": "The character depicts a person dancing with sleeves outstretched. The top part resembles a person, and the bottom part shows feet in motion. It's a very visual character representing the art of dance.",
+    "created": "2026-01-07T10:16:18.860Z",
+    "tones": [
+      {
+        "label": "3rd Tone (Falling-Rising)",
+        "word": "跳舞",
+        "pinyin": "tiào wǔ",
+        "meaning": "to dance"
+      },
+      {
+        "label": "1st Tone (High & Flat)",
+        "word": "舞者",
+        "pinyin": "wǔ zhě",
+        "meaning": "dancer"
+      },
+      {
+        "label": "2nd Tone (Rising)",
+        "word": "起舞",
+        "pinyin": "qǐ wǔ",
+        "meaning": "to start dancing"
+      },
+      {
+        "label": "4th Tone (Falling)",
+        "word": "舞蹈",
+        "pinyin": "wǔ dǎo",
+        "meaning": "dance (noun or verb)"
+      }
+    ],
+    "examples": [
+      {
+        "word": "跳舞",
+        "pinyin": "tiào wǔ",
+        "meaning": "to dance"
+      },
+      {
+        "word": "舞蹈家",
+        "pinyin": "wǔ dǎo jiā",
+        "meaning": "dancer (professional)"
+      },
+      {
+        "word": "舞会",
+        "pinyin": "wǔ huì",
+        "meaning": "dance party, ball"
+      },
+      {
+        "word": "起舞",
+        "pinyin": "qǐ wǔ",
+        "meaning": "to begin to dance"
+      }
+    ],
+    "similars": [
+      {
+        "word": "舞",
+        "pinyin": "wǔ",
+        "meaning": "to dance"
+      },
+      {
+        "word": "舞",
+        "pinyin": "wǔ",
+        "meaning": "to dance"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "mk5gxdqpwk6riig7w",
+    "index": 269,
+    "symbol": "路",
+    "isRadical": false,
+    "pinyin": "lù",
+    "meaning": "road, path, way",
+    "radical": "走 (zǒu) - to walk, to go",
+    "notes": "The character '路' depicts a road with a footstep on it, signifying a path or journey. The '走' radical emphasizes movement and direction.",
+    "created": "2026-01-08T13:13:39.025Z",
+    "tones": [
+      {
+        "label": "4th Tone (Falling)",
+        "word": "路",
+        "pinyin": "lù",
+        "meaning": "road"
+      },
+      {
+        "label": "2nd Tone (Rising)",
+        "word": "露",
+        "pinyin": "lù",
+        "meaning": "dew, to reveal"
+      },
+      {
+        "label": "1st Tone (High & Flat)",
+        "word": "陆",
+        "pinyin": "lù",
+        "meaning": "land"
+      },
+      {
+        "label": "4th Tone (Falling)",
+        "word": "赂",
+        "pinyin": "lù",
+        "meaning": "to bribe"
+      }
+    ],
+    "examples": [
+      {
+        "word": "马路",
+        "pinyin": "mǎlù",
+        "meaning": "road (especially for vehicles), street"
+      },
+      {
+        "word": "道路",
+        "pinyin": "dàolù",
+        "meaning": "road, path, way"
+      },
+      {
+        "word": "走路",
+        "pinyin": "zǒulù",
+        "meaning": "to walk"
+      },
+      {
+        "word": "公路",
+        "pinyin": "gōnglù",
+        "meaning": "highway, public road"
+      }
+    ],
+    "similars": [
+      {
+        "word": "各",
+        "pinyin": "gè",
+        "meaning": "each, every"
+      },
+      {
+        "word": "返",
+        "pinyin": "fǎn",
+        "meaning": "to return"
       }
     ],
     "edited": true

@@ -153,6 +153,8 @@ import { ref, onMounted, computed } from 'vue'
 import { useRouter, useRoute } from 'vue-router'
 import { addCharacter, updateCharacter, loadCharacters, showRadicals } from 'src/api/character'
 import { useCharacterStore } from 'src/stores/characterStore'
+import { fetchCharacterInfoJson } from 'src/services/dictionary'
+
 import { useQuasar } from 'quasar'
 const $q = useQuasar()
 
@@ -198,10 +200,11 @@ onMounted(() => {
       data.edited = false
     }
     if (!data.edited && !data.radical) {
-      router.push({
-        path: '/newchardetails',
-        query: { symbol: data.symbol },
-      })
+      // router.push({
+      //   path: '/newchardetails',
+      //   query: { symbol: data.symbol },
+      // })
+      SaveDetails(data.symbol)
     }
     fillForm(data)
   } else if (route.query.symbol && !isEditMode.value) {
@@ -231,6 +234,26 @@ onMounted(() => {
     })
   }
 })
+
+async function SaveDetails(char) {
+  // Placeholder for save functionality
+  try {
+    await fetchCharacterInfoJson(char).then((response) => {
+      const charDetails = JSON.parse(response)
+      console.log('SaveDetails called with result:', charDetails)
+      charDetails.id = store.uniqueId()
+      charDetails.created = new Date().toISOString()
+      charDetails.edited = true
+      store.setEditCharacter(charDetails)
+      router.push({
+        path: '/add',
+        query: { symbol: charDetails.symbol, editing: true },
+      })
+    })
+  } catch (error) {
+    console.log('Error saving character details:', error)
+  }
+}
 
 function fillForm(data) {
   console.log(data, 'filling form====')
@@ -301,7 +324,7 @@ function removeSimilar(i) {
 // Save
 async function saveCharacter() {
   allChars.sort((a, b) => a.index - b.index)
-  const lastIndex = allChars[allChars.length - 3].index
+  const lastIndex = allChars[allChars.length - 2].index
   let index
   index = kangxiRadicals.findIndex((c) => c.symbol === symbol.value)
   const isRadical = index !== -1
@@ -310,6 +333,8 @@ async function saveCharacter() {
     if (index === -1) {
       index = lastIndex + 1
     }
+  } else {
+    index += 1
   }
   const charData = {
     id: id.value ? id.value : store.uniqueId(),
