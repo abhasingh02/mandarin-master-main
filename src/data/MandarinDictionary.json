@@ -1853,6 +1853,78 @@
     ]
   },
   {
+    "id": "mk5swqhosvdb0i374",
+    "index": 67,
+    "symbol": "文",
+    "isRadical": true,
+    "pinyin": "wén",
+    "meaning": "language, culture, writing, literature, gentle",
+    "radical": "X (cross)",
+    "notes": "The character '文' depicts a person with patterns or tattoos on their chest, symbolizing civilization and culture. It's a fundamental character related to writing and the arts.",
+    "created": "2026-01-08T18:49:04.284Z",
+    "tones": [
+      {
+        "label": "1st Tone (High & Flat)",
+        "word": "文",
+        "pinyin": "wén",
+        "meaning": "culture"
+      },
+      {
+        "label": "2nd Tone (Rising)",
+        "word": "闻",
+        "pinyin": "wén",
+        "meaning": "to hear"
+      },
+      {
+        "label": "3rd Tone (Falling-Rising)",
+        "word": "问",
+        "pinyin": "wèn",
+        "meaning": "to ask"
+      },
+      {
+        "label": "4th Tone (Falling)",
+        "word": "吻",
+        "pinyin": "wěn",
+        "meaning": "to kiss"
+      }
+    ],
+    "examples": [
+      {
+        "word": "文化",
+        "pinyin": "wénhuà",
+        "meaning": "culture"
+      },
+      {
+        "word": "文字",
+        "pinyin": "wénzì",
+        "meaning": "writing, characters"
+      },
+      {
+        "word": "文学",
+        "pinyin": "wénxué",
+        "meaning": "literature"
+      },
+      {
+        "word": "天文",
+        "pinyin": "tiānwén",
+        "meaning": "astronomy"
+      }
+    ],
+    "similars": [
+      {
+        "word": "乂",
+        "pinyin": "yì",
+        "meaning": "govern, manage"
+      },
+      {
+        "word": "父",
+        "pinyin": "fù",
+        "meaning": "father"
+      }
+    ],
+    "edited": true
+  },
+  {
     "id": "mk5oddcw66e8dei1c",
     "index": 72,
     "symbol": "日",
@@ -4512,73 +4584,73 @@
     "edited": true
   },
   {
-    "id": "mk5swqhosvdb0i374",
-    "index": 67,
-    "symbol": "文",
-    "isRadical": true,
-    "pinyin": "wén",
-    "meaning": "language, culture, writing, literature, gentle",
-    "radical": "X (cross)",
-    "notes": "The character '文' depicts a person with patterns or tattoos on their chest, symbolizing civilization and culture. It's a fundamental character related to writing and the arts.",
-    "created": "2026-01-08T18:49:04.284Z",
+    "id": "mk5tgnmp0j3dnvmi6",
+    "index": 240,
+    "symbol": "妹",
+    "isRadical": false,
+    "pinyin": "mèi",
+    "meaning": "younger sister",
+    "radical": "女 (nǚ) - woman, female",
+    "notes": "The character '妹' is composed of the 'woman' radical (女) on the left and the phonetic component '未' (wèi) on the right. The '未' component here is simplified and pronounced 'mèi', indicating the sound. The meaning is directly related to the 'woman' radical, signifying a female sibling who is younger.",
+    "created": "2026-01-08T19:04:33.697Z",
     "tones": [
       {
+        "label": "4th Tone (Falling)",
+        "word": "妹",
+        "pinyin": "mèi",
+        "meaning": "younger sister"
+      },
+      {
         "label": "1st Tone (High & Flat)",
-        "word": "文",
-        "pinyin": "wén",
-        "meaning": "culture"
+        "word": "媚",
+        "pinyin": "mèi",
+        "meaning": "charming, enchanting"
       },
       {
         "label": "2nd Tone (Rising)",
-        "word": "闻",
-        "pinyin": "wén",
-        "meaning": "to hear"
+        "word": "寐",
+        "pinyin": "mèi",
+        "meaning": "to sleep (literary)"
       },
       {
         "label": "3rd Tone (Falling-Rising)",
-        "word": "问",
-        "pinyin": "wèn",
-        "meaning": "to ask"
-      },
-      {
-        "label": "4th Tone (Falling)",
-        "word": "吻",
-        "pinyin": "wěn",
-        "meaning": "to kiss"
+        "word": "媄",
+        "pinyin": "měi",
+        "meaning": "beautiful (rare)"
       }
     ],
     "examples": [
       {
-        "word": "文化",
-        "pinyin": "wénhuà",
-        "meaning": "culture"
+        "word": "妹妹",
+        "pinyin": "mèimei",
+        "meaning": "younger sister (often used affectionately for any young girl)"
       },
       {
-        "word": "文字",
-        "pinyin": "wénzì",
-        "meaning": "writing, characters"
+        "word": "表妹",
+        "pinyin": "biǎomèi",
+        "meaning": "cousin (female, younger than oneself, from mother's side or father's sister's side)"
       },
       {
-        "word": "文学",
-        "pinyin": "wénxué",
-        "meaning": "literature"
+        "word": "堂妹",
+        "pinyin": "tángmèi",
+        "meaning": "cousin (female, younger than oneself, from father's brother's side)"
       },
       {
-        "word": "天文",
-        "pinyin": "tiānwén",
-        "meaning": "astronomy"
+        "word": "小妹",
+        "pinyin": "xiǎomèi",
+        "meaning": "youngest sister; term of address for a younger woman"
       }
     ],
     "similars": [
       {
-        "word": "乂",
-        "pinyin": "yì",
-        "meaning": "govern, manage"
+        "word": "未",
+        "pinyin": "wèi",
+        "meaning": "not yet; future"
       },
       {
-        "word": "父",
-        "pinyin": "fù",
-        "meaning": "father"
+        "word": "昧",
+        "pinyin": "mèi",
+        "meaning": "dark; ignorant"
       }
     ],
     "edited": true
