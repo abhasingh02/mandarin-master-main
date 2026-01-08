@@ -21,7 +21,7 @@ import HanziWriter from 'hanzi-writer'
 
 const route = useRoute()
 
-const message = ref('Type a character and click Practice')
+const message = ref('')
 let writer = null
 
 const symbol = ref(route.params.symbol || '')
@@ -55,8 +55,12 @@ const quizUser = () => {
         message.value = `Try again! Mistake on stroke ${strokeData.strokeNum}`
       },
       onComplete: (summaryData) => {
-        message.value =
-          'Perfect! You wrote it correctly with ' + summaryData.totalMistakes + ' mistakes.'
+        if (summaryData.totalMistakes > 0)
+          message.value =
+            'Good effort! You made ' +
+            summaryData.totalMistakes +
+            ' mistakes while writing the character.'
+        else message.value = 'Perfect! You wrote it correctly with no mistakes.'
       },
     })
   }
