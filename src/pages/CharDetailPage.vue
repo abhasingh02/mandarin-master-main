@@ -46,7 +46,7 @@
           <span class="text-bold"> Tones:</span>
           <div v-if="details.tones?.length">
             <table class="q-table q-my-md">
-              <thead>
+              <thead class="text-italic normal-header">
                 <tr>
                   <th>Tones</th>
                   <th>Word</th>
@@ -54,9 +54,10 @@
                   <th>Meaning</th>
                 </tr>
               </thead>
+
               <tbody>
                 <tr v-for="(tn, i) in details.tones" :key="i">
-                  <td>{{ tn.label }}</td>
+                  <td>{{ toneLabel(tn.pinyin) }}</td>
                   <td class="text-primary" @click="openChar(tn.word)">{{ tn.word }}</td>
                   <td>
                     <span class="text-primary" @click="speakText(tn.word)"> {{ tn.pinyin }} </span>
@@ -177,6 +178,36 @@ function openChar(char) {
   }
 }
 
+function toneLabel(pinyin) {
+  const tone = getTone(pinyin)
+  return (
+    {
+      1: 'High & Flat',
+      2: 'Rising',
+      3: 'Falling–Rising',
+      4: 'Falling',
+    }[tone] || ''
+  )
+}
+function getTone(pinyin) {
+  if (!pinyin) return null
+
+  // 1st tone (flat)
+  if (/[āēīōūǖ]/.test(pinyin)) return 1
+
+  // 2nd tone (rising)
+  if (/[áéíóúǘ]/.test(pinyin)) return 2
+
+  // 3rd tone (falling–rising)
+  if (/[ǎěǐǒǔǚ]/.test(pinyin)) return 3
+
+  // 4th tone (falling)
+  if (/[àèìòùǜ]/.test(pinyin)) return 4
+
+  // neutral or unknown
+  return null
+}
+
 // function: load character details
 function loadCharacter(symbol) {
   const char = getCharDetails(symbol)
@@ -271,5 +302,9 @@ function deleteSymbol() {
 <style>
 .text-h2 {
   font-size: 3rem;
+}
+.normal-header th {
+  font-weight: bolder;
+  font-style: normal;
 }
 </style>

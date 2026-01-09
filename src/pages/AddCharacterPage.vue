@@ -183,12 +183,7 @@ const notes = ref('')
 const created = ref('')
 const examples = ref([{ word: '', pinyin: '', meaning: '' }])
 const similars = ref([{ word: '', pinyin: '', meaning: '' }])
-const tones = ref([
-  { label: '1st Tone (High & Flat)', word: '', pinyin: '', meaning: '' },
-  { label: '2nd Tone (Rising)', word: '', pinyin: '', meaning: '' },
-  { label: '3rd Tone (Falling & Rising)', word: '', pinyin: '', meaning: '' },
-  { label: '4th Tone (Sharp Falling)', word: '', pinyin: '', meaning: '' },
-])
+const tones = ref([{ word: '', pinyin: '', meaning: '' }])
 // dialog state
 const showMeaningDialog = ref(false)
 const tempMeaning = ref('')
@@ -229,12 +224,7 @@ onMounted(() => {
       id: null,
       index: null,
       created: Date.now(),
-      tones: [
-        { label: '1st Tone (High & Flat)', word: '', pinyin: '', meaning: '' },
-        { label: '2nd Tone (Rising)', word: '', pinyin: '', meaning: '' },
-        { label: '3rd Tone (Falling & Rising)', word: '', pinyin: '', meaning: '' },
-        { label: '4th Tone (Sharp Falling)', word: '', pinyin: '', meaning: '' },
-      ],
+      tones: [{ word: '', pinyin: '', meaning: '' }],
       examples: [{ word: '', pinyin: '', meaning: '' }],
       similars: [{ word: '', pinyin: '', meaning: '' }],
     })
@@ -274,12 +264,9 @@ function fillForm(data) {
   radical.value = data.radical || ''
   notes.value = data.notes || ''
   created.value = data.created || Date.now()
-  tones.value = (data.tones && JSON.parse(JSON.stringify(data.tones))) || [
-    { label: '1st Tone (High & Flat)', word: '', pinyin: '', meaning: '' },
-    { label: '2nd Tone (Rising)', word: '', pinyin: '', meaning: '' },
-    { label: '3rd Tone (Falling & Rising)', word: '', pinyin: '', meaning: '' },
-    { label: '4th Tone (Sharp Falling)', word: '', pinyin: '', meaning: '' },
-  ]
+  tones.value = data.tones?.length
+    ? JSON.parse(JSON.stringify(data.tones))
+    : [{ word: '', pinyin: '', meaning: '' }]
   examples.value = data.examples?.length
     ? JSON.parse(JSON.stringify(data.examples))
     : [{ word: '', pinyin: '', meaning: '' }]
