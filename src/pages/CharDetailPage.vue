@@ -129,7 +129,7 @@
 <script setup>
 import { ref, watch } from 'vue'
 import { useRoute, useRouter } from 'vue-router'
-import { getCharDetails, getRadDetails, loadCharacters, saveCharacters } from 'src/api/character'
+import { getCharDetails, getRadDetails, allCharacters, saveCharacters } from 'src/api/character'
 import NewCharDialog from 'src/components/NewCharDialog.vue'
 import { useCharacterStore } from 'src/stores/characterStore'
 import { fetchCharacterInfoJson } from 'src/services/dictionary'
@@ -146,7 +146,7 @@ const showDialog = ref(false)
 const pendingChar = ref('')
 const confirmEdit = ref(false)
 const store = useCharacterStore()
-const allChars = loadCharacters()
+const allChars = allCharacters()
 
 // load first character
 loadCharacter(route.params.symbol)

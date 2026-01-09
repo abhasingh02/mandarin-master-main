@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='utf-8'?>
 <widget id="org.qsttech.mandarinmaster.app" version="0.0.1" xmlns="http://www.w3.org/ns/widgets" xmlns:cdv="http://cordova.apache.org/ns/1.0">
-    <name>VocabQuest</name>
-    <description>Created by Abha singh (abhasingh.02@gmail.com)</description>
+    <name>Mandarin Master</name>
+    <description>Created by Abha singh (qsttech)</description>
     <author email="dev@cordova.apache.org" href="https://cordova.apache.org">
         Apache Cordova Team
     </author>

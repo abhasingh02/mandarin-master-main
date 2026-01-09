@@ -1,6 +1,17 @@
 const STORAGE_KEY = 'mandarin_characters'
 import radicals from 'src/data/kangxi-radicals-ready-only.json'
 import savedSymbols from 'src/data/MandarinDictionary.json'
+
+export function allCharacters() {
+  const map = new Map()
+
+  ;[...radicals, ...savedSymbols].forEach((item) => {
+    map.set(item.symbol, item) // symbol is unique key
+  })
+
+  return Array.from(map.values())
+}
+
 export function showRadicals() {
   return radicals
 }
