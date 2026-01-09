@@ -57,7 +57,7 @@
               <tbody>
                 <tr v-for="(tn, i) in details.tones" :key="i">
                   <td>{{ tn.label }}</td>
-                  <td>{{ tn.word }}</td>
+                  <td class="text-primary" @click="openChar(tn.word)">{{ tn.word }}</td>
                   <td>
                     <span class="text-primary" @click="speakText(tn.word)"> {{ tn.pinyin }} </span>
                   </td>
