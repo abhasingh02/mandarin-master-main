@@ -4,7 +4,8 @@ const ai = new GoogleGenAI({
   // apiKey: 'AIzaSyA9Nb_htPdCgp3Y21a2Bq2meinCn2UvIvw',
   // apiKey: 'AIzaSyBhDZT1i3jGnylZDaCy2WJ-zR4-f1ZBi0k',
   // apiKey: 'AIzaSyCjCMY6zFDRHaqHF5Di9x71HD69NL31bAM',
-  apiKey: 'AIzaSyCvjkWCwqD9tehOskDbnaSHADARQXEl63E',
+  // apiKey: 'AIzaSyCvjkWCwqD9tehOskDbnaSHADARQXEl63E',
+  apiKey: 'AIzaSyAXmUppcc3wJ8X521Cl2L205w2OHcFvl7Q',
 })
 
 // const systemPrompt = `You are a Chinese Language Tutor for English speakers.
