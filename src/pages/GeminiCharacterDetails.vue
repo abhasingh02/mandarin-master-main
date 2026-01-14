@@ -15,7 +15,7 @@ import { ref, computed, onMounted } from 'vue'
 import { marked } from 'marked'
 import { useRouter, useRoute } from 'vue-router'
 import { useCharacterStore } from 'src/stores/characterStore'
-import { fetchCharacterInfo, fetchCharacterInfoJson } from 'src/services/dictionary'
+import { fetchCharacterInfoJson } from 'src/services/dictionary'
 const router = useRouter()
 const route = useRoute()
 
@@ -43,7 +43,7 @@ async function search() {
   if (!char.value) return
   loading.value = true
   try {
-    result.value = await fetchCharacterInfo(char.value)
+    result.value = await fetchCharacterInfoJson(char.value)
   } catch (error) {
     console.error('API Error:', error)
     result.value = 'Error fetching data. Check your API key and connection.'
