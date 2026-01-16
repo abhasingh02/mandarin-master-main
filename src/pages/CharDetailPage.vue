@@ -21,7 +21,7 @@
           {{ details.symbol }}
         </div>
 
-        <div class="text-h5 text-primary" @click="speakText(details.symbol)">
+        <div class="text-h5 clickable-item text-primary" @click="speakText(details.symbol)">
           {{ details.pinyin }}
           <!-- <q-btn icon="volume_up" flat size="md" @click="speakText(details.symbol)"> </q-btn> -->
         </div>
@@ -39,7 +39,11 @@
           <q-separator class="q-my-md" />
           <div>
             <span class="text-bold"> Radical and Structure: </span>
-            <div class="text-body1 q-mb-md" v-html="details.radical"></div>
+            <div
+              class="text-body1 q-mb-md"
+              v-html="formatRadical(details.radical)"
+              @click="onRadicalClick"
+            ></div>
           </div>
 
           <q-separator class="q-my-md" />
@@ -58,7 +62,9 @@
               <tbody>
                 <tr v-for="(tn, i) in details.tones" :key="i">
                   <td>{{ toneLabel(tn.pinyin) }}</td>
-                  <td class="text-primary" @click="openChar(tn.word)">{{ tn.word }}</td>
+                  <td class="clickable-item text-primary" @click="openChar(tn.word)">
+                    {{ tn.word }}
+                  </td>
                   <td>
                     <span class="text-primary" @click="speakText(tn.word)"> {{ tn.pinyin }} </span>
                   </td>
@@ -175,6 +181,32 @@ function openChar(char) {
     // ❌ character not found → show dialog
     pendingChar.value = char
     showDialog.value = true
+  }
+}
+
+function formatRadical(radical) {
+  console.log('radical', radical)
+
+  if (!radical) return ''
+
+  // extract first Chinese character
+  const match = radical.match(/^[\u4e00-\u9fff]/)
+  if (!match) return radical
+
+  const char = match[0]
+
+  return radical.replace(
+    char,
+    `<span class="clickable-item text-primary" data-char="${char}">${char}</span>`,
+  )
+}
+
+function onRadicalClick(event) {
+  const target = event.target
+
+  if (target.classList.contains('clickable-item')) {
+    const char = target.dataset.char
+    openChar(char)
   }
 }
 
@@ -306,5 +338,14 @@ function deleteSymbol() {
 .normal-header th {
   font-weight: bolder;
   font-style: normal;
+}
+.clickable-item {
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.clickable-item:hover {
+  background: #dbe8ff;
+  color: #1976d2;
 }
 </style>

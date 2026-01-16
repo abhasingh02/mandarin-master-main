@@ -19796,5 +19796,736 @@
       }
     ],
     "edited": true
+  },
+  {
+    "id": "mkh8t7xj7vk73l5o6",
+    "index": 273,
+    "symbol": "猿",
+    "isRadical": false,
+    "pinyin": "yuan2",
+    "meaning": "ape, monkey",
+    "radical": "犬 (dog)",
+    "notes": "The character '猿' depicts a monkey (related to dog radical) with a tail, emphasizing its animalistic nature and agility.",
+    "created": "2026-01-16T18:59:42.055Z",
+    "tones": [
+      {
+        "word": "元",
+        "pinyin": "yuan2",
+        "meaning": "first, original, currency unit"
+      },
+      {
+        "word": "圆",
+        "pinyin": "yuan2",
+        "meaning": "round, circle"
+      },
+      {
+        "word": "原",
+        "pinyin": "yuan2",
+        "meaning": "original, source"
+      },
+      {
+        "word": "远",
+        "pinyin": "yuan3",
+        "meaning": "far, distant"
+      },
+      {
+        "word": "院",
+        "pinyin": "yuan4",
+        "meaning": "courtyard, institution"
+      },
+      {
+        "word": "愿",
+        "pinyin": "yuan4",
+        "meaning": "wish, desire"
+      }
+    ],
+    "examples": [
+      {
+        "word": "猿猴",
+        "pinyin": "yuan2 hou2",
+        "meaning": "ape and monkey"
+      },
+      {
+        "word": "长臂猿",
+        "pinyin": "chang2 bi4 yuan2",
+        "meaning": "gibbon"
+      }
+    ],
+    "similars": [
+      {
+        "word": "免",
+        "pinyin": "mian3",
+        "meaning": "rabbit, exempt"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "mkh8tyxf6yeztx6uj",
+    "index": 273,
+    "symbol": "免",
+    "isRadical": false,
+    "pinyin": "miǎn",
+    "meaning": "to exempt; to avoid; to excuse",
+    "radical": "儿 (ér) - child",
+    "notes": "The character looks like a person (儿) with arms outstretched, as if to ward something off or to be excused from something.",
+    "created": "2026-01-16T19:00:17.043Z",
+    "tones": [
+      {
+        "word": "勉",
+        "pinyin": "miǎn",
+        "meaning": "to exert oneself; to encourage"
+      },
+      {
+        "word": "娩",
+        "pinyin": "miǎn",
+        "meaning": "to give birth"
+      }
+    ],
+    "examples": [
+      {
+        "word": "避免",
+        "pinyin": "bìmiǎn",
+        "meaning": "to avoid"
+      },
+      {
+        "word": "免费",
+        "pinyin": "miǎnfèi",
+        "meaning": "free of charge; no cost"
+      },
+      {
+        "word": "豁免",
+        "pinyin": "huòmiǎn",
+        "meaning": "exemption; waiver"
+      },
+      {
+        "word": "免除",
+        "pinyin": "miǎnchú",
+        "meaning": "to relieve; to exempt"
+      }
+    ],
+    "similars": [
+      {
+        "word": "儿",
+        "pinyin": "ér",
+        "meaning": "child"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "mkh8yw7yz3hkv4zs3",
+    "index": 274,
+    "symbol": "估",
+    "isRadical": false,
+    "pinyin": "gū",
+    "meaning": "to estimate, to guess",
+    "radical": "人 (rén) - person",
+    "notes": "The character '估' is composed of the 'person' radical (人) on the left and the phonetic component '古' (gǔ) on the right. Imagine a person trying to guess or estimate something based on past knowledge ('古' also means ancient or old).",
+    "created": "2026-01-16T19:04:06.814Z",
+    "tones": [
+      {
+        "word": "姑",
+        "pinyin": "gū",
+        "meaning": "paternal aunt; maiden name"
+      },
+      {
+        "word": "孤",
+        "pinyin": "gū",
+        "meaning": "orphan; solitary"
+      },
+      {
+        "word": "估",
+        "pinyin": "gū",
+        "meaning": "to estimate, to guess"
+      }
+    ],
+    "examples": [
+      {
+        "word": "估计",
+        "pinyin": "gūjì",
+        "meaning": "to estimate; to reckon; to value"
+      },
+      {
+        "word": "估价",
+        "pinyin": "gūjià",
+        "meaning": "to appraise; to estimate the value of"
+      },
+      {
+        "word": "估算",
+        "pinyin": "gūsuàn",
+        "meaning": "to estimate; to calculate roughly"
+      }
+    ],
+    "similars": [
+      {
+        "word": "古",
+        "pinyin": "gǔ",
+        "meaning": "ancient; old"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "mkh8zzgz7nubt03mq",
+    "index": 274,
+    "symbol": "古",
+    "isRadical": false,
+    "pinyin": "gǔ",
+    "meaning": "ancient; old; past",
+    "radical": "十 (shí) - ten",
+    "notes": "The character '古' combines '十' (ten) and '口' (mouth). Imagine an old person (mouth) who has lived through ten generations (ten) to represent 'ancient'.",
+    "created": "2026-01-16T19:04:57.683Z",
+    "tones": [
+      {
+        "word": "古",
+        "pinyin": "gǔ",
+        "meaning": "ancient; old; past"
+      },
+      {
+        "word": "股",
+        "pinyin": "gǔ",
+        "meaning": "thigh; strand; share (stock); classifier for smells, strength, etc."
+      },
+      {
+        "word": "骨",
+        "pinyin": "gǔ",
+        "meaning": "bone"
+      },
+      {
+        "word": "贾",
+        "pinyin": "gǔ",
+        "meaning": "merchant; surname Jia"
+      },
+      {
+        "word": "鼓",
+        "pinyin": "gǔ",
+        "meaning": "drum; to beat; to rouse"
+      }
+    ],
+    "examples": [
+      {
+        "word": "古代",
+        "pinyin": "gǔdài",
+        "meaning": "ancient times; antiquity"
+      },
+      {
+        "word": "古老",
+        "pinyin": "gǔlǎo",
+        "meaning": "old; ancient"
+      },
+      {
+        "word": "古迹",
+        "pinyin": "gǔjì",
+        "meaning": "historic site; relic"
+      },
+      {
+        "word": "古文",
+        "pinyin": "gǔwén",
+        "meaning": "ancient script; classical Chinese"
+      }
+    ],
+    "similars": [
+      {
+        "word": "右",
+        "pinyin": "yòu",
+        "meaning": "right"
+      },
+      {
+        "word": "石",
+        "pinyin": "shí",
+        "meaning": "stone"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "mkh920zf7evgw6gvs",
+    "index": 275,
+    "symbol": "五",
+    "isRadical": false,
+    "pinyin": "wǔ",
+    "meaning": "five",
+    "radical": "二 (two)",
+    "notes": "The character '五' looks like a cross, representing the five fingers of a hand or the five elements (wood, fire, earth, metal, water).",
+    "created": "2026-01-16T19:06:32.955Z",
+    "tones": [
+      {
+        "word": "五",
+        "pinyin": "wǔ",
+        "meaning": "five"
+      },
+      {
+        "word": "午",
+        "pinyin": "wǔ",
+        "meaning": "noon"
+      },
+      {
+        "word": "舞",
+        "pinyin": "wǔ",
+        "meaning": "dance"
+      },
+      {
+        "word": "武",
+        "pinyin": "wǔ",
+        "meaning": "martial, military"
+      }
+    ],
+    "examples": [
+      {
+        "word": "五月",
+        "pinyin": "wǔ yuè",
+        "meaning": "May"
+      },
+      {
+        "word": "五天",
+        "pinyin": "wǔ tiān",
+        "meaning": "five days"
+      },
+      {
+        "word": "五星",
+        "pinyin": "wǔ xīng",
+        "meaning": "five stars"
+      },
+      {
+        "word": "五官",
+        "pinyin": "wǔ guān",
+        "meaning": "five sense organs (eyes, ears, nose, mouth, tongue)"
+      }
+    ],
+    "similars": [
+      {
+        "word": "二",
+        "pinyin": "èr",
+        "meaning": "two"
+      },
+      {
+        "word": "六",
+        "pinyin": "liù",
+        "meaning": "six"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "mkh98bng75rftdgb1",
+    "index": 275,
+    "symbol": "午",
+    "isRadical": false,
+    "pinyin": "wǔ",
+    "meaning": "noon",
+    "radical": "十 (ten)",
+    "notes": "Imagine a clock striking noon (12 o'clock). The 'ten' radical (十) can represent the number 10, and the character '午' itself looks like a cross or a plus sign, which can be associated with the intersection of time at noon.",
+    "created": "2026-01-16T19:11:26.716Z",
+    "tones": [
+      {
+        "word": "五",
+        "pinyin": "wǔ",
+        "meaning": "five"
+      },
+      {
+        "word": "舞",
+        "pinyin": "wǔ",
+        "meaning": "dance"
+      },
+      {
+        "word": "武",
+        "pinyin": "wǔ",
+        "meaning": "martial, military"
+      }
+    ],
+    "examples": [
+      {
+        "word": "中午",
+        "pinyin": "zhōngwǔ",
+        "meaning": "noon"
+      },
+      {
+        "word": "上午",
+        "pinyin": "shàngwǔ",
+        "meaning": "morning (before noon)"
+      },
+      {
+        "word": "下午",
+        "pinyin": "xiàwǔ",
+        "meaning": "afternoon (after noon)"
+      },
+      {
+        "word": "午餐",
+        "pinyin": "wǔcān",
+        "meaning": "lunch"
+      },
+      {
+        "word": "午夜",
+        "pinyin": "wǔyè",
+        "meaning": "midnight"
+      }
+    ],
+    "similars": [
+      {
+        "word": "牛",
+        "pinyin": "niú",
+        "meaning": "cow, ox"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "mkh98vy5ntctyivj6",
+    "index": 276,
+    "symbol": "下",
+    "isRadical": false,
+    "pinyin": "xià",
+    "meaning": "down, below, under, next, to go down, to descend",
+    "radical": "一 (yī) - one",
+    "notes": "Imagine a horizontal line (一) representing the ground, with a short vertical stroke below it, indicating 'down' or 'below'.",
+    "created": "2026-01-16T19:11:53.021Z",
+    "tones": [
+      {
+        "word": "下",
+        "pinyin": "xià",
+        "meaning": "down, below"
+      },
+      {
+        "word": "吓",
+        "pinyin": "xià",
+        "meaning": "to scare"
+      },
+      {
+        "word": "夏",
+        "pinyin": "xià",
+        "meaning": "summer"
+      },
+      {
+        "word": "霞",
+        "pinyin": "xiá",
+        "meaning": "rosy clouds, glow"
+      },
+      {
+        "word": "瞎",
+        "pinyin": "xiā",
+        "meaning": "blind"
+      }
+    ],
+    "examples": [
+      {
+        "word": "下去",
+        "pinyin": "xià qù",
+        "meaning": "to go down, to continue (downwards)"
+      },
+      {
+        "word": "下面",
+        "pinyin": "xià miàn",
+        "meaning": "below, under, the following"
+      },
+      {
+        "word": "下午",
+        "pinyin": "xià wǔ",
+        "meaning": "afternoon"
+      },
+      {
+        "word": "下载",
+        "pinyin": "xià zài",
+        "meaning": "to download"
+      },
+      {
+        "word": "放下",
+        "pinyin": "fàng xià",
+        "meaning": "to put down"
+      }
+    ],
+    "similars": [
+      {
+        "word": "上",
+        "pinyin": "shàng",
+        "meaning": "up, above, to go up"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "mkh9b06dgt1268jwm",
+    "index": 276,
+    "symbol": "吓",
+    "isRadical": false,
+    "pinyin": "xià",
+    "meaning": "to frighten, to scare, to intimidate",
+    "radical": "口 (kǒu) - mouth",
+    "notes": "The 'mouth' radical (口) suggests that the sound or action of scaring comes from the mouth, like a shout or a gasp. The character visually resembles someone recoiling in fear.",
+    "created": "2026-01-16T19:13:31.813Z",
+    "tones": [
+      {
+        "word": "下",
+        "pinyin": "xià",
+        "meaning": "down, below, to fall"
+      },
+      {
+        "word": "夏",
+        "pinyin": "xià",
+        "meaning": "summer"
+      },
+      {
+        "word": "吓",
+        "pinyin": "xià",
+        "meaning": "to frighten"
+      },
+      {
+        "word": "吓",
+        "pinyin": "hè",
+        "meaning": "to frighten (less common, often interchangeable with xià)"
+      }
+    ],
+    "examples": [
+      {
+        "word": "吓人",
+        "pinyin": "xià rén",
+        "meaning": "scary, frightening"
+      },
+      {
+        "word": "吓一跳",
+        "pinyin": "xià yī tiào",
+        "meaning": "to be startled, to jump in fright"
+      },
+      {
+        "word": "虚张声势",
+        "pinyin": "xū zhāng shēng shì",
+        "meaning": "to bluff, to put up a bold front (literally 'feign-extend sound-form')"
+      }
+    ],
+    "similars": [
+      {
+        "word": "丌",
+        "pinyin": "jī",
+        "meaning": "altar (rare)"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "mkh9bh6knx57un7l5",
+    "index": 277,
+    "symbol": "丌",
+    "isRadical": false,
+    "pinyin": "qǐ",
+    "meaning": "base, foundation; to be",
+    "radical": "人 (rén) - person",
+    "notes": "The character '丌' depicts a person standing on a base or foundation, symbolizing the idea of being or existing. Think of it as the 'base' upon which something is built.",
+    "created": "2026-01-16T19:13:53.852Z",
+    "tones": [
+      {
+        "word": "七",
+        "pinyin": "qī",
+        "meaning": "seven"
+      },
+      {
+        "word": "妻",
+        "pinyin": "qī",
+        "meaning": "wife"
+      },
+      {
+        "word": "骑",
+        "pinyin": "qí",
+        "meaning": "to ride (a horse, bicycle, etc.)"
+      },
+      {
+        "word": "起",
+        "pinyin": "qǐ",
+        "meaning": "to rise, to get up"
+      },
+      {
+        "word": "气",
+        "pinyin": "qì",
+        "meaning": "air, breath, spirit"
+      }
+    ],
+    "examples": [
+      {
+        "word": "丌位",
+        "pinyin": "qǐ wèi",
+        "meaning": "position, status (archaic)"
+      }
+    ],
+    "similars": [
+      {
+        "word": "不",
+        "pinyin": "bù",
+        "meaning": "not, no"
+      },
+      {
+        "word": "才",
+        "pinyin": "cái",
+        "meaning": "talent, ability; only then"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "mkh9cyomdsr6vcriw",
+    "index": 277,
+    "symbol": "位",
+    "isRadical": false,
+    "pinyin": "wèi",
+    "meaning": "measure word for people (polite); position, location",
+    "radical": "人 (rén) - person",
+    "notes": "Think of 'wèi' as a polite way to count people, like 'Mr./Ms.' or 'seat'. The 'person' radical is a clue!",
+    "created": "2026-01-16T19:15:03.190Z",
+    "tones": [
+      {
+        "word": "未",
+        "pinyin": "wèi",
+        "meaning": "not yet"
+      },
+      {
+        "word": "喂",
+        "pinyin": "wèi",
+        "meaning": "hello (on phone); hey!"
+      }
+    ],
+    "examples": [
+      {
+        "word": "一位",
+        "pinyin": "yī wèi",
+        "meaning": "one (polite measure word for people)"
+      },
+      {
+        "word": "各位",
+        "pinyin": "gè wèi",
+        "meaning": "everyone (polite)"
+      },
+      {
+        "word": "座位",
+        "pinyin": "zuò wèi",
+        "meaning": "seat"
+      },
+      {
+        "word": "职位",
+        "pinyin": "zhí wèi",
+        "meaning": "position, post, office"
+      }
+    ],
+    "similars": [
+      {
+        "word": "未",
+        "pinyin": "wèi",
+        "meaning": "not yet"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "mkh9eopqqgzoayzlk",
+    "index": 278,
+    "symbol": "武",
+    "isRadical": false,
+    "pinyin": "wǔ",
+    "meaning": "military, martial, warlike",
+    "radical": "止 (zhǐ) - stop, halt",
+    "notes": "The character depicts a foot (止) over a weapon (the cross shape), suggesting stopping conflict through military might or the act of halting/stopping in a military context.",
+    "created": "2026-01-16T19:16:23.582Z",
+    "tones": [
+      {
+        "word": "五",
+        "pinyin": "wǔ",
+        "meaning": "five"
+      },
+      {
+        "word": "午",
+        "pinyin": "wǔ",
+        "meaning": "noon"
+      },
+      {
+        "word": "舞",
+        "pinyin": "wǔ",
+        "meaning": "dance"
+      }
+    ],
+    "examples": [
+      {
+        "word": "武器",
+        "pinyin": "wǔqì",
+        "meaning": "weapon"
+      },
+      {
+        "word": "武术",
+        "pinyin": "wǔshù",
+        "meaning": "martial arts"
+      },
+      {
+        "word": "武装",
+        "pinyin": "wǔzhuāng",
+        "meaning": "armaments, to arm"
+      },
+      {
+        "word": "武汉",
+        "pinyin": "Wǔhàn",
+        "meaning": "Wuhan (city name)"
+      }
+    ],
+    "similars": [
+      {
+        "word": "止",
+        "pinyin": "zhǐ",
+        "meaning": "stop, halt"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "mkh9fdpjhcyv9hfwg",
+    "index": 278,
+    "symbol": "汉",
+    "isRadical": false,
+    "pinyin": "hàn",
+    "meaning": "Han (Chinese ethnic majority)",
+    "radical": "氵 (water)",
+    "notes": "The character '汉' is composed of the water radical '氵' and the phonetic component '又'. Imagine water flowing ('氵') and then turning back ('又'), perhaps representing the vastness or flow of the Han people.",
+    "created": "2026-01-16T19:16:55.975Z",
+    "tones": [
+      {
+        "word": "汉",
+        "pinyin": "hàn",
+        "meaning": "Han (Chinese ethnic majority)"
+      },
+      {
+        "word": "汗",
+        "pinyin": "hàn",
+        "meaning": "sweat"
+      },
+      {
+        "word": "罕",
+        "pinyin": "hǎn",
+        "meaning": "rare, seldom"
+      }
+    ],
+    "examples": [
+      {
+        "word": "汉字",
+        "pinyin": "hànzì",
+        "meaning": "Chinese characters"
+      },
+      {
+        "word": "汉语",
+        "pinyin": "hànyǔ",
+        "meaning": "Chinese language"
+      },
+      {
+        "word": "中国人",
+        "pinyin": "zhōngguórén",
+        "meaning": "Chinese person"
+      },
+      {
+        "word": "汉族",
+        "pinyin": "hànzú",
+        "meaning": "Han nationality"
+      }
+    ],
+    "similars": [
+      {
+        "word": "又",
+        "pinyin": "yòu",
+        "meaning": "again, also"
+      }
+    ],
+    "edited": true
   }
 ]
