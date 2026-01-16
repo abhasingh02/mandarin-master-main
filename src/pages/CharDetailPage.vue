@@ -2,7 +2,7 @@
   <q-page class="q-pa-md text-center">
     <div class="row items-center justify-between q-mb-md">
       <q-btn icon="delete" flat color="negative" size="md" @click="deleteSymbol()"> </q-btn>
-      <q-btn flat icon="arrow_back" label="Back" @click="$router.back()" class="q-mb-md" />
+      <q-btn flat icon="arrow_back" label="Back" @click="goBack()" class="q-mb-md" />
 
       <q-btn icon="edit" flat color="primary" size="md" @click="confirmEdit = true"> </q-btn>
     </div>
@@ -173,6 +173,7 @@ function openChar(char) {
   const found = allChars.find((c) => c.symbol === char)
 
   if (found) {
+    store.push(route.params.symbol)
     // ✅ character exists → replace current page (no new history)
     router.replace(`/char/${char}`)
     // refresh details
@@ -299,6 +300,17 @@ function speakText(symbol) {
   utterance.rate = 0.5
 
   speechSynthesis.speak(utterance)
+}
+
+const goBack = () => {
+  const prev = store.pop()
+  console.log('prev', prev)
+
+  if (prev) {
+    router.push(`/char/${prev}`)
+  } else {
+    router.back()
+  }
 }
 
 function deleteSymbol() {
