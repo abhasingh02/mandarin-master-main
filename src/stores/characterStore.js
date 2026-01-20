@@ -8,9 +8,26 @@ export const useCharacterStore = defineStore('character', {
     newList: [],
     savedFlashcards: [],
     selectedFile: [],
+    stack: [], // e.g. ['你', '好', '学']
   }),
 
   actions: {
+    push(symbol) {
+      if (!symbol) return
+
+      const last = this.stack[this.stack.length - 1]
+      if (last !== symbol) {
+        this.stack.push(symbol)
+      }
+    },
+
+    pop() {
+      return this.stack.pop() || null
+    },
+
+    reset() {
+      this.stack = []
+    },
     getFlashcards() {
       this.savedFlashcards = JSON.parse(localStorage.getItem('list-of-file'))
       return this.savedFlashcards
