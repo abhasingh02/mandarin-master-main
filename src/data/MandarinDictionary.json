@@ -35715,5 +35715,48 @@
       }
     ],
     "edited": true
+  },
+  {
+    "id": "mknmm3a25e0s3nj0g",
+    "index": 409,
+    "symbol": "娩",
+    "isRadical": false,
+    "pinyin": "miǎn",
+    "meaning": "to give birth to, to beget",
+    "radical": "女 (nǚ) - woman",
+    "notes": "The 'woman' radical (女) on the left signifies the character relates to females. The right side, 冕 (miǎn), originally depicted a crown, but here it contributes to the sound and the idea of a significant event like childbirth.",
+    "created": "2026-01-21T06:12:41.114Z",
+    "tones": [
+      {
+        "word": "勉",
+        "pinyin": "miǎn",
+        "meaning": "to urge, to encourage, to strive"
+      },
+      {
+        "word": "免",
+        "pinyin": "miǎn",
+        "meaning": "to exempt, to avoid, to dismiss"
+      }
+    ],
+    "examples": [
+      {
+        "word": "分娩",
+        "pinyin": "fēnmiǎn",
+        "meaning": "to give birth, childbirth"
+      },
+      {
+        "word": "助产娩",
+        "pinyin": "zhùchǎnmiǎn",
+        "meaning": "to assist in childbirth"
+      }
+    ],
+    "similars": [
+      {
+        "word": "冕",
+        "pinyin": "miǎn",
+        "meaning": "crown, ceremonial hat"
+      }
+    ],
+    "edited": true
   }
 ]
