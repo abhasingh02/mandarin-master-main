@@ -232,13 +232,8 @@ RULES:
         },
         contents: prompt,
       })
-      console.log(apiKeySelect, 'AI response:', response)
     } catch (error) {
-      console.error(apiKeySelect, apiKeyArray[apiKeySelect], 'AI generation failed:', error)
-      apiKeySelect++
-      if (apiKeyArray.length - 1 === apiKeySelect) {
-        apiKeySelect = 0
-      }
+      console.error('AI generation failed:', error)
     }
 
     return response.text
