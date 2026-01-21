@@ -35609,5 +35609,111 @@
       }
     ],
     "edited": true
+  },
+  {
+    "id": "mknl3z82441p6tqv5",
+    "index": 408,
+    "symbol": "蛀",
+    "isRadical": false,
+    "pinyin": "zhù",
+    "meaning": "to bore (a hole), to damage (by boring)",
+    "radical": "虫 (chóng) - insect",
+    "notes": "The character '蛀' combines the 'insect' radical (虫) with the phonetic component '主' (zhǔ). Imagine an insect (虫) boring through something, like wood, which is the main (主) way it causes damage.",
+    "created": "2026-01-21T05:30:36.434Z",
+    "tones": [
+      {
+        "word": "住",
+        "pinyin": "zhù",
+        "meaning": "to live, to reside, to stop"
+      },
+      {
+        "word": "助",
+        "pinyin": "zhù",
+        "meaning": "to help, to assist"
+      },
+      {
+        "word": "注",
+        "pinyin": "zhù",
+        "meaning": "to pour, to inject, to pay attention"
+      },
+      {
+        "word": "祝",
+        "pinyin": "zhù",
+        "meaning": "to wish, to bless"
+      }
+    ],
+    "examples": [
+      {
+        "word": "蛀牙",
+        "pinyin": "zhùyá",
+        "meaning": "cavity, tooth decay"
+      },
+      {
+        "word": "蛀虫",
+        "pinyin": "zhùchóng",
+        "meaning": "borer (insect),蛀虫 (figurative: a parasite or corrupt person)"
+      }
+    ],
+    "similars": [
+      {
+        "word": "主",
+        "pinyin": "zhǔ",
+        "meaning": "master, owner, lord, main"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "mknm96q1k9c4ovr1k",
+    "index": 409,
+    "symbol": "冤",
+    "isRadical": false,
+    "pinyin": "yuān",
+    "meaning": "injustice, grievance, wrong",
+    "radical": "yùn (to carry on the back)",
+    "notes": "The character looks like a person (人) being wronged or carrying a heavy burden (冖) of injustice.",
+    "created": "2026-01-21T06:02:39.049Z",
+    "tones": [
+      {
+        "word": "鸳",
+        "pinyin": "yuān",
+        "meaning": "mandarin duck (often used in pairs)"
+      },
+      {
+        "word": "渊",
+        "pinyin": "yuān",
+        "meaning": "abyss, deep"
+      },
+      {
+        "word": "捐",
+        "pinyin": "juān",
+        "meaning": "donate, contribute"
+      }
+    ],
+    "examples": [
+      {
+        "word": "冤枉",
+        "pinyin": "yuānwang",
+        "meaning": "to wrong someone, to treat unjustly"
+      },
+      {
+        "word": "冤屈",
+        "pinyin": "yuānqū",
+        "meaning": "grievance, injustice"
+      },
+      {
+        "word": "叫屈",
+        "pinyin": "jiàoqū",
+        "meaning": "to feel wronged, to complain of injustice"
+      }
+    ],
+    "similars": [
+      {
+        "word": "免",
+        "pinyin": "miǎn",
+        "meaning": "to exempt, avoid"
+      }
+    ],
+    "edited": true
   }
 ]

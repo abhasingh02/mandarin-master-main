@@ -1,15 +1,17 @@
 import { GoogleGenAI } from '@google/genai'
 
-const ai = new GoogleGenAI({
-  // apiKey: 'AIzaSyB8qlPPX24I1OQMLm09-vbH6Flq2qRaf4M',
-  // apiKey: 'AIzaSyDrzwEj8AZvPP8yYGABa_yh1ZqI5NiL9tU',
-  // apiKey: 'AIzaSyA9Nb_htPdCgp3Y21a2Bq2meinCn2UvIvw',
-  // apiKey: 'AIzaSyBhDZT1i3jGnylZDaCy2WJ-zR4-f1ZBi0k',
-  // apiKey: 'AIzaSyCjCMY6zFDRHaqHF5Di9x71HD69NL31bAM',
-  // apiKey: 'AIzaSyCvjkWCwqD9tehOskDbnaSHADARQXEl63E',
-  // apiKey: 'AIzaSyAXmUppcc3wJ8X521Cl2L205w2OHcFvl7Q',
-  apiKey: 'AIzaSyBkQb8Tlqxyxro8-tZbCuGUCrBx8f-dUr0',
-})
+const apiKeyArray = [
+  'AIzaSyB8qlPPX24I1OQMLm09-vbH6Flq2qRaf4M',
+  'AIzaSyDrzwEj8AZvPP8yYGABa_yh1ZqI5NiL9tU',
+  'AIzaSyA9Nb_htPdCgp3Y21a2Bq2meinCn2UvIvw',
+  'AIzaSyBhDZT1i3jGnylZDaCy2WJ-zR4-f1ZBi0k',
+  'AIzaSyCjCMY6zFDRHaqHF5Di9x71HD69NL31bAM',
+  'AIzaSyCvjkWCwqD9tehOskDbnaSHADARQXEl63E',
+  'AIzaSyAXmUppcc3wJ8X521Cl2L205w2OHcFvl7Q',
+  'AIzaSyBkQb8Tlqxyxro8-tZbCuGUCrBx8f-dUr0',
+]
+let apiKeySelect = 0
+const ai = new GoogleGenAI({ apiKey: apiKeyArray[apiKeySelect] })
 
 // const systemPrompt = `You are a Chinese Language Tutor for English speakers.
 // ### MANDATORY RULES:
@@ -157,73 +159,87 @@ RULES:
   - Return valid JSON strictly matching the provided schema.
   - Empty arrays are allowed.`
 
-    const response = await ai.models.generateContent({
-      model: 'gemini-2.5-flash-lite',
-      config: {
-        temperature: 0.1,
-        responseMimeType: 'application/json',
-        responseJsonSchema: {
-          type: 'object',
-          properties: {
-            id: { type: 'null' },
-            index: { type: 'number' },
-            symbol: { type: 'string' },
-            pinyin: { type: 'string' },
-            meaning: { type: 'string' },
-            radical: {
-              type: 'string',
-              description: 'The radical and its English meaning/significance',
-            },
-            notes: { type: 'string', description: 'A brief summary or mnemonic for the character' },
-            tones: {
-              type: 'array',
-              items: {
-                type: 'object',
-                properties: {
-                  label: { type: 'string', description: 'e.g., 1st Tone (High & Flat)' },
-                  word: { type: 'string' },
-                  pinyin: { type: 'string' },
-                  meaning: { type: 'string' },
+    let response
+
+    try {
+      response = await ai.models.generateContent({
+        model: 'gemini-2.5-flash-lite',
+        config: {
+          temperature: 0.1,
+          responseMimeType: 'application/json',
+          responseJsonSchema: {
+            type: 'object',
+            properties: {
+              id: { type: 'null' },
+              index: { type: 'number' },
+              symbol: { type: 'string' },
+              pinyin: { type: 'string' },
+              meaning: { type: 'string' },
+              radical: {
+                type: 'string',
+                description: 'The radical and its English meaning/significance',
+              },
+              notes: {
+                type: 'string',
+                description: 'A brief summary or mnemonic for the character',
+              },
+              tones: {
+                type: 'array',
+                items: {
+                  type: 'object',
+                  properties: {
+                    label: { type: 'string', description: 'e.g., 1st Tone (High & Flat)' },
+                    word: { type: 'string' },
+                    pinyin: { type: 'string' },
+                    meaning: { type: 'string' },
+                  },
+                },
+              },
+              examples: {
+                type: 'array',
+                items: {
+                  type: 'object',
+                  properties: {
+                    word: { type: 'string' },
+                    pinyin: { type: 'string' },
+                    meaning: { type: 'string' },
+                  },
+                },
+              },
+              similars: {
+                type: 'array',
+                items: {
+                  type: 'object',
+                  properties: {
+                    word: { type: 'string' },
+                    pinyin: { type: 'string' },
+                    meaning: { type: 'string' },
+                  },
                 },
               },
             },
-            examples: {
-              type: 'array',
-              items: {
-                type: 'object',
-                properties: {
-                  word: { type: 'string' },
-                  pinyin: { type: 'string' },
-                  meaning: { type: 'string' },
-                },
-              },
-            },
-            similars: {
-              type: 'array',
-              items: {
-                type: 'object',
-                properties: {
-                  word: { type: 'string' },
-                  pinyin: { type: 'string' },
-                  meaning: { type: 'string' },
-                },
-              },
-            },
+            required: [
+              'symbol',
+              'pinyin',
+              'meaning',
+              'radical',
+              'tones',
+              'examples',
+              'similars',
+              'notes',
+            ],
           },
-          required: [
-            'symbol',
-            'pinyin',
-            'meaning',
-            'radical',
-            'tones',
-            'examples',
-            'similars',
-            'notes',
-          ],
         },
-      },
-      contents: prompt,
-    })
+        contents: prompt,
+      })
+      console.log(apiKeySelect, 'AI response:', response)
+    } catch (error) {
+      console.error(apiKeySelect, apiKeyArray[apiKeySelect], 'AI generation failed:', error)
+      apiKeySelect++
+      if (apiKeyArray.length - 1 === apiKeySelect) {
+        apiKeySelect = 0
+      }
+    }
 
     return response.text
   } catch (error) {
