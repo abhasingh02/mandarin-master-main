@@ -44931,5 +44931,340 @@
       }
     ],
     "edited": true
+  },
+  {
+    "id": "mkp1rt89xghuepmd7",
+    "index": 483,
+    "symbol": "笑",
+    "isRadical": false,
+    "pinyin": "xiào",
+    "meaning": "to laugh, to smile",
+    "radical": "竹 (zhú) - bamboo",
+    "notes": "The top part resembles bamboo (竹), and the bottom part looks like a mouth (口) with a smile. Imagine bamboo swaying and making people smile.",
+    "created": "2026-01-22T06:04:48.441Z",
+    "tones": [
+      {
+        "word": "笑",
+        "pinyin": "xiào",
+        "meaning": "to laugh, to smile"
+      },
+      {
+        "word": "校",
+        "pinyin": "xiào",
+        "meaning": "school"
+      },
+      {
+        "word": "效",
+        "pinyin": "xiào",
+        "meaning": "effect, result"
+      },
+      {
+        "word": "晓",
+        "pinyin": "xiǎo",
+        "meaning": "to know, dawn"
+      }
+    ],
+    "examples": [
+      {
+        "word": "微笑",
+        "pinyin": "wēixiào",
+        "meaning": "to smile"
+      },
+      {
+        "word": "大笑",
+        "pinyin": "dàxiào",
+        "meaning": "to laugh heartily"
+      },
+      {
+        "word": "笑话",
+        "pinyin": "xiàohua",
+        "meaning": "joke"
+      },
+      {
+        "word": "笑容",
+        "pinyin": "xiàoróng",
+        "meaning": "smile (noun)"
+      }
+    ],
+    "similars": [
+      {
+        "word": "忝",
+        "pinyin": "tiǎn",
+        "meaning": "to disgrace, to feel ashamed"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "mkp1sgbqc9qx1y1dp",
+    "index": 483,
+    "symbol": "正",
+    "isRadical": false,
+    "pinyin": "zhèng",
+    "meaning": "correct, right, proper, main, upright",
+    "radical": "止 (zhǐ) - stop, halt",
+    "notes": "The character '正' depicts a person (丨) standing upright (一) on the ground (止). It signifies correctness and uprightness.",
+    "created": "2026-01-22T06:05:18.374Z",
+    "tones": [
+      {
+        "word": "正",
+        "pinyin": "zhèng",
+        "meaning": "correct, right"
+      },
+      {
+        "word": "政",
+        "pinyin": "zhèng",
+        "meaning": "politics, government"
+      },
+      {
+        "word": "证",
+        "pinyin": "zhèng",
+        "meaning": "to prove, certificate"
+      },
+      {
+        "word": "挣",
+        "pinyin": "zhèng",
+        "meaning": "to struggle, strive"
+      },
+      {
+        "word": "郑",
+        "pinyin": "Zhèng",
+        "meaning": "a surname; name of an ancient state"
+      }
+    ],
+    "examples": [
+      {
+        "word": "正常",
+        "pinyin": "zhèngcháng",
+        "meaning": "normal, regular"
+      },
+      {
+        "word": "正确",
+        "pinyin": "zhèngquè",
+        "meaning": "correct, right"
+      },
+      {
+        "word": "正午",
+        "pinyin": "zhèngwǔ",
+        "meaning": "noon"
+      },
+      {
+        "word": "公正",
+        "pinyin": "gōngzhèng",
+        "meaning": "just, fair"
+      }
+    ],
+    "similars": [
+      {
+        "word": "往",
+        "pinyin": "wǎng",
+        "meaning": "to go (towards), to, towards"
+      },
+      {
+        "word": "征",
+        "pinyin": "zhēng",
+        "meaning": "to levy (tax), to recruit, expedition"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "mkp1tki8sf6uwha7i",
+    "index": 484,
+    "symbol": "理",
+    "isRadical": false,
+    "pinyin": "lǐ",
+    "meaning": "reason, logic, science, to manage, to govern",
+    "radical": "玉 (yù) - jade",
+    "notes": "The character '理' combines '玉' (jade) with '里' (inside). Think of jade being precious and valuable, and '理' represents the logic or principles that govern how things should be managed or understood, like the inherent value and order within something.",
+    "created": "2026-01-22T06:06:10.448Z",
+    "tones": [
+      {
+        "word": "里",
+        "pinyin": "lǐ",
+        "meaning": "inside, lining"
+      },
+      {
+        "word": "李",
+        "pinyin": "lǐ",
+        "meaning": "plum (fruit or tree), surname Li"
+      },
+      {
+        "word": "礼",
+        "pinyin": "lǐ",
+        "meaning": "courtesy, ritual, gift"
+      },
+      {
+        "word": "力",
+        "pinyin": "lì",
+        "meaning": "power, strength, force"
+      }
+    ],
+    "examples": [
+      {
+        "word": "道理",
+        "pinyin": "dàolǐ",
+        "meaning": "reason, principle, argument"
+      },
+      {
+        "word": "管理",
+        "pinyin": "guǎnlǐ",
+        "meaning": "to manage, to administer, to supervise"
+      },
+      {
+        "word": "物理",
+        "pinyin": "wùlǐ",
+        "meaning": "physics"
+      },
+      {
+        "word": "料理",
+        "pinyin": "liàolǐ",
+        "meaning": "to handle, to manage, to cook"
+      },
+      {
+        "word": "理解",
+        "pinyin": "lǐjiě",
+        "meaning": "to understand, to comprehend"
+      }
+    ],
+    "similars": [
+      {
+        "word": "里",
+        "pinyin": "lǐ",
+        "meaning": "inside, lining"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "mkp1u3t0hxvvbjpf2",
+    "index": 484,
+    "symbol": "有",
+    "isRadical": false,
+    "pinyin": "yǒu",
+    "meaning": "to have, there is/are, to exist",
+    "radical": "月 (moon)",
+    "notes": "The character '有' depicts a hand holding a piece of meat, symbolizing possession or having something. Think of a hand 'having' meat.",
+    "created": "2026-01-22T06:06:35.460Z",
+    "tones": [
+      {
+        "word": "右",
+        "pinyin": "yòu",
+        "meaning": "right"
+      },
+      {
+        "word": "幼",
+        "pinyin": "yòu",
+        "meaning": "young"
+      },
+      {
+        "word": "友",
+        "pinyin": "yǒu",
+        "meaning": "friend"
+      },
+      {
+        "word": "酉",
+        "pinyin": "yǒu",
+        "meaning": "11th Earthly Branch; wine vessel"
+      }
+    ],
+    "examples": [
+      {
+        "word": "没有",
+        "pinyin": "méiyǒu",
+        "meaning": "not have, there isn't/aren't"
+      },
+      {
+        "word": "有的",
+        "pinyin": "yǒude",
+        "meaning": "some, some people"
+      },
+      {
+        "word": "所有",
+        "pinyin": "suǒyǒu",
+        "meaning": "all, to possess"
+      },
+      {
+        "word": "只有",
+        "pinyin": "zhǐyǒu",
+        "meaning": "only have"
+      },
+      {
+        "word": "认为",
+        "pinyin": "rènwéi",
+        "meaning": "to think, to consider (note: 'wei' is a homophone)"
+      }
+    ],
+    "similars": [
+      {
+        "word": "又",
+        "pinyin": "yòu",
+        "meaning": "again, also"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "mkp1upopr742l7c67",
+    "index": 485,
+    "symbol": "命",
+    "isRadical": false,
+    "pinyin": "mìng",
+    "meaning": "life, destiny, fate, command",
+    "radical": "人 (rén) - person",
+    "notes": "The character depicts a person (人) kneeling before a god or authority, signifying a command or destiny. Think of it as a person's life being dictated by fate or a higher power.",
+    "created": "2026-01-22T06:07:03.817Z",
+    "tones": [
+      {
+        "word": "命",
+        "pinyin": "mìng",
+        "meaning": "life, destiny, fate, command"
+      },
+      {
+        "word": "名",
+        "pinyin": "míng",
+        "meaning": "name, famous"
+      },
+      {
+        "word": "明",
+        "pinyin": "míng",
+        "meaning": "bright, clear, understand"
+      },
+      {
+        "word": "鸣",
+        "pinyin": "míng",
+        "meaning": "to chirp, to cry, to sing (of birds)"
+      }
+    ],
+    "examples": [
+      {
+        "word": "生命",
+        "pinyin": "shēng mìng",
+        "meaning": "life"
+      },
+      {
+        "word": "命令",
+        "pinyin": "mìng lìng",
+        "meaning": "command, order"
+      },
+      {
+        "word": "命运",
+        "pinyin": "mìng yùn",
+        "meaning": "destiny, fate"
+      },
+      {
+        "word": "致命",
+        "pinyin": "zhì mìng",
+        "meaning": "fatal, deadly"
+      }
+    ],
+    "similars": [
+      {
+        "word": "令",
+        "pinyin": "lìng",
+        "meaning": "to order, command"
+      }
+    ],
+    "edited": true
   }
 ]
