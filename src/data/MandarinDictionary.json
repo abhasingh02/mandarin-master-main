@@ -609,6 +609,79 @@
     "edited": true
   },
   {
+    "id": "mkqz9kgoe6kl3599b",
+    "index": 9,
+    "symbol": "人",
+    "isRadical": true,
+    "pinyin": "rén",
+    "meaning": "person, people, human",
+    "radical": "亻 (person radical)",
+    "notes": "The character looks like a person walking, with two legs.",
+    "created": "2026-01-23T14:30:10.392Z",
+    "tones": [
+      {
+        "word": "人",
+        "pinyin": "rén",
+        "meaning": "person"
+      },
+      {
+        "word": "仁",
+        "pinyin": "rén",
+        "meaning": "benevolence, humanity"
+      },
+      {
+        "word": "认",
+        "pinyin": "rèn",
+        "meaning": "to recognize, to know"
+      },
+      {
+        "word": "任",
+        "pinyin": "rèn",
+        "meaning": "to appoint, to trust, to take charge"
+      }
+    ],
+    "examples": [
+      {
+        "word": "工人",
+        "pinyin": "gōngrén",
+        "meaning": "worker"
+      },
+      {
+        "word": "人民",
+        "pinyin": "rénmín",
+        "meaning": "people"
+      },
+      {
+        "word": "男人",
+        "pinyin": "nánrén",
+        "meaning": "man"
+      },
+      {
+        "word": "女人",
+        "pinyin": "nǚrén",
+        "meaning": "woman"
+      },
+      {
+        "word": "个人",
+        "pinyin": "gèrén",
+        "meaning": "individual"
+      }
+    ],
+    "similars": [
+      {
+        "word": "大",
+        "pinyin": "dà",
+        "meaning": "big"
+      },
+      {
+        "word": "个",
+        "pinyin": "gè",
+        "meaning": "individual, classifier"
+      }
+    ],
+    "edited": true
+  },
+  {
     "id": "mkdmi9esidz5qy6hg",
     "index": 10,
     "symbol": "儿",
@@ -53971,6 +54044,2849 @@
         "word": "童",
         "pinyin": "tóng",
         "meaning": "child"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "mkptkmwmh37h0u22d",
+    "index": 553,
+    "symbol": "媳",
+    "isRadical": false,
+    "pinyin": "xí",
+    "meaning": "daughter-in-law",
+    "radical": "女 (nǚ) - woman",
+    "notes": "The character combines 'woman' (女) and 'rice' (rice bowl shape, 禈, simplified to 糸 which looks like 'silk' but is a phonetic component here). Think of a woman who is responsible for cooking rice for the family, hence a daughter-in-law.",
+    "created": "2026-01-22T19:03:02.902Z",
+    "tones": [
+      {
+        "word": "席",
+        "pinyin": "xí",
+        "meaning": "mat, seat, banquet"
+      },
+      {
+        "word": "袭",
+        "pinyin": "xí",
+        "meaning": "to attack, to inherit, suit (clothing)"
+      },
+      {
+        "word": "昔",
+        "pinyin": "xī",
+        "meaning": "once, former times"
+      }
+    ],
+    "examples": [
+      {
+        "word": "媳妇",
+        "pinyin": "xífù",
+        "meaning": "daughter-in-law, wife"
+      },
+      {
+        "word": "新媳妇",
+        "pinyin": "xīnxífù",
+        "meaning": "new daughter-in-law, bride"
+      }
+    ],
+    "similars": [
+      {
+        "word": "葸",
+        "pinyin": "xī",
+        "meaning": "a type of plant (used in names)"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "mkqvumtha1uv69ajm",
+    "index": 554,
+    "symbol": "清",
+    "isRadical": false,
+    "pinyin": "qīng",
+    "meaning": "clear, distinct, quiet, to clear up",
+    "radical": "氵 (shuǐ) - water",
+    "notes": "The water radical (氵) suggests clarity, like clear water. The remaining part (青 qīng) sounds the same and visually resembles a young plant, implying freshness and clarity.",
+    "created": "2026-01-23T12:54:34.757Z",
+    "tones": [
+      {
+        "word": "清",
+        "pinyin": "qīng",
+        "meaning": "clear"
+      },
+      {
+        "word": "倾",
+        "pinyin": "qīng",
+        "meaning": "to tilt, to pour"
+      },
+      {
+        "word": "轻",
+        "pinyin": "qīng",
+        "meaning": "light (weight)"
+      }
+    ],
+    "examples": [
+      {
+        "word": "清楚",
+        "pinyin": "qīngchu",
+        "meaning": "clear, distinct"
+      },
+      {
+        "word": "清洁",
+        "pinyin": "qīngjié",
+        "meaning": "clean, neat"
+      },
+      {
+        "word": "清晨",
+        "pinyin": "qīngchén",
+        "meaning": "early morning"
+      },
+      {
+        "word": "澄清",
+        "pinyin": "chéngqīng",
+        "meaning": "to clarify, clear"
+      }
+    ],
+    "similars": [
+      {
+        "word": "青",
+        "pinyin": "qīng",
+        "meaning": "blue, green, black"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "mkqvw1ekmavj1bc87",
+    "index": 554,
+    "symbol": "贤",
+    "isRadical": false,
+    "pinyin": "xián",
+    "meaning": "virtuous, worthy, able",
+    "radical": "贝 (bèi) - shell, wealth",
+    "notes": "The character combines '贝' (shell/wealth) with '见' (to see). Think of seeing someone who is virtuous and worthy, like a valuable treasure.",
+    "created": "2026-01-23T12:55:40.316Z",
+    "tones": [
+      {
+        "word": "闲",
+        "pinyin": "xián",
+        "meaning": "idle, leisure"
+      },
+      {
+        "word": "衔",
+        "pinyin": "xián",
+        "meaning": "to hold in mouth, to contain"
+      },
+      {
+        "word": "陷",
+        "pinyin": "xiàn",
+        "meaning": "to sink, to fall into"
+      },
+      {
+        "word": "线",
+        "pinyin": "xiàn",
+        "meaning": "line, thread"
+      },
+      {
+        "word": "现",
+        "pinyin": "xiàn",
+        "meaning": "to appear, to be visible"
+      },
+      {
+        "word": "献",
+        "pinyin": "xiàn",
+        "meaning": "to offer, to present"
+      }
+    ],
+    "examples": [
+      {
+        "word": "贤惠",
+        "pinyin": "xiánhuì",
+        "meaning": "virtuous and able (usually of a woman)"
+      },
+      {
+        "word": "贤明",
+        "pinyin": "xiánmíng",
+        "meaning": "virtuous and enlightened"
+      },
+      {
+        "word": "贤能",
+        "pinyin": "xiánnéng",
+        "meaning": "virtuous and capable"
+      },
+      {
+        "word": "先贤",
+        "pinyin": "xiānxián",
+        "meaning": "ancient sage"
+      }
+    ],
+    "similars": [
+      {
+        "word": "贝",
+        "pinyin": "bèi",
+        "meaning": "shell, wealth (radical)"
+      },
+      {
+        "word": "见",
+        "pinyin": "jiàn",
+        "meaning": "to see (component)"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "mkqvwk3suo3yeusp6",
+    "index": 555,
+    "symbol": "反",
+    "isRadical": false,
+    "pinyin": "fǎn",
+    "meaning": "opposite, anti-, to turn over, to reverse",
+    "radical": "又 (yòu) - again, right hand",
+    "notes": "The character looks like a hand (又) turning something over. Think of it as 'flipping' or going the 'opposite' way.",
+    "created": "2026-01-23T12:56:04.552Z",
+    "tones": [
+      {
+        "word": "反",
+        "pinyin": "fǎn",
+        "meaning": "opposite, anti-, to turn over, to reverse"
+      },
+      {
+        "word": "返",
+        "pinyin": "fǎn",
+        "meaning": "to return, to go back"
+      },
+      {
+        "word": "泛",
+        "pinyin": "fàn",
+        "meaning": "to float, to spread, general"
+      }
+    ],
+    "examples": [
+      {
+        "word": "反对",
+        "pinyin": "fǎnduì",
+        "meaning": "to oppose, to be against"
+      },
+      {
+        "word": "反复",
+        "pinyin": "fǎnfù",
+        "meaning": "repeatedly, over and over"
+      },
+      {
+        "word": "相反",
+        "pinyin": "xiāngfǎn",
+        "meaning": "opposite, contrary"
+      },
+      {
+        "word": "反过来",
+        "pinyin": "fǎn guò lái",
+        "meaning": "to turn it over, conversely"
+      }
+    ],
+    "similars": [
+      {
+        "word": "又",
+        "pinyin": "yòu",
+        "meaning": "again, also, too"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "mkqvww7ayi36jh6vg",
+    "index": 555,
+    "symbol": "庸",
+    "isRadical": false,
+    "pinyin": "yōng",
+    "meaning": "ordinary, mediocre, common",
+    "radical": "广 (guǎng) - shelter, wide",
+    "notes": "The character looks like a roof (广) over a person (人) with a tool (工), suggesting someone working in a common, ordinary way under shelter.",
+    "created": "2026-01-23T12:56:20.230Z",
+    "tones": [
+      {
+        "word": "佣",
+        "pinyin": "yōng",
+        "meaning": "servant, hire"
+      },
+      {
+        "word": "拥",
+        "pinyin": "yōng",
+        "meaning": "to embrace, to hold, to support"
+      },
+      {
+        "word": "壅",
+        "pinyin": "yōng",
+        "meaning": "to bank up earth around plants, to block"
+      }
+    ],
+    "examples": [
+      {
+        "word": "庸人",
+        "pinyin": "yōng rén",
+        "meaning": "ordinary person, mediocrity"
+      },
+      {
+        "word": "平庸",
+        "pinyin": "píng yōng",
+        "meaning": "mediocre, ordinary"
+      },
+      {
+        "word": "庸医",
+        "pinyin": "yōng yī",
+        "meaning": "incompetent doctor"
+      }
+    ],
+    "similars": [
+      {
+        "word": "广",
+        "pinyin": "guǎng",
+        "meaning": "wide, spacious"
+      },
+      {
+        "word": "工",
+        "pinyin": "gōng",
+        "meaning": "work, labor"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "mkqvxp11mgrow3xu2",
+    "index": 556,
+    "symbol": "诚",
+    "isRadical": false,
+    "pinyin": "chéng",
+    "meaning": "sincere, honest, true",
+    "radical": "言 (yán) - speech, words",
+    "notes": "The character '诚' combines '言' (speech) with '成' (to complete, to succeed). It suggests that true speech is speech that is completed or fulfilled, meaning it is honest and sincere.",
+    "created": "2026-01-23T12:56:57.589Z",
+    "tones": [
+      {
+        "word": "诚",
+        "pinyin": "chéng",
+        "meaning": "sincere, honest"
+      },
+      {
+        "word": "成",
+        "pinyin": "chéng",
+        "meaning": "to become, to succeed, to form"
+      },
+      {
+        "word": "程",
+        "pinyin": "chéng",
+        "meaning": "journey, route, program"
+      },
+      {
+        "word": "城",
+        "pinyin": "chéng",
+        "meaning": "city, wall"
+      },
+      {
+        "word": "称",
+        "pinyin": "chēng",
+        "meaning": "to call, to name, to weigh"
+      },
+      {
+        "word": "称",
+        "pinyin": "chèng",
+        "meaning": "scale (for weighing)"
+      }
+    ],
+    "examples": [
+      {
+        "word": "诚实",
+        "pinyin": "chéngshí",
+        "meaning": "honest"
+      },
+      {
+        "word": "真诚",
+        "pinyin": "zhēnchéng",
+        "meaning": "sincere"
+      },
+      {
+        "word": "诚信",
+        "pinyin": "chéngxìn",
+        "meaning": "integrity, honesty (in business)"
+      },
+      {
+        "word": "诚意",
+        "pinyin": "chéngyì",
+        "meaning": "sincerity"
+      }
+    ],
+    "similars": [
+      {
+        "word": "减",
+        "pinyin": "jiǎn",
+        "meaning": "to reduce, to subtract"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "mkqvzdnmpiacof8f1",
+    "index": 556,
+    "symbol": "雪花",
+    "isRadical": false,
+    "pinyin": "xuě huā",
+    "meaning": "snowflake",
+    "radical": "雨 (yǔ) - rain",
+    "notes": "The character 雪 (xuě) depicts falling snow, and 花 (huā) means flower. Together, 雪花 (xuě huā) literally means 'snow flower', a beautiful metaphor for a snowflake.",
+    "created": "2026-01-23T12:58:16.162Z",
+    "tones": [
+      {
+        "word": "学",
+        "pinyin": "xué",
+        "meaning": "to study, to learn"
+      },
+      {
+        "word": "血",
+        "pinyin": "xuè",
+        "meaning": "blood"
+      },
+      {
+        "word": "花",
+        "pinyin": "huā",
+        "meaning": "flower"
+      },
+      {
+        "word": "华",
+        "pinyin": "huá",
+        "meaning": "magnificent, splendid; China"
+      },
+      {
+        "word": "滑",
+        "pinyin": "huá",
+        "meaning": "slippery; to slip"
+      }
+    ],
+    "examples": [
+      {
+        "word": "雪花飘落",
+        "pinyin": "xuě huā piāo luò",
+        "meaning": "snowflakes drift down"
+      },
+      {
+        "word": "鹅毛雪花",
+        "pinyin": "é máo xuě huā",
+        "meaning": "large, fluffy snowflakes (like goose feathers)"
+      }
+    ],
+    "similars": [
+      {
+        "word": "电",
+        "pinyin": "diàn",
+        "meaning": "electricity"
+      },
+      {
+        "word": "雨",
+        "pinyin": "yǔ",
+        "meaning": "rain"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "mkqw1y7feo9wnqozu",
+    "index": 557,
+    "symbol": "献",
+    "isRadical": false,
+    "pinyin": "xiàn",
+    "meaning": "to offer, to present, to dedicate",
+    "radical": "犬 (dog)",
+    "notes": "The character depicts a dog (犬) being presented as an offering, symbolizing sacrifice or dedication.",
+    "created": "2026-01-23T13:00:16.107Z",
+    "tones": [
+      {
+        "word": "县",
+        "pinyin": "xiàn",
+        "meaning": "county"
+      },
+      {
+        "word": "现",
+        "pinyin": "xiàn",
+        "meaning": "now, present, appear"
+      },
+      {
+        "word": "陷",
+        "pinyin": "xiàn",
+        "meaning": "to sink, to fall into"
+      },
+      {
+        "word": "线",
+        "pinyin": "xiàn",
+        "meaning": "line, thread"
+      }
+    ],
+    "examples": [
+      {
+        "word": "贡献",
+        "pinyin": "gòngxiàn",
+        "meaning": "to contribute, contribution"
+      },
+      {
+        "word": "献血",
+        "pinyin": "xiànxuè",
+        "meaning": "to donate blood"
+      },
+      {
+        "word": "奉献",
+        "pinyin": "fèngxiàn",
+        "meaning": "to dedicate, to offer"
+      },
+      {
+        "word": "展出",
+        "pinyin": "zhǎnxiàn",
+        "meaning": "to exhibit, to display"
+      }
+    ],
+    "similars": [
+      {
+        "word": "犬",
+        "pinyin": "quǎn",
+        "meaning": "dog"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "mkqw43ypc26cs73mx",
+    "index": 557,
+    "symbol": "发",
+    "isRadical": false,
+    "pinyin": "fā",
+    "meaning": "to send out, to issue, to develop, to become, to start, to be, to appear, to grow, to emit, to express, to inform, to feel, to be located, to be",
+    "radical": "又 (yòu) - again, right hand",
+    "notes": "The character '发' depicts a hand (又) holding something and sending it out. Think of it as 'giving out' or 'developing' something from your hand.",
+    "created": "2026-01-23T13:01:56.881Z",
+    "tones": [
+      {
+        "word": "发",
+        "pinyin": "fā",
+        "meaning": "to send out, to develop"
+      },
+      {
+        "word": "法",
+        "pinyin": "fǎ",
+        "meaning": "law, method"
+      },
+      {
+        "word": "乏",
+        "pinyin": "fá",
+        "meaning": "tired, weary"
+      },
+      {
+        "word": "筏",
+        "pinyin": "fá",
+        "meaning": "raft"
+      }
+    ],
+    "examples": [
+      {
+        "word": "发现",
+        "pinyin": "fāxiàn",
+        "meaning": "to discover, to find"
+      },
+      {
+        "word": "发展",
+        "pinyin": "fāzhǎn",
+        "meaning": "to develop, development"
+      },
+      {
+        "word": "发送",
+        "pinyin": "fāsòng",
+        "meaning": "to send, to transmit"
+      },
+      {
+        "word": "头发",
+        "pinyin": "tóufa",
+        "meaning": "hair"
+      },
+      {
+        "word": "发烧",
+        "pinyin": "fāshāo",
+        "meaning": "to have a fever"
+      }
+    ],
+    "similars": [
+      {
+        "word": "反",
+        "pinyin": "fǎn",
+        "meaning": "opposite, anti-"
+      },
+      {
+        "word": "父",
+        "pinyin": "fù",
+        "meaning": "father"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "mkqw4pibr4hzskfil",
+    "index": 558,
+    "symbol": "寺",
+    "isRadical": false,
+    "pinyin": "sì",
+    "meaning": "temple, monastery",
+    "radical": "土 (tǔ) - earth, soil",
+    "notes": "The character '寺' depicts a building with a roof (一) and walls (巾), representing a place of worship or a temple. The '土' radical hints at its earthly, grounded nature.",
+    "created": "2026-01-23T13:02:24.803Z",
+    "tones": [
+      {
+        "word": "四",
+        "pinyin": "sì",
+        "meaning": "four"
+      },
+      {
+        "word": "嗣",
+        "pinyin": "sì",
+        "meaning": "heir, to succeed, to inherit"
+      },
+      {
+        "word": "肆",
+        "pinyin": "sì",
+        "meaning": "unrestrained, reckless; shop, store"
+      }
+    ],
+    "examples": [
+      {
+        "word": "寺庙",
+        "pinyin": "sìmiào",
+        "meaning": "temple, monastery"
+      },
+      {
+        "word": "古寺",
+        "pinyin": "gùsì",
+        "meaning": "ancient temple"
+      },
+      {
+        "word": "尼姑庵寺",
+        "pinyin": "nígū ānsì",
+        "meaning": "nunnery and temple"
+      }
+    ],
+    "similars": [
+      {
+        "word": "吋",
+        "pinyin": "cùn",
+        "meaning": "inch (obsolete)"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "mkqw57pwhhlhachen",
+    "index": 558,
+    "symbol": "赛",
+    "isRadical": false,
+    "pinyin": "sài",
+    "meaning": "to compete, to race, to contend, competition, match",
+    "radical": "贝 (bèi) - shell, valuables",
+    "notes": "The character '赛' combines '贝' (shell/valuables) with 'Рис' (rice, but here representing a sound component). Imagine valuable shells being wagered in a race or competition.",
+    "created": "2026-01-23T13:02:48.404Z",
+    "tones": [
+      {
+        "word": "赛",
+        "pinyin": "sài",
+        "meaning": "to compete, to race"
+      },
+      {
+        "word": "散",
+        "pinyin": "sàn",
+        "meaning": "to scatter, to disperse"
+      },
+      {
+        "word": "色",
+        "pinyin": "sè",
+        "meaning": "color, look, expression"
+      },
+      {
+        "word": "瑟",
+        "pinyin": "sè",
+        "meaning": "to tremble; a type of zither"
+      }
+    ],
+    "examples": [
+      {
+        "word": "比赛",
+        "pinyin": "bǐsài",
+        "meaning": "match, competition, tournament"
+      },
+      {
+        "word": "赛跑",
+        "pinyin": "sàipǎo",
+        "meaning": "race (running)"
+      },
+      {
+        "word": "球赛",
+        "pinyin": "qiúsài",
+        "meaning": "ball game, match"
+      },
+      {
+        "word": "赛事",
+        "pinyin": "sàishì",
+        "meaning": "event, competition, match"
+      }
+    ],
+    "similars": [
+      {
+        "word": "责",
+        "pinyin": "zé",
+        "meaning": "duty, responsibility"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "mkqw6857ugixzt606",
+    "index": 559,
+    "symbol": "危",
+    "isRadical": false,
+    "pinyin": "wēi",
+    "meaning": "danger, dangerous, risk",
+    "radical": "人 (rén) - person",
+    "notes": "The character depicts a person standing precariously on a high ledge, illustrating the concept of danger.",
+    "created": "2026-01-23T13:03:35.611Z",
+    "tones": [
+      {
+        "word": "危",
+        "pinyin": "wēi",
+        "meaning": "danger"
+      },
+      {
+        "word": "威",
+        "pinyin": "wēi",
+        "meaning": "power, prestige"
+      },
+      {
+        "word": "微",
+        "pinyin": "wēi",
+        "meaning": "tiny, micro"
+      }
+    ],
+    "examples": [
+      {
+        "word": "危险",
+        "pinyin": "wēi xiǎn",
+        "meaning": "danger, dangerous"
+      },
+      {
+        "word": "危机",
+        "pinyin": "wēi jī",
+        "meaning": "crisis"
+      },
+      {
+        "word": "告危",
+        "pinyin": "gào wēi",
+        "meaning": "to signal danger"
+      }
+    ],
+    "similars": [
+      {
+        "word": "厉",
+        "pinyin": "lì",
+        "meaning": "severe, strict"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "mkqw74bu246eieyw5",
+    "index": 559,
+    "symbol": "触",
+    "isRadical": false,
+    "pinyin": "chù",
+    "meaning": "to touch, to feel, to move (emotionally)",
+    "radical": " शूट (shoot, sprout)",
+    "notes": "The character '触' combines '触' (chù - to touch) and '足' (zú - foot). Imagine a foot touching something, leading to a feeling or reaction.",
+    "created": "2026-01-23T13:04:17.322Z",
+    "tones": [
+      {
+        "word": "触",
+        "pinyin": "chù",
+        "meaning": "to touch, to feel, to move (emotionally)"
+      },
+      {
+        "word": "处",
+        "pinyin": "chù",
+        "meaning": "place, to handle, to deal with"
+      },
+      {
+        "word": "术",
+        "pinyin": "shù",
+        "meaning": "skill, technique, art"
+      },
+      {
+        "word": "述",
+        "pinyin": "shù",
+        "meaning": "to state, to narrate"
+      },
+      {
+        "word": "畜",
+        "pinyin": "chù",
+        "meaning": "livestock, to raise (animals)"
+      },
+      {
+        "word": "促",
+        "pinyin": "cù",
+        "meaning": "to urge, to promote"
+      }
+    ],
+    "examples": [
+      {
+        "word": "接触",
+        "pinyin": "jiēchù",
+        "meaning": "to contact, to touch"
+      },
+      {
+        "word": "触动",
+        "pinyin": "chùdòng",
+        "meaning": "to touch (emotionally), to move"
+      },
+      {
+        "word": "触角",
+        "pinyin": "chùjiǎo",
+        "meaning": "antenna (of an insect), feeler"
+      },
+      {
+        "word": "敏感",
+        "pinyin": "mǐngǎn",
+        "meaning": "sensitive"
+      }
+    ],
+    "similars": [
+      {
+        "word": "感",
+        "pinyin": "gǎn",
+        "meaning": "to feel, to sense"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "mkqw7hwdtbp0o2ygl",
+    "index": 560,
+    "symbol": "池",
+    "isRadical": false,
+    "pinyin": "chí",
+    "meaning": "pool, pond, reservoir",
+    "radical": "氵 (water radical)",
+    "notes": "The water radical (氵) on the left indicates the character relates to water. The right side (也) sounds similar to the character itself and can be remembered as 'also' a body of water.",
+    "created": "2026-01-23T13:04:34.909Z",
+    "tones": [
+      {
+        "word": "持",
+        "pinyin": "chí",
+        "meaning": "to hold, to maintain"
+      },
+      {
+        "word": "驰",
+        "pinyin": "chí",
+        "meaning": "to gallop, to speed"
+      },
+      {
+        "word": "匙",
+        "pinyin": "chí",
+        "meaning": "key (archaic, now usually 钥匙 yàoshi)"
+      }
+    ],
+    "examples": [
+      {
+        "word": "电池",
+        "pinyin": "diànchí",
+        "meaning": "battery"
+      },
+      {
+        "word": "水池",
+        "pinyin": "shuǐchí",
+        "meaning": "pool, tank"
+      },
+      {
+        "word": "泳池",
+        "pinyin": "yǒngchí",
+        "meaning": "swimming pool"
+      },
+      {
+        "word": "油池",
+        "pinyin": "yóuchí",
+        "meaning": "oil tank"
+      }
+    ],
+    "similars": [
+      {
+        "word": "也",
+        "pinyin": "yě",
+        "meaning": "also, too"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "mkqw84evewwyd9ohx",
+    "index": 560,
+    "symbol": "显",
+    "isRadical": false,
+    "pinyin": "xiǎn",
+    "meaning": "to show, to appear, evident, obvious",
+    "radical": "页 (yè) - head",
+    "notes": "The character '显' depicts a person (页 - head) standing out or being prominent, hence 'obvious' or 'to show'.",
+    "created": "2026-01-23T13:05:04.087Z",
+    "tones": [
+      {
+        "word": "显",
+        "pinyin": "xiǎn",
+        "meaning": "to show, to appear, evident, obvious"
+      },
+      {
+        "word": "险",
+        "pinyin": "xiǎn",
+        "meaning": "danger, risk"
+      },
+      {
+        "word": "铣",
+        "pinyin": "xǐ",
+        "meaning": "milling (machining)"
+      },
+      {
+        "word": "洗",
+        "pinyin": "xǐ",
+        "meaning": "to wash, to bathe"
+      },
+      {
+        "word": "写",
+        "pinyin": "xiě",
+        "meaning": "to write"
+      },
+      {
+        "word": "谢",
+        "pinyin": "xiè",
+        "meaning": "to thank, to apologize"
+      }
+    ],
+    "examples": [
+      {
+        "word": "明显",
+        "pinyin": "míngxiǎn",
+        "meaning": "obvious, clear"
+      },
+      {
+        "word": "显露",
+        "pinyin": "xiǎnlù",
+        "meaning": "to reveal, to show"
+      },
+      {
+        "word": "显眼",
+        "pinyin": "xiǎnyǎn",
+        "meaning": "conspicuous, eye-catching"
+      },
+      {
+        "word": "显示",
+        "pinyin": "xiǎnshì",
+        "meaning": "to display, to show"
+      }
+    ],
+    "similars": [
+      {
+        "word": "题",
+        "pinyin": "tí",
+        "meaning": "topic, title"
+      },
+      {
+        "word": "额",
+        "pinyin": "é",
+        "meaning": "forehead, quota"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "mkqw8hjwqljf1gxn3",
+    "index": 561,
+    "symbol": "为",
+    "isRadical": false,
+    "pinyin": "wèi",
+    "meaning": "for, for the sake of, in order to",
+    "radical": "爪 (zhuǎ) - claw",
+    "notes": "The character '为' depicts a dancing figure, originally representing 'to act' or 'to do'. Think of someone dancing 'for' a purpose or celebration.",
+    "created": "2026-01-23T13:05:21.116Z",
+    "tones": [
+      {
+        "word": "为",
+        "pinyin": "wèi",
+        "meaning": "for, for the sake of, in order to"
+      },
+      {
+        "word": "喂",
+        "pinyin": "wèi",
+        "meaning": "hello (on phone), hey"
+      },
+      {
+        "word": "未",
+        "pinyin": "wèi",
+        "meaning": "not yet, have not"
+      },
+      {
+        "word": "卫",
+        "pinyin": "wèi",
+        "meaning": "guard, protect"
+      },
+      {
+        "word": "伪",
+        "pinyin": "wěi",
+        "meaning": "false, fake"
+      },
+      {
+        "word": "伟",
+        "pinyin": "wěi",
+        "meaning": "great, magnificent"
+      },
+      {
+        "word": "委",
+        "pinyin": "wěi",
+        "meaning": "entrust, committee"
+      },
+      {
+        "word": "微",
+        "pinyin": "wēi",
+        "meaning": "tiny, micro"
+      },
+      {
+        "word": "危",
+        "pinyin": "wēi",
+        "meaning": "danger, dangerous"
+      },
+      {
+        "word": "违",
+        "pinyin": "wéi",
+        "meaning": "violate, disobey"
+      },
+      {
+        "word": "围",
+        "pinyin": "wéi",
+        "meaning": "surround, enclose"
+      },
+      {
+        "word": "唯",
+        "pinyin": "wéi",
+        "meaning": "only, alone"
+      },
+      {
+        "word": "为",
+        "pinyin": "wéi",
+        "meaning": "to do, to act, to be, to become"
+      },
+      {
+        "word": "维",
+        "pinyin": "wéi",
+        "meaning": "to maintain, to preserve"
+      }
+    ],
+    "examples": [
+      {
+        "word": "为了",
+        "pinyin": "wèile",
+        "meaning": "in order to, for the sake of"
+      },
+      {
+        "word": "以为",
+        "pinyin": "yǐwéi",
+        "meaning": "to assume, to think (erroneously)"
+      },
+      {
+        "word": "成为",
+        "pinyin": "chéngwéi",
+        "meaning": "to become"
+      },
+      {
+        "word": "行为",
+        "pinyin": "xíngwéi",
+        "meaning": "behavior, action"
+      },
+      {
+        "word": "作为",
+        "pinyin": "zuòwéi",
+        "meaning": "as, to serve as"
+      }
+    ],
+    "similars": [
+      {
+        "word": "未",
+        "pinyin": "wèi",
+        "meaning": "not yet"
+      },
+      {
+        "word": "末",
+        "pinyin": "mò",
+        "meaning": "end, tip"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "mkqw912jtiwbrmdrx",
+    "index": 561,
+    "symbol": "往",
+    "isRadical": false,
+    "pinyin": "wǎng",
+    "meaning": "to go (in some direction); towards; to; in the direction of; past; previous",
+    "radical": "彳 (chì) - step, walk",
+    "notes": "The character '往' depicts a person (人) walking (彳). Imagine someone walking towards a destination, hence 'to go' or 'towards'. The '彳' radical signifies movement or walking.",
+    "created": "2026-01-23T13:05:46.411Z",
+    "tones": [
+      {
+        "word": "往",
+        "pinyin": "wǎng",
+        "meaning": "to go (towards); towards"
+      },
+      {
+        "word": "网",
+        "pinyin": "wǎng",
+        "meaning": "net; network"
+      },
+      {
+        "word": "忘",
+        "pinyin": "wàng",
+        "meaning": "to forget"
+      },
+      {
+        "word": "望",
+        "pinyin": "wàng",
+        "meaning": "to gaze; to look; to hope"
+      }
+    ],
+    "examples": [
+      {
+        "word": "前往",
+        "pinyin": "qiánwǎng",
+        "meaning": "to go towards; to head towards"
+      },
+      {
+        "word": "往常",
+        "pinyin": "wǎngcháng",
+        "meaning": "as usual; habitually"
+      },
+      {
+        "word": "往事",
+        "pinyin": "wǎngshì",
+        "meaning": "past events; the past"
+      },
+      {
+        "word": "往前",
+        "pinyin": "wǎngqián",
+        "meaning": "forward; ahead"
+      }
+    ],
+    "similars": [
+      {
+        "word": "恍",
+        "pinyin": "huǎng",
+        "meaning": "to seem; as if"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "mkqw9ro1vc1fi2c1k",
+    "index": 562,
+    "symbol": "壮",
+    "isRadical": false,
+    "pinyin": "zhuàng",
+    "meaning": "strong, robust, brave",
+    "radical": "壮 (zhuang) - strong, healthy",
+    "notes": "The character '壮' depicts a person (represented by the '士' radical, which here signifies a man or warrior) standing tall and strong. Think of a 'strong' warrior.",
+    "created": "2026-01-23T13:06:20.881Z",
+    "tones": [
+      {
+        "word": "壮",
+        "pinyin": "zhuàng",
+        "meaning": "strong, robust, brave"
+      },
+      {
+        "word": "状",
+        "pinyin": "zhuàng",
+        "meaning": "state, appearance, form"
+      },
+      {
+        "word": "装",
+        "pinyin": "zhuāng",
+        "meaning": "to dress, to pack, to load, attire"
+      }
+    ],
+    "examples": [
+      {
+        "word": "强壮",
+        "pinyin": "qiángzhuàng",
+        "meaning": "strong, healthy"
+      },
+      {
+        "word": "壮观",
+        "pinyin": "zhuàngguān",
+        "meaning": "magnificent, spectacular"
+      },
+      {
+        "word": "壮丽",
+        "pinyin": "zhuànglì",
+        "meaning": "magnificent, splendid"
+      },
+      {
+        "word": "鼓励",
+        "pinyin": "gǔlì",
+        "meaning": "to encourage, to inspire"
+      }
+    ],
+    "similars": [
+      {
+        "word": "士",
+        "pinyin": "shì",
+        "meaning": "scholar, soldier, gentleman"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "mkqwacpr899oc8sha",
+    "index": 562,
+    "symbol": "忘",
+    "isRadical": false,
+    "pinyin": "wàng",
+    "meaning": "to forget",
+    "radical": "亡 (wáng) - to die, escape",
+    "notes": "The character '忘' combines the '亡' radical (meaning to escape or die) with the phonetic component '工' (gōng). Imagine something escaping or dying, hence being forgotten.",
+    "created": "2026-01-23T13:06:48.159Z",
+    "tones": [
+      {
+        "word": "望",
+        "pinyin": "wàng",
+        "meaning": "to hope, to gaze"
+      },
+      {
+        "word": "往",
+        "pinyin": "wǎng",
+        "meaning": "to go, towards"
+      },
+      {
+        "word": "网",
+        "pinyin": "wǎng",
+        "meaning": "net"
+      },
+      {
+        "word": "忘",
+        "pinyin": "wàng",
+        "meaning": "to forget"
+      }
+    ],
+    "examples": [
+      {
+        "word": "忘记",
+        "pinyin": "wàngjì",
+        "meaning": "to forget"
+      },
+      {
+        "word": "遗忘",
+        "pinyin": "yíwàng",
+        "meaning": "to forget, to leave behind"
+      },
+      {
+        "word": "健忘",
+        "pinyin": "jiànwàng",
+        "meaning": "forgetful"
+      },
+      {
+        "word": "忘年",
+        "pinyin": "wàngnián",
+        "meaning": "to disregard age differences"
+      }
+    ],
+    "similars": [
+      {
+        "word": "亡",
+        "pinyin": "wáng",
+        "meaning": "to die, escape"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "mkqwc4v4n2yvpgnqr",
+    "index": 563,
+    "symbol": "泳",
+    "isRadical": false,
+    "pinyin": "yǒng",
+    "meaning": "to swim",
+    "radical": "水 (shuǐ) - water",
+    "notes": "The water radical (水) on the left indicates the character is related to water. The right side (永 yǒng - eternal, permanent) suggests the enduring nature of swimming or perhaps the feeling of being in water.",
+    "created": "2026-01-23T13:08:11.296Z",
+    "tones": [
+      {
+        "word": "永",
+        "pinyin": "yǒng",
+        "meaning": "eternal, permanent"
+      },
+      {
+        "word": "勇",
+        "pinyin": "yǒng",
+        "meaning": "brave, courageous"
+      },
+      {
+        "word": "咏",
+        "pinyin": "yǒng",
+        "meaning": "to chant, to sing"
+      }
+    ],
+    "examples": [
+      {
+        "word": "游泳",
+        "pinyin": "yóuyǒng",
+        "meaning": "to swim"
+      },
+      {
+        "word": "泳池",
+        "pinyin": "yǒngchí",
+        "meaning": "swimming pool"
+      },
+      {
+        "word": "仰泳",
+        "pinyin": "yǎngyǒng",
+        "meaning": "backstroke"
+      },
+      {
+        "word": "蝶泳",
+        "pinyin": "diéyǒng",
+        "meaning": "butterfly stroke"
+      }
+    ],
+    "similars": [
+      {
+        "word": "永",
+        "pinyin": "yǒng",
+        "meaning": "eternal, permanent"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "mkqwcn7mtwzzsybe3",
+    "index": 563,
+    "symbol": "秘",
+    "isRadical": false,
+    "pinyin": "mì",
+    "meaning": "secret, mysterious, hidden",
+    "radical": "糸 (sī) - silk",
+    "notes": "The character depicts silk (糸) being hidden or wrapped up, suggesting something concealed or secret.",
+    "created": "2026-01-23T13:08:35.074Z",
+    "tones": [
+      {
+        "word": "蜜",
+        "pinyin": "mì",
+        "meaning": "honey"
+      },
+      {
+        "word": "imit",
+        "pinyin": "mì",
+        "meaning": "to imitate"
+      }
+    ],
+    "examples": [
+      {
+        "word": "秘密",
+        "pinyin": "mìmì",
+        "meaning": "secret"
+      },
+      {
+        "word": "神秘",
+        "pinyin": "shénmì",
+        "meaning": "mysterious"
+      },
+      {
+        "word": "秘诀",
+        "pinyin": "mìjué",
+        "meaning": "secret knack; secret method"
+      }
+    ],
+    "similars": [
+      {
+        "word": "忌",
+        "pinyin": "jì",
+        "meaning": "to avoid; to refrain from; mourning"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "mkqwduznu7fxh05o1",
+    "index": 564,
+    "symbol": "氦",
+    "isRadical": false,
+    "pinyin": "hài",
+    "meaning": "helium",
+    "radical": "气 (qì) - air, gas",
+    "notes": "The character '氦' is composed of '气' (air/gas) and '音' (sound). Think of helium as a light gas that makes your voice sound funny, like a strange sound.",
+    "created": "2026-01-23T13:09:31.811Z",
+    "tones": [
+      {
+        "word": "害",
+        "pinyin": "hài",
+        "meaning": "harm, hurt, injure"
+      },
+      {
+        "word": "亥",
+        "pinyin": "hài",
+        "meaning": "twelfth Earthly Branch; 12 Chinese zodiac animals (pig); terminal, end"
+      }
+    ],
+    "examples": [
+      {
+        "word": "氦气",
+        "pinyin": "hàiqì",
+        "meaning": "helium gas"
+      }
+    ],
+    "similars": [
+      {
+        "word": "气",
+        "pinyin": "qì",
+        "meaning": "air, gas, spirit"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "mkqwemsjuc8nxaaa4",
+    "index": 564,
+    "symbol": "规",
+    "isRadical": false,
+    "pinyin": "guī",
+    "meaning": "rule, regulation, custom, to abide by",
+    "radical": "夫 (fū) - man, husband",
+    "notes": "The character '规' combines '夫' (man) and '见' (to see). Imagine a man seeing a rule or a standard, implying adherence to norms or customs.",
+    "created": "2026-01-23T13:10:07.843Z",
+    "tones": [
+      {
+        "word": "规",
+        "pinyin": "guī",
+        "meaning": "rule, to abide by"
+      },
+      {
+        "word": "龟",
+        "pinyin": "guī",
+        "meaning": "turtle, tortoise"
+      }
+    ],
+    "examples": [
+      {
+        "word": "规定",
+        "pinyin": "guīdìng",
+        "meaning": "to stipulate, to fix, to set (rules)"
+      },
+      {
+        "word": "规则",
+        "pinyin": "guīzé",
+        "meaning": "rule, regulation"
+      },
+      {
+        "word": "常规",
+        "pinyin": "chángguī",
+        "meaning": "conventional, regular"
+      },
+      {
+        "word": "规模",
+        "pinyin": "guīmó",
+        "meaning": "scale, scope"
+      }
+    ],
+    "similars": [
+      {
+        "word": "见",
+        "pinyin": "jiàn",
+        "meaning": "to see"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "mkqwf4hirzdp2kdg8",
+    "index": 565,
+    "symbol": "趟",
+    "isRadical": false,
+    "pinyin": "tàng",
+    "meaning": "to wade; to travel; classifier for trips or time spent",
+    "radical": "走 (zǒu) - to walk, to go",
+    "notes": "The 'walk' radical (走) hints at the meaning of 'travel' or 'making a trip'. Imagine walking through water (wading) to get somewhere.",
+    "created": "2026-01-23T13:10:30.774Z",
+    "tones": [
+      {
+        "word": "趟",
+        "pinyin": "tàng",
+        "meaning": "to wade; to travel; classifier for trips"
+      },
+      {
+        "word": "烫",
+        "pinyin": "tàng",
+        "meaning": "hot; to scald; to burn"
+      },
+      {
+        "word": "躺",
+        "pinyin": "tǎng",
+        "meaning": "to lie down; to recline"
+      }
+    ],
+    "examples": [
+      {
+        "word": "一趟",
+        "pinyin": "yí tàng",
+        "meaning": "one trip"
+      },
+      {
+        "word": "趟车",
+        "pinyin": "tàng chē",
+        "meaning": "bus (esp. a local or shuttle bus)"
+      },
+      {
+        "word": "趟过",
+        "pinyin": "tàng guò",
+        "meaning": "to wade across"
+      }
+    ],
+    "similars": [
+      {
+        "word": "趟",
+        "pinyin": "tàng",
+        "meaning": "to wade; to travel"
+      },
+      {
+        "word": "趟",
+        "pinyin": "tàng",
+        "meaning": "to wade; to travel"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "mkqwfgzf2fr28uh7y",
+    "index": 565,
+    "symbol": "改",
+    "isRadical": false,
+    "pinyin": "gǎi",
+    "meaning": "to change, alter, correct, revise",
+    "radical": "己 (jǐ) - self",
+    "notes": "The character '改' combines '己' (self) with '攵' (strike/hit). Imagine hitting or striking your 'self' to make a change or correction.",
+    "created": "2026-01-23T13:10:46.971Z",
+    "tones": [
+      {
+        "word": "改",
+        "pinyin": "gǎi",
+        "meaning": "to change, alter, correct"
+      },
+      {
+        "word": "盖",
+        "pinyin": "gài",
+        "meaning": "to cover, lid"
+      },
+      {
+        "word": "溉",
+        "pinyin": "gài",
+        "meaning": "to irrigate"
+      }
+    ],
+    "examples": [
+      {
+        "word": "改变",
+        "pinyin": "gǎibiàn",
+        "meaning": "to change, alter"
+      },
+      {
+        "word": "改正",
+        "pinyin": "gǎizhèng",
+        "meaning": "to correct (an error)"
+      },
+      {
+        "word": "修改",
+        "pinyin": "xiūgǎi",
+        "meaning": "to revise, amend, modify"
+      },
+      {
+        "word": "改天",
+        "pinyin": "gǎitiān",
+        "meaning": "another day, some other time"
+      }
+    ],
+    "similars": [
+      {
+        "word": "已",
+        "pinyin": "yǐ",
+        "meaning": "already, to stop"
+      },
+      {
+        "word": "己",
+        "pinyin": "jǐ",
+        "meaning": "self, oneself"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "mkqwfsju03bwi61u3",
+    "index": 566,
+    "symbol": "冰",
+    "isRadical": false,
+    "pinyin": "bīng",
+    "meaning": "ice",
+    "radical": "水 (shuǐ) - water",
+    "notes": "Imagine a drop of water (丨) freezing and spreading out (八) into a block of ice.",
+    "created": "2026-01-23T13:11:01.962Z",
+    "tones": [
+      {
+        "word": "兵",
+        "pinyin": "bīng",
+        "meaning": "soldier, troops"
+      },
+      {
+        "word": "滨",
+        "pinyin": "bīn",
+        "meaning": "shore, beach"
+      },
+      {
+        "word": "彬",
+        "pinyin": "bīn",
+        "meaning": "refined, cultured"
+      }
+    ],
+    "examples": [
+      {
+        "word": "冰箱",
+        "pinyin": "bīngxiāng",
+        "meaning": "refrigerator"
+      },
+      {
+        "word": "冰淇淋",
+        "pinyin": "bīngqílín",
+        "meaning": "ice cream"
+      },
+      {
+        "word": "冰块",
+        "pinyin": "bīngkuài",
+        "meaning": "ice cube"
+      },
+      {
+        "word": "冷冰冰",
+        "pinyin": "lěngbīngbīng",
+        "meaning": "icy cold, chilly"
+      }
+    ],
+    "similars": [
+      {
+        "word": "永",
+        "pinyin": "yǒng",
+        "meaning": "eternal, forever"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "mkqwg14bjap8chikk",
+    "index": 566,
+    "symbol": "陡",
+    "isRadical": false,
+    "pinyin": "dǒu",
+    "meaning": "steep, abrupt",
+    "radical": "阜 (fù) - mound, abundant",
+    "notes": "The character '陡' depicts a steep slope. The radical '阜' (mound) suggests a rising terrain, and the phonetic component '豆' (dòu) sounds similar to 'dǒu' and visually resembles a bean pod, perhaps implying a sharp, downward curve like a bean pod hanging.",
+    "created": "2026-01-23T13:11:13.067Z",
+    "tones": [
+      {
+        "word": "斗",
+        "pinyin": "dǒu",
+        "meaning": "dipper (constellation or ancient measure), fight, battle"
+      },
+      {
+        "word": "抖",
+        "pinyin": "dǒu",
+        "meaning": "to shake, to shiver, to tremble"
+      }
+    ],
+    "examples": [
+      {
+        "word": "陡峭",
+        "pinyin": "dǒu qiào",
+        "meaning": "steep and precipitous"
+      },
+      {
+        "word": "陡坡",
+        "pinyin": "dǒu pō",
+        "meaning": "steep slope"
+      },
+      {
+        "word": "陡变",
+        "pinyin": "dǒu biàn",
+        "meaning": "abrupt change"
+      }
+    ],
+    "similars": [
+      {
+        "word": "豆",
+        "pinyin": "dòu",
+        "meaning": "bean"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "mkqwgbfoa67ureoxt",
+    "index": 567,
+    "symbol": "抖",
+    "isRadical": false,
+    "pinyin": "dǒu",
+    "meaning": "to shake, to shiver, to tremble",
+    "radical": "扌 (hand)",
+    "notes": "The hand radical (扌) suggests the action of shaking something. Imagine shaking your hand vigorously to get rid of water.",
+    "created": "2026-01-23T13:11:26.436Z",
+    "tones": [
+      {
+        "word": "斗",
+        "pinyin": "dǒu",
+        "meaning": "dipper (for measuring grain); big dipper; fight"
+      },
+      {
+        "word": "陡",
+        "pinyin": "dǒu",
+        "meaning": "steep"
+      }
+    ],
+    "examples": [
+      {
+        "word": "发抖",
+        "pinyin": "fādǒu",
+        "meaning": "to shiver, to tremble"
+      },
+      {
+        "word": "打抖",
+        "pinyin": "dǎdǒu",
+        "meaning": "to shake, to shiver"
+      },
+      {
+        "word": "浑身发抖",
+        "pinyin": "húnshēn fādǒu",
+        "meaning": "to shiver all over"
+      }
+    ],
+    "similars": [
+      {
+        "word": "抽",
+        "pinyin": "chōu",
+        "meaning": "to pull, to draw, to smoke"
+      },
+      {
+        "word": "拂",
+        "pinyin": "fú",
+        "meaning": "to brush aside, to sweep"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "mkqwguu6aa1zfahtv",
+    "index": 567,
+    "symbol": "临",
+    "isRadical": false,
+    "pinyin": "lín",
+    "meaning": "to face, to overlook, to arrive, to be present, to be about to",
+    "radical": "臣 (chén) - minister, official",
+    "notes": "The character depicts a person (人) looking down from above (臣), suggesting a sense of arrival or overlooking.",
+    "created": "2026-01-23T13:11:51.582Z",
+    "tones": [
+      {
+        "word": "临",
+        "pinyin": "lín",
+        "meaning": "to face, to overlook, to arrive"
+      },
+      {
+        "word": "淋",
+        "pinyin": "lín",
+        "meaning": "to drip, to pour, to soak"
+      },
+      {
+        "word": "邻",
+        "pinyin": "lín",
+        "meaning": "neighbor"
+      },
+      {
+        "word": "琳",
+        "pinyin": "lín",
+        "meaning": "beautiful jade"
+      }
+    ],
+    "examples": [
+      {
+        "word": "来临",
+        "pinyin": "láilín",
+        "meaning": "to arrive, to approach (often for events)"
+      },
+      {
+        "word": "面临",
+        "pinyin": "miànlín",
+        "meaning": "to face (a challenge, situation)"
+      },
+      {
+        "word": "临时",
+        "pinyin": "línshí",
+        "meaning": "temporary, at the time, provisional"
+      },
+      {
+        "word": "临近",
+        "pinyin": "línjìn",
+        "meaning": "to approach, to be near"
+      }
+    ],
+    "similars": [
+      {
+        "word": "臣",
+        "pinyin": "chén",
+        "meaning": "minister, official"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "mkqwhcffh2jwq8rli",
+    "index": 568,
+    "symbol": "对",
+    "isRadical": false,
+    "pinyin": "duì",
+    "meaning": "correct, right, opposite, towards, pair, couple",
+    "radical": "又 (yòu) - again, also",
+    "notes": "The character '对' visually resembles two hands ('又') facing each other, suggesting the idea of 'opposite' or 'facing'. It's a very common character with multiple meanings related to correctness, direction, and pairing.",
+    "created": "2026-01-23T13:12:14.379Z",
+    "tones": [
+      {
+        "word": "对",
+        "pinyin": "duì",
+        "meaning": "correct, right"
+      },
+      {
+        "word": "兑",
+        "pinyin": "duì",
+        "meaning": "to exchange, to redeem"
+      }
+    ],
+    "examples": [
+      {
+        "word": "对方",
+        "pinyin": "duì fāng",
+        "meaning": "the other party, opponent"
+      },
+      {
+        "word": "对了",
+        "pinyin": "duì le",
+        "meaning": "correct!, that's right!"
+      },
+      {
+        "word": "对不起",
+        "pinyin": "duì bu qǐ",
+        "meaning": "sorry"
+      },
+      {
+        "word": "一对",
+        "pinyin": "yí duì",
+        "meaning": "a pair, a couple"
+      },
+      {
+        "word": "对比",
+        "pinyin": "duì bǐ",
+        "meaning": "to contrast, to compare"
+      }
+    ],
+    "similars": [
+      {
+        "word": "寸",
+        "pinyin": "cùn",
+        "meaning": "inch, small"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "mkqz6ozrzdgf8fzvu",
+    "index": 568,
+    "symbol": "语",
+    "isRadical": false,
+    "pinyin": "yǔ",
+    "meaning": "language, speech, words",
+    "radical": "言 (yán) - speech, words",
+    "notes": "The character '语' is composed of the '言' radical (speech) and the phonetic component '吾' (wú - I, me). Think of 'I' (吾) speaking (言) to form language.",
+    "created": "2026-01-23T14:27:56.295Z",
+    "tones": [
+      {
+        "word": "雨",
+        "pinyin": "yǔ",
+        "meaning": "rain"
+      },
+      {
+        "word": "羽",
+        "pinyin": "yǔ",
+        "meaning": "feather"
+      },
+      {
+        "word": "予",
+        "pinyin": "yǔ",
+        "meaning": "to give"
+      },
+      {
+        "word": "与",
+        "pinyin": "yǔ",
+        "meaning": "and, with, to give"
+      }
+    ],
+    "examples": [
+      {
+        "word": "语言",
+        "pinyin": "yǔyán",
+        "meaning": "language"
+      },
+      {
+        "word": "英语",
+        "pinyin": "yīngyǔ",
+        "meaning": "English language"
+      },
+      {
+        "word": "汉语",
+        "pinyin": "hànyǔ",
+        "meaning": "Chinese language"
+      },
+      {
+        "word": "成语",
+        "pinyin": "chéngyǔ",
+        "meaning": "idiom, saying"
+      },
+      {
+        "word": "小说",
+        "pinyin": "xiǎoshuō",
+        "meaning": "novel, fiction"
+      }
+    ],
+    "similars": [
+      {
+        "word": "吾",
+        "pinyin": "wú",
+        "meaning": "I, me"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "mkqzwhfxw6kbaafk0",
+    "index": 569,
+    "symbol": "歌",
+    "isRadical": false,
+    "pinyin": "gē",
+    "meaning": "song",
+    "radical": "欠 (qiàn) - to yawn, lack",
+    "notes": "The character depicts a person (欠) singing with their mouth open, hence 'song'.",
+    "created": "2026-01-23T14:47:59.565Z",
+    "tones": [
+      {
+        "word": "哥",
+        "pinyin": "gē",
+        "meaning": "older brother"
+      },
+      {
+        "word": "戈",
+        "pinyin": "gē",
+        "meaning": "dagger-axe, weapon"
+      },
+      {
+        "word": "歌",
+        "pinyin": "gē",
+        "meaning": "song"
+      }
+    ],
+    "examples": [
+      {
+        "word": "歌曲",
+        "pinyin": "gēqǔ",
+        "meaning": "song (musical composition)"
+      },
+      {
+        "word": "歌唱",
+        "pinyin": "gēchàng",
+        "meaning": "to sing"
+      },
+      {
+        "word": "歌词",
+        "pinyin": "gēcí",
+        "meaning": "lyrics"
+      },
+      {
+        "word": "国歌",
+        "pinyin": "guógē",
+        "meaning": "national anthem"
+      }
+    ],
+    "similars": [
+      {
+        "word": "欠",
+        "pinyin": "qiàn",
+        "meaning": "to yawn, lack"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "mkqzx22ck8awwaffj",
+    "index": 569,
+    "symbol": "哥",
+    "isRadical": false,
+    "pinyin": "gē",
+    "meaning": "elder brother",
+    "radical": "二 (èr) - two",
+    "notes": "The character depicts two people standing side-by-side, representing brothers. The top part resembles a mouth (口), suggesting communication or family ties.",
+    "created": "2026-01-23T14:48:26.292Z",
+    "tones": [
+      {
+        "word": "歌",
+        "pinyin": "gē",
+        "meaning": "song"
+      },
+      {
+        "word": "戈",
+        "pinyin": "gē",
+        "meaning": "dagger-axe (ancient weapon)"
+      },
+      {
+        "word": "搁",
+        "pinyin": "gē",
+        "meaning": "to put, to place"
+      }
+    ],
+    "examples": [
+      {
+        "word": "哥哥",
+        "pinyin": "gēge",
+        "meaning": "older brother"
+      },
+      {
+        "word": "大哥",
+        "pinyin": "dàgē",
+        "meaning": "eldest brother; boss (informal)"
+      },
+      {
+        "word": "哥们儿",
+        "pinyin": "gēmenr",
+        "meaning": "buddy, pal (male friends)"
+      }
+    ],
+    "similars": [
+      {
+        "word": "弟",
+        "pinyin": "dì",
+        "meaning": "younger brother"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "mkqzxkmhijc7g5rum",
+    "index": 570,
+    "symbol": "搁",
+    "isRadical": false,
+    "pinyin": "gē",
+    "meaning": "to put, to place, to set aside",
+    "radical": "扌 (hand)",
+    "notes": "The hand radical (扌) on the left suggests the action of placing or putting something. The right side (葛 gé) is a phonetic component, but its meaning of 'arrowroot' is not directly relevant to the character's primary function.",
+    "created": "2026-01-23T14:48:50.345Z",
+    "tones": [
+      {
+        "word": "歌",
+        "pinyin": "gē",
+        "meaning": "song"
+      },
+      {
+        "word": "哥",
+        "pinyin": "gē",
+        "meaning": "older brother"
+      },
+      {
+        "word": "戈",
+        "pinyin": "gē",
+        "meaning": "dagger-axe (ancient weapon)"
+      },
+      {
+        "word": "格",
+        "pinyin": "gé",
+        "meaning": "grid, pattern, style"
+      },
+      {
+        "word": "阁",
+        "pinyin": "gé",
+        "meaning": "pavilion, cabinet"
+      },
+      {
+        "word": "蛤",
+        "pinyin": "gé",
+        "meaning": "clam, clam-like shellfish"
+      },
+      {
+        "word": "搁",
+        "pinyin": "gē",
+        "meaning": "to put, to place"
+      }
+    ],
+    "examples": [
+      {
+        "word": "放置",
+        "pinyin": "fàngzhì",
+        "meaning": "to place, to put"
+      },
+      {
+        "word": "搁置",
+        "pinyin": "gēzhì",
+        "meaning": "to shelve, to put aside"
+      },
+      {
+        "word": "搁浅",
+        "pinyin": "gēqiǎn",
+        "meaning": "to run aground (ship), to be stranded"
+      }
+    ],
+    "similars": [
+      {
+        "word": "葛",
+        "pinyin": "gé",
+        "meaning": "arrowroot"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "mkqzy33c1biofxw1c",
+    "index": 570,
+    "symbol": "戒",
+    "isRadical": false,
+    "pinyin": "jiè",
+    "meaning": "to guard against, to warn, to abstain, to give up (a bad habit), virtue, precept",
+    "radical": "戈 (gē) - dagger-axe, weapon",
+    "notes": "The character depicts a weapon (戈) over a mouth (口), suggesting guarding one's words or actions, hence 'to warn' or 'abstain'. Think of a weapon guarding a mouth to prevent bad speech or actions.",
+    "created": "2026-01-23T14:49:14.280Z",
+    "tones": [
+      {
+        "word": "界",
+        "pinyin": "jiè",
+        "meaning": "boundary, scope, range"
+      },
+      {
+        "word": "械",
+        "pinyin": "xiè",
+        "meaning": "arms, weapons, tools"
+      },
+      {
+        "word": "借",
+        "pinyin": "jiè",
+        "meaning": "to borrow, to lend"
+      },
+      {
+        "word": "诫",
+        "pinyin": "jiè",
+        "meaning": "to admonish, to warn"
+      }
+    ],
+    "examples": [
+      {
+        "word": "戒备",
+        "pinyin": "jièbèi",
+        "meaning": "to guard, to be on the alert"
+      },
+      {
+        "word": "戒烟",
+        "pinyin": "jièyān",
+        "meaning": "to quit smoking"
+      },
+      {
+        "word": "警戒",
+        "pinyin": "jǐngjiè",
+        "meaning": "to warn, to be on guard"
+      },
+      {
+        "word": "戒律",
+        "pinyin": "jièlǜ",
+        "meaning": "precept, rule (especially religious)"
+      }
+    ],
+    "similars": [
+      {
+        "word": "械",
+        "pinyin": "xiè",
+        "meaning": "arms, weapons, tools"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "mkqzz17mfw4abehfq",
+    "index": 571,
+    "symbol": "互",
+    "isRadical": false,
+    "pinyin": "hù",
+    "meaning": "mutual, reciprocal",
+    "radical": "二 (èr) - two",
+    "notes": "The character '互' visually represents two hands or people interacting, suggesting mutuality. Think of two 'II' shapes facing each other.",
+    "created": "2026-01-23T14:49:58.498Z",
+    "tones": [
+      {
+        "word": "互",
+        "pinyin": "hù",
+        "meaning": "mutual, reciprocal"
+      },
+      {
+        "word": "护",
+        "pinyin": "hù",
+        "meaning": "to protect, to guard"
+      },
+      {
+        "word": "户",
+        "pinyin": "hù",
+        "meaning": "door, household"
+      }
+    ],
+    "examples": [
+      {
+        "word": "互相",
+        "pinyin": "hùxiāng",
+        "meaning": "mutual, each other"
+      },
+      {
+        "word": "互助",
+        "pinyin": "hùzhù",
+        "meaning": "mutual help, assistance"
+      },
+      {
+        "word": "互联",
+        "pinyin": "hùlián",
+        "meaning": "interconnected"
+      }
+    ],
+    "similars": [
+      {
+        "word": "二",
+        "pinyin": "èr",
+        "meaning": "two"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "mkqzzfwp4lx8w42ow",
+    "index": 571,
+    "symbol": "護",
+    "isRadical": false,
+    "pinyin": "hù",
+    "meaning": "to protect, to guard, to defend",
+    "radical": "言 (yán) - speech, words",
+    "notes": "The character depicts a person (two legs) inside a shield or enclosure, signifying protection. The '言' radical hints at protecting through words or commands.",
+    "created": "2026-01-23T14:50:17.545Z",
+    "tones": [
+      {
+        "word": "互",
+        "pinyin": "hù",
+        "meaning": "mutual, reciprocal"
+      },
+      {
+        "word": "戶",
+        "pinyin": "hù",
+        "meaning": "door, household"
+      },
+      {
+        "word": "祜",
+        "pinyin": "hù",
+        "meaning": "blessing, good fortune"
+      }
+    ],
+    "examples": [
+      {
+        "word": "保護",
+        "pinyin": "bǎohù",
+        "meaning": "to protect, to safeguard"
+      },
+      {
+        "word": "護士",
+        "pinyin": "hùshi",
+        "meaning": "nurse"
+      },
+      {
+        "word": "守護",
+        "pinyin": "shǒuhù",
+        "meaning": "to guard, to watch over"
+      },
+      {
+        "word": "愛護",
+        "pinyin": "àihù",
+        "meaning": "to cherish, to take good care of"
+      }
+    ],
+    "similars": [
+      {
+        "word": "護",
+        "pinyin": "hù",
+        "meaning": "to protect"
+      },
+      {
+        "word": "膴",
+        "pinyin": "wú",
+        "meaning": "fatty (meat)"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "mkr003v6jw2ntvvo5",
+    "index": 572,
+    "symbol": "惚",
+    "isRadical": false,
+    "pinyin": "hū",
+    "meaning": "to daze; to be infatuated",
+    "radical": "忄 (heart)",
+    "notes": "The heart radical (忄) suggests the meaning relates to emotions or mental states. The 'hū' sound can be remembered as a 'whoosh' of confusion or infatuation.",
+    "created": "2026-01-23T14:50:48.594Z",
+    "tones": [
+      {
+        "word": "呼",
+        "pinyin": "hū",
+        "meaning": "to call; to breathe"
+      },
+      {
+        "word": "忽",
+        "pinyin": "hū",
+        "meaning": "suddenly; to neglect"
+      },
+      {
+        "word": "糊",
+        "pinyin": "hú",
+        "meaning": "paste; to muddle"
+      },
+      {
+        "word": "狐",
+        "pinyin": "hú",
+        "meaning": "fox"
+      },
+      {
+        "word": "壶",
+        "pinyin": "hú",
+        "meaning": "pot; kettle"
+      },
+      {
+        "word": "湖",
+        "pinyin": "hú",
+        "meaning": "lake"
+      },
+      {
+        "word": "葫",
+        "pinyin": "hú",
+        "meaning": "gourd (used in names)"
+      },
+      {
+        "word": "唬",
+        "pinyin": "hǔ",
+        "meaning": "to frighten; tiger"
+      },
+      {
+        "word": "互",
+        "pinyin": "hù",
+        "meaning": "mutual; reciprocal"
+      }
+    ],
+    "examples": [
+      {
+        "word": "恍惚",
+        "pinyin": "huǎng hū",
+        "meaning": "to be in a trance; absent-minded"
+      },
+      {
+        "word": "迷惚",
+        "pinyin": "mí hū",
+        "meaning": "to be dazed; infatuated"
+      }
+    ],
+    "similars": [
+      {
+        "word": "恍",
+        "pinyin": "huǎng",
+        "meaning": "to seem; as if"
+      },
+      {
+        "word": "恍",
+        "pinyin": "huǎng",
+        "meaning": "to seem; as if"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "mkr024cg4clru4ba7",
+    "index": 572,
+    "symbol": "授",
+    "isRadical": false,
+    "pinyin": "shòu",
+    "meaning": "to grant, to give, to bestow, to teach",
+    "radical": "扌 (hand)",
+    "notes": "The hand radical (扌) suggests the action of giving or bestowing. Imagine a hand holding something to give it away.",
+    "created": "2026-01-23T14:52:22.528Z",
+    "tones": [
+      {
+        "word": "授",
+        "pinyin": "shòu",
+        "meaning": "to grant, to give, to teach"
+      },
+      {
+        "word": "受",
+        "pinyin": "shòu",
+        "meaning": "to receive, to accept, to suffer"
+      },
+      {
+        "word": "兽",
+        "pinyin": "shòu",
+        "meaning": "beast, animal"
+      },
+      {
+        "word": "售",
+        "pinyin": "shòu",
+        "meaning": "to sell"
+      }
+    ],
+    "examples": [
+      {
+        "word": "授予",
+        "pinyin": "shòuyǔ",
+        "meaning": "to award, to grant"
+      },
+      {
+        "word": "传授",
+        "pinyin": "chuánshòu",
+        "meaning": "to pass on, to teach"
+      },
+      {
+        "word": "教授",
+        "pinyin": "jiàoshòu",
+        "meaning": "professor, to teach"
+      },
+      {
+        "word": "授权",
+        "pinyin": "shòuquán",
+        "meaning": "to authorize, to empower"
+      }
+    ],
+    "similars": [
+      {
+        "word": "受",
+        "pinyin": "shòu",
+        "meaning": "to receive"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "mkr04h0o089dzjzj7",
+    "index": 573,
+    "symbol": "术",
+    "isRadical": false,
+    "pinyin": "shù",
+    "meaning": "method, technique, skill, art",
+    "radical": "木 (mù) - tree, wood",
+    "notes": "The character '术' combines '木' (tree/wood) and '朮' (a type of grain, often associated with ritual or harvest). Think of it as the 'skill' or 'method' developed from cultivating and using resources like wood or grain.",
+    "created": "2026-01-23T14:54:12.264Z",
+    "tones": [
+      {
+        "word": "束",
+        "pinyin": "shù",
+        "meaning": "to tie up, to bind; bundle"
+      },
+      {
+        "word": "述",
+        "pinyin": "shù",
+        "meaning": "to state, to narrate, to tell"
+      },
+      {
+        "word": "恕",
+        "pinyin": "shù",
+        "meaning": "to forgive, to pardon"
+      },
+      {
+        "word": "树",
+        "pinyin": "shù",
+        "meaning": "tree"
+      }
+    ],
+    "examples": [
+      {
+        "word": "技术",
+        "pinyin": "jìshù",
+        "meaning": "technology, skill"
+      },
+      {
+        "word": "艺术",
+        "pinyin": "yìshù",
+        "meaning": "art"
+      },
+      {
+        "word": "学术",
+        "pinyin": "xuéshù",
+        "meaning": "academic, scholarship"
+      },
+      {
+        "word": "手术",
+        "pinyin": "shǒushù",
+        "meaning": "surgery"
+      }
+    ],
+    "similars": [
+      {
+        "word": "术",
+        "pinyin": "shù",
+        "meaning": "method, technique"
+      },
+      {
+        "word": "术",
+        "pinyin": "zhú",
+        "meaning": "a type of grain (archaic)"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "mkr07ss7658bbfxnq",
+    "index": 573,
+    "symbol": "肢",
+    "isRadical": false,
+    "pinyin": "zhī",
+    "meaning": "limb; arm or leg",
+    "radical": "月 (meat/flesh)",
+    "notes": "The character '肢' is composed of '月' (meat/flesh) and '之' (a grammatical particle, here likely phonetic). It refers to a limb, which is a part of the body made of flesh.",
+    "created": "2026-01-23T14:56:47.479Z",
+    "tones": [
+      {
+        "word": "知",
+        "pinyin": "zhī",
+        "meaning": "to know"
+      },
+      {
+        "word": "支",
+        "pinyin": "zhī",
+        "meaning": "to support; to branch"
+      },
+      {
+        "word": "直",
+        "pinyin": "zhí",
+        "meaning": "straight"
+      },
+      {
+        "word": "织",
+        "pinyin": "zhī",
+        "meaning": "to weave"
+      }
+    ],
+    "examples": [
+      {
+        "word": "四肢",
+        "pinyin": "sì zhī",
+        "meaning": "four limbs"
+      },
+      {
+        "word": "胳膊肢",
+        "pinyin": "gē bo zhī",
+        "meaning": "arm (colloquial)"
+      },
+      {
+        "word": "腿肢",
+        "pinyin": "tuǐ zhī",
+        "meaning": "leg (less common, often just '腿')"
+      }
+    ],
+    "similars": [
+      {
+        "word": "之",
+        "pinyin": "zhī",
+        "meaning": "of; possessive particle"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "mkr08ukq8uyrnk2oq",
+    "index": 574,
+    "symbol": "铺",
+    "isRadical": false,
+    "pinyin": "pū",
+    "meaning": "to spread out, to pave, shop",
+    "radical": "金 (jīn) - gold/metal",
+    "notes": "The character '铺' combines the 'gold' radical (金) with the phonetic component '甫' (fǔ). Imagine spreading out gold (金) to pave a road, or a shop (铺) where gold is sold.",
+    "created": "2026-01-23T14:57:36.458Z",
+    "tones": [
+      {
+        "word": "铺",
+        "pinyin": "pū",
+        "meaning": "to spread out, to pave, shop"
+      },
+      {
+        "word": "普",
+        "pinyin": "pǔ",
+        "meaning": "universal, general"
+      }
+    ],
+    "examples": [
+      {
+        "word": "铺路",
+        "pinyin": "pū lù",
+        "meaning": "to pave a road"
+      },
+      {
+        "word": "铺开",
+        "pinyin": "pū kāi",
+        "meaning": "to spread out"
+      },
+      {
+        "word": "商店",
+        "pinyin": "shāng diàn",
+        "meaning": "shop, store"
+      },
+      {
+        "word": "报刊亭",
+        "pinyin": "bào kān tíng",
+        "meaning": "newsstand"
+      }
+    ],
+    "similars": [
+      {
+        "word": "甫",
+        "pinyin": "fǔ",
+        "meaning": "just now, name of a person"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "mkr098vd2gdwlj6zy",
+    "index": 574,
+    "symbol": "问",
+    "isRadical": false,
+    "pinyin": "wèn",
+    "meaning": "to ask",
+    "radical": "门 (mén) - door",
+    "notes": "The character '问' depicts a person (the top part, resembling 'mouth' or 'person') inside a doorway ('门'), signifying the act of asking something from beyond the door.",
+    "created": "2026-01-23T14:57:54.985Z",
+    "tones": [
+      {
+        "word": "问",
+        "pinyin": "wèn",
+        "meaning": "to ask"
+      },
+      {
+        "word": "吻",
+        "pinyin": "wěn",
+        "meaning": "to kiss"
+      },
+      {
+        "word": "稳",
+        "pinyin": "wěn",
+        "meaning": "stable, steady"
+      },
+      {
+        "word": "温",
+        "pinyin": "wēn",
+        "meaning": "warm"
+      },
+      {
+        "word": "文",
+        "pinyin": "wén",
+        "meaning": "language, culture, writing"
+      }
+    ],
+    "examples": [
+      {
+        "word": "问题",
+        "pinyin": "wèntí",
+        "meaning": "question, problem"
+      },
+      {
+        "word": "请问",
+        "pinyin": "qǐngwèn",
+        "meaning": "may I ask"
+      },
+      {
+        "word": "询问",
+        "pinyin": "xúnwèn",
+        "meaning": "to inquire"
+      },
+      {
+        "word": "提问",
+        "pinyin": "tíwèn",
+        "meaning": "to pose a question"
+      }
+    ],
+    "similars": [
+      {
+        "word": "门",
+        "pinyin": "mén",
+        "meaning": "door"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "mkr09hz80fyfgm8sz",
+    "index": 575,
+    "symbol": "葡",
+    "isRadical": false,
+    "pinyin": "pú",
+    "meaning": "grape",
+    "radical": "艹 (grass radical)",
+    "notes": "The grass radical on top signifies that grapes grow on a plant. The rest of the character is phonetic.",
+    "created": "2026-01-23T14:58:06.788Z",
+    "tones": [
+      {
+        "word": "葡",
+        "pinyin": "pú",
+        "meaning": "grape"
+      },
+      {
+        "word": "铺",
+        "pinyin": "pū",
+        "meaning": "to spread out, to pave, shop"
+      },
+      {
+        "word": "朴",
+        "pinyin": "pǔ",
+        "meaning": "simple, unadorned, surname"
+      },
+      {
+        "word": "浦",
+        "pinyin": "pǔ",
+        "meaning": "river bank, place name"
+      }
+    ],
+    "examples": [
+      {
+        "word": "葡萄",
+        "pinyin": "pútao",
+        "meaning": "grape"
+      },
+      {
+        "word": "葡萄酒",
+        "pinyin": "pútaojiǔ",
+        "meaning": "wine (grape wine)"
+      }
+    ],
+    "similars": [
+      {
+        "word": "甫",
+        "pinyin": "fǔ",
+        "meaning": "just, beginning, surname"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "mkr09qtemljsnf9j7",
+    "index": 575,
+    "symbol": "浦",
+    "isRadical": false,
+    "pinyin": "pǔ",
+    "meaning": "river bank, shore",
+    "radical": "水 (shuǐ) - water",
+    "notes": "The water radical (氵) on the left indicates the character relates to water. The right side, 甫 (fǔ), sounds similar and can be thought of as a phonetic component, though its original meaning is 'just' or 'beginning'. Together, they suggest a place by the water.",
+    "created": "2026-01-23T14:58:18.242Z",
+    "tones": [
+      {
+        "word": "普",
+        "pinyin": "pǔ",
+        "meaning": "general, universal, widespread"
+      },
+      {
+        "word": "谱",
+        "pinyin": "pǔ",
+        "meaning": "谱 (pǔ) - score (music), genealogy, spectrum"
+      }
+    ],
+    "examples": [
+      {
+        "word": "浦东",
+        "pinyin": "Pǔdōng",
+        "meaning": "Pudong (district in Shanghai)"
+      },
+      {
+        "word": "黄浦江",
+        "pinyin": "Huángpǔjiāng",
+        "meaning": "Huangpu River (in Shanghai)"
+      }
+    ],
+    "similars": [
+      {
+        "word": "甫",
+        "pinyin": "fǔ",
+        "meaning": "just, beginning (often used in classical Chinese)"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "mkr0a1rvmpl5vz8hx",
+    "index": 576,
+    "symbol": "普",
+    "isRadical": false,
+    "pinyin": "pǔ",
+    "meaning": "universal; general; widespread",
+    "radical": "曰 (yuē) - to say, speak",
+    "notes": "The character '普' combines '曰' (to speak) with '日' (sun). Imagine the sun speaking or shining universally, spreading its light everywhere. This helps remember its meaning of 'universal' or 'widespread'.",
+    "created": "2026-01-23T14:58:32.443Z",
+    "tones": [
+      {
+        "word": "普",
+        "pinyin": "pǔ",
+        "meaning": "universal; general; widespread"
+      },
+      {
+        "word": "谱",
+        "pinyin": "pǔ",
+        "meaning": "to compile; genealogy; spectrum; musical score"
+      },
+      {
+        "word": "浦",
+        "pinyin": "pǔ",
+        "meaning": "river bank; place name (e.g., Shanghai Pudong Airport)"
+      },
+      {
+        "word": "仆",
+        "pinyin": "pú",
+        "meaning": "to fall forward; servant; butler"
+      },
+      {
+        "word": "葡",
+        "pinyin": "pú",
+        "meaning": "grape (as in 葡萄 pútao)"
+      }
+    ],
+    "examples": [
+      {
+        "word": "普遍",
+        "pinyin": "pǔbiàn",
+        "meaning": "universal; general; common"
+      },
+      {
+        "word": "普及",
+        "pinyin": "pǔjí",
+        "meaning": "to popularize; to spread widely"
+      },
+      {
+        "word": "普通",
+        "pinyin": "pǔtōng",
+        "meaning": "ordinary; common; normal"
+      },
+      {
+        "word": "普查",
+        "pinyin": "pǔchá",
+        "meaning": "general survey; census"
+      }
+    ],
+    "similars": [
+      {
+        "word": "甫",
+        "pinyin": "fǔ",
+        "meaning": "a surname; just now"
       }
     ],
     "edited": true
