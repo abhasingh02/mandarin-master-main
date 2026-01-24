@@ -60174,5 +60174,116 @@
       }
     ],
     "edited": true
+  },
+  {
+    "id": "mkrvegkwfgpwaybms",
+    "index": 603,
+    "symbol": "等",
+    "isRadical": false,
+    "pinyin": "děng",
+    "meaning": "to wait; to wait for; and so on; etc.; to equalize; to put in order; grade; rank; equal",
+    "radical": "⺮ (bamboo - related to ranking/ordering)",
+    "notes": "The bamboo radical (⺮) at the top suggests something being ordered or ranked, like bamboo slips. The bottom part (寺) can be remembered as a 'temple' where one might wait or gather. Together, it forms the idea of waiting or ranking.",
+    "created": "2026-01-24T05:29:46.352Z",
+    "tones": [
+      {
+        "word": "等",
+        "pinyin": "děng",
+        "meaning": "to wait; etc."
+      },
+      {
+        "word": "凳",
+        "pinyin": "dèng",
+        "meaning": "stool; bench"
+      }
+    ],
+    "examples": [
+      {
+        "word": "等待",
+        "pinyin": "děngdài",
+        "meaning": "to wait; to await"
+      },
+      {
+        "word": "等等",
+        "pinyin": "děngděng",
+        "meaning": "and so on; etc."
+      },
+      {
+        "word": "平等",
+        "pinyin": "píngděng",
+        "meaning": "equal; equality"
+      },
+      {
+        "word": "等一下",
+        "pinyin": "děng yīxià",
+        "meaning": "wait a moment"
+      }
+    ],
+    "similars": [
+      {
+        "word": "侍",
+        "pinyin": "shì",
+        "meaning": "to serve; to wait upon"
+      },
+      {
+        "word": "特",
+        "pinyin": "tè",
+        "meaning": "special; unique"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "mkrvoeakbx0c97tts",
+    "index": 603,
+    "symbol": "男",
+    "isRadical": false,
+    "pinyin": "nán",
+    "meaning": "male, man, boy",
+    "radical": "田 (tián) - field",
+    "notes": "The character depicts a field (田) with a line through it, representing a man working in the field. Think of a man as the 'owner' or 'worker' of the field.",
+    "created": "2026-01-24T05:37:29.948Z",
+    "tones": [
+      {
+        "word": "南",
+        "pinyin": "nán",
+        "meaning": "south"
+      },
+      {
+        "word": "难",
+        "pinyin": "nán",
+        "meaning": "difficult, hard"
+      }
+    ],
+    "examples": [
+      {
+        "word": "男人",
+        "pinyin": "nán rén",
+        "meaning": "man"
+      },
+      {
+        "word": "男女",
+        "pinyin": "nán nǚ",
+        "meaning": "male and female, man and woman"
+      },
+      {
+        "word": "男孩",
+        "pinyin": "nán hái",
+        "meaning": "boy"
+      },
+      {
+        "word": "男朋友",
+        "pinyin": "nán péng yǒu",
+        "meaning": "boyfriend"
+      }
+    ],
+    "similars": [
+      {
+        "word": "田",
+        "pinyin": "tián",
+        "meaning": "field"
+      }
+    ],
+    "edited": true
   }
 ]

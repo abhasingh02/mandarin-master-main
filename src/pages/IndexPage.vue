@@ -18,6 +18,99 @@
     <q-btn color="primary" class="q-ma-sm" label="Show All" @click="goToAllSymbols(false)" />
     <q-btn color="primary" class="q-ma-sm" label="Kangxi Radicals" @click="goToAllSymbols(true)" />
 
+    <q-card flat bordered class="q-pa-sm q-mt-md bg-blue-grey-1">
+      <div class="row items-center q-px-md q-pt-sm">
+        <div class="text-subtitle2 text-uppercase text-weight-bold text-blue-grey-7">
+          Practice Sentences
+        </div>
+        <q-space />
+
+        <!-- <div class="row items-center no-wrap">
+          <q-input
+            v-model.number="sentenceJump"
+            type="number"
+            flat
+            bg-color="white"
+            input-class="text-right"
+            @focus="$event.target.select()"
+          />
+          <div class="text-caption q-ml-xs">of {{ allSentences.length }}</div>
+        </div> -->
+        <div class="row items-center no-wrap">
+          <q-input
+            v-model.number="sentenceJump"
+            type="number"
+            dense
+            borderless
+            input-class="text-right text-weight-bold transition-color"
+            class="jump-input"
+            style="width: 60px"
+            @focus="$event.target.select()"
+          />
+          <div class="text-caption q-ml-xs text-blue-grey-7">of {{ allSentences.length }}</div>
+        </div>
+      </div>
+
+      <q-card-section>
+        <q-list bordered separator class="bg-white rounded-borders">
+          <q-item v-for="(item, index) in paginatedSentences" :key="item.id">
+            <q-item-section avatar>
+              <q-avatar color="blue-grey-6" text-color="white" size="sm">
+                {{ sentencePage * 5 + index + 1 }}
+              </q-avatar>
+            </q-item-section>
+
+            <q-item-section>
+              <q-item-label>
+                <span>{{ item.text }}</span>
+              </q-item-label>
+            </q-item-section>
+
+            <q-item-section side>
+              <div class="row no-wrap">
+                <q-btn
+                  flat
+                  round
+                  dense
+                  icon="content_copy"
+                  size="sm"
+                  class="q-mr-xs"
+                  @click="copySentence(item.text)"
+                >
+                  <q-tooltip>Copy Sentence</q-tooltip>
+                </q-btn>
+
+                <q-btn
+                  flat
+                  round
+                  dense
+                  icon="volume_up"
+                  size="sm"
+                  @click="speakText(item.text, 'en')"
+                />
+              </div>
+            </q-item-section>
+          </q-item>
+        </q-list>
+      </q-card-section>
+
+      <q-card-actions align="center">
+        <q-btn
+          flat
+          icon="chevron_left"
+          label="Prev"
+          :disable="sentencePage === 0"
+          @click="sentencePage--"
+        />
+        <q-btn
+          flat
+          icon-right="chevron_right"
+          label="Next"
+          :disable="(sentencePage + 1) * 5 >= allSentences.length"
+          @click="sentencePage++"
+        />
+      </q-card-actions>
+    </q-card>
     <!-- 🔁 Sentence Translator (NEW FEATURE) -->
     <q-card flat bordered class="q-pa-md q-mt-md">
       <div class="row items-center q-mb-sm">
@@ -108,14 +201,15 @@
 </template>
 
 <script setup>
-import { ref } from 'vue'
-import { useQuasar } from 'quasar'
+import { ref, computed, onMounted } from 'vue'
+import { useQuasar, copyToClipboard } from 'quasar'
 import { useRouter } from 'vue-router'
 import { useCharacterStore } from 'src/stores/characterStore'
 import { loadCharacters, showRadicals } from 'src/api/character'
 import NewCharDialog from 'src/components/NewCharDialog.vue'
 import { GoogleGenerativeAI } from '@google/generative-ai'
 import { fetchCharacterInfoJson } from 'src/services/dictionary'
+import sentence from 'src/data/sentence.json'
 
 const store = useCharacterStore()
 
@@ -130,19 +224,73 @@ const sourceText = ref('')
 const translatedText = ref('')
 const sourceLang = ref('en') // 'en' | 'zh'
 const highlightedChars = ref([])
+// const jumpIndex = ref(null)
+
+// 🔹 NEW: Sentence Logic
+const allSentences = ref([])
+const sentencePage = ref(0)
+
+onMounted(async () => {
+  try {
+    // Fetches the JSON file provided in the context
+    allSentences.value = sentence
+    console.log('sentence', sentence)
+  } catch (err) {
+    console.error('Error loading sentences:', err)
+  }
+})
+
+const copySentence = (text) => {
+  // Removes the ** if they still exist in some strings, otherwise copies plain text
+  const cleanText = text.replace(/\*\*/g, '')
+
+  copyToClipboard(cleanText)
+    .then(() => {
+      $q.notify({
+        message: 'Sentence copied!',
+        color: 'positive',
+        icon: 'check',
+        timeout: 1000,
+        position: 'top',
+      })
+    })
+    .catch(() => {
+      $q.notify({
+        message: 'Copy failed',
+        color: 'negative',
+      })
+    })
+}
+
+const sentenceJump = computed({
+  get() {
+    // Returns the number of the first sentence currently visible (1-based)
+    return sentencePage.value * 5 + 1
+  },
+  set(val) {
+    if (val !== null && val > 0 && val <= allSentences.value.length) {
+      // Calculate which page index (0-based) contains this sentence number
+      sentencePage.value = Math.floor((val - 1) / 5)
+    }
+  },
+})
 
 const goToAllSymbols = (data) => {
   router.push({ name: 'all-symbols', query: { kangxi: data } })
 }
+const paginatedSentences = computed(() => {
+  const start = sentencePage.value * 5
+  return allSentences.value.slice(start, start + 5)
+})
 
 // 🔹 Navigation and actions
 const addNew = () => router.push('/add')
 const goToDetail = (symbol) => router.push(`/char/${symbol}`)
-const speakCharacter = () => {
-  const utterance = new SpeechSynthesisUtterance(search.value)
+const speakCharacter = (text) => {
+  const utterance = new SpeechSynthesisUtterance(search.value || text)
   utterance.lang = 'zh-CN'
   utterance.pitch = 1
-  utterance.rate = 0.5
+  utterance.rate = 0.3
   speechSynthesis.speak(utterance)
   $q.notify('Speaking...', { color: 'blue', position: 'top' })
 }
@@ -191,7 +339,7 @@ const translateSentence = async () => {
   isTranslating.value = true
 
   try {
-    const genAI = new GoogleGenerativeAI('AIzaSyA9Nb_htPdCgp3Y21a2Bq2meinCn2UvIvw')
+    const genAI = new GoogleGenerativeAI('AIzaSyCjCMY6zFDRHaqHF5Di9x71HD69NL31bAM')
     const model = genAI.getGenerativeModel({ model: 'gemini-2.5-flash' })
 
     const prompt =
@@ -260,18 +408,47 @@ const analyzeCharacters = (text) => {
     return { char, isNew: !exists }
   })
 
-  const newOnes = highlightedChars.value.filter((c) => c.isNew).map((c) => c.char)
-  if (newOnes.length) {
-    showAddButtons(newOnes)
-  }
+  // const newOnes = highlightedChars.value.filter((c) => c.isNew).map((c) => c.char)
+  // if (newOnes.length) {
+  //   showAddButtons(newOnes)
+  // }
 }
 
 const speakText = (text, lang) => {
   if (!text) return
-  const utter = new SpeechSynthesisUtterance(text)
-  utter.lang = lang === 'zh' ? 'zh-CN' : 'en-US'
-  utter.rate = 0.9
-  speechSynthesis.speak(utter)
+  if (lang === 'zh') {
+    speakCharacter(text)
+  } else {
+    if (!window.speechSynthesis) return
+
+    speechSynthesis.cancel()
+
+    const utter = new SpeechSynthesisUtterance(text)
+    utter.lang = lang
+    utter.pitch = 1 // neutral
+    utter.rate = 0.9 // clear & natural
+    utter.volume = 0.6
+
+    const setVoice = () => {
+      const voices = speechSynthesis.getVoices()
+
+      // Prefer high-quality, clear voices
+      const clearVoice =
+        voices.find((v) => v.lang === lang && /google/i.test(v.name)) ||
+        voices.find((v) => v.lang === lang && /natural|enhanced/i.test(v.name)) ||
+        voices.find((v) => v.lang === lang)
+
+      if (clearVoice) utter.voice = clearVoice
+
+      speechSynthesis.speak(utter)
+    }
+
+    if (speechSynthesis.getVoices().length) {
+      setVoice()
+    } else {
+      speechSynthesis.onvoiceschanged = setVoice
+    }
+  }
 }
 
 const searchSymbol = async () => {
@@ -402,8 +579,32 @@ async function addSymbol(addNew) {
 }
 </script>
 
-<style>
+<style scoped>
 .hover-shadow:hover {
   box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+/* The base state of the input */
+.jump-input {
+  background: transparent;
+  border-radius: 4px;
+  transition: background-color 0.3s ease;
+}
+
+/* Change color when the user clicks/focuses it */
+.jump-input.q-field--focused {
+  background: rgba(25, 118, 210, 0.1); /* Light blue tint (Primary) */
+  border-bottom: 2px solid var(--q-primary);
+}
+
+/* Optional: change text color on focus */
+.jump-input.q-field--focused input {
+  color: var(--q-primary) !important;
+}
+
+/* Remove spin buttons for a cleaner look if desired */
+.jump-input input::-webkit-outer-spin-button,
+.jump-input input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
 }
 </style>
