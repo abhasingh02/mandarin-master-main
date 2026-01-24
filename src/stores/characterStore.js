@@ -9,6 +9,8 @@ export const useCharacterStore = defineStore('character', {
     savedFlashcards: [],
     selectedFile: [],
     stack: [], // e.g. ['你', '好', '学']
+    translateText: '',
+    translatedText: '',
   }),
 
   actions: {

@@ -234,6 +234,11 @@ onMounted(async () => {
   try {
     // Fetches the JSON file provided in the context
     allSentences.value = sentence
+    sourceText.value = store.translateText || ''
+    translatedText.value = store.translatedText || ''
+    if (store.translatedText) {
+      analyzeCharacters(store.translatedText)
+    }
     console.log('sentence', sentence)
   } catch (err) {
     console.error('Error loading sentences:', err)
@@ -335,6 +340,8 @@ const swapLanguage = () => {
 }
 
 const translateSentence = async () => {
+  console.log('sourceText', sourceText.value, sourceLang.value)
+  store.translateText = sourceText.value
   if (!sourceText.value.trim()) return
   isTranslating.value = true
 
@@ -382,6 +389,7 @@ ${sourceText.value}
       .trim()
 
     translatedText.value = output
+    store.translatedText = output
 
     // ✅ Character check ONLY when output is Mandarin
     if (sourceLang.value === 'en' && /[\u4e00-\u9fff]/.test(output)) {
