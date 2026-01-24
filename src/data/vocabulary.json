@@ -1,0 +1,47 @@
+[
+  {
+    "word": "hello",
+    "sentence": "hello",
+    "datetime": "24/01/2026, 12:01:55"
+  },
+  {
+    "word": "sarah",
+    "sentence": "Good  night , [Sarah]",
+    "datetime": "24/01/2026, 12:05:09"
+  },
+  {
+    "word": "evening",
+    "sentence": "Good  evening",
+    "datetime": "24/01/2026, 12:04:44"
+  },
+  {
+    "word": "they",
+    "sentence": "Who are  they ",
+    "datetime": "24/01/2026, 13:15:43"
+  },
+  {
+    "word": "not",
+    "sentence": "She is  not  [Maria]",
+    "datetime": "24/01/2026, 13:15:51"
+  },
+  {
+    "word": "is",
+    "sentence": "She is  not  [Maria]",
+    "datetime": "24/01/2026, 13:15:51"
+  },
+  {
+    "word": "are",
+    "sentence": "Are  we  late",
+    "datetime": "24/01/2026, 13:22:27"
+  },
+  {
+    "word": "we",
+    "sentence": "Are  we  late",
+    "datetime": "24/01/2026, 13:22:27"
+  },
+  {
+    "word": "late",
+    "sentence": "Are  we  late",
+    "datetime": "24/01/2026, 13:22:27"
+  }
+]

@@ -15,6 +15,10 @@
                 <q-btn flat round dense icon="style" />
                 <q-item-section>Flashcard</q-item-section>
               </q-item>
+              <q-item clickable @click="routePage('/vocabulary')">
+                <q-btn flat round dense icon="sync" />
+                <q-item-section>Vacab builder</q-item-section>
+              </q-item>
               <q-item clickable @click="exportFile()">
                 <q-btn flat round dense icon="download" />
                 <q-item-section>Export</q-item-section>

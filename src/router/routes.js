@@ -19,6 +19,10 @@ const routes = [
         component: () => import('pages/AddCharacterPage.vue'),
       },
       {
+        path: 'vocabulary',
+        component: () => import('pages/VocabularyPage.vue'),
+      },
+      {
         path: 'char/:symbol',
         component: () => import('pages/CharDetailPage.vue'),
       },
