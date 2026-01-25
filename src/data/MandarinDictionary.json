@@ -80086,5 +80086,459 @@
       }
     ],
     "edited": true
+  },
+  {
+    "id": "mktrnrn9vri0afzyg",
+    "index": 770,
+    "symbol": "匠",
+    "isRadical": false,
+    "pinyin": "jiàng",
+    "meaning": "artisan, craftsman, carpenter",
+    "radical": "匚 (fāng) - box, chest",
+    "notes": "The character looks like a box (匚) with a person (人) inside, representing a skilled worker confined to their craft or workshop.",
+    "created": "2026-01-25T13:20:34.485Z",
+    "tones": [
+      {
+        "word": "将",
+        "pinyin": "jiāng",
+        "meaning": "will, shall; to take; to capture"
+      },
+      {
+        "word": "降",
+        "pinyin": "jiàng",
+        "meaning": "to descend, to fall, to drop; to yield"
+      },
+      {
+        "word": "酱",
+        "pinyin": "jiàng",
+        "meaning": "sauce, paste"
+      }
+    ],
+    "examples": [
+      {
+        "word": "工匠",
+        "pinyin": "gōngjiàng",
+        "meaning": "craftsman, artisan"
+      },
+      {
+        "word": "巧匠",
+        "pinyin": "qiǎojiàng",
+        "meaning": "skilled craftsman"
+      },
+      {
+        "word": "匠心",
+        "pinyin": "jiàngxīn",
+        "meaning": "ingenuity, originality (of a craftsman)"
+      }
+    ],
+    "similars": [
+      {
+        "word": "匚",
+        "pinyin": "fāng",
+        "meaning": "box, chest (radical)"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "mktroqndsno3mqf0f",
+    "index": 770,
+    "symbol": "云",
+    "isRadical": false,
+    "pinyin": "yún",
+    "meaning": "cloud",
+    "radical": "二 (two)",
+    "notes": "The character looks like a cloud with wisps extending from it.",
+    "created": "2026-01-25T13:21:19.849Z",
+    "tones": [
+      {
+        "word": "允",
+        "pinyin": "yǔn",
+        "meaning": "allow, permit"
+      },
+      {
+        "word": "运",
+        "pinyin": "yùn",
+        "meaning": "transport, move, luck"
+      },
+      {
+        "word": "韵",
+        "pinyin": "yùn",
+        "meaning": "rhyme, charm"
+      }
+    ],
+    "examples": [
+      {
+        "word": "云彩",
+        "pinyin": "yúncai",
+        "meaning": "cloud (ornamental)"
+      },
+      {
+        "word": "云朵",
+        "pinyin": "yúnduǒ",
+        "meaning": "cloud (general)"
+      },
+      {
+        "word": "乌云",
+        "pinyin": "wūyún",
+        "meaning": "dark cloud"
+      },
+      {
+        "word": "彩云",
+        "pinyin": "cǎiyún",
+        "meaning": "colored cloud"
+      }
+    ],
+    "similars": [
+      {
+        "word": "芸",
+        "pinyin": "yún",
+        "meaning": "to cultivate (land); rue (a plant)"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "mktrpawax8aq1yhvq",
+    "index": 771,
+    "symbol": "允",
+    "isRadical": false,
+    "pinyin": "yǔn",
+    "meaning": "to permit, to allow, to grant",
+    "radical": "儿 (ér) - child",
+    "notes": "The character '允' looks like a child ('儿') being allowed or permitted to do something. The top part resembles a mouth or an opening, suggesting a voice of permission.",
+    "created": "2026-01-25T13:21:46.090Z",
+    "tones": [
+      {
+        "word": "晕",
+        "pinyin": "yūn",
+        "meaning": "dizzy, faint"
+      },
+      {
+        "word": "芸",
+        "pinyin": "yún",
+        "meaning": "to cultivate (land); a type of herb (rue)"
+      },
+      {
+        "word": "韵",
+        "pinyin": "yùn",
+        "meaning": "rhyme, rhythm, charm"
+      }
+    ],
+    "examples": [
+      {
+        "word": "允许",
+        "pinyin": "yǔnxǔ",
+        "meaning": "to permit, to allow"
+      },
+      {
+        "word": "允诺",
+        "pinyin": "yǔnnuò",
+        "meaning": "to promise, to agree"
+      }
+    ],
+    "similars": [
+      {
+        "word": "元",
+        "pinyin": "yuán",
+        "meaning": "first, primary, dollar"
+      },
+      {
+        "word": "兄",
+        "pinyin": "xiōng",
+        "meaning": "older brother"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "mktrpol390d9d2ium",
+    "index": 771,
+    "symbol": "升",
+    "isRadical": false,
+    "pinyin": "shēng",
+    "meaning": "to rise, to ascend, to promote",
+    "radical": "丨 (gǔn) - vertical stroke",
+    "notes": "The character depicts a ladder or stairs, visually representing the idea of ascending or rising.",
+    "created": "2026-01-25T13:22:03.831Z",
+    "tones": [
+      {
+        "word": "升",
+        "pinyin": "shēng",
+        "meaning": "to rise, to ascend, to promote"
+      },
+      {
+        "word": "声",
+        "pinyin": "shēng",
+        "meaning": "sound, voice"
+      },
+      {
+        "word": "生",
+        "pinyin": "shēng",
+        "meaning": "to be born, life, raw"
+      }
+    ],
+    "examples": [
+      {
+        "word": "上升",
+        "pinyin": "shàngshēng",
+        "meaning": "to rise, to go up"
+      },
+      {
+        "word": "提高",
+        "pinyin": "tígāo",
+        "meaning": "to raise, to improve (often used with '升' in specific contexts like '提高一级' - promote one level)"
+      },
+      {
+        "word": "升级",
+        "pinyin": "shēngjí",
+        "meaning": "to be promoted, to upgrade"
+      },
+      {
+        "word": "升温",
+        "pinyin": "shēngwēn",
+        "meaning": "to rise in temperature"
+      }
+    ],
+    "similars": [
+      {
+        "word": "早",
+        "pinyin": "zǎo",
+        "meaning": "early"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "mktrq1j1gx1cf2nin",
+    "index": 772,
+    "symbol": "卒",
+    "isRadical": false,
+    "pinyin": "zú",
+    "meaning": "die in battle, soldier, pawn (chess)",
+    "radical": "i (衣) - clothing",
+    "notes": "The character depicts a person wearing armor (衣) on a battlefield, signifying a soldier or someone who dies in battle. Think of a 'soldier' (zú) in 'battle' (zú).",
+    "created": "2026-01-25T13:22:20.605Z",
+    "tones": [
+      {
+        "word": "足",
+        "pinyin": "zú",
+        "meaning": "foot, enough"
+      },
+      {
+        "word": "族",
+        "pinyin": "zú",
+        "meaning": "clan, ethnic group"
+      },
+      {
+        "word": "租",
+        "pinyin": "zū",
+        "meaning": "rent, lease"
+      }
+    ],
+    "examples": [
+      {
+        "word": "阵亡",
+        "pinyin": "zhènwáng",
+        "meaning": "die in battle"
+      },
+      {
+        "word": "卒子",
+        "pinyin": "zúzi",
+        "meaning": "pawn (chess)"
+      }
+    ],
+    "similars": [
+      {
+        "word": "衣",
+        "pinyin": "yī",
+        "meaning": "clothes"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "mktrqfvv7vq1ixyp4",
+    "index": 772,
+    "symbol": "医",
+    "isRadical": false,
+    "pinyin": "yī",
+    "meaning": "medicine, heal",
+    "radical": "匚 (fāng) - box, chest",
+    "notes": "The character '医' depicts a wine vessel (酉) inside a box (匚), symbolizing that medicine was often stored in vessels and kept safe. It represents healing and medical practice.",
+    "created": "2026-01-25T13:22:39.211Z",
+    "tones": [
+      {
+        "word": "衣",
+        "pinyin": "yī",
+        "meaning": "clothes"
+      },
+      {
+        "word": "依",
+        "pinyin": "yī",
+        "meaning": "rely on, depend on"
+      },
+      {
+        "word": "揖",
+        "pinyin": "yī",
+        "meaning": "bow, salute"
+      }
+    ],
+    "examples": [
+      {
+        "word": "医生",
+        "pinyin": "yīshēng",
+        "meaning": "doctor"
+      },
+      {
+        "word": "医药",
+        "pinyin": "yīyào",
+        "meaning": "medicine, medical treatment"
+      },
+      {
+        "word": "医疗",
+        "pinyin": "yīliáo",
+        "meaning": "medical treatment, healthcare"
+      },
+      {
+        "word": "医学",
+        "pinyin": "yīxué",
+        "meaning": "medicine (field of study)"
+      }
+    ],
+    "similars": [
+      {
+        "word": "区",
+        "pinyin": "qū",
+        "meaning": "district, area"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "mktrqusk39yzd0se1",
+    "index": 773,
+    "symbol": "卅",
+    "isRadical": false,
+    "pinyin": "sa",
+    "meaning": "thirty",
+    "radical": "十 (ten)",
+    "notes": "This character is a bit archaic and less common in modern Mandarin. It represents the number thirty. Think of it as 'ten' (十) repeated three times, though it's a single character.",
+    "created": "2026-01-25T13:22:58.532Z",
+    "tones": [
+      {
+        "word": "卅",
+        "pinyin": "sà",
+        "meaning": "thirty"
+      }
+    ],
+    "examples": [
+      {
+        "word": "卅二",
+        "pinyin": "sà èr",
+        "meaning": "thirty-two"
+      },
+      {
+        "word": "卅个",
+        "pinyin": "sà ge",
+        "meaning": "thirty (general classifier)"
+      }
+    ],
+    "similars": [
+      {
+        "word": "十",
+        "pinyin": "shí",
+        "meaning": "ten"
+      },
+      {
+        "word": "卅",
+        "pinyin": "sà",
+        "meaning": "thirty"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "mktrragbigjcvset4",
+    "index": 773,
+    "symbol": "卢",
+    "isRadical": false,
+    "pinyin": "lú",
+    "meaning": "black; surname",
+    "radical": "户 (hù) - door",
+    "notes": "The character '卢' depicts a house with a roof, suggesting a dwelling or shelter. It's often associated with the color black, possibly due to ancient rituals or the appearance of certain dwellings.",
+    "created": "2026-01-25T13:23:18.827Z",
+    "tones": [
+      {
+        "word": "炉",
+        "pinyin": "lú",
+        "meaning": "stove; furnace"
+      },
+      {
+        "word": "芦",
+        "pinyin": "lú",
+        "meaning": "reed; rush"
+      },
+      {
+        "word": "颅",
+        "pinyin": "lú",
+        "meaning": "skull"
+      },
+      {
+        "word": "陆",
+        "pinyin": "lù",
+        "meaning": "land; continent"
+      },
+      {
+        "word": "露",
+        "pinyin": "lù",
+        "meaning": "dew; to reveal"
+      },
+      {
+        "word": "路",
+        "pinyin": "lù",
+        "meaning": "road; path"
+      },
+      {
+        "word": "鹿",
+        "pinyin": "lù",
+        "meaning": "deer"
+      },
+      {
+        "word": "乐",
+        "pinyin": "lè",
+        "meaning": "happy; joy"
+      },
+      {
+        "word": "乐",
+        "pinyin": "yuè",
+        "meaning": "music"
+      }
+    ],
+    "examples": [
+      {
+        "word": "卢布",
+        "pinyin": "lúbù",
+        "meaning": "rouble (currency)"
+      },
+      {
+        "word": "黑卢",
+        "pinyin": "hēilú",
+        "meaning": "black (colloquial, referring to the color)"
+      }
+    ],
+    "similars": [
+      {
+        "word": "户",
+        "pinyin": "hù",
+        "meaning": "door; household"
+      },
+      {
+        "word": "瓦",
+        "pinyin": "wǎ",
+        "meaning": "tile"
+      }
+    ],
+    "edited": true
   }
 ]
