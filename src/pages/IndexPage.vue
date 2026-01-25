@@ -18,6 +18,21 @@
     <q-btn color="primary" class="q-ma-sm" label="Show All" @click="goToAllSymbols(false)" />
     <q-btn color="primary" class="q-ma-sm" label="Kangxi Radicals" @click="goToAllSymbols(true)" />
 
+    <div v-if="missingSymbols.length" class="text-center">
+      <div class="text-bold text-secondary q-mb-xs">
+        Missing characters (10 of {{ unexplained?.length }})
+      </div>
+
+      <span
+        v-for="char in missingSymbols"
+        :key="char"
+        class="q-mr-sm cursor-pointer text-red"
+        @click="onCharacterClick(char)"
+      >
+        {{ char }}
+      </span>
+    </div>
+
     <q-card flat bordered class="q-pa-sm q-mt-md bg-blue-grey-1">
       <div class="row items-center q-px-md q-pt-sm">
         <div class="text-subtitle2 text-uppercase text-weight-bold text-blue-grey-7">
@@ -230,8 +245,13 @@ const highlightedChars = ref([])
 const allSentences = ref([])
 const sentencePage = ref(0)
 
+const unexplained = ref([])
+
 onMounted(async () => {
   try {
+    unexplained.value = findUnexplainedSymbols(characters.value).missingSymbols
+    console.log('unexplained', unexplained.value)
+
     // Fetches the JSON file provided in the context
     allSentences.value = sentence
     sourceText.value = store.translateText || ''
@@ -244,6 +264,8 @@ onMounted(async () => {
     console.error('Error loading sentences:', err)
   }
 })
+
+const missingSymbols = computed(() => unexplained.value?.slice(0, 10))
 
 const copySentence = (text) => {
   // Removes the ** if they still exist in some strings, otherwise copies plain text
@@ -551,6 +573,12 @@ const searchSymbol = async () => {
 }
 
 const onCharacterClick = (charObj) => {
+  console.log(typeof charObj, 'charObj', charObj)
+  if (typeof charObj === 'string') {
+    search.value = charObj
+    searchSymbol()
+    return
+  }
   const char = charObj.char
 
   if (charObj.isNew) {
@@ -560,6 +588,63 @@ const onCharacterClick = (charObj) => {
   } else {
     // 🟩 Existing character → go to detail page
     router.push(`/char/${char}`)
+  }
+}
+
+const isChineseChar = (char) => /[\u4E00-\u9FFF\u3400-\u4DBF]/.test(char)
+
+/**
+ * Find characters used in tones, examples, similars
+ * that are NOT defined as symbol anywhere in the file
+ */
+function findUnexplainedSymbols(dataArray) {
+  console.log('dataArray', dataArray)
+
+  const explained = new Set()
+  const used = new Set()
+
+  // 1️⃣ Collect all explained symbols
+  dataArray.forEach((item) => {
+    if (item.symbol) {
+      explained.add(item.symbol.trim())
+    }
+  })
+
+  // Helper to extract characters from any word string
+  const extractChars = (text = '') => {
+    for (const char of text) {
+      if (isChineseChar(char)) {
+        used.add(char)
+      }
+    }
+  }
+
+  // 2️⃣ Scan tones, examples, similars
+  dataArray.forEach((item) => {
+    // 👉 tones[].word
+    item.tones?.forEach((t) => {
+      extractChars(t.word)
+    })
+
+    // 👉 examples[].word
+    item.examples?.forEach((ex) => {
+      extractChars(ex.word)
+    })
+
+    // 👉 similars[].word
+    item.similars?.forEach((s) => {
+      extractChars(s.word)
+    })
+  })
+
+  // 3️⃣ Find missing
+  const missing = [...used].filter((char) => !explained.has(char))
+
+  return {
+    explainedCount: explained.size,
+    usedCount: used.size,
+    missingCount: missing.length,
+    missingSymbols: missing.sort(),
   }
 }
 
