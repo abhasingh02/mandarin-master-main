@@ -239,6 +239,7 @@ const sourceText = ref('')
 const translatedText = ref('')
 const sourceLang = ref('en') // 'en' | 'zh'
 const highlightedChars = ref([])
+const count = ref(0)
 // const jumpIndex = ref(null)
 
 // 🔹 NEW: Sentence Logic
@@ -666,6 +667,19 @@ async function addSymbol(addNew) {
       })
     })
   } catch (error) {
+    count.value += 1
+    if (count.value > 7) {
+      count.value = 0
+      $q.notify({
+        color: 'negative',
+        message: 'All attempts to fetch character details failed. Please try again later.',
+      })
+      return
+    }
+    $q.notify({
+      color: 'negative',
+      message: 'Try Again. ' + count.value,
+    })
     console.log('Error saving character details:', error)
   }
   // router.push({ path: '/newchardetails', query: { symbol } })

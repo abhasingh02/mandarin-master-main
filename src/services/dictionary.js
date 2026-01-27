@@ -11,7 +11,10 @@ const apiKeyArray = [
   'AIzaSyBkQb8Tlqxyxro8-tZbCuGUCrBx8f-dUr0',
 ]
 let apiKeySelect = 0
-const ai = new GoogleGenAI({ apiKey: apiKeyArray[apiKeySelect] })
+let ai
+function rotateApiKey(apiKeySelect) {
+  ai = new GoogleGenAI({ apiKey: apiKeyArray[apiKeySelect] })
+}
 
 // const systemPrompt = `You are a Chinese Language Tutor for English speakers.
 // ### MANDATORY RULES:
@@ -162,6 +165,7 @@ RULES:
     let response
 
     try {
+      rotateApiKey(apiKeySelect)
       response = await ai.models.generateContent({
         model: 'gemini-2.5-flash-lite',
         config: {
@@ -233,6 +237,8 @@ RULES:
         contents: prompt,
       })
     } catch (error) {
+      apiKeySelect = (apiKeySelect + 1) % apiKeyArray.length
+      rotateApiKey(apiKeySelect)
       console.error('AI generation failed:', error)
     }
 
