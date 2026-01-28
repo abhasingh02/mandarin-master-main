@@ -11,9 +11,13 @@ export const useCharacterStore = defineStore('character', {
     stack: [], // e.g. ['你', '好', '学']
     translateText: '',
     translatedText: '',
+    apiKeySelect: 0,
   }),
 
   actions: {
+    increament() {
+      return this.apiKeySelect + 1
+    },
     push(symbol) {
       if (!symbol) return
 

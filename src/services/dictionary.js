@@ -1,5 +1,6 @@
 import { GoogleGenAI } from '@google/genai'
-
+import { useCharacterStore } from 'src/stores/characterStore'
+const characterStore = useCharacterStore()
 const apiKeyArray = [
   'AIzaSyB8qlPPX24I1OQMLm09-vbH6Flq2qRaf4M',
   'AIzaSyDrzwEj8AZvPP8yYGABa_yh1ZqI5NiL9tU',
@@ -10,10 +11,10 @@ const apiKeyArray = [
   'AIzaSyAXmUppcc3wJ8X521Cl2L205w2OHcFvl7Q',
   'AIzaSyBkQb8Tlqxyxro8-tZbCuGUCrBx8f-dUr0',
 ]
-let apiKeySelect = 0
 let ai
-function rotateApiKey(apiKeySelect) {
-  ai = new GoogleGenAI({ apiKey: apiKeyArray[apiKeySelect] })
+function rotateApiKey() {
+  const apiKeySelected = characterStore.apiKeySelect
+  ai = new GoogleGenAI({ apiKey: apiKeyArray[apiKeySelected] })
 }
 
 // const systemPrompt = `You are a Chinese Language Tutor for English speakers.
@@ -165,7 +166,7 @@ RULES:
     let response
 
     try {
-      rotateApiKey(apiKeySelect)
+      rotateApiKey()
       response = await ai.models.generateContent({
         model: 'gemini-2.5-flash-lite',
         config: {
@@ -237,8 +238,12 @@ RULES:
         contents: prompt,
       })
     } catch (error) {
-      apiKeySelect = (apiKeySelect + 1) % apiKeyArray.length
-      rotateApiKey(apiKeySelect)
+      if (characterStore.apiKeySelect < apiKeyArray.length - 1) {
+        characterStore.apiKeySelect = characterStore.increament()
+        rotateApiKey()
+      } else {
+        characterStore.apiKeySelect = 0
+      }
       console.error('AI generation failed:', error)
     }
 

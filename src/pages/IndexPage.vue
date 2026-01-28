@@ -239,7 +239,7 @@ const sourceText = ref('')
 const translatedText = ref('')
 const sourceLang = ref('en') // 'en' | 'zh'
 const highlightedChars = ref([])
-const count = ref(0)
+const count = ref(store.apiKeySelect || 0)
 // const jumpIndex = ref(null)
 
 // 🔹 NEW: Sentence Logic
@@ -667,9 +667,9 @@ async function addSymbol(addNew) {
       })
     })
   } catch (error) {
-    count.value += 1
+    console.log('count', count.value)
+
     if (count.value > 7) {
-      count.value = 0
       $q.notify({
         color: 'negative',
         message: 'All attempts to fetch character details failed. Please try again later.',
