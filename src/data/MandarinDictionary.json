@@ -112965,6 +112965,2773 @@
     "edited": true
   },
   {
+    "id": "mkzl6ezol9bobgkig",
+    "index": 1244,
+    "symbol": "喳",
+    "isRadical": false,
+    "pinyin": "zhā",
+    "meaning": "chirp; chatter",
+    "radical": "口 (mouth)",
+    "category": "verb",
+    "strokeCount": 12,
+    "isSimplified": true,
+    "traditionalForm": "喳",
+    "notes": "The character '喳' is composed of '口' (mouth) and ' ' (a phonetic component). Imagine a mouth making a chirping sound.",
+    "created": "2026-01-29T15:05:44.292Z",
+    "tones": [
+      {
+        "word": "喳",
+        "pinyin": "zhā",
+        "meaning": "chirp; chatter"
+      },
+      {
+        "word": "查",
+        "pinyin": "chá",
+        "meaning": "to check; to investigate"
+      },
+      {
+        "word": "茶",
+        "pinyin": "chá",
+        "meaning": "tea"
+      },
+      {
+        "word": "岔",
+        "pinyin": "chà",
+        "meaning": "fork in the road; to diverge"
+      },
+      {
+        "word": "诈",
+        "pinyin": "zhà",
+        "meaning": "to cheat; to feign"
+      }
+    ],
+    "examples": [
+      {
+        "word": "喳喳",
+        "pinyin": "zhā zhā",
+        "meaning": "onomatopoeia for chirping sounds"
+      }
+    ],
+    "similars": [
+      {
+        "word": "哈",
+        "pinyin": "hā",
+        "meaning": "ha (sound of laughter); to laugh"
+      },
+      {
+        "word": "吧",
+        "pinyin": "ba",
+        "meaning": "particle indicating suggestion or request"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "mkzl8icy7tzpgyyh1",
+    "index": 1245,
+    "symbol": "叭",
+    "isRadical": false,
+    "pinyin": "bā",
+    "meaning": "sound of a horn; to bark",
+    "radical": "口 (mouth)",
+    "category": "onomatopoeia",
+    "strokeCount": 6,
+    "isSimplified": true,
+    "traditionalForm": "",
+    "notes": "The 'mouth' radical (口) suggests the sound comes from a mouth or an opening. Imagine a horn (叭) making a loud 'ba' sound!",
+    "created": "2026-01-29T15:07:21.970Z",
+    "tones": [
+      {
+        "word": "八",
+        "pinyin": "bā",
+        "meaning": "eight"
+      },
+      {
+        "word": "吧",
+        "pinyin": "ba",
+        "meaning": "particle indicating suggestion or confirmation"
+      }
+    ],
+    "examples": [
+      {
+        "word": "叭叭",
+        "pinyin": "bābā",
+        "meaning": "sound of a horn honking"
+      }
+    ],
+    "similars": [
+      {
+        "word": "",
+        "pinyin": "",
+        "meaning": ""
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "mkzl8otkhdivyomna",
+    "index": 1246,
+    "symbol": "扒",
+    "isRadical": false,
+    "pinyin": "bā",
+    "meaning": "to pull, to drag, to rake, to scratch",
+    "radical": "扌 (hand)",
+    "category": "verb",
+    "strokeCount": 7,
+    "isSimplified": true,
+    "traditionalForm": "扒",
+    "notes": "The character '扒' is composed of the 'hand' radical (扌) on the left and '八' (eight) on the right. Imagine using your hand to 'rake' or 'pull' things, like using eight fingers to drag something.",
+    "created": "2026-01-29T15:07:30.345Z",
+    "tones": [
+      {
+        "word": "八",
+        "pinyin": "bā",
+        "meaning": "eight"
+      },
+      {
+        "word": "吧",
+        "pinyin": "bā",
+        "meaning": "particle indicating suggestion or softening tone"
+      },
+      {
+        "word": "疤",
+        "pinyin": "bā",
+        "meaning": "scar"
+      },
+      {
+        "word": "粑",
+        "pinyin": "bā",
+        "meaning": "a type of steamed cake or bun"
+      }
+    ],
+    "examples": [
+      {
+        "word": "扒手",
+        "pinyin": "pá shǒu",
+        "meaning": "pickpocket"
+      },
+      {
+        "word": "扒车",
+        "pinyin": "bā chē",
+        "meaning": "to cling to a moving vehicle"
+      },
+      {
+        "word": "扒开",
+        "pinyin": "pā kāi",
+        "meaning": "to push aside, to clear away"
+      },
+      {
+        "word": "扒灰",
+        "pinyin": "pā huī",
+        "meaning": "to steal ashes (from a furnace, historically)"
+      }
+    ],
+    "similars": [
+      {
+        "word": "打",
+        "pinyin": "dǎ",
+        "meaning": "to hit, to strike"
+      },
+      {
+        "word": "扦",
+        "pinyin": "qiān",
+        "meaning": "to mend, to repair"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "mkzl8um04pdo0dpns",
+    "index": 1247,
+    "symbol": "托",
+    "isRadical": false,
+    "pinyin": "tuō",
+    "meaning": "to hold in the palm, to support, to entrust",
+    "radical": "手 (shǒu) - hand",
+    "category": "verb",
+    "strokeCount": 8,
+    "isSimplified": true,
+    "traditionalForm": "託",
+    "notes": "The character '托' visually resembles a hand (the radical '手') supporting something. Imagine holding something precious in the palm of your hand.",
+    "created": "2026-01-29T15:07:37.848Z",
+    "tones": [
+      {
+        "word": "拖",
+        "pinyin": "tuō",
+        "meaning": "to drag, to pull"
+      },
+      {
+        "word": "脱",
+        "pinyin": "tuō",
+        "meaning": "to take off, to escape"
+      },
+      {
+        "word": "妥",
+        "pinyin": "tuǒ",
+        "meaning": "suitable, proper"
+      }
+    ],
+    "examples": [
+      {
+        "word": "托付",
+        "pinyin": "tuōfù",
+        "meaning": "to entrust"
+      },
+      {
+        "word": "抚托",
+        "pinyin": "fǔtuō",
+        "meaning": "to support and care for"
+      },
+      {
+        "word": "寄托",
+        "pinyin": "jìtuō",
+        "meaning": "to place (hope, feelings, etc.) on"
+      }
+    ],
+    "similars": [
+      {
+        "word": "他",
+        "pinyin": "tā",
+        "meaning": "he, him"
+      },
+      {
+        "word": "也",
+        "pinyin": "yě",
+        "meaning": "also, too"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "mkzl90llkim3o2i1u",
+    "index": 1248,
+    "symbol": "扛",
+    "isRadical": false,
+    "pinyin": "káng",
+    "meaning": "to shoulder; to carry (on the shoulder)",
+    "radical": "人 (rén) - person",
+    "category": "verb",
+    "strokeCount": 5,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts a person (人) carrying something heavy on their shoulder. The top part resembles a shoulder or a load being carried.",
+    "created": "2026-01-29T15:07:45.609Z",
+    "tones": [
+      {
+        "word": "康",
+        "pinyin": "kāng",
+        "meaning": "healthy; peaceful"
+      },
+      {
+        "word": "慷",
+        "pinyin": "kāng",
+        "meaning": "generous; to lament"
+      },
+      {
+        "word": "扛",
+        "pinyin": "káng",
+        "meaning": "to shoulder; to carry (on the shoulder)"
+      }
+    ],
+    "examples": [
+      {
+        "word": "扛起",
+        "pinyin": "káng qǐ",
+        "meaning": "to lift and carry (on the shoulder)"
+      },
+      {
+        "word": "扛不动",
+        "pinyin": "káng bu dòng",
+        "meaning": "cannot carry (due to weight)"
+      },
+      {
+        "word": "扛大旗",
+        "pinyin": "káng dà qí",
+        "meaning": "to carry the main banner; to take the lead"
+      }
+    ],
+    "similars": [
+      {
+        "word": "厺",
+        "pinyin": "qià",
+        "meaning": "a type of carriage"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "mkzl9ieibaww679yy",
+    "index": 1249,
+    "symbol": "厺",
+    "isRadical": false,
+    "pinyin": "qian",
+    "meaning": "to go; to advance; to pass",
+    "radical": "二 (èr) - two; double",
+    "category": "verb",
+    "strokeCount": 5,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '厺' is a traditional form and less common in modern Mandarin. It visually resembles '人' (person) with an extra horizontal stroke, suggesting movement or progression.",
+    "created": "2026-01-29T15:08:08.682Z",
+    "tones": [
+      {
+        "word": "迁",
+        "pinyin": "qiān",
+        "meaning": "to move (house); to migrate"
+      },
+      {
+        "word": "浅",
+        "pinyin": "qiǎn",
+        "meaning": "shallow; light (color)"
+      },
+      {
+        "word": "谴",
+        "pinyin": "qiǎn",
+        "meaning": "to condemn; to reproach"
+      },
+      {
+        "word": "茜",
+        "pinyin": "qiàn",
+        "meaning": "madder (plant); deep red"
+      }
+    ],
+    "examples": [
+      {
+        "word": "厺入",
+        "pinyin": "qiǎnrù",
+        "meaning": "to enter; to penetrate"
+      },
+      {
+        "word": "厺行",
+        "pinyin": "qiǎnxíng",
+        "meaning": "to proceed; to advance"
+      }
+    ],
+    "similars": [
+      {
+        "word": "去",
+        "pinyin": "qù",
+        "meaning": "to go; to leave"
+      },
+      {
+        "word": "玄",
+        "pinyin": "xuán",
+        "meaning": "mysterious; profound"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "mkzl9r5598zc14plm",
+    "index": 1250,
+    "symbol": "扦",
+    "isRadical": false,
+    "pinyin": "qiān",
+    "meaning": "to support; to prop up; to insert",
+    "radical": "大 (dà) - big; great",
+    "category": "verb",
+    "strokeCount": 7,
+    "isSimplified": true,
+    "traditionalForm": "扦",
+    "notes": "The character '扦' combines '大' (big) and '扌' (hand). Imagine using a big hand to prop something up or insert it.",
+    "created": "2026-01-29T15:08:20.009Z",
+    "tones": [
+      {
+        "word": "千",
+        "pinyin": "qiān",
+        "meaning": "thousand"
+      },
+      {
+        "word": "迁",
+        "pinyin": "qiān",
+        "meaning": "to move; to change residence"
+      },
+      {
+        "word": "浅",
+        "pinyin": "qiǎn",
+        "meaning": "shallow; light (color)"
+      },
+      {
+        "word": "钱",
+        "pinyin": "qián",
+        "meaning": "money"
+      }
+    ],
+    "examples": [
+      {
+        "word": "扦插",
+        "pinyin": "qiānchā",
+        "meaning": "to insert cuttings (in gardening)"
+      },
+      {
+        "word": "扦紧",
+        "pinyin": "qiānjǐn",
+        "meaning": "to tighten (by inserting)"
+      }
+    ],
+    "similars": [
+      {
+        "word": "纤",
+        "pinyin": "xiān",
+        "meaning": "thin; delicate"
+      },
+      {
+        "word": "扦",
+        "pinyin": "qiān",
+        "meaning": "to support; to prop up; to insert"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "mkzl9xeyygaah2y8l",
+    "index": 1251,
+    "symbol": "扫",
+    "isRadical": false,
+    "pinyin": "sǎo",
+    "meaning": "to sweep; to clear away",
+    "radical": "手 (shǒu) - hand",
+    "category": "verb",
+    "strokeCount": 11,
+    "isSimplified": true,
+    "traditionalForm": "掃",
+    "notes": "The character '扫' visually resembles a hand ('手') holding a broom, which is a common tool for sweeping. The top part can be thought of as the bristles of the broom.",
+    "created": "2026-01-29T15:08:28.139Z",
+    "tones": [
+      {
+        "word": "嫂",
+        "pinyin": "sǎo",
+        "meaning": "sister-in-law (elder brother's wife)"
+      },
+      {
+        "word": "嫂",
+        "pinyin": "sǎo",
+        "meaning": "sister-in-law (elder brother's wife)"
+      }
+    ],
+    "examples": [
+      {
+        "word": "扫地",
+        "pinyin": "sǎo dì",
+        "meaning": "to sweep the floor"
+      },
+      {
+        "word": "扫除",
+        "pinyin": "sǎo chú",
+        "meaning": "to clear away; to eliminate"
+      },
+      {
+        "word": "扫帚",
+        "pinyin": "sǎo zhǒu",
+        "meaning": "broom"
+      },
+      {
+        "word": "扫描",
+        "pinyin": "sǎo miáo",
+        "meaning": "to scan"
+      }
+    ],
+    "similars": [
+      {
+        "word": "抱",
+        "pinyin": "bào",
+        "meaning": "to embrace; to hold"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "mkzla2dq6dz28nvov",
+    "index": 1252,
+    "symbol": "嫂",
+    "isRadical": false,
+    "pinyin": "sǎo",
+    "meaning": "elder brother's wife",
+    "radical": "女 (woman)",
+    "category": "noun",
+    "strokeCount": 11,
+    "isSimplified": true,
+    "traditionalForm": "嫂",
+    "notes": "The character combines 'woman' (女) and 'son' (子). Imagine a woman who is married into the family, becoming a 'son's wife' or elder brother's wife.",
+    "created": "2026-01-29T15:08:34.574Z",
+    "tones": [
+      {
+        "word": "扫",
+        "pinyin": "sǎo",
+        "meaning": "to sweep"
+      },
+      {
+        "word": "嫂",
+        "pinyin": "sǎo",
+        "meaning": "elder brother's wife"
+      }
+    ],
+    "examples": [
+      {
+        "word": "大嫂",
+        "pinyin": "dàsǎo",
+        "meaning": "eldest brother's wife"
+      },
+      {
+        "word": "二嫂",
+        "pinyin": "èrsǎo",
+        "meaning": "second brother's wife"
+      },
+      {
+        "word": "嫂子",
+        "pinyin": "sǎozi",
+        "meaning": "elder brother's wife (colloquial)"
+      }
+    ],
+    "similars": [
+      {
+        "word": "祖",
+        "pinyin": "zǔ",
+        "meaning": "ancestor"
+      },
+      {
+        "word": "姐",
+        "pinyin": "jiě",
+        "meaning": "older sister"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "mkzla82wpg9jq7r3c",
+    "index": 1253,
+    "symbol": "扬",
+    "isRadical": false,
+    "pinyin": "yáng",
+    "meaning": "to raise; to lift; to flutter; to spread",
+    "radical": "扌 (hand)",
+    "category": "verb",
+    "strokeCount": 7,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '扬' depicts a hand (扌) lifting something, causing it to flutter or spread. Think of a hand waving a flag.",
+    "created": "2026-01-29T15:08:41.960Z",
+    "tones": [
+      {
+        "word": "阳",
+        "pinyin": "yáng",
+        "meaning": "sun; positive"
+      },
+      {
+        "word": "羊",
+        "pinyin": "yáng",
+        "meaning": "sheep"
+      },
+      {
+        "word": "洋",
+        "pinyin": "yáng",
+        "meaning": "ocean; vast"
+      },
+      {
+        "word": "养",
+        "pinyin": "yǎng",
+        "meaning": "to raise; to nurture"
+      }
+    ],
+    "examples": [
+      {
+        "word": "扬名",
+        "pinyin": "yáng míng",
+        "meaning": "to become famous"
+      },
+      {
+        "word": "飞扬",
+        "pinyin": "fēi yáng",
+        "meaning": "to flutter; to rise into the air"
+      },
+      {
+        "word": "张扬",
+        "pinyin": "zhāng yáng",
+        "meaning": "to publicize; to make a show of"
+      },
+      {
+        "word": "意气风扬",
+        "pinyin": "yì qì fēng yáng",
+        "meaning": "high-spirited and vigorous"
+      }
+    ],
+    "similars": [
+      {
+        "word": "场",
+        "pinyin": "chǎng",
+        "meaning": "field; place"
+      },
+      {
+        "word": "汤",
+        "pinyin": "tāng",
+        "meaning": "soup"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "mkzlad7w0rpktdto6",
+    "index": 1254,
+    "symbol": "扭",
+    "isRadical": false,
+    "pinyin": "niǔ",
+    "meaning": "to twist; to turn; to wring",
+    "radical": "扌 (hand)",
+    "category": "verb",
+    "strokeCount": 5,
+    "isSimplified": true,
+    "traditionalForm": "扭",
+    "notes": "The character '扭' is composed of the 'hand' radical (扌) on the left and the phonetic component '丑' (chǒu) on the right. Imagine using your hand to twist or wring something.",
+    "created": "2026-01-29T15:08:48.620Z",
+    "tones": [
+      {
+        "word": "牛",
+        "pinyin": "niú",
+        "meaning": "cow; ox"
+      },
+      {
+        "word": "妞",
+        "pinyin": "niū",
+        "meaning": "girl (colloquial)"
+      },
+      {
+        "word": "尿",
+        "pinyin": "niào",
+        "meaning": "urine"
+      }
+    ],
+    "examples": [
+      {
+        "word": "扭动",
+        "pinyin": "niǔdòng",
+        "meaning": "to twist and turn; to wriggle"
+      },
+      {
+        "word": "扭转",
+        "pinyin": "niǔzhuǎn",
+        "meaning": "to turn around; to reverse (a situation)"
+      },
+      {
+        "word": "拧",
+        "pinyin": "nǐng",
+        "meaning": "to twist; to wring (often used interchangeably with 扭 in some contexts, but 拧 is more common for wringing clothes)"
+      },
+      {
+        "word": "扭打",
+        "pinyin": "niǔdǎ",
+        "meaning": "to wrestle; to scuffle"
+      }
+    ],
+    "similars": [
+      {
+        "word": "丑",
+        "pinyin": "chǒu",
+        "meaning": "ugly; clown"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "mkzlaj86dwbbihary",
+    "index": 1255,
+    "symbol": "扮",
+    "isRadical": false,
+    "pinyin": "bàn",
+    "meaning": "to dress up, to act, to play (a role)",
+    "radical": "人 (rén) - person",
+    "category": "verb",
+    "strokeCount": 7,
+    "isSimplified": true,
+    "traditionalForm": "扮",
+    "notes": "The character '扮' combines '人' (person) on the left and '分' (divide, separate) on the right. Imagine a person dividing themselves or putting on a different persona to act or dress up.",
+    "created": "2026-01-29T15:08:56.406Z",
+    "tones": [
+      {
+        "word": "办",
+        "pinyin": "bàn",
+        "meaning": "to do, to manage, to handle"
+      },
+      {
+        "word": "伴",
+        "pinyin": "bàn",
+        "meaning": "to accompany, companion"
+      },
+      {
+        "word": "半",
+        "pinyin": "bàn",
+        "meaning": "half"
+      }
+    ],
+    "examples": [
+      {
+        "word": "打扮",
+        "pinyin": "dǎbàn",
+        "meaning": "to dress up, to make up"
+      },
+      {
+        "word": "扮演",
+        "pinyin": "bànyǎn",
+        "meaning": "to play (a role), to act"
+      }
+    ],
+    "similars": [
+      {
+        "word": "分",
+        "pinyin": "fēn",
+        "meaning": "to divide, to separate, minute"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "mkzlanz04fjz9zxs8",
+    "index": 1256,
+    "symbol": "扯",
+    "isRadical": false,
+    "pinyin": "chě",
+    "meaning": "to pull; to tear; to drag; to revoke; to annul",
+    "radical": "扌 (hand)",
+    "category": "verb",
+    "strokeCount": 11,
+    "isSimplified": true,
+    "traditionalForm": "扯",
+    "notes": "The character '扯' depicts a hand (扌) pulling something apart. Imagine a hand forcefully tearing a piece of paper.",
+    "created": "2026-01-29T15:09:02.556Z",
+    "tones": [
+      {
+        "word": "扯",
+        "pinyin": "chě",
+        "meaning": "to pull; to tear"
+      },
+      {
+        "word": "撤",
+        "pinyin": "chè",
+        "meaning": "to withdraw; to remove"
+      },
+      {
+        "word": "侘",
+        "pinyin": "chà",
+        "meaning": "to be weary; to be tired"
+      },
+      {
+        "word": "侘",
+        "pinyin": "chā",
+        "meaning": "to stumble; to trip"
+      }
+    ],
+    "examples": [
+      {
+        "word": "扯平",
+        "pinyin": "chě píng",
+        "meaning": "to break even; to call it quits"
+      },
+      {
+        "word": "扯淡",
+        "pinyin": "chě dàn",
+        "meaning": "to talk nonsense; to bullshit"
+      },
+      {
+        "word": "扯謊",
+        "pinyin": "chě huǎng",
+        "meaning": "to lie; to tell a fib"
+      },
+      {
+        "word": "扯後腿",
+        "pinyin": "chě hòu tuǐ",
+        "meaning": "to hold someone back; to be a hindrance"
+      }
+    ],
+    "similars": [
+      {
+        "word": "技",
+        "pinyin": "jì",
+        "meaning": "skill; technique"
+      },
+      {
+        "word": "找",
+        "pinyin": "zhǎo",
+        "meaning": "to look for; to find"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "mkzlaxx5a3fgs4qfw",
+    "index": 1257,
+    "symbol": "扶",
+    "isRadical": false,
+    "pinyin": "fú",
+    "meaning": "to support, to help, to assist, to aid",
+    "radical": "扌 (hand)",
+    "category": "verb",
+    "strokeCount": 7,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "Imagine a hand (扌) helping someone up, symbolizing support and assistance.",
+    "created": "2026-01-29T15:09:15.449Z",
+    "tones": [
+      {
+        "word": "福",
+        "pinyin": "fú",
+        "meaning": "blessing, good fortune"
+      },
+      {
+        "word": "符",
+        "pinyin": "fú",
+        "meaning": "tally, charm, symbol"
+      },
+      {
+        "word": "幅",
+        "pinyin": "fú",
+        "meaning": "width, breadth, classifier for paintings/cloth"
+      },
+      {
+        "word": "腹",
+        "pinyin": "fù",
+        "meaning": "abdomen, belly"
+      },
+      {
+        "word": "负",
+        "pinyin": "fù",
+        "meaning": "to carry on the back, to bear, to owe"
+      },
+      {
+        "word": "富",
+        "pinyin": "fù",
+        "meaning": "rich, wealthy"
+      }
+    ],
+    "examples": [
+      {
+        "word": "扶持",
+        "pinyin": "fúchí",
+        "meaning": "to support, to help (especially financially or morally)"
+      },
+      {
+        "word": "搀扶",
+        "pinyin": "chānfú",
+        "meaning": "to help someone walk, to support someone by the arm"
+      },
+      {
+        "word": "扶助",
+        "pinyin": "fúzhù",
+        "meaning": "to help, to assist"
+      },
+      {
+        "word": "扶老携幼",
+        "pinyin": "fú lǎo xié yòu",
+        "meaning": "to help the old and lead the young (idiom)"
+      }
+    ],
+    "similars": [
+      {
+        "word": "拂",
+        "pinyin": "fú",
+        "meaning": "to brush away, to sweep"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "mkzlbepct9qepbdzc",
+    "index": 1258,
+    "symbol": "批",
+    "isRadical": false,
+    "pinyin": "pī",
+    "meaning": "to ascertain, to pass, to approve, to criticize, to estimate",
+    "radical": "手 (shǒu) - hand",
+    "category": "verb",
+    "strokeCount": 10,
+    "isSimplified": true,
+    "traditionalForm": "批",
+    "notes": "The character '批' visually combines '手' (hand) and '比' (compare). Imagine a hand comparing or reviewing documents, leading to approval or criticism.",
+    "created": "2026-01-29T15:09:37.200Z",
+    "tones": [
+      {
+        "word": "批",
+        "pinyin": "pī",
+        "meaning": "to ascertain, to pass, to approve, to criticize, to estimate"
+      },
+      {
+        "word": "劈",
+        "pinyin": "pī",
+        "meaning": "to split, to cleave"
+      },
+      {
+        "word": "披",
+        "pinyin": "pī",
+        "meaning": "to drape over one's shoulders, to put on (a coat)"
+      },
+      {
+        "word": "痞",
+        "pinyin": "pǐ",
+        "meaning": "lump in the abdomen, insolent"
+      }
+    ],
+    "examples": [
+      {
+        "word": "批评",
+        "pinyin": "pīpíng",
+        "meaning": "to criticize"
+      },
+      {
+        "word": "批准",
+        "pinyin": "pīzhǔn",
+        "meaning": "to approve, to ratify"
+      },
+      {
+        "word": "批改",
+        "pinyin": "pīgǎi",
+        "meaning": "to correct (homework, etc.)"
+      },
+      {
+        "word": "一批",
+        "pinyin": "yīpī",
+        "meaning": "a batch, a group"
+      }
+    ],
+    "similars": [
+      {
+        "word": "比",
+        "pinyin": "bǐ",
+        "meaning": "to compare, to contrast"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "mkzlbkyvamfyobqli",
+    "index": 1259,
+    "symbol": "技",
+    "isRadical": false,
+    "pinyin": "jì",
+    "meaning": "skill, technique, ability",
+    "radical": "扌 (hand)",
+    "category": "noun",
+    "strokeCount": 7,
+    "isSimplified": true,
+    "traditionalForm": "技術",
+    "notes": "The hand radical (扌) suggests that skill or technique involves using one's hands. The other part (支) can be thought of as 'branching out' or 'supporting', implying the application or development of a skill.",
+    "created": "2026-01-29T15:09:45.319Z",
+    "tones": [
+      {
+        "word": "计",
+        "pinyin": "jì",
+        "meaning": "to calculate, to plan"
+      },
+      {
+        "word": "季",
+        "pinyin": "jì",
+        "meaning": "season"
+      },
+      {
+        "word": "祭",
+        "pinyin": "jì",
+        "meaning": "to offer sacrifice, to worship"
+      },
+      {
+        "word": "纪",
+        "pinyin": "jì",
+        "meaning": "to record, discipline"
+      },
+      {
+        "word": "忌",
+        "pinyin": "jì",
+        "meaning": "to avoid, to fear, mourning"
+      },
+      {
+        "word": "妓",
+        "pinyin": "jì",
+        "meaning": "prostitute, courtesan"
+      },
+      {
+        "word": "剂",
+        "pinyin": "jì",
+        "meaning": "dose, agent"
+      },
+      {
+        "word": "寄",
+        "pinyin": "jì",
+        "meaning": "to send, to mail, to live as a dependent"
+      },
+      {
+        "word": "济",
+        "pinyin": "jì",
+        "meaning": "to cross a river, to help, to benefit"
+      }
+    ],
+    "examples": [
+      {
+        "word": "技术",
+        "pinyin": "jìshù",
+        "meaning": "skill, technique"
+      },
+      {
+        "word": "科技",
+        "pinyin": "kējì",
+        "meaning": "science and technology"
+      },
+      {
+        "word": "演技",
+        "pinyin": "yǎnjì",
+        "meaning": "acting skills"
+      },
+      {
+        "word": "技巧",
+        "pinyin": "jìqiǎo",
+        "meaning": "skill, trick, knack"
+      },
+      {
+        "word": "竞技",
+        "pinyin": "jìngjì",
+        "meaning": "competition, sports"
+      }
+    ],
+    "similars": [
+      {
+        "word": "支",
+        "pinyin": "zhī",
+        "meaning": "to support, to branch"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "mkzlbqsgwo95h0p44",
+    "index": 1260,
+    "symbol": "抄",
+    "isRadical": false,
+    "pinyin": "chāo",
+    "meaning": "to copy, to plagiarize, to transcribe, to write down, to raid, to plunder",
+    "radical": "扌 (hand)",
+    "category": "verb",
+    "strokeCount": 6,
+    "isSimplified": true,
+    "traditionalForm": "鈔",
+    "notes": "The hand radical (扌) suggests the action of doing something with your hand. Imagine copying something by hand, or raiding a place with your hands.",
+    "created": "2026-01-29T15:09:52.864Z",
+    "tones": [
+      {
+        "word": "超",
+        "pinyin": "chāo",
+        "meaning": "to surpass, to exceed, to exceed"
+      },
+      {
+        "word": "朝",
+        "pinyin": "cháo",
+        "meaning": "morning, dynasty, to face, to the east"
+      },
+      {
+        "word": "巢",
+        "pinyin": "cháo",
+        "meaning": "nest"
+      },
+      {
+        "word": "嘲",
+        "pinyin": "cháo",
+        "meaning": "to mock, to ridicule"
+      }
+    ],
+    "examples": [
+      {
+        "word": "抄写",
+        "pinyin": "chāoxiě",
+        "meaning": "to copy (text)"
+      },
+      {
+        "word": "抄袭",
+        "pinyin": "chāoxí",
+        "meaning": "to plagiarize"
+      },
+      {
+        "word": "搜抄",
+        "pinyin": "sōuchāo",
+        "meaning": "to search and confiscate"
+      },
+      {
+        "word": "抄近路",
+        "pinyin": "chāojìnlù",
+        "meaning": "to take a shortcut"
+      }
+    ],
+    "similars": [
+      {
+        "word": "少",
+        "pinyin": "shǎo",
+        "meaning": "few, little"
+      },
+      {
+        "word": "沙",
+        "pinyin": "shā",
+        "meaning": "sand"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "mkzlbwir8siz007i2",
+    "index": 1261,
+    "symbol": "把",
+    "isRadical": false,
+    "pinyin": "bǎ",
+    "meaning": "to hold; to grasp; to seize; to take; to handle; to deal with",
+    "radical": "手 (shǒu) - hand",
+    "category": "verb",
+    "strokeCount": 9,
+    "isSimplified": true,
+    "traditionalForm": "把",
+    "notes": "The character '把' visually resembles a hand (the top part, '手') holding something (the bottom part). It's a crucial verb in Mandarin, often used to indicate the direct object of an action is being 'taken' or 'handled'.",
+    "created": "2026-01-29T15:10:00.291Z",
+    "tones": [
+      {
+        "word": "吧",
+        "pinyin": "ba",
+        "meaning": "particle indicating suggestion or softening tone"
+      },
+      {
+        "word": "爸",
+        "pinyin": "bà",
+        "meaning": "dad; father"
+      },
+      {
+        "word": "罢",
+        "pinyin": "bà",
+        "meaning": "to cease; to stop; to dismiss"
+      }
+    ],
+    "examples": [
+      {
+        "word": "把手",
+        "pinyin": "bǎshǒu",
+        "meaning": "handle; grip"
+      },
+      {
+        "word": "把握",
+        "pinyin": "bǎwò",
+        "meaning": "to grasp; to seize; to hold (opportunity); assurance"
+      },
+      {
+        "word": "一把",
+        "pinyin": "yìbǎ",
+        "meaning": "a handful; a grip; a bunch"
+      },
+      {
+        "word": "把门",
+        "pinyin": "bǎ mén",
+        "meaning": "to hold the door"
+      },
+      {
+        "word": "把伞",
+        "pinyin": "bǎ sǎn",
+        "meaning": "to hold an umbrella"
+      }
+    ],
+    "similars": [
+      {
+        "word": "吧",
+        "pinyin": "ba",
+        "meaning": "particle indicating suggestion or softening tone"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "mkzlc5u4ba363jch3",
+    "index": 1262,
+    "symbol": "抚",
+    "isRadical": false,
+    "pinyin": "fǔ",
+    "meaning": "to soothe; to calm; to comfort; to stroke",
+    "radical": "扌 (hand)",
+    "category": "verb",
+    "strokeCount": 7,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts a hand (扌) gently stroking or comforting something. Imagine a hand soothing a crying baby.",
+    "created": "2026-01-29T15:10:12.364Z",
+    "tones": [
+      {
+        "word": "抚",
+        "pinyin": "fǔ",
+        "meaning": "to soothe; to calm; to comfort; to stroke"
+      },
+      {
+        "word": "辅",
+        "pinyin": "fǔ",
+        "meaning": "to assist; to help; suburb"
+      },
+      {
+        "word": "腐",
+        "pinyin": "fǔ",
+        "meaning": "rotten; decayed; corrupt"
+      },
+      {
+        "word": "赴",
+        "pinyin": "fù",
+        "meaning": "to go to; to arrive; to head for"
+      },
+      {
+        "word": "付",
+        "pinyin": "fù",
+        "meaning": "to pay; to hand over; to give"
+      },
+      {
+        "word": "负",
+        "pinyin": "fù",
+        "meaning": "to carry on the back; to bear; to owe"
+      }
+    ],
+    "examples": [
+      {
+        "word": "抚慰",
+        "pinyin": "fǔwèi",
+        "meaning": "to comfort; to console"
+      },
+      {
+        "word": "抚摸",
+        "pinyin": "fǔmō",
+        "meaning": "to stroke; to caress"
+      },
+      {
+        "word": "安抚",
+        "pinyin": "ānfǔ",
+        "meaning": "to appease; to pacify"
+      },
+      {
+        "word": "抚养",
+        "pinyin": "fǔyǎng",
+        "meaning": "to raise; to bring up (children)"
+      }
+    ],
+    "similars": [
+      {
+        "word": "故",
+        "pinyin": "gù",
+        "meaning": "old; former; therefore; hence; cause; reason"
+      },
+      {
+        "word": "效",
+        "pinyin": "xiào",
+        "meaning": "to imitate; to follow; effect; result"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "mkzlcalyhx50pgx9r",
+    "index": 1263,
+    "symbol": "抟",
+    "isRadical": false,
+    "pinyin": "tuán",
+    "meaning": "to gather, to collect, to form, to mould",
+    "radical": "石 (shí) - stone, rock. In this context, it might suggest something solid being formed or shaped.",
+    "category": "verb",
+    "strokeCount": 11,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character looks like it's about gathering things (the top part) and shaping them into a ball or mass (the bottom part). Think of 'rolling' things together.",
+    "created": "2026-01-29T15:10:18.550Z",
+    "tones": [
+      {
+        "word": "团",
+        "pinyin": "tuán",
+        "meaning": "group, ball, to gather"
+      },
+      {
+        "word": "湍",
+        "pinyin": "tuān",
+        "meaning": "rapid (of water)"
+      },
+      {
+        "word": " टuan",
+        "pinyin": "tuàn",
+        "meaning": "to break, to shatter"
+      }
+    ],
+    "examples": [
+      {
+        "word": "抟土",
+        "pinyin": "tuán tǔ",
+        "meaning": "to mould clay"
+      },
+      {
+        "word": "抟心",
+        "pinyin": "tuán xīn",
+        "meaning": "to concentrate one's mind"
+      },
+      {
+        "word": "抟造",
+        "pinyin": "tuán zào",
+        "meaning": "to create, to form"
+      }
+    ],
+    "similars": [
+      {
+        "word": "专",
+        "pinyin": "zhuān",
+        "meaning": "special, to concentrate"
+      },
+      {
+        "word": "团",
+        "pinyin": "tuán",
+        "meaning": "group, ball"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "mkzlcgcy2ii8bign1",
+    "index": 1264,
+    "symbol": "护",
+    "isRadical": false,
+    "pinyin": "hù",
+    "meaning": "to protect; to defend; to guard; to keep",
+    "radical": "言 (yán) - speech, words",
+    "category": "verb",
+    "strokeCount": 10,
+    "isSimplified": true,
+    "traditionalForm": "護",
+    "notes": "The character '护' combines '言' (speech/words) and '伙' (companion/group). Imagine speaking words to protect your companions or group.",
+    "created": "2026-01-29T15:10:26.002Z",
+    "tones": [
+      {
+        "word": "户",
+        "pinyin": "hù",
+        "meaning": "door, household"
+      },
+      {
+        "word": "互",
+        "pinyin": "hù",
+        "meaning": "mutual, reciprocal"
+      },
+      {
+        "word": "惚",
+        "pinyin": "hū",
+        "meaning": "to be dazed, to be in a trance"
+      },
+      {
+        "word": "呼",
+        "pinyin": "hū",
+        "meaning": "to call, to shout, to breathe"
+      }
+    ],
+    "examples": [
+      {
+        "word": "保护",
+        "pinyin": "bǎo hù",
+        "meaning": "to protect"
+      },
+      {
+        "word": "维护",
+        "pinyin": "wéi hù",
+        "meaning": "to maintain, to safeguard"
+      },
+      {
+        "word": "护士",
+        "pinyin": "hù shi",
+        "meaning": "nurse"
+      },
+      {
+        "word": "守护",
+        "pinyin": "shǒu hù",
+        "meaning": "to guard, to watch over"
+      }
+    ],
+    "similars": [
+      {
+        "word": "付",
+        "pinyin": "fù",
+        "meaning": "to pay; to hand over"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "mkzlclsrstvz55eg2",
+    "index": 1265,
+    "symbol": "抬",
+    "isRadical": false,
+    "pinyin": "tái",
+    "meaning": "to lift; to raise",
+    "radical": "扌 (hand)",
+    "category": "verb",
+    "strokeCount": 8,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts a hand (扌) lifting something. Imagine a hand actively raising an object.",
+    "created": "2026-01-29T15:10:33.051Z",
+    "tones": [
+      {
+        "word": "台",
+        "pinyin": "tái",
+        "meaning": "platform; stage; desk"
+      },
+      {
+        "word": "苔",
+        "pinyin": "tái",
+        "meaning": "moss"
+      },
+      {
+        "word": "汰",
+        "pinyin": "tài",
+        "meaning": "to eliminate; to wash"
+      }
+    ],
+    "examples": [
+      {
+        "word": "抬起",
+        "pinyin": "tái qǐ",
+        "meaning": "to lift up"
+      },
+      {
+        "word": "抬手",
+        "pinyin": "tái shǒu",
+        "meaning": "to raise one's hand"
+      },
+      {
+        "word": "抬轿子",
+        "pinyin": "tái jiào zi",
+        "meaning": "to carry a sedan chair"
+      },
+      {
+        "word": "抬爱",
+        "pinyin": "tái ài",
+        "meaning": "to favor; to appreciate (often used in a humble way)"
+      }
+    ],
+    "similars": [
+      {
+        "word": "打",
+        "pinyin": "dǎ",
+        "meaning": "to hit; to strike"
+      },
+      {
+        "word": "持",
+        "pinyin": "chí",
+        "meaning": "to hold; to support"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "mkzlctm4w9zq6ela2",
+    "index": 1266,
+    "symbol": "披",
+    "isRadical": false,
+    "pinyin": "pī",
+    "meaning": "to drape over one's shoulders; to put on (a coat); to spread",
+    "radical": "手 (shǒu) - hand",
+    "category": "verb",
+    "strokeCount": 7,
+    "isSimplified": true,
+    "traditionalForm": "披",
+    "notes": "The character '披' visually resembles a hand (手) spreading something out or draping it over.",
+    "created": "2026-01-29T15:10:43.180Z",
+    "tones": [
+      {
+        "word": "批",
+        "pinyin": "pī",
+        "meaning": "to approve; to criticize; to wholesale"
+      },
+      {
+        "word": "疲",
+        "pinyin": "pí",
+        "meaning": "tired; weary"
+      },
+      {
+        "word": "啤",
+        "pinyin": "pí",
+        "meaning": "beer"
+      }
+    ],
+    "examples": [
+      {
+        "word": "披风",
+        "pinyin": "pīfēng",
+        "meaning": "cloak; cape"
+      },
+      {
+        "word": "披上",
+        "pinyin": "pīshàng",
+        "meaning": "to put on (clothing, esp. over the shoulders)"
+      },
+      {
+        "word": "披荆斩棘",
+        "pinyin": "pī jīng zhǎn jí",
+        "meaning": "to clear away thorns and brambles; to overcome obstacles"
+      }
+    ],
+    "similars": [
+      {
+        "word": "披",
+        "pinyin": "pī",
+        "meaning": "to drape over one's shoulders; to put on (a coat); to spread"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "mkzld01y98l4z42jg",
+    "index": 1267,
+    "symbol": "抹",
+    "isRadical": false,
+    "pinyin": "mǒ",
+    "meaning": "to wipe; to smear; to paint",
+    "radical": "扌 (hand)",
+    "category": "verb",
+    "strokeCount": 10,
+    "isSimplified": true,
+    "traditionalForm": "抹",
+    "notes": "The 'hand' radical (扌) on the left suggests the action of wiping or smearing is done with the hand. The right side (末 mò) contributes to the sound and also hints at 'end' or 'tip', perhaps like wiping something to its end.",
+    "created": "2026-01-29T15:10:51.526Z",
+    "tones": [
+      {
+        "word": "抹",
+        "pinyin": "mǒ",
+        "meaning": "to wipe; to smear; to paint"
+      },
+      {
+        "word": "末",
+        "pinyin": "mò",
+        "meaning": "end; tip; powder; not yet"
+      },
+      {
+        "word": "墨",
+        "pinyin": "mò",
+        "meaning": "ink; to ink"
+      },
+      {
+        "word": "陌",
+        "pinyin": "mò",
+        "meaning": "lane; path; stranger"
+      },
+      {
+        "word": "莫",
+        "pinyin": "mò",
+        "meaning": "do not; cannot"
+      }
+    ],
+    "examples": [
+      {
+        "word": "抹布",
+        "pinyin": "mābù",
+        "meaning": "rag; cleaning cloth"
+      },
+      {
+        "word": "涂抹",
+        "pinyin": "túmǒ",
+        "meaning": "to smear; to daub"
+      },
+      {
+        "word": "抹杀",
+        "pinyin": "mòshā",
+        "meaning": "to obliterate; to negate"
+      },
+      {
+        "word": "抹眼泪",
+        "pinyin": "mǒ yǎnlèi",
+        "meaning": "to wipe away tears"
+      }
+    ],
+    "similars": [
+      {
+        "word": "未",
+        "pinyin": "wèi",
+        "meaning": "not yet; have not"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "mkzldyk1mftsh3gwq",
+    "index": 1268,
+    "symbol": "抛",
+    "isRadical": false,
+    "pinyin": "pāo",
+    "meaning": "to throw; to toss; to fling; to cast",
+    "radical": "扌 (hand)",
+    "category": "verb",
+    "strokeCount": 10,
+    "isSimplified": true,
+    "traditionalForm": "拋",
+    "notes": "The 'hand' radical (扌) on the left suggests an action involving the hand, like throwing. The right side (包 bāo) sounds similar and visually resembles a bundle being thrown.",
+    "created": "2026-01-29T15:11:36.241Z",
+    "tones": [
+      {
+        "word": "跑",
+        "pinyin": "pǎo",
+        "meaning": "to run"
+      },
+      {
+        "word": "抱",
+        "pinyin": "bào",
+        "meaning": "to embrace; to hold"
+      },
+      {
+        "word": "饱",
+        "pinyin": "bǎo",
+        "meaning": "full; satisfied (after eating)"
+      }
+    ],
+    "examples": [
+      {
+        "word": "抛弃",
+        "pinyin": "pāoqì",
+        "meaning": "to abandon; to discard"
+      },
+      {
+        "word": "抛出",
+        "pinyin": "pāochū",
+        "meaning": "to throw out; to cast out"
+      },
+      {
+        "word": "抛物线",
+        "pinyin": "pāowùxiàn",
+        "meaning": "parabola; trajectory"
+      },
+      {
+        "word": "抛绣球",
+        "pinyin": "pāoxiùqiú",
+        "meaning": "to throw an embroidered ball (a traditional custom)"
+      }
+    ],
+    "similars": [
+      {
+        "word": "抱",
+        "pinyin": "bào",
+        "meaning": "to embrace; to hold"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "mkzle7adofg5lox82",
+    "index": 1269,
+    "symbol": "抽",
+    "isRadical": false,
+    "pinyin": "chōu",
+    "meaning": "to draw out; to pull out; to smoke (tobacco); to write out (a prescription, etc.); to feel strained; to remove; to get rid of",
+    "radical": "手 (shǒu) - hand",
+    "category": "verb",
+    "strokeCount": 6,
+    "isSimplified": true,
+    "traditionalForm": "抽",
+    "notes": "The character '抽' visually combines '手' (hand) and '由' (by, from). Imagine using your hand to draw something out from a source.",
+    "created": "2026-01-29T15:11:47.557Z",
+    "tones": [
+      {
+        "word": "抽",
+        "pinyin": "chōu",
+        "meaning": "to draw out; to pull out"
+      },
+      {
+        "word": "绸",
+        "pinyin": "chóu",
+        "meaning": "silk fabric; satin"
+      },
+      {
+        "word": "酬",
+        "pinyin": "chóu",
+        "meaning": "to reward; to repay; to respond"
+      },
+      {
+        "word": "愁",
+        "pinyin": "chóu",
+        "meaning": "to worry; to be anxious"
+      },
+      {
+        "word": "畴",
+        "pinyin": "chóu",
+        "meaning": "field; farmland; knowledge"
+      },
+      {
+        "word": "帱",
+        "pinyin": "chóu",
+        "meaning": "curtain; cover"
+      },
+      {
+        "word": "廋",
+        "pinyin": "sōu",
+        "meaning": "to hide; to conceal"
+      },
+      {
+        "word": "搜",
+        "pinyin": "sōu",
+        "meaning": "to search; to look for"
+      },
+      {
+        "word": "艘",
+        "pinyin": "sōu",
+        "meaning": "measure word for ships"
+      },
+      {
+        "word": "廋",
+        "pinyin": "sōu",
+        "meaning": "to hide; to conceal"
+      },
+      {
+        "word": "搜",
+        "pinyin": "sōu",
+        "meaning": "to search; to look for"
+      },
+      {
+        "word": "艘",
+        "pinyin": "sōu",
+        "meaning": "measure word for ships"
+      }
+    ],
+    "examples": [
+      {
+        "word": "抽烟",
+        "pinyin": "chōu yān",
+        "meaning": "to smoke (tobacco)"
+      },
+      {
+        "word": "抽屉",
+        "pinyin": "chōuti",
+        "meaning": "drawer"
+      },
+      {
+        "word": "抽血",
+        "pinyin": "chōu xiě",
+        "meaning": "to draw blood"
+      },
+      {
+        "word": "抽签",
+        "pinyin": "chōu qiān",
+        "meaning": "to draw lots"
+      },
+      {
+        "word": "抽空",
+        "pinyin": "chōu kòng",
+        "meaning": "to find time (to do something)"
+      }
+    ],
+    "similars": [
+      {
+        "word": "由",
+        "pinyin": "yóu",
+        "meaning": "to pass through; from; by"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "mkzlekqsp7c38us8n",
+    "index": 1270,
+    "symbol": "抵",
+    "isRadical": false,
+    "pinyin": "dǐ",
+    "meaning": "to resist, to push against, to ward off, to substitute",
+    "radical": "手 (shǒu) - hand",
+    "category": "verb",
+    "strokeCount": 7,
+    "isSimplified": true,
+    "traditionalForm": "抵",
+    "notes": "The 'hand' radical (手) suggests the action of pushing or resisting with one's hand. Think of 'hand' pushing 'against' something.",
+    "created": "2026-01-29T15:12:04.996Z",
+    "tones": [
+      {
+        "word": "抵",
+        "pinyin": "dǐ",
+        "meaning": "to resist, to push against"
+      },
+      {
+        "word": "砥",
+        "pinyin": "dǐ",
+        "meaning": "whetstone, to polish"
+      },
+      {
+        "word": "底",
+        "pinyin": "dǐ",
+        "meaning": "bottom, base"
+      }
+    ],
+    "examples": [
+      {
+        "word": "抵制",
+        "pinyin": "dǐzhì",
+        "meaning": "to boycott, to resist"
+      },
+      {
+        "word": "抵挡",
+        "pinyin": "dǐdǎng",
+        "meaning": "to resist, to withstand"
+      },
+      {
+        "word": "抵消",
+        "pinyin": "dǐxiāo",
+        "meaning": "to offset, to cancel out"
+      },
+      {
+        "word": "代抵",
+        "pinyin": "dàidǐ",
+        "meaning": "to substitute"
+      }
+    ],
+    "similars": [
+      {
+        "word": "低",
+        "pinyin": "dī",
+        "meaning": "low"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "mkzlervf72px5y0pu",
+    "index": 1271,
+    "symbol": "担",
+    "isRadical": false,
+    "pinyin": "dān",
+    "meaning": "to carry (on a shoulder); to bear; to take responsibility for",
+    "radical": "手 (shǒu) - hand",
+    "category": "verb",
+    "strokeCount": 11,
+    "isSimplified": true,
+    "traditionalForm": "擔",
+    "notes": "The character '担' visually combines '手' (hand) on the left and '旦' (dawn/day) on the right. Imagine using your hands to carry something from dawn till dusk.",
+    "created": "2026-01-29T15:12:14.235Z",
+    "tones": [
+      {
+        "word": "担",
+        "pinyin": "dān",
+        "meaning": "to carry (on a shoulder); to bear"
+      },
+      {
+        "word": "耽",
+        "pinyin": "dān",
+        "meaning": "to delay; to indulge"
+      },
+      {
+        "word": "丹",
+        "pinyin": "dān",
+        "meaning": "red; cinnabar; pill"
+      },
+      {
+        "word": "单",
+        "pinyin": "dān",
+        "meaning": "single; simple; list"
+      },
+      {
+        "word": "氮",
+        "pinyin": "dàn",
+        "meaning": "nitrogen"
+      },
+      {
+        "word": "旦",
+        "pinyin": "dàn",
+        "meaning": "dawn; morning; (theater) male role"
+      },
+      {
+        "word": "弹",
+        "pinyin": "dàn",
+        "meaning": "bullet; to弹奏 (play instrument)"
+      }
+    ],
+    "examples": [
+      {
+        "word": "负担",
+        "pinyin": "fùdān",
+        "meaning": "burden; to bear"
+      },
+      {
+        "word": "担负",
+        "pinyin": "dānfù",
+        "meaning": "to shoulder (responsibility); to take on"
+      },
+      {
+        "word": "担架",
+        "pinyin": "dānjià",
+        "meaning": "stretcher"
+      },
+      {
+        "word": "挑担",
+        "pinyin": "tiāodān",
+        "meaning": "to carry a load on a shoulder pole"
+      }
+    ],
+    "similars": [
+      {
+        "word": "旦",
+        "pinyin": "dàn",
+        "meaning": "dawn; morning"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "mkzlfgm19ubs33bu3",
+    "index": 1272,
+    "symbol": "抗",
+    "isRadical": false,
+    "pinyin": "kàng",
+    "meaning": "to resist, to fight against, to oppose",
+    "radical": "匕 (bǐ) - spoon, dagger",
+    "category": "verb",
+    "strokeCount": 7,
+    "isSimplified": true,
+    "traditionalForm": "抗",
+    "notes": "The character '抗' visually combines '匕' (spoon/dagger) and '儿' (person). Imagine a person holding a dagger or spoon to resist or fight against something.",
+    "created": "2026-01-29T15:12:46.297Z",
+    "tones": [
+      {
+        "word": "抗",
+        "pinyin": "kàng",
+        "meaning": "to resist, to fight against"
+      },
+      {
+        "word": "炕",
+        "pinyin": "kàng",
+        "meaning": "heated brick bed"
+      },
+      {
+        "word": "亢",
+        "pinyin": "kàng",
+        "meaning": "high, arrogant; (in astronomy) the fifth of the 28 lunar mansions"
+      }
+    ],
+    "examples": [
+      {
+        "word": "抵抗",
+        "pinyin": "dǐkàng",
+        "meaning": "to resist"
+      },
+      {
+        "word": "抗议",
+        "pinyin": "kàngyì",
+        "meaning": "to protest"
+      },
+      {
+        "word": "抗争",
+        "pinyin": "kàngzhēng",
+        "meaning": "to struggle, to resist"
+      },
+      {
+        "word": "抗日",
+        "pinyin": "kàng Rì",
+        "meaning": "resist Japan (historical)"
+      }
+    ],
+    "similars": [
+      {
+        "word": "亢",
+        "pinyin": "kàng",
+        "meaning": "high, arrogant"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "mkzlh35ph42wgzzwa",
+    "index": 1273,
+    "symbol": "拆",
+    "isRadical": false,
+    "pinyin": "chāi",
+    "meaning": "to break open, to tear open, to dissect",
+    "radical": "工 (gōng) - work, labor, construction",
+    "category": "verb",
+    "strokeCount": 7,
+    "isSimplified": true,
+    "traditionalForm": "拆",
+    "notes": "The character depicts hands (two 'ten' hands) breaking apart something, like a box or a structure. Think of 'breaking' something apart with 'work'.",
+    "created": "2026-01-29T15:14:02.173Z",
+    "tones": [
+      {
+        "word": "差",
+        "pinyin": "chā",
+        "meaning": "difference, error, poor"
+      },
+      {
+        "word": "差",
+        "pinyin": "chài",
+        "meaning": "inferior, bad"
+      },
+      {
+        "word": "宅",
+        "pinyin": "zhái",
+        "meaning": "residence, house"
+      }
+    ],
+    "examples": [
+      {
+        "word": "拆开",
+        "pinyin": "chāi kāi",
+        "meaning": "to open, to unwrap"
+      },
+      {
+        "word": "拆除",
+        "pinyin": "chāi chú",
+        "meaning": "to demolish, to tear down"
+      },
+      {
+        "word": "拆信",
+        "pinyin": "chāi xìn",
+        "meaning": "to open a letter"
+      },
+      {
+        "word": "拆房子",
+        "pinyin": "chāi fángzi",
+        "meaning": "to demolish a house"
+      }
+    ],
+    "similars": [
+      {
+        "word": "工",
+        "pinyin": "gōng",
+        "meaning": "work, labor"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "mkzlhkd057xp3lox0",
+    "index": 1274,
+    "symbol": "拌",
+    "isRadical": false,
+    "pinyin": "bàn",
+    "meaning": "to mix; to stir; to toss (food)",
+    "radical": "扌 (hand)",
+    "category": "verb",
+    "strokeCount": 9,
+    "isSimplified": true,
+    "traditionalForm": "拌",
+    "notes": "The hand radical (扌) on the left suggests an action involving hands, like mixing or stirring. The right side (半, bàn) sounds like the character itself and means 'half', perhaps hinting at mixing ingredients together.",
+    "created": "2026-01-29T15:14:24.468Z",
+    "tones": [
+      {
+        "word": "办",
+        "pinyin": "bàn",
+        "meaning": "to do; to manage; to handle"
+      },
+      {
+        "word": "伴",
+        "pinyin": "bàn",
+        "meaning": "companion; to accompany"
+      },
+      {
+        "word": "瓣",
+        "pinyin": "bàn",
+        "meaning": "petal; slice; segment"
+      }
+    ],
+    "examples": [
+      {
+        "word": "拌匀",
+        "pinyin": "bàn yún",
+        "meaning": "to mix evenly"
+      },
+      {
+        "word": "拌沙拉",
+        "pinyin": "bàn shālā",
+        "meaning": "to toss a salad"
+      },
+      {
+        "word": "拌嘴",
+        "pinyin": "bàn zuǐ",
+        "meaning": "to quarrel; to bicker"
+      }
+    ],
+    "similars": [
+      {
+        "word": "扑",
+        "pinyin": "pū",
+        "meaning": "to pounce; to rush; to throw oneself on"
+      },
+      {
+        "word": "扑",
+        "pinyin": "pū",
+        "meaning": "to pounce; to rush; to throw oneself on"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "mkzllrwwab7vqthlm",
+    "index": 1275,
+    "symbol": "扑",
+    "isRadical": false,
+    "pinyin": "pū",
+    "meaning": "to pounce, to throw oneself on, to rush into",
+    "radical": "扑 (pū) - meaning 'to throw oneself on' or 'to rush into', this radical visually suggests a person lunging forward.",
+    "category": "verb",
+    "strokeCount": 4,
+    "isSimplified": true,
+    "traditionalForm": "撲",
+    "notes": "The character '扑' visually resembles a person (人) lunging forward with arms outstretched (represented by the strokes on top). Think of someone 'pouncing' or 'rushing' into something.",
+    "created": "2026-01-29T15:17:40.880Z",
+    "tones": [
+      {
+        "word": "铺",
+        "pinyin": "pū",
+        "meaning": "to spread out, to pave, shop"
+      },
+      {
+        "word": "普",
+        "pinyin": "pǔ",
+        "meaning": "general, universal, widespread"
+      },
+      {
+        "word": "葡",
+        "pinyin": "pú",
+        "meaning": "grape"
+      },
+      {
+        "word": "仆",
+        "pinyin": "pū",
+        "meaning": "to fall prostrate, servant"
+      }
+    ],
+    "examples": [
+      {
+        "word": "扑灭",
+        "pinyin": "pūmiè",
+        "meaning": "to extinguish (a fire)"
+      },
+      {
+        "word": "扑打",
+        "pinyin": "pūdǎ",
+        "meaning": "to beat, to slap"
+      },
+      {
+        "word": "扑空",
+        "pinyin": "pūkōng",
+        "meaning": "to miss one's target, to fail to catch someone"
+      }
+    ],
+    "similars": [
+      {
+        "word": "仆",
+        "pinyin": "pū",
+        "meaning": "to fall prostrate, servant"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "mkzln0huol5qrb76o",
+    "index": 1276,
+    "symbol": "拂",
+    "isRadical": false,
+    "pinyin": "fú",
+    "meaning": "to brush away, to sweep, to dispel",
+    "radical": "扌 (hand)",
+    "category": "verb",
+    "strokeCount": 8,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts a hand (扌) brushing something away. Imagine a hand sweeping dust off a surface.",
+    "created": "2026-01-29T15:18:38.658Z",
+    "tones": [
+      {
+        "word": "夫",
+        "pinyin": "fū",
+        "meaning": "husband; man; great"
+      },
+      {
+        "word": "肤",
+        "pinyin": "fū",
+        "meaning": "skin"
+      },
+      {
+        "word": "福",
+        "pinyin": "fú",
+        "meaning": "blessing, good fortune"
+      },
+      {
+        "word": "服",
+        "pinyin": "fú",
+        "meaning": "to wear; to obey; to serve; clothes"
+      },
+      {
+        "word": "符",
+        "pinyin": "fú",
+        "meaning": "tally; symbol; charm"
+      },
+      {
+        "word": "浮",
+        "pinyin": "fú",
+        "meaning": "to float; to drift"
+      },
+      {
+        "word": "乏",
+        "pinyin": "fá",
+        "meaning": "tired; weary; lacking"
+      }
+    ],
+    "examples": [
+      {
+        "word": "拂晓",
+        "pinyin": "fúxiǎo",
+        "meaning": "dawn"
+      },
+      {
+        "word": "拂去",
+        "pinyin": "fúqù",
+        "meaning": "to brush away"
+      },
+      {
+        "word": "风平浪静",
+        "pinyin": "fēngpínglàngjìng",
+        "meaning": "calm and tranquil (idiom, often used metaphorically to describe a situation that has calmed down)"
+      }
+    ],
+    "similars": [
+      {
+        "word": "弗",
+        "pinyin": "fú",
+        "meaning": "not (classical Chinese)"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "mkzln60gl7tpjdhmq",
+    "index": 1277,
+    "symbol": "拐",
+    "isRadical": false,
+    "pinyin": "guǎi",
+    "meaning": "to turn; to bend; to swindle; to kidnap",
+    "radical": "己 (jǐ) - self",
+    "category": "verb",
+    "strokeCount": 7,
+    "isSimplified": true,
+    "traditionalForm": "柺",
+    "notes": "The character looks like a person (the top part) bending over (the bottom part). Think of 'bending' to swindle someone.",
+    "created": "2026-01-29T15:18:45.808Z",
+    "tones": [
+      {
+        "word": "拐",
+        "pinyin": "guǎi",
+        "meaning": "to turn; to bend; to swindle; to kidnap"
+      },
+      {
+        "word": "怪",
+        "pinyin": "guài",
+        "meaning": "strange; unusual; to blame"
+      },
+      {
+        "word": "钙",
+        "pinyin": "gài",
+        "meaning": "calcium"
+      }
+    ],
+    "examples": [
+      {
+        "word": "拐弯",
+        "pinyin": "guǎiwān",
+        "meaning": "to turn a corner"
+      },
+      {
+        "word": "拐骗",
+        "pinyin": "guǎipiàn",
+        "meaning": "to kidnap and swindle"
+      },
+      {
+        "word": "拐杖",
+        "pinyin": "guǎizhàng",
+        "meaning": "crutch; walking stick"
+      }
+    ],
+    "similars": [
+      {
+        "word": "已",
+        "pinyin": "yǐ",
+        "meaning": "already"
+      },
+      {
+        "word": "己",
+        "pinyin": "jǐ",
+        "meaning": "self"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "mkzlnb6fc4afmfpzp",
+    "index": 1278,
+    "symbol": "拒",
+    "isRadical": false,
+    "pinyin": "jù",
+    "meaning": "to refuse, to reject, to resist",
+    "radical": "手 (shǒu) - hand",
+    "category": "verb",
+    "strokeCount": 7,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts a hand (手) pushing away or blocking something, symbolizing refusal or resistance.",
+    "created": "2026-01-29T15:18:52.503Z",
+    "tones": [
+      {
+        "word": "巨",
+        "pinyin": "jù",
+        "meaning": "huge, gigantic"
+      },
+      {
+        "word": "惧",
+        "pinyin": "jù",
+        "meaning": "to fear, to be afraid"
+      },
+      {
+        "word": "聚",
+        "pinyin": "jù",
+        "meaning": "to gather, to assemble"
+      },
+      {
+        "word": "锯",
+        "pinyin": "jù",
+        "meaning": "saw (tool)"
+      }
+    ],
+    "examples": [
+      {
+        "word": "拒绝",
+        "pinyin": "jùjué",
+        "meaning": "to refuse, to reject"
+      },
+      {
+        "word": "抵拒",
+        "pinyin": "dǐjù",
+        "meaning": "to resist, to oppose"
+      },
+      {
+        "word": "拒捕",
+        "pinyin": "jùbǔ",
+        "meaning": "to resist arrest"
+      }
+    ],
+    "similars": [
+      {
+        "word": "妨",
+        "pinyin": "fáng",
+        "meaning": "to hinder, to obstruct"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "mkzlngunvc3wero3h",
+    "index": 1279,
+    "symbol": "拖",
+    "isRadical": false,
+    "pinyin": "tuō",
+    "meaning": "to drag, to pull, to tow",
+    "radical": "扌 (hand)",
+    "category": "verb",
+    "strokeCount": 10,
+    "isSimplified": true,
+    "traditionalForm": "拖",
+    "notes": "The character '拖' visually combines '手' (hand) on the left with '它' (it) on the right. Imagine using your hand to drag something along, like dragging 'it' behind you.",
+    "created": "2026-01-29T15:18:59.855Z",
+    "tones": [
+      {
+        "word": "拖",
+        "pinyin": "tuō",
+        "meaning": "to drag, to pull, to tow"
+      },
+      {
+        "word": "脱",
+        "pinyin": "tuō",
+        "meaning": "to take off, to remove, to escape"
+      },
+      {
+        "word": "坨",
+        "pinyin": "tuó",
+        "meaning": "lump, clod"
+      },
+      {
+        "word": "鸵",
+        "pinyin": "tuó",
+        "meaning": "ostrich"
+      },
+      {
+        "word": "unless",
+        "pinyin": "tuō",
+        "meaning": "to drag, to pull, to tow"
+      }
+    ],
+    "examples": [
+      {
+        "word": "拖地",
+        "pinyin": "tuō dì",
+        "meaning": "to mop the floor"
+      },
+      {
+        "word": "拖延",
+        "pinyin": "tuō yán",
+        "meaning": "to delay, to procrastinate"
+      },
+      {
+        "word": "拖拉机",
+        "pinyin": "tuō lā jī",
+        "meaning": "tractor"
+      },
+      {
+        "word": "拖鞋",
+        "pinyin": "tuō xié",
+        "meaning": "slippers"
+      }
+    ],
+    "similars": [
+      {
+        "word": "他",
+        "pinyin": "tā",
+        "meaning": "he, him"
+      },
+      {
+        "word": "她",
+        "pinyin": "tā",
+        "meaning": "she, her"
+      },
+      {
+        "word": "它",
+        "pinyin": "tā",
+        "meaning": "it"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "mkzlnmdkl827a8pzg",
+    "index": 1280,
+    "symbol": "拘",
+    "isRadical": false,
+    "pinyin": "jū",
+    "meaning": "to restrain, to hold back, to arrest, to restrict",
+    "radical": "手 (shǒu) - hand",
+    "category": "verb",
+    "strokeCount": 7,
+    "isSimplified": true,
+    "traditionalForm": "拘",
+    "notes": "The character '拘' depicts a hand (手) holding something tightly, symbolizing restraint or restriction. Imagine a hand being held back or unable to move freely.",
+    "created": "2026-01-29T15:19:07.016Z",
+    "tones": [
+      {
+        "word": "居",
+        "pinyin": "jū",
+        "meaning": "to reside, to live"
+      },
+      {
+        "word": "狙",
+        "pinyin": "jū",
+        "meaning": "to spy on, to ambush; monkey"
+      },
+      {
+        "word": "驹",
+        "pinyin": "jū",
+        "meaning": "colt, foal"
+      }
+    ],
+    "examples": [
+      {
+        "word": "拘留",
+        "pinyin": "jūliú",
+        "meaning": "to detain, to hold in custody"
+      },
+      {
+        "word": "拘束",
+        "pinyin": "jūshù",
+        "meaning": "to restrain, to restrict, to be tied down"
+      },
+      {
+        "word": "拘谨",
+        "pinyin": "jūjǐn",
+        "meaning": "reserved, overly cautious, tight-laced"
+      }
+    ],
+    "similars": [
+      {
+        "word": "狗",
+        "pinyin": "gǒu",
+        "meaning": "dog"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "mkzlo4ikj5u21eert",
+    "index": 1281,
+    "symbol": "拙",
+    "isRadical": false,
+    "pinyin": "zhuō",
+    "meaning": "clumsy, awkward, crude",
+    "radical": "扌 (shǒu) - hand",
+    "category": "adjective",
+    "strokeCount": 9,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '拙' combines the 'hand' radical (扌) with the phonetic component '早' (zǎo - early). Imagine someone with 'hands' (扌) who is clumsy and always 'early' (早) to finish tasks, resulting in crude work.",
+    "created": "2026-01-29T15:19:30.524Z",
+    "tones": [
+      {
+        "word": "桌",
+        "pinyin": "zhuō",
+        "meaning": "table"
+      },
+      {
+        "word": "捉",
+        "pinyin": "zhuō",
+        "meaning": "to catch"
+      },
+      {
+        "word": "浊",
+        "pinyin": "zhuó",
+        "meaning": "turbid, muddy"
+      },
+      {
+        "word": "灼",
+        "pinyin": "zhuó",
+        "meaning": "to burn, to scorch"
+      }
+    ],
+    "examples": [
+      {
+        "word": "笨拙",
+        "pinyin": "bèn zhuō",
+        "meaning": "clumsy, awkward"
+      },
+      {
+        "word": "拙劣",
+        "pinyin": "zhuō liè",
+        "meaning": "poor, inferior, clumsy"
+      },
+      {
+        "word": "拙作",
+        "pinyin": "zhuō zuò",
+        "meaning": "my humble work/creation"
+      }
+    ],
+    "similars": [
+      {
+        "word": "早",
+        "pinyin": "zǎo",
+        "meaning": "early"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "mkzlojkqzmm2g3xmt",
+    "index": 1282,
+    "symbol": "招",
+    "isRadical": false,
+    "pinyin": "zhāo",
+    "meaning": "to beckon, to summon, to recruit, to invite, to attract, to pose (a question or problem)",
+    "radical": "扌 (shǒu) - hand",
+    "category": "verb",
+    "strokeCount": 8,
+    "isSimplified": true,
+    "traditionalForm": "招",
+    "notes": "The character '招' depicts a hand (扌) gesturing to invite or beckon something. Think of a hand making a 'come here' motion.",
+    "created": "2026-01-29T15:19:50.042Z",
+    "tones": [
+      {
+        "word": "招",
+        "pinyin": "zhāo",
+        "meaning": "to beckon, to summon"
+      },
+      {
+        "word": "昭",
+        "pinyin": "zhāo",
+        "meaning": "bright, evident"
+      },
+      {
+        "word": "找",
+        "pinyin": "zhǎo",
+        "meaning": "to look for, to find"
+      },
+      {
+        "word": "早",
+        "pinyin": "zǎo",
+        "meaning": "early, morning"
+      },
+      {
+        "word": "造",
+        "pinyin": "zào",
+        "meaning": "to build, to make"
+      },
+      {
+        "word": "照",
+        "pinyin": "zhào",
+        "meaning": "to shine, to illuminate, to photograph"
+      }
+    ],
+    "examples": [
+      {
+        "word": "招手",
+        "pinyin": "zhāo shǒu",
+        "meaning": "to wave one's hand, to beckon"
+      },
+      {
+        "word": "招聘",
+        "pinyin": "zhāo pìn",
+        "meaning": "to recruit, to advertise for staff"
+      },
+      {
+        "word": "招牌",
+        "pinyin": "zhāo pái",
+        "meaning": "shop sign, signboard"
+      },
+      {
+        "word": "招引",
+        "pinyin": "zhāo yǐn",
+        "meaning": "to attract, to lure"
+      }
+    ],
+    "similars": [
+      {
+        "word": "少",
+        "pinyin": "shǎo",
+        "meaning": "few, little"
+      },
+      {
+        "word": "抄",
+        "pinyin": "chāo",
+        "meaning": "to copy, to plagiarize"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "mkzloozilsq50uelo",
+    "index": 1283,
+    "symbol": "拟",
+    "isRadical": false,
+    "pinyin": "nǐ",
+    "meaning": "to draft; to plan; to propose; to imitate",
+    "radical": "女 (nǚ) - woman",
+    "category": "verb",
+    "strokeCount": 7,
+    "isSimplified": true,
+    "traditionalForm": "擬",
+    "notes": "The character '拟' combines '女' (woman) and '气' (qi, air/spirit). Imagine a woman drafting plans or imitating someone, perhaps with a certain spirit or intention.",
+    "created": "2026-01-29T15:19:57.054Z",
+    "tones": [
+      {
+        "word": "拟",
+        "pinyin": "nǐ",
+        "meaning": "to draft; to plan; to propose; to imitate"
+      },
+      {
+        "word": "你",
+        "pinyin": "nǐ",
+        "meaning": "you"
+      },
+      {
+        "word": "拟",
+        "pinyin": "nǐ",
+        "meaning": "to draft; to plan; to propose; to imitate"
+      },
+      {
+        "word": "拟",
+        "pinyin": "nǐ",
+        "meaning": "to draft; to plan; to propose; to imitate"
+      }
+    ],
+    "examples": [
+      {
+        "word": "拟定",
+        "pinyin": "nǐdìng",
+        "meaning": "to draft (a document); to formulate"
+      },
+      {
+        "word": "拟人",
+        "pinyin": "nǐrén",
+        "meaning": "personification; anthropomorphism"
+      },
+      {
+        "word": "拟稿",
+        "pinyin": "nǐgǎo",
+        "meaning": "to draft (a manuscript)"
+      },
+      {
+        "word": "拟议",
+        "pinyin": "nǐyì",
+        "meaning": "to propose; to suggest"
+      }
+    ],
+    "similars": [
+      {
+        "word": "我",
+        "pinyin": "wǒ",
+        "meaning": "I, me"
+      },
+      {
+        "word": "她",
+        "pinyin": "tā",
+        "meaning": "she, her"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "mkzlotvl134r4889t",
+    "index": 1284,
+    "symbol": "拣",
+    "isRadical": false,
+    "pinyin": "jiǎn",
+    "meaning": "to choose, to select, to pick",
+    "radical": "手 (shǒu) - hand",
+    "category": "verb",
+    "strokeCount": 13,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '拣' depicts a hand ('手') picking or selecting something. Imagine a hand carefully choosing items.",
+    "created": "2026-01-29T15:20:03.393Z",
+    "tones": [
+      {
+        "word": "检",
+        "pinyin": "jiǎn",
+        "meaning": "to check, to examine"
+      },
+      {
+        "word": "捡",
+        "pinyin": "jiǎn",
+        "meaning": "to pick up, to gather"
+      },
+      {
+        "word": "渐",
+        "pinyin": "jiàn",
+        "meaning": "gradually"
+      },
+      {
+        "word": "鉴",
+        "pinyin": "jiàn",
+        "meaning": "to view, to inspect, mirror"
+      },
+      {
+        "word": "件",
+        "pinyin": "jiàn",
+        "meaning": "item, piece, component"
+      }
+    ],
+    "examples": [
+      {
+        "word": "挑选",
+        "pinyin": "tiāoxuǎn",
+        "meaning": "to select, to choose"
+      },
+      {
+        "word": "拣选",
+        "pinyin": "jiǎn xuǎn",
+        "meaning": "to pick and choose"
+      },
+      {
+        "word": "拣择",
+        "pinyin": "jiǎn zé",
+        "meaning": "to choose, to select"
+      }
+    ],
+    "similars": [
+      {
+        "word": "捡",
+        "pinyin": "jiǎn",
+        "meaning": "to pick up, to gather"
+      }
+    ],
+    "edited": true
+  },
+  {
     "id": "mkxvoxvvkpwx77ixr",
     "index": 1609,
     "symbol": "你",
@@ -113033,63 +115800,63 @@
     "edited": true
   },
   {
-    "id": "mkzl6ezol9bobgkig",
-    "index": 1244,
-    "symbol": "喳",
+    "id": "mkzloyy5vbq7x28ou",
+    "index": 1285,
+    "symbol": "拦",
     "isRadical": false,
-    "pinyin": "zhā",
-    "meaning": "chirp; chatter",
-    "radical": "口 (mouth)",
+    "pinyin": "lán",
+    "meaning": "to block, to hinder, to obstruct",
+    "radical": "扌 (hand)",
     "category": "verb",
-    "strokeCount": 12,
+    "strokeCount": 7,
     "isSimplified": true,
-    "traditionalForm": "喳",
-    "notes": "The character '喳' is composed of '口' (mouth) and ' ' (a phonetic component). Imagine a mouth making a chirping sound.",
-    "created": "2026-01-29T15:05:44.292Z",
+    "traditionalForm": "攔",
+    "notes": "The 'hand' radical (扌) on the left suggests an action involving the hand, like blocking or stopping something. The right side (阑) contributes to the sound and meaning of obstruction.",
+    "created": "2026-01-29T15:20:09.965Z",
     "tones": [
       {
-        "word": "喳",
-        "pinyin": "zhā",
-        "meaning": "chirp; chatter"
+        "word": "蓝",
+        "pinyin": "lán",
+        "meaning": "blue"
       },
       {
-        "word": "查",
-        "pinyin": "chá",
-        "meaning": "to check; to investigate"
+        "word": "兰",
+        "pinyin": "lán",
+        "meaning": "orchid"
       },
       {
-        "word": "茶",
-        "pinyin": "chá",
-        "meaning": "tea"
+        "word": "栏",
+        "pinyin": "lán",
+        "meaning": "railing, fence"
       },
       {
-        "word": "岔",
-        "pinyin": "chà",
-        "meaning": "fork in the road; to diverge"
-      },
-      {
-        "word": "诈",
-        "pinyin": "zhà",
-        "meaning": "to cheat; to feign"
+        "word": "婪",
+        "pinyin": "lán",
+        "meaning": "greedy"
       }
     ],
     "examples": [
       {
-        "word": "喳喳",
-        "pinyin": "zhā zhā",
-        "meaning": "onomatopoeia for chirping sounds"
+        "word": "拦路虎",
+        "pinyin": "lánlùhǔ",
+        "meaning": "obstacle, roadblock (literally: road-blocking tiger)"
+      },
+      {
+        "word": "拦阻",
+        "pinyin": "lánzǔ",
+        "meaning": "to block, to obstruct"
+      },
+      {
+        "word": "拦腰",
+        "pinyin": "lányāo",
+        "meaning": "around the waist"
       }
     ],
     "similars": [
       {
-        "word": "哈",
-        "pinyin": "hā",
-        "meaning": "ha (sound of laughter); to laugh"
-      },
-      {
-        "word": "吧",
-        "pinyin": "ba",
-        "meaning": "particle indicating suggestion or request"
+        "word": "栏",
+        "pinyin": "lán",
+        "meaning": "railing, fence"
       }
     ],
     "edited": true
