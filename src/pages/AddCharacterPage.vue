@@ -177,6 +177,10 @@ const pinyin = ref('')
 const meaning = ref('')
 const inputType = ref('')
 const radical = ref('')
+const category = ref('')
+const strokeCount = ref(0)
+const isSimplified = ref(false)
+const traditionalForm = ref('')
 const index = ref(null)
 const id = ref(null)
 const notes = ref('')
@@ -220,6 +224,10 @@ onMounted(() => {
       pinyin: '',
       meaning: '',
       radical: '',
+      category: '',
+      strokeCount: 0,
+      isSimplified: false,
+      traditionalForm: '',
       notes: '',
       id: null,
       index: null,
@@ -259,10 +267,15 @@ function fillForm(data) {
   index.value = data.index || ''
   symbol.value = data.symbol || ''
   edited.value = data.edited || false
+  category.value = data.category || ''
+  strokeCount.value = data.strokeCount || 0
+  isSimplified.value = data.isSimplified || false
+  traditionalForm.value = data.traditionalForm || ''
   pinyin.value = data.pinyin || ''
   meaning.value = data.meaning || ''
   radical.value = data.radical || ''
   notes.value = data.notes || ''
+
   created.value = data.created || Date.now()
   tones.value = data.tones?.length
     ? JSON.parse(JSON.stringify(data.tones))
@@ -339,6 +352,10 @@ async function saveCharacter() {
     pinyin: pinyin.value,
     meaning: meaning.value,
     radical: radical.value,
+    category: category.value,
+    strokeCount: strokeCount.value,
+    isSimplified: isSimplified.value,
+    traditionalForm: traditionalForm.value,
     notes: notes.value,
     created: created.value ?? Date.now(),
     tones: tones.value,

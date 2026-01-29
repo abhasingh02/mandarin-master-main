@@ -599,8 +599,6 @@ const isChineseChar = (char) => /[\u4E00-\u9FFF\u3400-\u4DBF]/.test(char)
  * that are NOT defined as symbol anywhere in the file
  */
 function findUnexplainedSymbols(dataArray) {
-  console.log('dataArray', dataArray)
-
   const explained = new Set()
   const used = new Set()
 
@@ -610,6 +608,7 @@ function findUnexplainedSymbols(dataArray) {
       explained.add(item.symbol.trim())
     }
   })
+console.log('explained',explained)
 
   // Helper to extract characters from any word string
   const extractChars = (text = '') => {
