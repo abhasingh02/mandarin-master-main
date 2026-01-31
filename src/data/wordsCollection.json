@@ -1813,5 +1813,1585 @@
         "clickable": true
       }
     ]
+  },
+  {
+    "id": "wc1769845632440_0",
+    "mandarinWord": "青菜",
+    "pinyin": "qīngcài",
+    "meaning": "green vegetables",
+    "category": "noun,Food / Daily Life",
+    "createdDate": "2026-01-31T07:47:12.440Z",
+    "symbols": [
+      {
+        "char": "青",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "菜",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1769845632440_1",
+    "mandarinWord": "蔬菜",
+    "pinyin": "shūcài",
+    "meaning": "vegetables",
+    "category": "noun,Food / Daily Life",
+    "createdDate": "2026-01-31T07:47:12.440Z",
+    "symbols": [
+      {
+        "char": "蔬",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "菜",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1769845632440_2",
+    "mandarinWord": "白菜",
+    "pinyin": "báicài",
+    "meaning": "Chinese cabbage",
+    "category": "noun,Food / Daily Life",
+    "createdDate": "2026-01-31T07:47:12.440Z",
+    "symbols": [
+      {
+        "char": "白",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "菜",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1769845632441_3",
+    "mandarinWord": "点菜",
+    "pinyin": "diǎn cài",
+    "meaning": "to order food",
+    "category": "noun,Food / Daily Life",
+    "createdDate": "2026-01-31T07:47:12.441Z",
+    "symbols": [
+      {
+        "char": "点",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "菜",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1769845632441_5",
+    "mandarinWord": "菜市场",
+    "pinyin": "càishìchǎng",
+    "meaning": "food market",
+    "category": "noun,Food / Daily Life",
+    "createdDate": "2026-01-31T07:47:12.441Z",
+    "symbols": [
+      {
+        "char": "菜",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "市",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "场",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1769845632441_6",
+    "mandarinWord": "菜单",
+    "pinyin": "càidān",
+    "meaning": "menu",
+    "category": "noun,Food / Daily Life",
+    "createdDate": "2026-01-31T07:47:12.441Z",
+    "symbols": [
+      {
+        "char": "菜",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "单",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1769845632441_7",
+    "mandarinWord": "家常菜",
+    "pinyin": "jiāchángcài",
+    "meaning": "home-style dishes",
+    "category": "noun,Food / Daily Life",
+    "createdDate": "2026-01-31T07:47:12.441Z",
+    "symbols": [
+      {
+        "char": "家",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "常",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "菜",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1769845632441_8",
+    "mandarinWord": "素菜",
+    "pinyin": "sùcài",
+    "meaning": "vegetarian dishes",
+    "category": "noun,Food / Daily Life",
+    "createdDate": "2026-01-31T07:47:12.441Z",
+    "symbols": [
+      {
+        "char": "素",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "菜",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1769845632441_9",
+    "mandarinWord": "菜鸟",
+    "pinyin": "càiniǎo",
+    "meaning": "slang-newbie",
+    "category": "noun,Food / Daily Life",
+    "createdDate": "2026-01-31T07:47:12.441Z",
+    "symbols": [
+      {
+        "char": "菜",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "鸟",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1769845632441_10",
+    "mandarinWord": "我很菜",
+    "pinyin": "wǒ hěn cài",
+    "meaning": "slang-I’m terrible at this",
+    "category": "noun,Food / Daily Life",
+    "createdDate": "2026-01-31T07:47:12.441Z",
+    "symbols": [
+      {
+        "char": "我",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "很",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "菜",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1769845632441_11",
+    "mandarinWord": "太菜了",
+    "pinyin": "tài cài le!",
+    "meaning": "So bad / so weak!",
+    "category": "noun,Food / Daily Life",
+    "createdDate": "2026-01-31T07:47:12.441Z",
+    "symbols": [
+      {
+        "char": "太",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "菜",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "了",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1769845632441_12",
+    "mandarinWord": "中国菜",
+    "pinyin": "Zhōngguó cài",
+    "meaning": "Chinese cuisine",
+    "category": "noun,Food / Daily Life",
+    "createdDate": "2026-01-31T07:47:12.441Z",
+    "symbols": [
+      {
+        "char": "中",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "国",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "菜",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1769845689537_0",
+    "mandarinWord": "姐姐",
+    "pinyin": "jiě jie",
+    "meaning": "older sister (casual / spoken)",
+    "category": "noun, Family / Kinship",
+    "createdDate": "2026-01-31T07:48:09.537Z",
+    "symbols": [
+      {
+        "char": "姐",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "姐",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1769845689538_1",
+    "mandarinWord": "大姐",
+    "pinyin": "dà jiě",
+    "meaning": "eldest sister / respectful address",
+    "category": "noun, Family / Kinship",
+    "createdDate": "2026-01-31T07:48:09.538Z",
+    "symbols": [
+      {
+        "char": "大",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "姐",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1769845697854_0",
+    "mandarinWord": "大腿",
+    "pinyin": "dàtuǐ",
+    "meaning": "thigh",
+    "category": "noun",
+    "createdDate": "2026-01-31T07:48:17.854Z",
+    "symbols": [
+      {
+        "char": "大",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "腿",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1769845697854_1",
+    "mandarinWord": "小腿",
+    "pinyin": "xiǎotuǐ",
+    "meaning": "calf (lower leg)",
+    "category": "noun",
+    "createdDate": "2026-01-31T07:48:17.854Z",
+    "symbols": [
+      {
+        "char": "小",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "腿",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1769845697854_2",
+    "mandarinWord": "长腿",
+    "pinyin": "chángtuǐ",
+    "meaning": "long legs",
+    "category": "noun",
+    "createdDate": "2026-01-31T07:48:17.854Z",
+    "symbols": [
+      {
+        "char": "长",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "腿",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1769845697854_3",
+    "mandarinWord": "腿脚",
+    "pinyin": "tuǐjiǎo",
+    "meaning": "legs and feet; mobility",
+    "category": "noun",
+    "createdDate": "2026-01-31T07:48:17.854Z",
+    "symbols": [
+      {
+        "char": "腿",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "脚",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1769845794820_1",
+    "mandarinWord": "生命",
+    "pinyin": "shēngmìng",
+    "meaning": "life",
+    "category": "verb/noun",
+    "createdDate": "2026-01-31T07:49:54.820Z",
+    "symbols": [
+      {
+        "char": "生",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "命",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1769845794820_2",
+    "mandarinWord": "出生",
+    "pinyin": "chūshēng",
+    "meaning": "to be born",
+    "category": "verb/noun",
+    "createdDate": "2026-01-31T07:49:54.820Z",
+    "symbols": [
+      {
+        "char": "出",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "生",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1769845794820_3",
+    "mandarinWord": "生日",
+    "pinyin": "shēngrì",
+    "meaning": "birthday",
+    "category": "verb/noun",
+    "createdDate": "2026-01-31T07:49:54.820Z",
+    "symbols": [
+      {
+        "char": "生",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "日",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1769845794820_4",
+    "mandarinWord": "生动",
+    "pinyin": "shēngdòng",
+    "meaning": "lively, vivid",
+    "category": "verb/noun",
+    "createdDate": "2026-01-31T07:49:54.820Z",
+    "symbols": [
+      {
+        "char": "生",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "动",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1769845807837_2",
+    "mandarinWord": "学习",
+    "pinyin": "xuéxí",
+    "meaning": "to study, to learn",
+    "category": "verb",
+    "createdDate": "2026-01-31T07:50:07.837Z",
+    "symbols": [
+      {
+        "char": "学",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "习",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1769845807837_3",
+    "mandarinWord": "教学",
+    "pinyin": "jiàoxué",
+    "meaning": "teaching",
+    "category": "verb",
+    "createdDate": "2026-01-31T07:50:07.837Z",
+    "symbols": [
+      {
+        "char": "教",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "学",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1769845807837_4",
+    "mandarinWord": "科学",
+    "pinyin": "kēxué",
+    "meaning": "science",
+    "category": "verb",
+    "createdDate": "2026-01-31T07:50:07.837Z",
+    "symbols": [
+      {
+        "char": "科",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "学",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1769845977485_0",
+    "mandarinWord": "城市",
+    "pinyin": "chéng shì",
+    "meaning": "city; urban area",
+    "category": "Noun",
+    "createdDate": "2026-01-31T07:52:57.485Z",
+    "symbols": [
+      {
+        "char": "城",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "市",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1769845977486_1",
+    "mandarinWord": "城墙",
+    "pinyin": "chéng qiáng",
+    "meaning": "city wall",
+    "category": "Noun",
+    "createdDate": "2026-01-31T07:52:57.486Z",
+    "symbols": [
+      {
+        "char": "城",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "墙",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1769845977486_2",
+    "mandarinWord": "县城",
+    "pinyin": "xiàn chéng",
+    "meaning": "county town",
+    "category": "Noun",
+    "createdDate": "2026-01-31T07:52:57.486Z",
+    "symbols": [
+      {
+        "char": "县",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "城",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1769845988233_1",
+    "mandarinWord": "南京",
+    "pinyin": "Nánjīng",
+    "meaning": "Nanjing (Southern Capital)",
+    "category": "noun",
+    "createdDate": "2026-01-31T07:53:08.233Z",
+    "symbols": [
+      {
+        "char": "南",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "京",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1769845988233_2",
+    "mandarinWord": "京剧",
+    "pinyin": "jīngjù",
+    "meaning": "Peking Opera",
+    "category": "noun",
+    "createdDate": "2026-01-31T07:53:08.233Z",
+    "symbols": [
+      {
+        "char": "京",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "剧",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1769846003733_0",
+    "mandarinWord": "不是",
+    "pinyin": "bú shì",
+    "meaning": "is not",
+    "category": "Common character / Adverb",
+    "createdDate": "2026-01-31T07:53:23.733Z",
+    "symbols": [
+      {
+        "char": "不",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "是",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1769846003733_1",
+    "mandarinWord": "不好",
+    "pinyin": "bù hǎo",
+    "meaning": "not good",
+    "category": "Common character / Adverb",
+    "createdDate": "2026-01-31T07:53:23.733Z",
+    "symbols": [
+      {
+        "char": "不",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "好",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1769846003733_2",
+    "mandarinWord": "不行",
+    "pinyin": "bù xíng",
+    "meaning": "won't do; not allowed",
+    "category": "Common character / Adverb",
+    "createdDate": "2026-01-31T07:53:23.733Z",
+    "symbols": [
+      {
+        "char": "不",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "行",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1769846015850_0",
+    "mandarinWord": "电视",
+    "pinyin": "diànshì",
+    "meaning": "television (electric vision)",
+    "category": "noun",
+    "createdDate": "2026-01-31T07:53:35.850Z",
+    "symbols": [
+      {
+        "char": "电",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "视",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1769846015850_2",
+    "mandarinWord": "电话",
+    "pinyin": "diànhuà",
+    "meaning": "telephone (electric speech)",
+    "category": "noun",
+    "createdDate": "2026-01-31T07:53:35.850Z",
+    "symbols": [
+      {
+        "char": "电",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "话",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1769846015850_3",
+    "mandarinWord": "闪电",
+    "pinyin": "shǎndiàn",
+    "meaning": "lightning (flash electricity)",
+    "category": "noun",
+    "createdDate": "2026-01-31T07:53:35.850Z",
+    "symbols": [
+      {
+        "char": "闪",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "电",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1769846079734_0",
+    "mandarinWord": "一共",
+    "pinyin": "yīgòng",
+    "meaning": "altogether; in total",
+    "category": "Number/Radical",
+    "createdDate": "2026-01-31T07:54:39.734Z",
+    "symbols": [
+      {
+        "char": "一",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "共",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1769846079734_1",
+    "mandarinWord": "第一",
+    "pinyin": "dì yī",
+    "meaning": "first",
+    "category": "Number/Radical",
+    "createdDate": "2026-01-31T07:54:39.734Z",
+    "symbols": [
+      {
+        "char": "第",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "一",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1769846079734_2",
+    "mandarinWord": "一天",
+    "pinyin": "yī tiān",
+    "meaning": "one day",
+    "category": "Number/Radical",
+    "createdDate": "2026-01-31T07:54:39.734Z",
+    "symbols": [
+      {
+        "char": "一",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "天",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1769846079734_3",
+    "mandarinWord": "十一",
+    "pinyin": "shí yī",
+    "meaning": "eleven",
+    "category": "Number/Radical",
+    "createdDate": "2026-01-31T07:54:39.734Z",
+    "symbols": [
+      {
+        "char": "十",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "一",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1769846087603_0",
+    "mandarinWord": " spinal cord",
+    "pinyin": "yī gǔ",
+    "meaning": "spinal cord",
+    "category": "Radical",
+    "createdDate": "2026-01-31T07:54:47.603Z",
+    "symbols": [
+      {
+        "char": " ",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "s",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "p",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "i",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "n",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "a",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "l",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": " ",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "c",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "o",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "r",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "d",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1769846087603_1",
+    "mandarinWord": "vertical",
+    "pinyin": "shù zhí",
+    "meaning": "vertical",
+    "category": "Radical",
+    "createdDate": "2026-01-31T07:54:47.603Z",
+    "symbols": [
+      {
+        "char": "v",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "e",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "r",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "t",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "i",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "c",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "a",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "l",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1769846100436_0",
+    "mandarinWord": "点",
+    "pinyin": "diǎn",
+    "meaning": "to point, to dot, a point",
+    "category": "Radical",
+    "createdDate": "2026-01-31T07:55:00.436Z",
+    "symbols": [
+      {
+        "char": "点",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1769846100436_1",
+    "mandarinWord": "注意",
+    "pinyin": "zhùyì",
+    "meaning": "to pay attention, to note",
+    "category": "Radical",
+    "createdDate": "2026-01-31T07:55:00.436Z",
+    "symbols": [
+      {
+        "char": "注",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "意",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1769846100436_2",
+    "mandarinWord": "主",
+    "pinyin": "zhǔ",
+    "meaning": "main, master, owner",
+    "category": "Radical",
+    "createdDate": "2026-01-31T07:55:00.436Z",
+    "symbols": [
+      {
+        "char": "主",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1769846107299_0",
+    "mandarinWord": "撇号",
+    "pinyin": "piēhào",
+    "meaning": "apostrophe",
+    "category": "Radical",
+    "createdDate": "2026-01-31T07:55:07.299Z",
+    "symbols": [
+      {
+        "char": "撇",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "号",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1769846107300_1",
+    "mandarinWord": "一撇一捺",
+    "pinyin": "yī piě yī nà",
+    "meaning": "a stroke and a sweep (referring to the basic strokes of Chinese characters, often used metaphorically for basic actions)",
+    "category": "Radical",
+    "createdDate": "2026-01-31T07:55:07.300Z",
+    "symbols": [
+      {
+        "char": "一",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "撇",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "一",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "捺",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1769846107300_2",
+    "mandarinWord": "撇开",
+    "pinyin": "piēkāi",
+    "meaning": "to set aside, to disregard",
+    "category": "Radical",
+    "createdDate": "2026-01-31T07:55:07.300Z",
+    "symbols": [
+      {
+        "char": "撇",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "开",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1769846114285_0",
+    "mandarinWord": "甲乙",
+    "pinyin": "jiǎ yǐ",
+    "meaning": "A and B (first and second in order)",
+    "category": "Radical/Noun",
+    "createdDate": "2026-01-31T07:55:14.285Z",
+    "symbols": [
+      {
+        "char": "甲",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "乙",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1769846114286_1",
+    "mandarinWord": "乙肝",
+    "pinyin": "yǐ gān",
+    "meaning": "Hepatitis B",
+    "category": "Radical/Noun",
+    "createdDate": "2026-01-31T07:55:14.286Z",
+    "symbols": [
+      {
+        "char": "乙",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "肝",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1769846114286_2",
+    "mandarinWord": "乙醇",
+    "pinyin": "yǐ chún",
+    "meaning": "ethanol",
+    "category": "Radical/Noun",
+    "createdDate": "2026-01-31T07:55:14.286Z",
+    "symbols": [
+      {
+        "char": "乙",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "醇",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1769846120469_0",
+    "mandarinWord": "决定",
+    "pinyin": "juédìng",
+    "meaning": "to decide",
+    "category": "Radical/Verb",
+    "createdDate": "2026-01-31T07:55:20.469Z",
+    "symbols": [
+      {
+        "char": "决",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "定",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1769846120469_1",
+    "mandarinWord": "判断",
+    "pinyin": "pànduàn",
+    "meaning": "to judge, to decide",
+    "category": "Radical/Verb",
+    "createdDate": "2026-01-31T07:55:20.469Z",
+    "symbols": [
+      {
+        "char": "判",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "断",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1769846120470_2",
+    "mandarinWord": "断绝",
+    "pinyin": "duànjué",
+    "meaning": "to sever, to cut off",
+    "category": "Radical/Verb",
+    "createdDate": "2026-01-31T07:55:20.470Z",
+    "symbols": [
+      {
+        "char": "断",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "绝",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1769846126882_0",
+    "mandarinWord": "二十",
+    "pinyin": "èr shí",
+    "meaning": "twenty",
+    "category": "Number/Radical",
+    "createdDate": "2026-01-31T07:55:26.882Z",
+    "symbols": [
+      {
+        "char": "二",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "十",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1769846126882_1",
+    "mandarinWord": "第二",
+    "pinyin": "dì èr",
+    "meaning": "second",
+    "category": "Number/Radical",
+    "createdDate": "2026-01-31T07:55:26.882Z",
+    "symbols": [
+      {
+        "char": "第",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "二",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1769846126882_2",
+    "mandarinWord": "一二三",
+    "pinyin": "yī èr sān",
+    "meaning": "one two three",
+    "category": "Number/Radical",
+    "createdDate": "2026-01-31T07:55:26.882Z",
+    "symbols": [
+      {
+        "char": "一",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "二",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "三",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1769846133303_0",
+    "mandarinWord": "六",
+    "pinyin": "liù",
+    "meaning": "six",
+    "category": "Radical",
+    "createdDate": "2026-01-31T07:55:33.303Z",
+    "symbols": [
+      {
+        "char": "六",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1769846133303_1",
+    "mandarinWord": "亦",
+    "pinyin": "yì",
+    "meaning": "also",
+    "category": "Radical",
+    "createdDate": "2026-01-31T07:55:33.303Z",
+    "symbols": [
+      {
+        "char": "亦",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1769846133303_2",
+    "mandarinWord": "交",
+    "pinyin": "jiāo",
+    "meaning": "to exchange",
+    "category": "Radical",
+    "createdDate": "2026-01-31T07:55:33.303Z",
+    "symbols": [
+      {
+        "char": "交",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1769846194436_0",
+    "mandarinWord": "人类",
+    "pinyin": "rén lèi",
+    "meaning": "humankind",
+    "category": "Radical / Basic Character",
+    "createdDate": "2026-01-31T07:56:34.436Z",
+    "symbols": [
+      {
+        "char": "人",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "类",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1769846194437_1",
+    "mandarinWord": "别人",
+    "pinyin": "bié rén",
+    "meaning": "other people",
+    "category": "Radical / Basic Character",
+    "createdDate": "2026-01-31T07:56:34.437Z",
+    "symbols": [
+      {
+        "char": "别",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "人",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1769846194437_2",
+    "mandarinWord": "人口",
+    "pinyin": "rén kǒu",
+    "meaning": "population",
+    "category": "Radical / Basic Character",
+    "createdDate": "2026-01-31T07:56:34.437Z",
+    "symbols": [
+      {
+        "char": "人",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "口",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1769846202051_0",
+    "mandarinWord": "女儿",
+    "pinyin": "nǚ'ér",
+    "meaning": "daughter",
+    "category": "Noun/Radical",
+    "createdDate": "2026-01-31T07:56:42.051Z",
+    "symbols": [
+      {
+        "char": "女",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "儿",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1769846202052_1",
+    "mandarinWord": "儿子",
+    "pinyin": "érzi",
+    "meaning": "son",
+    "category": "Noun/Radical",
+    "createdDate": "2026-01-31T07:56:42.052Z",
+    "symbols": [
+      {
+        "char": "儿",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "子",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1769846202052_2",
+    "mandarinWord": "花儿",
+    "pinyin": "huār",
+    "meaning": "flower (diminutive)",
+    "category": "Noun/Radical",
+    "createdDate": "2026-01-31T07:56:42.052Z",
+    "symbols": [
+      {
+        "char": "花",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "儿",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1769846202052_3",
+    "mandarinWord": "小孩儿",
+    "pinyin": "xiǎoháir",
+    "meaning": "child (diminutive)",
+    "category": "Noun/Radical",
+    "createdDate": "2026-01-31T07:56:42.052Z",
+    "symbols": [
+      {
+        "char": "小",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "孩",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "儿",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1769846211099_0",
+    "mandarinWord": "入口",
+    "pinyin": "rùkǒu",
+    "meaning": "entrance; entry",
+    "category": "Verb/Radical",
+    "createdDate": "2026-01-31T07:56:51.099Z",
+    "symbols": [
+      {
+        "char": "入",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "口",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1769846211099_1",
+    "mandarinWord": "进入",
+    "pinyin": "jìnrù",
+    "meaning": "to enter; to go into",
+    "category": "Verb/Radical",
+    "createdDate": "2026-01-31T07:56:51.099Z",
+    "symbols": [
+      {
+        "char": "进",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "入",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1769846211099_2",
+    "mandarinWord": "收入",
+    "pinyin": "shōurù",
+    "meaning": "income; to take in",
+    "category": "Verb/Radical",
+    "createdDate": "2026-01-31T07:56:51.099Z",
+    "symbols": [
+      {
+        "char": "收",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "入",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1769846211099_3",
+    "mandarinWord": "加入",
+    "pinyin": "jiārù",
+    "meaning": "to join; to add",
+    "category": "Verb/Radical",
+    "createdDate": "2026-01-31T07:56:51.099Z",
+    "symbols": [
+      {
+        "char": "加",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "入",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1769846216818_0",
+    "mandarinWord": "八月",
+    "pinyin": "bā yuè",
+    "meaning": "August",
+    "category": "Number/Radical",
+    "createdDate": "2026-01-31T07:56:56.818Z",
+    "symbols": [
+      {
+        "char": "八",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "月",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1769846216819_1",
+    "mandarinWord": "八十",
+    "pinyin": "bā shí",
+    "meaning": "eighty",
+    "category": "Number/Radical",
+    "createdDate": "2026-01-31T07:56:56.819Z",
+    "symbols": [
+      {
+        "char": "八",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "十",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1769846216819_2",
+    "mandarinWord": "八卦",
+    "pinyin": "bā guà",
+    "meaning": "Eight Trigrams (in Taoism)",
+    "category": "Number/Radical",
+    "createdDate": "2026-01-31T07:56:56.819Z",
+    "symbols": [
+      {
+        "char": "八",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "卦",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
   }
 ]
