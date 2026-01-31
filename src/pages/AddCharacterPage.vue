@@ -152,24 +152,24 @@
     </q-dialog>
   </q-page>
 </template>
+
 <script setup>
 import { ref, onMounted, computed } from 'vue'
 import { useRouter, useRoute } from 'vue-router'
-import { addCharacter, updateCharacter, loadCharacters, showRadicals } from 'src/api/character'
+import { addCharacter, updateCharacter, loadCharacters, showRadicals, loadWordsCollection } from 'src/api/character'
 import { useCharacterStore } from 'src/stores/characterStore'
 import { fetchCharacterInfoJson } from 'src/services/dictionary'
-
 import { useQuasar } from 'quasar'
+
 const $q = useQuasar()
-
 const store = useCharacterStore()
-
 const router = useRouter()
 const route = useRoute()
 const allChars = loadCharacters()
 const kangxiRadicals = showRadicals()
+const existingWords = loadWordsCollection()
 
-// form fields
+// Form fields
 const symbol = ref(route.query.symbol || '')
 const loading = ref(false)
 const edited = ref(false)
@@ -188,26 +188,22 @@ const created = ref('')
 const examples = ref([{ word: '', pinyin: '', meaning: '' }])
 const similars = ref([{ word: '', pinyin: '', meaning: '' }])
 const tones = ref([{ word: '', pinyin: '', meaning: '' }])
-// dialog state
+
+// Dialog state
 const showMeaningDialog = ref(false)
 const tempMeaning = ref('')
 
-// determine edit mode
-const isEditMode = computed(() => (route.query.editing === 'true' ? true : false))
+// Determine edit mode
+const isEditMode = computed(() => route.query.editing === 'true')
 const data = store.editChar || store.getCharacter(route.query.symbol)
 
 onMounted(() => {
-  // const edtiMode = route.query.editing === 'true' ? true : false
   if (isEditMode.value && data) {
     console.log(data.symbol, 'data', data)
     if (data.edited === undefined) {
       data.edited = false
     }
     if (!data.edited && !data.radical) {
-      // router.push({
-      //   path: '/newchardetails',
-      //   query: { symbol: data.symbol },
-      // })
       loading.value = true
       SaveDetails(data.symbol)
     }
@@ -240,7 +236,6 @@ onMounted(() => {
 })
 
 async function SaveDetails(char) {
-  // Placeholder for save functionality
   try {
     await fetchCharacterInfoJson(char).then((response) => {
       const charDetails = JSON.parse(response)
@@ -251,13 +246,10 @@ async function SaveDetails(char) {
       store.setEditCharacter(charDetails)
       fillForm(charDetails)
       loading.value = false
-      // router.push({
-      //   path: '/add',
-      //   query: { symbol: charDetails.symbol, editing: true },
-      // })
     })
   } catch (error) {
     console.log('Error saving character details:', error)
+    loading.value = false
   }
 }
 
@@ -291,19 +283,19 @@ function fillForm(data) {
 // QEditor handlers
 function openMeaningDialog() {
   if (inputType.value === 'notes') {
-    console.log('notes', notes)
     tempMeaning.value = notes.value
   } else if (inputType.value === 'radical') {
     tempMeaning.value = radical.value
   }
   showMeaningDialog.value = true
 }
+
 function closeMeaningDialog() {
   showMeaningDialog.value = false
 }
+
 function saveMeaning() {
   if (inputType.value === 'notes') {
-    console.log('notes', notes)
     notes.value = tempMeaning.value
   } else if (inputType.value === 'radical') {
     radical.value = tempMeaning.value
@@ -327,26 +319,29 @@ function removeExample(i) {
 }
 
 function removeSimilar(i) {
-  examples.value.splice(i, 1)
+  similars.value.splice(i, 1)
 }
-// Save
+
+// Save character and add examples to words collection
 async function saveCharacter() {
   allChars.sort((a, b) => a.index - b.index)
   const lastIndex = allChars[allChars.length - 2].index
-  let index
-  index = kangxiRadicals.findIndex((c) => c.symbol === symbol.value)
-  const isRadical = index !== -1
+  let newIndex
+  newIndex = kangxiRadicals.findIndex((c) => c.symbol === symbol.value)
+  const isRadical = newIndex !== -1
+
   if (!isRadical) {
-    index = allChars.findIndex((c) => c.symbol === symbol.value)
-    if (index === -1) {
-      index = lastIndex + 1
+    newIndex = allChars.findIndex((c) => c.symbol === symbol.value)
+    if (newIndex === -1) {
+      newIndex = lastIndex + 1
     }
   } else {
-    index += 1
+    newIndex += 1
   }
+
   const charData = {
     id: id.value ? id.value : store.uniqueId(),
-    index: index,
+    index: newIndex,
     symbol: symbol.value,
     isRadical: isRadical,
     pinyin: pinyin.value,
@@ -364,14 +359,104 @@ async function saveCharacter() {
     edited: true,
   }
 
+  // 🔹 NEW: Add examples to Words Collection
+  await addExamplesToWordsCollection(charData)
+
+  // Save character
   if (route.query.symbol && route.query.editing) {
     updateCharacter(charData)
     $q.notify({ message: '✅ Character updated successfully!', color: 'positive' })
   } else {
     addCharacter(charData)
-    $q.notify({ message: '✅ Character updated successfully!', color: 'positive' })
+    $q.notify({ message: '✅ Character saved successfully!', color: 'positive' })
   }
+
   router.push('/home')
+}
+
+/**
+ * Add examples from character to wordsCollection
+ * Filters out empty examples and prevents duplicates
+ */
+async function addExamplesToWordsCollection(charData) {
+  try {
+    // Filter out empty examples
+    const validExamples = charData.examples.filter(
+      (ex) => ex.word?.trim() && ex.pinyin?.trim() && ex.meaning?.trim()
+    )
+
+    if (validExamples.length === 0) {
+      return { added: 0, total: 0 }
+    }
+
+    // Get existing words from localStorage or use default collection
+
+    let addedCount = 0
+    const addedWords = []
+
+    // Create word entries from examples
+    validExamples.forEach((example, idx) => {
+      // Check if word already exists
+      const wordExists = existingWords.some((w) => w.mandarinWord === example.word)
+
+      if (!wordExists) {
+        // Extract individual characters
+        const symbols = [...example.word].map((char) => ({
+          char: char,
+          pinyin: '',
+          clickable: true,
+        }))
+
+        // Create new word entry
+        const newWord = {
+          id: `wc${Date.now()}_${idx}`,
+          mandarinWord: example.word,
+          pinyin: example.pinyin,
+          meaning: example.meaning,
+          category: charData.category || 'Other',
+          createdDate: new Date().toISOString(),
+          symbols: symbols,
+        }
+
+        existingWords.push(newWord)
+        addedWords.push(newWord)
+        addedCount++
+
+        console.log('Added word:', newWord)
+      }
+    })
+
+    // Save updated collection to localStorage
+    if (addedCount > 0) {
+      console.log('existingWords',loadWordsCollection());
+
+      localStorage.setItem('wordsCollection', JSON.stringify(existingWords))
+      $q.notify({
+        message: `✅ Added ${addedCount} of ${validExamples.length} example(s) to Words Collection!`,
+        color: 'positive',
+        timeout: 2500,
+        position: 'top',
+      })
+    } else if (validExamples.length > 0) {
+      $q.notify({
+        message: '⚠️ All examples already exist in Words Collection',
+        color: 'info',
+        timeout: 2000,
+        position: 'top',
+      })
+    }
+
+    return { added: addedCount, total: validExamples.length, words: addedWords }
+  } catch (error) {
+    console.error('Error adding examples to wordsCollection:', error)
+    $q.notify({
+      message: '❌ Could not add examples to Words Collection',
+      color: 'negative',
+      timeout: 2500,
+      position: 'top',
+    })
+    return { added: 0, total: 0, error: error.message }
+  }
 }
 </script>
 

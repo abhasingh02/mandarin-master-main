@@ -1,6 +1,10 @@
 const STORAGE_KEY = 'mandarin_characters'
 import radicals from 'src/data/kangxi-radicals-ready-only.json'
 import savedSymbols from 'src/data/MandarinDictionary.json'
+import wordsCollection from 'src/data/wordsCollection.json'
+
+    const existingWords = JSON.parse(localStorage.getItem('wordsCollection')) || [...wordsCollection]
+
 
 export function allCharacters() {
   const map = new Map()
@@ -18,6 +22,9 @@ export function showRadicals() {
 export function loadCharacters() {
   const data = savedSymbols || JSON.parse(localStorage.getItem(STORAGE_KEY)) || []
   return data
+}
+export function loadWordsCollection() {
+  return existingWords || []
 }
 
 export function saveCharacters(characters) {

@@ -1,0 +1,1817 @@
+[
+  {
+    "id": "wc001",
+    "mandarinWord": "学生",
+    "pinyin": "xuésheng",
+    "meaning": "student",
+    "category": "People",
+    "createdDate": "2026-01-07T10:17:04.792Z",
+    "symbols": [
+      {
+        "char": "学",
+        "pinyin": "xué",
+        "clickable": true
+      },
+      {
+        "char": "生",
+        "pinyin": "shēng",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc002",
+    "mandarinWord": "老师",
+    "pinyin": "lǎoshī",
+    "meaning": "teacher",
+    "category": "People",
+    "createdDate": "2026-01-08T16:58:11.633Z",
+    "symbols": [
+      {
+        "char": "老",
+        "pinyin": "lǎo",
+        "clickable": true
+      },
+      {
+        "char": "师",
+        "pinyin": "shī",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc003",
+    "mandarinWord": "中国",
+    "pinyin": "Zhōngguó",
+    "meaning": "China",
+    "category": "Geography",
+    "createdDate": "2026-01-09T08:30:45.210Z",
+    "symbols": [
+      {
+        "char": "中",
+        "pinyin": "zhōng",
+        "clickable": true
+      },
+      {
+        "char": "国",
+        "pinyin": "guó",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc004",
+    "mandarinWord": "家人",
+    "pinyin": "jiārén",
+    "meaning": "family members",
+    "category": "Family",
+    "createdDate": "2026-01-09T12:15:22.456Z",
+    "symbols": [
+      {
+        "char": "家",
+        "pinyin": "jiā",
+        "clickable": true
+      },
+      {
+        "char": "人",
+        "pinyin": "rén",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc005",
+    "mandarinWord": "好朋友",
+    "pinyin": "hǎo péngyou",
+    "meaning": "good friend",
+    "category": "Relationships",
+    "createdDate": "2026-01-10T14:22:18.789Z",
+    "symbols": [
+      {
+        "char": "好",
+        "pinyin": "hǎo",
+        "clickable": true
+      },
+      {
+        "char": "朋",
+        "pinyin": "péng",
+        "clickable": true
+      },
+      {
+        "char": "友",
+        "pinyin": "yǒu",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc006",
+    "mandarinWord": "美食",
+    "pinyin": "měishí",
+    "meaning": "delicious food",
+    "category": "Food",
+    "createdDate": "2026-01-10T09:45:33.654Z",
+    "symbols": [
+      {
+        "char": "美",
+        "pinyin": "měi",
+        "clickable": true
+      },
+      {
+        "char": "食",
+        "pinyin": "shí",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc007",
+    "mandarinWord": "读书",
+    "pinyin": "dúshū",
+    "meaning": "to read books",
+    "category": "Activities",
+    "createdDate": "2026-01-11T11:20:47.921Z",
+    "symbols": [
+      {
+        "char": "读",
+        "pinyin": "dú",
+        "clickable": true
+      },
+      {
+        "char": "书",
+        "pinyin": "shū",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc008",
+    "mandarinWord": "开心",
+    "pinyin": "kāixīn",
+    "meaning": "happy",
+    "category": "Emotions",
+    "createdDate": "2026-01-11T13:30:12.345Z",
+    "symbols": [
+      {
+        "char": "开",
+        "pinyin": "kāi",
+        "clickable": true
+      },
+      {
+        "char": "心",
+        "pinyin": "xīn",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc009",
+    "mandarinWord": "白天",
+    "pinyin": "báitiān",
+    "meaning": "daytime",
+    "category": "Time",
+    "createdDate": "2026-01-12T15:45:28.678Z",
+    "symbols": [
+      {
+        "char": "白",
+        "pinyin": "bái",
+        "clickable": true
+      },
+      {
+        "char": "天",
+        "pinyin": "tiān",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc010",
+    "mandarinWord": "水果",
+    "pinyin": "shuǐguǒ",
+    "meaning": "fruit",
+    "category": "Food",
+    "createdDate": "2026-01-12T17:55:40.901Z",
+    "symbols": [
+      {
+        "char": "水",
+        "pinyin": "shuǐ",
+        "clickable": true
+      },
+      {
+        "char": "果",
+        "pinyin": "guǒ",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc011",
+    "mandarinWord": "花园",
+    "pinyin": "huāyuán",
+    "meaning": "garden",
+    "category": "Nature",
+    "createdDate": "2026-01-13T10:25:15.234Z",
+    "symbols": [
+      {
+        "char": "花",
+        "pinyin": "huā",
+        "clickable": true
+      },
+      {
+        "char": "园",
+        "pinyin": "yuán",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc012",
+    "mandarinWord": "坐车",
+    "pinyin": "zuòchē",
+    "meaning": "to take a vehicle; to ride",
+    "category": "Transportation",
+    "createdDate": "2026-01-13T16:40:22.567Z",
+    "symbols": [
+      {
+        "char": "坐",
+        "pinyin": "zuò",
+        "clickable": true
+      },
+      {
+        "char": "车",
+        "pinyin": "chē",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc013",
+    "mandarinWord": "火车",
+    "pinyin": "huǒchē",
+    "meaning": "train",
+    "category": "Transportation",
+    "createdDate": "2026-01-14T08:10:33.890Z",
+    "symbols": [
+      {
+        "char": "火",
+        "pinyin": "huǒ",
+        "clickable": true
+      },
+      {
+        "char": "车",
+        "pinyin": "chē",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc014",
+    "mandarinWord": "大山",
+    "pinyin": "dàshān",
+    "meaning": "big mountain",
+    "category": "Nature",
+    "createdDate": "2026-01-14T12:35:44.123Z",
+    "symbols": [
+      {
+        "char": "大",
+        "pinyin": "dà",
+        "clickable": true
+      },
+      {
+        "char": "山",
+        "pinyin": "shān",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc015",
+    "mandarinWord": "小鸟",
+    "pinyin": "xiǎoniǎo",
+    "meaning": "small bird",
+    "category": "Animals",
+    "createdDate": "2026-01-15T14:20:55.456Z",
+    "symbols": [
+      {
+        "char": "小",
+        "pinyin": "xiǎo",
+        "clickable": true
+      },
+      {
+        "char": "鸟",
+        "pinyin": "niǎo",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc016",
+    "mandarinWord": "妈妈",
+    "pinyin": "māmā",
+    "meaning": "mother",
+    "category": "Family",
+    "createdDate": "2026-01-15T16:10:20.789Z",
+    "symbols": [
+      {
+        "char": "妈",
+        "pinyin": "mā",
+        "clickable": true
+      },
+      {
+        "char": "妈",
+        "pinyin": "mā",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc017",
+    "mandarinWord": "爸爸",
+    "pinyin": "bàbà",
+    "meaning": "father",
+    "category": "Family",
+    "createdDate": "2026-01-16T09:30:15.234Z",
+    "symbols": [
+      {
+        "char": "爸",
+        "pinyin": "bà",
+        "clickable": true
+      },
+      {
+        "char": "爸",
+        "pinyin": "bà",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc018",
+    "mandarinWord": "喝水",
+    "pinyin": "hēshuǐ",
+    "meaning": "to drink water",
+    "category": "Actions",
+    "createdDate": "2026-01-16T11:45:40.567Z",
+    "symbols": [
+      {
+        "char": "喝",
+        "pinyin": "hē",
+        "clickable": true
+      },
+      {
+        "char": "水",
+        "pinyin": "shuǐ",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc019",
+    "mandarinWord": "吃饭",
+    "pinyin": "chīfàn",
+    "meaning": "to eat rice/meal",
+    "category": "Actions",
+    "createdDate": "2026-01-16T13:20:25.890Z",
+    "symbols": [
+      {
+        "char": "吃",
+        "pinyin": "chī",
+        "clickable": true
+      },
+      {
+        "char": "饭",
+        "pinyin": "fàn",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc020",
+    "mandarinWord": "睡觉",
+    "pinyin": "shuìjiào",
+    "meaning": "to sleep",
+    "category": "Actions",
+    "createdDate": "2026-01-17T15:55:50.123Z",
+    "symbols": [
+      {
+        "char": "睡",
+        "pinyin": "shuì",
+        "clickable": true
+      },
+      {
+        "char": "觉",
+        "pinyin": "jiào",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc001",
+    "mandarinWord": "学生",
+    "pinyin": "xuésheng",
+    "meaning": "student",
+    "category": "People",
+    "createdDate": "2026-01-07T10:17:04.792Z",
+    "symbols": [
+      {
+        "char": "学",
+        "pinyin": "xué",
+        "clickable": true
+      },
+      {
+        "char": "生",
+        "pinyin": "shēng",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc002",
+    "mandarinWord": "老师",
+    "pinyin": "lǎoshī",
+    "meaning": "teacher",
+    "category": "People",
+    "createdDate": "2026-01-08T16:58:11.633Z",
+    "symbols": [
+      {
+        "char": "老",
+        "pinyin": "lǎo",
+        "clickable": true
+      },
+      {
+        "char": "师",
+        "pinyin": "shī",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc003",
+    "mandarinWord": "中国",
+    "pinyin": "Zhōngguó",
+    "meaning": "China",
+    "category": "Geography",
+    "createdDate": "2026-01-09T08:30:45.210Z",
+    "symbols": [
+      {
+        "char": "中",
+        "pinyin": "zhōng",
+        "clickable": true
+      },
+      {
+        "char": "国",
+        "pinyin": "guó",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc004",
+    "mandarinWord": "家人",
+    "pinyin": "jiārén",
+    "meaning": "family members",
+    "category": "Family",
+    "createdDate": "2026-01-09T12:15:22.456Z",
+    "symbols": [
+      {
+        "char": "家",
+        "pinyin": "jiā",
+        "clickable": true
+      },
+      {
+        "char": "人",
+        "pinyin": "rén",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc005",
+    "mandarinWord": "好朋友",
+    "pinyin": "hǎo péngyou",
+    "meaning": "good friend",
+    "category": "Relationships",
+    "createdDate": "2026-01-10T14:22:18.789Z",
+    "symbols": [
+      {
+        "char": "好",
+        "pinyin": "hǎo",
+        "clickable": true
+      },
+      {
+        "char": "朋",
+        "pinyin": "péng",
+        "clickable": true
+      },
+      {
+        "char": "友",
+        "pinyin": "yǒu",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc006",
+    "mandarinWord": "美食",
+    "pinyin": "měishí",
+    "meaning": "delicious food",
+    "category": "Food",
+    "createdDate": "2026-01-10T09:45:33.654Z",
+    "symbols": [
+      {
+        "char": "美",
+        "pinyin": "měi",
+        "clickable": true
+      },
+      {
+        "char": "食",
+        "pinyin": "shí",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc007",
+    "mandarinWord": "读书",
+    "pinyin": "dúshū",
+    "meaning": "to read books",
+    "category": "Activities",
+    "createdDate": "2026-01-11T11:20:47.921Z",
+    "symbols": [
+      {
+        "char": "读",
+        "pinyin": "dú",
+        "clickable": true
+      },
+      {
+        "char": "书",
+        "pinyin": "shū",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc008",
+    "mandarinWord": "开心",
+    "pinyin": "kāixīn",
+    "meaning": "happy",
+    "category": "Emotions",
+    "createdDate": "2026-01-11T13:30:12.345Z",
+    "symbols": [
+      {
+        "char": "开",
+        "pinyin": "kāi",
+        "clickable": true
+      },
+      {
+        "char": "心",
+        "pinyin": "xīn",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc009",
+    "mandarinWord": "白天",
+    "pinyin": "báitiān",
+    "meaning": "daytime",
+    "category": "Time",
+    "createdDate": "2026-01-12T15:45:28.678Z",
+    "symbols": [
+      {
+        "char": "白",
+        "pinyin": "bái",
+        "clickable": true
+      },
+      {
+        "char": "天",
+        "pinyin": "tiān",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc010",
+    "mandarinWord": "水果",
+    "pinyin": "shuǐguǒ",
+    "meaning": "fruit",
+    "category": "Food",
+    "createdDate": "2026-01-12T17:55:40.901Z",
+    "symbols": [
+      {
+        "char": "水",
+        "pinyin": "shuǐ",
+        "clickable": true
+      },
+      {
+        "char": "果",
+        "pinyin": "guǒ",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc011",
+    "mandarinWord": "花园",
+    "pinyin": "huāyuán",
+    "meaning": "garden",
+    "category": "Nature",
+    "createdDate": "2026-01-13T10:25:15.234Z",
+    "symbols": [
+      {
+        "char": "花",
+        "pinyin": "huā",
+        "clickable": true
+      },
+      {
+        "char": "园",
+        "pinyin": "yuán",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc012",
+    "mandarinWord": "坐车",
+    "pinyin": "zuòchē",
+    "meaning": "to take a vehicle; to ride",
+    "category": "Transportation",
+    "createdDate": "2026-01-13T16:40:22.567Z",
+    "symbols": [
+      {
+        "char": "坐",
+        "pinyin": "zuò",
+        "clickable": true
+      },
+      {
+        "char": "车",
+        "pinyin": "chē",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc013",
+    "mandarinWord": "火车",
+    "pinyin": "huǒchē",
+    "meaning": "train",
+    "category": "Transportation",
+    "createdDate": "2026-01-14T08:10:33.890Z",
+    "symbols": [
+      {
+        "char": "火",
+        "pinyin": "huǒ",
+        "clickable": true
+      },
+      {
+        "char": "车",
+        "pinyin": "chē",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc014",
+    "mandarinWord": "大山",
+    "pinyin": "dàshān",
+    "meaning": "big mountain",
+    "category": "Nature",
+    "createdDate": "2026-01-14T12:35:44.123Z",
+    "symbols": [
+      {
+        "char": "大",
+        "pinyin": "dà",
+        "clickable": true
+      },
+      {
+        "char": "山",
+        "pinyin": "shān",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc015",
+    "mandarinWord": "小鸟",
+    "pinyin": "xiǎoniǎo",
+    "meaning": "small bird",
+    "category": "Animals",
+    "createdDate": "2026-01-15T14:20:55.456Z",
+    "symbols": [
+      {
+        "char": "小",
+        "pinyin": "xiǎo",
+        "clickable": true
+      },
+      {
+        "char": "鸟",
+        "pinyin": "niǎo",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc016",
+    "mandarinWord": "妈妈",
+    "pinyin": "māmā",
+    "meaning": "mother",
+    "category": "Family",
+    "createdDate": "2026-01-15T16:10:20.789Z",
+    "symbols": [
+      {
+        "char": "妈",
+        "pinyin": "mā",
+        "clickable": true
+      },
+      {
+        "char": "妈",
+        "pinyin": "mā",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc017",
+    "mandarinWord": "爸爸",
+    "pinyin": "bàbà",
+    "meaning": "father",
+    "category": "Family",
+    "createdDate": "2026-01-16T09:30:15.234Z",
+    "symbols": [
+      {
+        "char": "爸",
+        "pinyin": "bà",
+        "clickable": true
+      },
+      {
+        "char": "爸",
+        "pinyin": "bà",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc018",
+    "mandarinWord": "喝水",
+    "pinyin": "hēshuǐ",
+    "meaning": "to drink water",
+    "category": "Actions",
+    "createdDate": "2026-01-16T11:45:40.567Z",
+    "symbols": [
+      {
+        "char": "喝",
+        "pinyin": "hē",
+        "clickable": true
+      },
+      {
+        "char": "水",
+        "pinyin": "shuǐ",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc019",
+    "mandarinWord": "吃饭",
+    "pinyin": "chīfàn",
+    "meaning": "to eat rice/meal",
+    "category": "Actions",
+    "createdDate": "2026-01-16T13:20:25.890Z",
+    "symbols": [
+      {
+        "char": "吃",
+        "pinyin": "chī",
+        "clickable": true
+      },
+      {
+        "char": "饭",
+        "pinyin": "fàn",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc020",
+    "mandarinWord": "睡觉",
+    "pinyin": "shuìjiào",
+    "meaning": "to sleep",
+    "category": "Actions",
+    "createdDate": "2026-01-17T15:55:50.123Z",
+    "symbols": [
+      {
+        "char": "睡",
+        "pinyin": "shuì",
+        "clickable": true
+      },
+      {
+        "char": "觉",
+        "pinyin": "jiào",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc021",
+    "mandarinWord": "红苹果",
+    "pinyin": "hóng píngguǒ",
+    "meaning": "red apple",
+    "category": "Food",
+    "createdDate": "2026-01-17T10:20:15.456Z",
+    "symbols": [
+      {
+        "char": "红",
+        "pinyin": "hóng",
+        "clickable": true
+      },
+      {
+        "char": "苹",
+        "pinyin": "píng",
+        "clickable": true
+      },
+      {
+        "char": "果",
+        "pinyin": "guǒ",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc022",
+    "mandarinWord": "蓝天",
+    "pinyin": "lántiān",
+    "meaning": "blue sky",
+    "category": "Nature",
+    "createdDate": "2026-01-17T12:35:40.789Z",
+    "symbols": [
+      {
+        "char": "蓝",
+        "pinyin": "lán",
+        "clickable": true
+      },
+      {
+        "char": "天",
+        "pinyin": "tiān",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc023",
+    "mandarinWord": "绿树",
+    "pinyin": "lǜshù",
+    "meaning": "green tree",
+    "category": "Nature",
+    "createdDate": "2026-01-17T14:50:22.123Z",
+    "symbols": [
+      {
+        "char": "绿",
+        "pinyin": "lǜ",
+        "clickable": true
+      },
+      {
+        "char": "树",
+        "pinyin": "shù",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc024",
+    "mandarinWord": "黄色",
+    "pinyin": "huángsè",
+    "meaning": "yellow color",
+    "category": "Colors",
+    "createdDate": "2026-01-17T16:15:55.567Z",
+    "symbols": [
+      {
+        "char": "黄",
+        "pinyin": "huáng",
+        "clickable": true
+      },
+      {
+        "char": "色",
+        "pinyin": "sè",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc025",
+    "mandarinWord": "汽车",
+    "pinyin": "qìchē",
+    "meaning": "automobile; car",
+    "category": "Transportation",
+    "createdDate": "2026-01-18T08:25:10.234Z",
+    "symbols": [
+      {
+        "char": "汽",
+        "pinyin": "qì",
+        "clickable": true
+      },
+      {
+        "char": "车",
+        "pinyin": "chē",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc026",
+    "mandarinWord": "飞机",
+    "pinyin": "fēijī",
+    "meaning": "airplane",
+    "category": "Transportation",
+    "createdDate": "2026-01-18T09:40:35.890Z",
+    "symbols": [
+      {
+        "char": "飞",
+        "pinyin": "fēi",
+        "clickable": true
+      },
+      {
+        "char": "机",
+        "pinyin": "jī",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc027",
+    "mandarinWord": "自行车",
+    "pinyin": "zìxíngchē",
+    "meaning": "bicycle",
+    "category": "Transportation",
+    "createdDate": "2026-01-18T11:15:45.123Z",
+    "symbols": [
+      {
+        "char": "自",
+        "pinyin": "zì",
+        "clickable": true
+      },
+      {
+        "char": "行",
+        "pinyin": "xíng",
+        "clickable": true
+      },
+      {
+        "char": "车",
+        "pinyin": "chē",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc028",
+    "mandarinWord": "电脑",
+    "pinyin": "diànnǎo",
+    "meaning": "computer",
+    "category": "Technology",
+    "createdDate": "2026-01-18T13:30:20.567Z",
+    "symbols": [
+      {
+        "char": "电",
+        "pinyin": "diàn",
+        "clickable": true
+      },
+      {
+        "char": "脑",
+        "pinyin": "nǎo",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc029",
+    "mandarinWord": "手机",
+    "pinyin": "shǒujī",
+    "meaning": "mobile phone",
+    "category": "Technology",
+    "createdDate": "2026-01-18T15:45:55.890Z",
+    "symbols": [
+      {
+        "char": "手",
+        "pinyin": "shǒu",
+        "clickable": true
+      },
+      {
+        "char": "机",
+        "pinyin": "jī",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc030",
+    "mandarinWord": "学校",
+    "pinyin": "xuéxiào",
+    "meaning": "school",
+    "category": "Places",
+    "createdDate": "2026-01-18T17:10:30.234Z",
+    "symbols": [
+      {
+        "char": "学",
+        "pinyin": "xué",
+        "clickable": true
+      },
+      {
+        "char": "校",
+        "pinyin": "xiào",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc031",
+    "mandarinWord": "医院",
+    "pinyin": "yīyuàn",
+    "meaning": "hospital",
+    "category": "Places",
+    "createdDate": "2026-01-19T08:35:15.567Z",
+    "symbols": [
+      {
+        "char": "医",
+        "pinyin": "yī",
+        "clickable": true
+      },
+      {
+        "char": "院",
+        "pinyin": "yuàn",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc032",
+    "mandarinWord": "超市",
+    "pinyin": "chāoshì",
+    "meaning": "supermarket",
+    "category": "Places",
+    "createdDate": "2026-01-19T10:50:40.890Z",
+    "symbols": [
+      {
+        "char": "超",
+        "pinyin": "chāo",
+        "clickable": true
+      },
+      {
+        "char": "市",
+        "pinyin": "shì",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc033",
+    "mandarinWord": "公园",
+    "pinyin": "gōngyuán",
+    "meaning": "public park",
+    "category": "Places",
+    "createdDate": "2026-01-19T12:20:25.123Z",
+    "symbols": [
+      {
+        "char": "公",
+        "pinyin": "gōng",
+        "clickable": true
+      },
+      {
+        "char": "园",
+        "pinyin": "yuán",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc034",
+    "mandarinWord": "咖啡",
+    "pinyin": "kāfēi",
+    "meaning": "coffee",
+    "category": "Food",
+    "createdDate": "2026-01-19T14:35:50.567Z",
+    "symbols": [
+      {
+        "char": "咖",
+        "pinyin": "kā",
+        "clickable": true
+      },
+      {
+        "char": "啡",
+        "pinyin": "fēi",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc035",
+    "mandarinWord": "茶叶",
+    "pinyin": "chayè",
+    "meaning": "tea leaves",
+    "category": "Food",
+    "createdDate": "2026-01-19T16:45:15.890Z",
+    "symbols": [
+      {
+        "char": "茶",
+        "pinyin": "chá",
+        "clickable": true
+      },
+      {
+        "char": "叶",
+        "pinyin": "yè",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc036",
+    "mandarinWord": "看电影",
+    "pinyin": "kàn diànyǐng",
+    "meaning": "to watch a movie",
+    "category": "Activities",
+    "createdDate": "2026-01-20T09:10:35.234Z",
+    "symbols": [
+      {
+        "char": "看",
+        "pinyin": "kàn",
+        "clickable": true
+      },
+      {
+        "char": "电",
+        "pinyin": "diàn",
+        "clickable": true
+      },
+      {
+        "char": "影",
+        "pinyin": "yǐng",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc037",
+    "mandarinWord": "踢足球",
+    "pinyin": "tī zúqiú",
+    "meaning": "to play soccer",
+    "category": "Sports",
+    "createdDate": "2026-01-20T11:25:50.567Z",
+    "symbols": [
+      {
+        "char": "踢",
+        "pinyin": "tī",
+        "clickable": true
+      },
+      {
+        "char": "足",
+        "pinyin": "zú",
+        "clickable": true
+      },
+      {
+        "char": "球",
+        "pinyin": "qiú",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc038",
+    "mandarinWord": "游泳",
+    "pinyin": "yóuyǒng",
+    "meaning": "to swim",
+    "category": "Sports",
+    "createdDate": "2026-01-20T13:40:20.890Z",
+    "symbols": [
+      {
+        "char": "游",
+        "pinyin": "yóu",
+        "clickable": true
+      },
+      {
+        "char": "泳",
+        "pinyin": "yǒng",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc039",
+    "mandarinWord": "跑步",
+    "pinyin": "pǎobù",
+    "meaning": "to run; jogging",
+    "category": "Sports",
+    "createdDate": "2026-01-20T15:55:45.123Z",
+    "symbols": [
+      {
+        "char": "跑",
+        "pinyin": "pǎo",
+        "clickable": true
+      },
+      {
+        "char": "步",
+        "pinyin": "bù",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc040",
+    "mandarinWord": "打篮球",
+    "pinyin": "dǎ lánqiú",
+    "meaning": "to play basketball",
+    "category": "Sports",
+    "createdDate": "2026-01-20T17:20:10.567Z",
+    "symbols": [
+      {
+        "char": "打",
+        "pinyin": "dǎ",
+        "clickable": true
+      },
+      {
+        "char": "篮",
+        "pinyin": "lán",
+        "clickable": true
+      },
+      {
+        "char": "球",
+        "pinyin": "qiú",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc041",
+    "mandarinWord": "生气",
+    "pinyin": "shēngqì",
+    "meaning": "angry",
+    "category": "Emotions",
+    "createdDate": "2026-01-21T09:30:25.890Z",
+    "symbols": [
+      {
+        "char": "生",
+        "pinyin": "shēng",
+        "clickable": true
+      },
+      {
+        "char": "气",
+        "pinyin": "qì",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc042",
+    "mandarinWord": "伤心",
+    "pinyin": "shāngxīn",
+    "meaning": "sad",
+    "category": "Emotions",
+    "createdDate": "2026-01-21T11:45:50.123Z",
+    "symbols": [
+      {
+        "char": "伤",
+        "pinyin": "shāng",
+        "clickable": true
+      },
+      {
+        "char": "心",
+        "pinyin": "xīn",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc043",
+    "mandarinWord": "害怕",
+    "pinyin": "hàipà",
+    "meaning": "afraid; scared",
+    "category": "Emotions",
+    "createdDate": "2026-01-21T13:20:15.567Z",
+    "symbols": [
+      {
+        "char": "害",
+        "pinyin": "hài",
+        "clickable": true
+      },
+      {
+        "char": "怕",
+        "pinyin": "pà",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc044",
+    "mandarinWord": "惊讶",
+    "pinyin": "jīngyà",
+    "meaning": "surprised",
+    "category": "Emotions",
+    "createdDate": "2026-01-21T15:35:40.890Z",
+    "symbols": [
+      {
+        "char": "惊",
+        "pinyin": "jīng",
+        "clickable": true
+      },
+      {
+        "char": "讶",
+        "pinyin": "yà",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc045",
+    "mandarinWord": "北京",
+    "pinyin": "Běijīng",
+    "meaning": "Beijing",
+    "category": "Geography",
+    "createdDate": "2026-01-21T17:50:25.123Z",
+    "symbols": [
+      {
+        "char": "北",
+        "pinyin": "běi",
+        "clickable": true
+      },
+      {
+        "char": "京",
+        "pinyin": "jīng",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc046",
+    "mandarinWord": "上海",
+    "pinyin": "Shànghǎi",
+    "meaning": "Shanghai",
+    "category": "Geography",
+    "createdDate": "2026-01-22T08:15:50.567Z",
+    "symbols": [
+      {
+        "char": "上",
+        "pinyin": "shàng",
+        "clickable": true
+      },
+      {
+        "char": "海",
+        "pinyin": "hǎi",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc047",
+    "mandarinWord": "深圳",
+    "pinyin": "Shēnzhèn",
+    "meaning": "Shenzhen",
+    "category": "Geography",
+    "createdDate": "2026-01-22T10:30:20.890Z",
+    "symbols": [
+      {
+        "char": "深",
+        "pinyin": "shēn",
+        "clickable": true
+      },
+      {
+        "char": "圳",
+        "pinyin": "zhèn",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc048",
+    "mandarinWord": "广州",
+    "pinyin": "Guǎngzhōu",
+    "meaning": "Guangzhou",
+    "category": "Geography",
+    "createdDate": "2026-01-22T12:45:45.123Z",
+    "symbols": [
+      {
+        "char": "广",
+        "pinyin": "guǎng",
+        "clickable": true
+      },
+      {
+        "char": "州",
+        "pinyin": "zhōu",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc049",
+    "mandarinWord": "兄弟",
+    "pinyin": "xiōngdi",
+    "meaning": "brothers",
+    "category": "Family",
+    "createdDate": "2026-01-22T14:20:10.567Z",
+    "symbols": [
+      {
+        "char": "兄",
+        "pinyin": "xiōng",
+        "clickable": true
+      },
+      {
+        "char": "弟",
+        "pinyin": "dì",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc050",
+    "mandarinWord": "姐妹",
+    "pinyin": "jiěmei",
+    "meaning": "sisters",
+    "category": "Family",
+    "createdDate": "2026-01-22T16:35:35.890Z",
+    "symbols": [
+      {
+        "char": "姐",
+        "pinyin": "jiě",
+        "clickable": true
+      },
+      {
+        "char": "妹",
+        "pinyin": "mei",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1769781295282_0",
+    "mandarinWord": "旭日",
+    "pinyin": "xù rì",
+    "meaning": "rising sun",
+    "category": "noun",
+    "createdDate": "2026-01-30T13:54:55.282Z",
+    "symbols": [
+      {
+        "char": "旭",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "日",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1769781295283_1",
+    "mandarinWord": "黎明",
+    "pinyin": "lí míng",
+    "meaning": "dawn",
+    "category": "noun",
+    "createdDate": "2026-01-30T13:54:55.283Z",
+    "symbols": [
+      {
+        "char": "黎",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "明",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1769781715634_0",
+    "mandarinWord": "咳嗽",
+    "pinyin": "késòu",
+    "meaning": "to cough",
+    "category": "verb",
+    "createdDate": "2026-01-30T14:01:55.634Z",
+    "symbols": [
+      {
+        "char": "咳",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "嗽",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1769781715634_1",
+    "mandarinWord": "干咳",
+    "pinyin": "gānké",
+    "meaning": "dry cough",
+    "category": "verb",
+    "createdDate": "2026-01-30T14:01:55.634Z",
+    "symbols": [
+      {
+        "char": "干",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "咳",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1769781812383_1",
+    "mandarinWord": "姑娘",
+    "pinyin": "gūniang",
+    "meaning": "girl; young woman",
+    "category": "noun",
+    "createdDate": "2026-01-30T14:03:32.383Z",
+    "symbols": [
+      {
+        "char": "姑",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "娘",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1769781812383_2",
+    "mandarinWord": "新娘",
+    "pinyin": "xīnniáng",
+    "meaning": "bride",
+    "category": "noun",
+    "createdDate": "2026-01-30T14:03:32.383Z",
+    "symbols": [
+      {
+        "char": "新",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "娘",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1769781812383_3",
+    "mandarinWord": "女婿",
+    "pinyin": "nǚxu",
+    "meaning": "son-in-law",
+    "category": "noun",
+    "createdDate": "2026-01-30T14:03:32.383Z",
+    "symbols": [
+      {
+        "char": "女",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "婿",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1769833821164_0",
+    "mandarinWord": "粮廩",
+    "pinyin": "liáng lǐn",
+    "meaning": "grain storehouse",
+    "category": "noun",
+    "createdDate": "2026-01-31T04:30:21.164Z",
+    "symbols": [
+      {
+        "char": "粮",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "廩",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1769833821164_1",
+    "mandarinWord": "廩给",
+    "pinyin": "lǐn jǐ",
+    "meaning": "to provide provisions; to supply food",
+    "category": "noun",
+    "createdDate": "2026-01-31T04:30:21.164Z",
+    "symbols": [
+      {
+        "char": "廩",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "给",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1769833845245_0",
+    "mandarinWord": "捆绑",
+    "pinyin": "kǔnbǎng",
+    "meaning": "to tie up; to bind",
+    "category": "verb",
+    "createdDate": "2026-01-31T04:30:45.245Z",
+    "symbols": [
+      {
+        "char": "捆",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "绑",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1769833845246_1",
+    "mandarinWord": "捆扎",
+    "pinyin": "kǔnzā",
+    "meaning": "to tie up; to bundle",
+    "category": "verb",
+    "createdDate": "2026-01-31T04:30:45.246Z",
+    "symbols": [
+      {
+        "char": "捆",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "扎",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1769833845246_2",
+    "mandarinWord": "捆住",
+    "pinyin": "kǔnzhù",
+    "meaning": "to tie up; to bind",
+    "category": "verb",
+    "createdDate": "2026-01-31T04:30:45.246Z",
+    "symbols": [
+      {
+        "char": "捆",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "住",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1769833970745_0",
+    "mandarinWord": "更加",
+    "pinyin": "gèng jiā",
+    "meaning": "even more",
+    "category": "adverb",
+    "createdDate": "2026-01-31T04:32:50.745Z",
+    "symbols": [
+      {
+        "char": "更",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "加",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1769833970746_1",
+    "mandarinWord": "更新",
+    "pinyin": "gēng xīn",
+    "meaning": "to update, to renew",
+    "category": "adverb",
+    "createdDate": "2026-01-31T04:32:50.746Z",
+    "symbols": [
+      {
+        "char": "更",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "新",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1769833970746_2",
+    "mandarinWord": "更正",
+    "pinyin": "gēng zhèng",
+    "meaning": "to correct",
+    "category": "adverb",
+    "createdDate": "2026-01-31T04:32:50.746Z",
+    "symbols": [
+      {
+        "char": "更",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "正",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1769833970746_3",
+    "mandarinWord": "夜更",
+    "pinyin": "yè gēng",
+    "meaning": "night watch",
+    "category": "adverb",
+    "createdDate": "2026-01-31T04:32:50.746Z",
+    "symbols": [
+      {
+        "char": "夜",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "更",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1769834091294_0",
+    "mandarinWord": "优美",
+    "pinyin": "yōuměi",
+    "meaning": "graceful; beautiful",
+    "category": "adjective",
+    "createdDate": "2026-01-31T04:34:51.294Z",
+    "symbols": [
+      {
+        "char": "优",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "美",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1769834091294_1",
+    "mandarinWord": "浪漫",
+    "pinyin": "làngmàn",
+    "meaning": "romantic",
+    "category": "adjective",
+    "createdDate": "2026-01-31T04:34:51.294Z",
+    "symbols": [
+      {
+        "char": "浪",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "漫",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1769834091294_2",
+    "mandarinWord": "拖延",
+    "pinyin": "tuōyán",
+    "meaning": "to procrastinate; to delay",
+    "category": "adjective",
+    "createdDate": "2026-01-31T04:34:51.294Z",
+    "symbols": [
+      {
+        "char": "拖",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "延",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  }
+]
