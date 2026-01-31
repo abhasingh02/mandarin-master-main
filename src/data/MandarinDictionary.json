@@ -142171,5 +142171,705 @@
       }
     ],
     "edited": true
+  },
+  {
+    "id": "ml2eh9htbwxvx27zw",
+    "index": 2114,
+    "symbol": "钉",
+    "isRadical": false,
+    "pinyin": "dīng",
+    "meaning": "nail, to nail",
+    "radical": "金 (gold, metal)",
+    "category": "noun, verb",
+    "strokeCount": 5,
+    "isSimplified": true,
+    "traditionalForm": "釘",
+    "notes": "The character looks like a nail (the horizontal stroke) driven into metal (the 金 radical).",
+    "created": "2026-01-31T14:21:31.601Z",
+    "tones": [
+      {
+        "word": "丁",
+        "pinyin": "dīng",
+        "meaning": "a surname; fourth heavenly stem; square"
+      },
+      {
+        "word": "盯",
+        "pinyin": "dīng",
+        "meaning": "to stare at"
+      },
+      {
+        "word": "叮",
+        "pinyin": "dīng",
+        "meaning": "to sting; to bite (insect); sound of a bell"
+      }
+    ],
+    "examples": [
+      {
+        "word": "钉子",
+        "pinyin": "dīngzi",
+        "meaning": "nail"
+      },
+      {
+        "word": "图钉",
+        "pinyin": "túdīng",
+        "meaning": "thumbtack"
+      },
+      {
+        "word": "钉住",
+        "pinyin": "dīngzhù",
+        "meaning": "to nail down; to fixate"
+      },
+      {
+        "word": "敲钉子",
+        "pinyin": "qiāodīngzi",
+        "meaning": "to hammer a nail"
+      }
+    ],
+    "similars": [
+      {
+        "word": "金",
+        "pinyin": "jīn",
+        "meaning": "gold, metal"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml2j5ur569scqhlze",
+    "index": 2114,
+    "symbol": "佔",
+    "isRadical": false,
+    "pinyin": "zhàn",
+    "meaning": "to occupy, to hold, to take up",
+    "radical": "广 (guǎng) - shelter, house, wide",
+    "category": "verb",
+    "strokeCount": 7,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '佔' depicts a person (the top part resembles a person standing) under a roof (the '广' radical), suggesting the idea of occupying or taking up space within a dwelling.",
+    "created": "2026-01-31T16:32:37.362Z",
+    "tones": [
+      {
+        "word": "站",
+        "pinyin": "zhàn",
+        "meaning": "to stand; station"
+      },
+      {
+        "word": "战",
+        "pinyin": "zhàn",
+        "meaning": "war, battle"
+      },
+      {
+        "word": "占",
+        "pinyin": "zhān",
+        "meaning": "to tell fortunes, to divine"
+      }
+    ],
+    "examples": [
+      {
+        "word": "占领",
+        "pinyin": "zhànlǐng",
+        "meaning": "to occupy, to capture"
+      },
+      {
+        "word": "占据",
+        "pinyin": "zhànjù",
+        "meaning": "to occupy, to seize"
+      },
+      {
+        "word": "占有",
+        "pinyin": "zhànyǒu",
+        "meaning": "to possess, to own"
+      },
+      {
+        "word": "占用",
+        "pinyin": "zhànyòng",
+        "meaning": "to take up (time or space)"
+      }
+    ],
+    "similars": [
+      {
+        "word": "店",
+        "pinyin": "diàn",
+        "meaning": "shop, store"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml2jd2dh12ywmpunn",
+    "index": 2115,
+    "symbol": "機",
+    "isRadical": false,
+    "pinyin": "jī",
+    "meaning": "machine, opportunity, crucial",
+    "radical": "木 (mù) - tree, wood. This radical often relates to things made from wood or natural elements.",
+    "category": "noun",
+    "strokeCount": 16,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '機' is composed of '木' (wood) and '几' (a low table or stool). Historically, early machines were often made of wood. The character also signifies 'opportunity' or 'crucial moment', perhaps implying a turning point or a critical juncture, like a well-timed action.",
+    "created": "2026-01-31T16:38:13.829Z",
+    "tones": [
+      {
+        "word": "基",
+        "pinyin": "jī",
+        "meaning": "base, foundation"
+      },
+      {
+        "word": "積",
+        "pinyin": "jī",
+        "meaning": "to accumulate, to store"
+      },
+      {
+        "word": "擊",
+        "pinyin": "jī",
+        "meaning": "to strike, to hit"
+      },
+      {
+        "word": "危機",
+        "pinyin": "wēijī",
+        "meaning": "crisis"
+      }
+    ],
+    "examples": [
+      {
+        "word": "飛機",
+        "pinyin": "fēijī",
+        "meaning": "airplane"
+      },
+      {
+        "word": "手機",
+        "pinyin": "shǒujī",
+        "meaning": "mobile phone"
+      },
+      {
+        "word": "機會",
+        "pinyin": "jīhuì",
+        "meaning": "opportunity, chance"
+      },
+      {
+        "word": "機械",
+        "pinyin": "jīxiè",
+        "meaning": "machine, machinery"
+      },
+      {
+        "word": "隨機",
+        "pinyin": "suíjī",
+        "meaning": "random, by chance"
+      }
+    ],
+    "similars": [
+      {
+        "word": "幾",
+        "pinyin": "jǐ",
+        "meaning": "how many, a few"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml2lpwejdr3761rgr",
+    "index": 2115,
+    "symbol": "幾",
+    "isRadical": false,
+    "pinyin": "jǐ",
+    "meaning": "how many; a few; some",
+    "radical": "又 (yòu) - again, right hand",
+    "category": "pronoun/adverb",
+    "strokeCount": 12,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '幾' is composed of '又' (again, right hand) and '川' (river). Think of 'a few' rivers, or counting 'again and again' on your fingers (right hand).",
+    "created": "2026-01-31T17:44:11.851Z",
+    "tones": [
+      {
+        "word": "几",
+        "pinyin": "jī",
+        "meaning": "small table; desk"
+      },
+      {
+        "word": "己",
+        "pinyin": "jǐ",
+        "meaning": "self; oneself"
+      },
+      {
+        "word": "杞",
+        "pinyin": "qǐ",
+        "meaning": "a type of tree; ancient state"
+      }
+    ],
+    "examples": [
+      {
+        "word": "幾何",
+        "pinyin": "jǐhé",
+        "meaning": "geometry"
+      },
+      {
+        "word": "幾天",
+        "pinyin": "jǐ tiān",
+        "meaning": "a few days"
+      },
+      {
+        "word": "幾次",
+        "pinyin": "jǐ cì",
+        "meaning": "several times"
+      }
+    ],
+    "similars": [
+      {
+        "word": "已",
+        "pinyin": "yǐ",
+        "meaning": "already; stop"
+      },
+      {
+        "word": "己",
+        "pinyin": "jǐ",
+        "meaning": "self"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml2ltu70on43lptty",
+    "index": 2116,
+    "symbol": "擊",
+    "isRadical": false,
+    "pinyin": "jī",
+    "meaning": "to strike, to hit, to attack",
+    "radical": "手 (shǒu) - hand",
+    "category": "verb",
+    "strokeCount": 13,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts a hand (手) striking something, often visualized as a hand holding a weapon or striking a drum.",
+    "created": "2026-01-31T17:47:15.612Z",
+    "tones": [
+      {
+        "word": "基",
+        "pinyin": "jī",
+        "meaning": "base, foundation"
+      },
+      {
+        "word": "積",
+        "pinyin": "jī",
+        "meaning": "to accumulate, to store"
+      },
+      {
+        "word": "機",
+        "pinyin": "jī",
+        "meaning": "machine, opportunity"
+      },
+      {
+        "word": "雞",
+        "pinyin": "jī",
+        "meaning": "chicken"
+      },
+      {
+        "word": "嫉",
+        "pinyin": "jí",
+        "meaning": "to be jealous, to envy"
+      },
+      {
+        "word": "級",
+        "pinyin": "jí",
+        "meaning": "level, grade"
+      },
+      {
+        "word": "極",
+        "pinyin": "jí",
+        "meaning": "extreme, pole"
+      }
+    ],
+    "examples": [
+      {
+        "word": "攻擊",
+        "pinyin": "gōng jī",
+        "meaning": "to attack"
+      },
+      {
+        "word": "打擊",
+        "pinyin": "dǎ jī",
+        "meaning": "to strike, to hit; to combat (e.g., crime)"
+      },
+      {
+        "word": "擊敗",
+        "pinyin": "jī bài",
+        "meaning": "to defeat"
+      },
+      {
+        "word": "反擊",
+        "pinyin": "fǎn jī",
+        "meaning": "to counterattack"
+      }
+    ],
+    "similars": [
+      {
+        "word": "戊",
+        "pinyin": "wù",
+        "meaning": "fifth of the ten Heavenly Stems"
+      },
+      {
+        "word": "戌",
+        "pinyin": "xū",
+        "meaning": "sixth of the ten Heavenly Stems"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml2m03eub8pzzvq18",
+    "index": 2116,
+    "symbol": "敗",
+    "isRadical": false,
+    "pinyin": "bài",
+    "meaning": "to be defeated, to lose, to fail",
+    "radical": " ⻊ (bèi) - foot, leg. In this context, it implies a stumbling or falling, leading to defeat.",
+    "category": "verb",
+    "strokeCount": 10,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts a person (represented by the top part) falling over their own feet (the radical ⻊), signifying defeat or failure.",
+    "created": "2026-01-31T17:52:07.494Z",
+    "tones": [
+      {
+        "word": "拜",
+        "pinyin": "bài",
+        "meaning": "to pay respects, to worship"
+      },
+      {
+        "word": "百",
+        "pinyin": "bǎi",
+        "meaning": "hundred"
+      },
+      {
+        "word": "摆",
+        "pinyin": "bǎi",
+        "meaning": "to put, to place, to arrange"
+      },
+      {
+        "word": "败",
+        "pinyin": "bài",
+        "meaning": "to be defeated, to lose, to fail"
+      }
+    ],
+    "examples": [
+      {
+        "word": "失败",
+        "pinyin": "shībài",
+        "meaning": "failure, defeat"
+      },
+      {
+        "word": "战败",
+        "pinyin": "zhànbài",
+        "meaning": "to be defeated in battle"
+      },
+      {
+        "word": "惨败",
+        "pinyin": "cǎnbài",
+        "meaning": "crushing defeat"
+      }
+    ],
+    "similars": [
+      {
+        "word": "房",
+        "pinyin": "fáng",
+        "meaning": "house, room"
+      },
+      {
+        "word": "父",
+        "pinyin": "fù",
+        "meaning": "father"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml2m7hl4pum34wr6p",
+    "index": 2117,
+    "symbol": "會",
+    "isRadical": false,
+    "pinyin": "huì",
+    "meaning": "to be able to; can; will; to meet; to gather",
+    "radical": "會 (huì - to meet, gather)",
+    "category": "verb",
+    "strokeCount": 13,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '會' depicts a person (人) inside a building (曰), suggesting a meeting or gathering. The top part resembles a 'cloud' or 'lid', hinting at something being covered or contained within, like a meeting.",
+    "created": "2026-01-31T17:57:52.456Z",
+    "tones": [
+      {
+        "word": "會",
+        "pinyin": "huì",
+        "meaning": "to be able to; can; will; to meet; to gather"
+      },
+      {
+        "word": "繪",
+        "pinyin": "huì",
+        "meaning": "to draw; to paint"
+      },
+      {
+        "word": "匯",
+        "pinyin": "huì",
+        "meaning": "to converge; to gather; to remit"
+      },
+      {
+        "word": "賄",
+        "pinyin": "huì",
+        "meaning": "bribe"
+      },
+      {
+        "word": "慧",
+        "pinyin": "huì",
+        "meaning": "intelligent; wise"
+      },
+      {
+        "word": "晦",
+        "pinyin": "huì",
+        "meaning": "dark; obscure; end of the lunar month"
+      }
+    ],
+    "examples": [
+      {
+        "word": "開會",
+        "pinyin": "kāi huì",
+        "meaning": "to have a meeting"
+      },
+      {
+        "word": "學會",
+        "pinyin": "xué huì",
+        "meaning": "to learn; to master"
+      },
+      {
+        "word": "機會",
+        "pinyin": "jī huì",
+        "meaning": "opportunity; chance"
+      },
+      {
+        "word": "將會",
+        "pinyin": "jiāng huì",
+        "meaning": "will; shall"
+      },
+      {
+        "word": "體會",
+        "pinyin": "tǐ huì",
+        "meaning": "to understand; to realize"
+      }
+    ],
+    "similars": [
+      {
+        "word": "曾",
+        "pinyin": "céng",
+        "meaning": "once; already"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml2m9jhwye2iuxkex",
+    "index": 2117,
+    "symbol": "將",
+    "isRadical": false,
+    "pinyin": "jiāng",
+    "meaning": "will, shall, about to, future, commander, general, important, principal",
+    "radical": "寸 (cùn) - inch, short measure",
+    "category": "auxiliary verb, noun",
+    "strokeCount": 12,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '將' depicts a hand (小) holding a tool (爿) to cut or divide something. It often signifies an action that is about to happen or a future event. Think of a general (將) preparing to divide his troops for an upcoming battle.",
+    "created": "2026-01-31T17:59:28.244Z",
+    "tones": [
+      {
+        "word": "江",
+        "pinyin": "jiāng",
+        "meaning": "river"
+      },
+      {
+        "word": "僵",
+        "pinyin": "jiāng",
+        "meaning": "stiff, rigid, freeze"
+      },
+      {
+        "word": "薑",
+        "pinyin": "jiāng",
+        "meaning": "ginger"
+      },
+      {
+        "word": "降",
+        "pinyin": "jiàng",
+        "meaning": "descend, fall, surrender"
+      },
+      {
+        "word": "獎",
+        "pinyin": "jiǎng",
+        "meaning": "prize, reward"
+      }
+    ],
+    "examples": [
+      {
+        "word": "將來",
+        "pinyin": "jiāng lái",
+        "meaning": "future"
+      },
+      {
+        "word": "將軍",
+        "pinyin": "jiāng jūn",
+        "meaning": "general"
+      },
+      {
+        "word": "將要",
+        "pinyin": "jiāng yào",
+        "meaning": "will, about to"
+      },
+      {
+        "word": "將就",
+        "pinyin": "jiāng jiù",
+        "meaning": "to make do, to accept something unsatisfactory"
+      }
+    ],
+    "similars": [
+      {
+        "word": "尚",
+        "pinyin": "shàng",
+        "meaning": "still, yet, to value, to esteem"
+      },
+      {
+        "word": "尖",
+        "pinyin": "jiān",
+        "meaning": "sharp, pointed"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml2mks1dz7tlpv5u5",
+    "index": 2118,
+    "symbol": "匯",
+    "isRadical": false,
+    "pinyin": "huì",
+    "meaning": "to converge; to gather; to collect; to pay (money)",
+    "radical": "水 (shuǐ) - water",
+    "category": "verb",
+    "strokeCount": 11,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '匯' depicts water (left side) flowing together into a larger body (right side), symbolizing convergence or gathering.",
+    "created": "2026-01-31T18:08:12.529Z",
+    "tones": [
+      {
+        "word": "會",
+        "pinyin": "huì",
+        "meaning": "can; to be able to; will; to meet; meeting"
+      },
+      {
+        "word": "繪",
+        "pinyin": "huì",
+        "meaning": "to draw; to paint"
+      },
+      {
+        "word": "賄",
+        "pinyin": "huì",
+        "meaning": "to bribe"
+      },
+      {
+        "word": "慧",
+        "pinyin": "huì",
+        "meaning": "intelligent; clever"
+      },
+      {
+        "word": "諱",
+        "pinyin": "huì",
+        "meaning": "taboo; to avoid (mentioning a name)"
+      }
+    ],
+    "examples": [
+      {
+        "word": "匯款",
+        "pinyin": "huìkuǎn",
+        "meaning": "to remit money; remittance"
+      },
+      {
+        "word": "匯率",
+        "pinyin": "huìlǜ",
+        "meaning": "exchange rate"
+      },
+      {
+        "word": "匯合",
+        "pinyin": "huìhé",
+        "meaning": "to converge; to join up"
+      }
+    ],
+    "similars": [
+      {
+        "word": "會",
+        "pinyin": "huì",
+        "meaning": "can; to be able to; will; to meet; meeting"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml2msn50k0clzb4oq",
+    "index": 2118,
+    "symbol": "欣",
+    "isRadical": false,
+    "pinyin": "xīn",
+    "meaning": "happy, joyous, delighted",
+    "radical": "欠 (qiàn) - lacking, yawning",
+    "category": "adjective",
+    "strokeCount": 8,
+    "isSimplified": true,
+    "traditionalForm": "欣",
+    "notes": "The character '欣' is composed of '欠' (lacking, yawning) and '斤' (a unit of weight, axe). Imagine yawning because you're so happy and relaxed, or perhaps the 'axe' of worry has been lifted, leaving you feeling light and joyous.",
+    "created": "2026-01-31T18:14:19.428Z",
+    "tones": [
+      {
+        "word": "心",
+        "pinyin": "xīn",
+        "meaning": "heart, mind"
+      },
+      {
+        "word": "新",
+        "pinyin": "xīn",
+        "meaning": "new, fresh"
+      },
+      {
+        "word": "信",
+        "pinyin": "xìn",
+        "meaning": "letter, trust, believe"
+      }
+    ],
+    "examples": [
+      {
+        "word": "欣赏",
+        "pinyin": "xīn shǎng",
+        "meaning": "to appreciate, to enjoy"
+      },
+      {
+        "word": "欣喜",
+        "pinyin": "xīn xǐ",
+        "meaning": "joyful, happy"
+      },
+      {
+        "word": "欢欣",
+        "pinyin": "huān xīn",
+        "meaning": "joyful, happy"
+      },
+      {
+        "word": "欣慰",
+        "pinyin": "xīn wèi",
+        "meaning": "gratified, relieved"
+      }
+    ],
+    "similars": [
+      {
+        "word": "欠",
+        "pinyin": "qiàn",
+        "meaning": "to yawn, to lack"
+      }
+    ],
+    "edited": true
   }
 ]
