@@ -134629,5 +134629,7547 @@
       }
     ],
     "edited": true
+  },
+  {
+    "id": "ml2cb0t1ymbgojouc",
+    "index": 2053,
+    "symbol": "朝",
+    "isRadical": false,
+    "pinyin": "cháo",
+    "meaning": "morning; dynasty; to face towards; to greet",
+    "radical": "月 (yuè) - moon",
+    "category": "noun, verb",
+    "strokeCount": 12,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '朝' depicts the sun rising over the horizon, symbolizing the morning. The '月' (moon) radical here represents the passage of time, and the '十' (ten) component can be thought of as representing a full day or a significant period.",
+    "created": "2026-01-31T13:20:41.173Z",
+    "tones": [
+      {
+        "word": "潮",
+        "pinyin": "cháo",
+        "meaning": "tide;潮湿 (cháoshī) - damp"
+      },
+      {
+        "word": "巢",
+        "pinyin": "cháo",
+        "meaning": "nest"
+      },
+      {
+        "word": "超",
+        "pinyin": "chāo",
+        "meaning": "to surpass; to exceed"
+      },
+      {
+        "word": "嘲",
+        "pinyin": "cháo",
+        "meaning": "to mock; to ridicule"
+      }
+    ],
+    "examples": [
+      {
+        "word": "朝代",
+        "pinyin": "cháodài",
+        "meaning": "dynasty"
+      },
+      {
+        "word": "早上",
+        "pinyin": "zǎoshang",
+        "meaning": "morning"
+      },
+      {
+        "word": "朝向",
+        "pinyin": "cháoxiàng",
+        "meaning": "to face towards"
+      },
+      {
+        "word": "朝见",
+        "pinyin": "cháojiàn",
+        "meaning": "to have an audience with (a ruler)"
+      }
+    ],
+    "similars": [
+      {
+        "word": "朝",
+        "pinyin": "zhāo",
+        "meaning": "morning (used in specific contexts like '今朝 - jinchao - this morning')"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml2cc37hdn7vga7oh",
+    "index": 2054,
+    "symbol": "朦",
+    "isRadical": false,
+    "pinyin": "méng",
+    "meaning": "dim; obscure; hazy",
+    "radical": "月 (moon)",
+    "category": "adjective",
+    "strokeCount": 16,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '朦' combines the 'moon' radical (月) with '工' (work/labor). Imagine the moon being obscured or hazy, as if its light is 'working' to get through the clouds, making things dim and obscure.",
+    "created": "2026-01-31T13:21:30.941Z",
+    "tones": [
+      {
+        "word": "蒙",
+        "pinyin": "méng",
+        "meaning": "to cover; to conceal; to cheat; ignorant"
+      },
+      {
+        "word": "萌",
+        "pinyin": "méng",
+        "meaning": "to sprout; to bud; beginning"
+      },
+      {
+        "word": "氓",
+        "pinyin": "méng",
+        "meaning": "common people; a man (archaic); to leave (archaic)"
+      },
+      {
+        "word": "懵",
+        "pinyin": "měng",
+        "meaning": "confused; muddled"
+      }
+    ],
+    "examples": [
+      {
+        "word": "朦胧",
+        "pinyin": "ménglóng",
+        "meaning": "hazy; dim; indistinct"
+      }
+    ],
+    "similars": [
+      {
+        "word": "蒙",
+        "pinyin": "méng",
+        "meaning": "to cover; to conceal; to cheat; ignorant"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml2cc96n5h23aqipq",
+    "index": 2054,
+    "symbol": "末",
+    "isRadical": false,
+    "pinyin": "mò",
+    "meaning": "end, tip, extremity, final part, not yet",
+    "radical": "末 (mò) - meaning 'tip' or 'end', often associated with the top of a tree or the end of something.",
+    "category": "noun, adjective",
+    "strokeCount": 5,
+    "isSimplified": true,
+    "traditionalForm": "末",
+    "notes": "Think of the character '末' as a tree ('木') with a horizontal stroke on top, signifying the very top or end of the tree.",
+    "created": "2026-01-31T13:21:38.687Z",
+    "tones": [
+      {
+        "word": "末",
+        "pinyin": "mò",
+        "meaning": "end, tip, final part"
+      },
+      {
+        "word": "莫",
+        "pinyin": "mò",
+        "meaning": "do not, not"
+      },
+      {
+        "word": "陌",
+        "pinyin": "mò",
+        "meaning": "path between fields, stranger"
+      }
+    ],
+    "examples": [
+      {
+        "word": "周末",
+        "pinyin": "zhōumò",
+        "meaning": "weekend"
+      },
+      {
+        "word": "期末",
+        "pinyin": "qīmò",
+        "meaning": "end of term/semester"
+      },
+      {
+        "word": "末日",
+        "pinyin": "mòrì",
+        "meaning": "doomsday, the end of the world"
+      },
+      {
+        "word": "粉末",
+        "pinyin": "fěnmò",
+        "meaning": "powder, dust"
+      }
+    ],
+    "similars": [
+      {
+        "word": "未",
+        "pinyin": "wèi",
+        "meaning": "not yet, have not"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml2ccey58duxc9s4c",
+    "index": 2055,
+    "symbol": "朴",
+    "isRadical": false,
+    "pinyin": "pǔ",
+    "meaning": "simple, uncomplicated, honest",
+    "radical": "木 (mù) - tree, wood",
+    "category": "adjective",
+    "strokeCount": 5,
+    "isSimplified": true,
+    "traditionalForm": "樸",
+    "notes": "The character '朴' is composed of '木' (tree) and '卜' (divination). Imagine a simple, unadorned tree, representing simplicity and honesty.",
+    "created": "2026-01-31T13:21:46.157Z",
+    "tones": [
+      {
+        "word": "普",
+        "pinyin": "pǔ",
+        "meaning": "general, universal"
+      },
+      {
+        "word": "铺",
+        "pinyin": "pū",
+        "meaning": "to spread, to pave; shop"
+      },
+      {
+        "word": "葡",
+        "pinyin": "pú",
+        "meaning": "grape"
+      }
+    ],
+    "examples": [
+      {
+        "word": "朴素",
+        "pinyin": "pǔsù",
+        "meaning": "simple, unadorned"
+      },
+      {
+        "word": "淳朴",
+        "pinyin": "chúnpǔ",
+        "meaning": "honest, simple, pure"
+      }
+    ],
+    "similars": [
+      {
+        "word": "束",
+        "pinyin": "shù",
+        "meaning": "to tie, to bind; bundle"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml2ccjlds0cepm9ma",
+    "index": 2055,
+    "symbol": "朵",
+    "isRadical": false,
+    "pinyin": "duǒ",
+    "meaning": "flower; to bloom; to blossom; classifier for flowers, clouds, ears, etc.",
+    "radical": "木 (mù) - tree, wood. In this context, it relates to the growth of flowers from trees.",
+    "category": "classifier, noun",
+    "strokeCount": 6,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "Imagine a flower (朵) opening up from a tree branch (木). The shape resembles a flower or an ear.",
+    "created": "2026-01-31T13:21:52.177Z",
+    "tones": [
+      {
+        "word": "多",
+        "pinyin": "duō",
+        "meaning": "many, much"
+      },
+      {
+        "word": "惰",
+        "pinyin": "duò",
+        "meaning": "lazy"
+      }
+    ],
+    "examples": [
+      {
+        "word": "花朵",
+        "pinyin": "huāduǒ",
+        "meaning": "flower"
+      },
+      {
+        "word": "云朵",
+        "pinyin": "yúnduǒ",
+        "meaning": "cloud"
+      },
+      {
+        "word": "耳朵",
+        "pinyin": "ěrduo",
+        "meaning": "ear"
+      }
+    ],
+    "similars": [
+      {
+        "word": "加",
+        "pinyin": "jiā",
+        "meaning": "to add"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml2ccoqlf7zdtqnlp",
+    "index": 2056,
+    "symbol": "朽",
+    "isRadical": false,
+    "pinyin": "xiu3",
+    "meaning": "rotten, decayed, withered",
+    "radical": "木 (mù) - tree, wood",
+    "category": "adjective",
+    "strokeCount": 7,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '朽' depicts a tree (木) that is decaying. Imagine the wood is being eaten away, leading to its decay.",
+    "created": "2026-01-31T13:21:58.845Z",
+    "tones": [
+      {
+        "word": "秀",
+        "pinyin": "xiu4",
+        "meaning": "elegant, graceful, beautiful"
+      },
+      {
+        "word": "休",
+        "pinyin": "xiu1",
+        "meaning": "rest, stop, cease"
+      },
+      {
+        "word": "修",
+        "pinyin": "xiu1",
+        "meaning": "repair, cultivate, study"
+      },
+      {
+        "word": "嗅",
+        "pinyin": "xiu4",
+        "meaning": "to smell"
+      }
+    ],
+    "examples": [
+      {
+        "word": "腐朽",
+        "pinyin": "fuxiu3",
+        "meaning": "rotten, decayed"
+      },
+      {
+        "word": "朽木",
+        "pinyin": "xiuxiu3",
+        "meaning": "rotten wood; (fig.) useless person"
+      }
+    ],
+    "similars": [
+      {
+        "word": "沐",
+        "pinyin": "mu4",
+        "meaning": "bathe, cleanse"
+      },
+      {
+        "word": "父",
+        "pinyin": "fu4",
+        "meaning": "father"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml2cctvqjfa183nm7",
+    "index": 2056,
+    "symbol": "杂",
+    "isRadical": false,
+    "pinyin": "zá",
+    "meaning": "miscellaneous; mixed; various; sundry; to mix",
+    "radical": "隹 (zhuī) - bird; short; Taiwan",
+    "category": "adjective, verb",
+    "strokeCount": 11,
+    "isSimplified": true,
+    "traditionalForm": "雜",
+    "notes": "The character '杂' is composed of '集' (jí - gather) on top and '隹' (zhuī - bird) on the bottom. Imagine birds gathering together, creating a mixed or miscellaneous group.",
+    "created": "2026-01-31T13:22:05.510Z",
+    "tones": [
+      {
+        "word": "砸",
+        "pinyin": "zá",
+        "meaning": "to smash; to pound"
+      },
+      {
+        "word": "咱",
+        "pinyin": "zán",
+        "meaning": "we; us"
+      },
+      {
+        "word": "攒",
+        "pinyin": "zǎn",
+        "meaning": "to save up; to accumulate"
+      }
+    ],
+    "examples": [
+      {
+        "word": "杂货",
+        "pinyin": "záhuò",
+        "meaning": "groceries; miscellaneous goods"
+      },
+      {
+        "word": "杂技",
+        "pinyin": "zá jì",
+        "meaning": "acrobatics; circus"
+      },
+      {
+        "word": "复杂",
+        "pinyin": "fùzá",
+        "meaning": "complicated; complex"
+      },
+      {
+        "word": "夹杂",
+        "pinyin": "jiāzá",
+        "meaning": "to mix with; to be mingled with"
+      }
+    ],
+    "similars": [
+      {
+        "word": "集",
+        "pinyin": "jí",
+        "meaning": "to gather; to collect; market"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml2cdw4usq91a261m",
+    "index": 2057,
+    "symbol": "咱",
+    "isRadical": false,
+    "pinyin": "zán",
+    "meaning": "we, us (exclusive)",
+    "radical": "口 (mouth)",
+    "category": "pronoun",
+    "strokeCount": 8,
+    "isSimplified": true,
+    "traditionalForm": "咱們",
+    "notes": "The 'mouth' radical (口) suggests this is a word related to speaking or communication. '咱' is often used in informal contexts to mean 'we' or 'us', specifically excluding the person being spoken to.",
+    "created": "2026-01-31T13:22:55.086Z",
+    "tones": [
+      {
+        "word": "攒",
+        "pinyin": "zǎn",
+        "meaning": "to gather, to accumulate"
+      },
+      {
+        "word": "灿",
+        "pinyin": "càn",
+        "meaning": "bright, brilliant"
+      },
+      {
+        "word": "餐",
+        "pinyin": "cān",
+        "meaning": "meal, to eat"
+      }
+    ],
+    "examples": [
+      {
+        "word": "咱们",
+        "pinyin": "zánmen",
+        "meaning": "we, us (inclusive or exclusive, often informal)"
+      },
+      {
+        "word": "咱俩",
+        "pinyin": "zǎn liǎ",
+        "meaning": "the two of us"
+      }
+    ],
+    "similars": [
+      {
+        "word": "山",
+        "pinyin": "shān",
+        "meaning": "mountain"
+      },
+      {
+        "word": "灿",
+        "pinyin": "càn",
+        "meaning": "bright, brilliant"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml2cg492lccgg2gpd",
+    "index": 2057,
+    "symbol": "杖",
+    "isRadical": false,
+    "pinyin": "zhàng",
+    "meaning": "cane, walking stick, staff",
+    "radical": "木 (mù) - wood, tree. Signifies the material the staff is made from.",
+    "category": "noun",
+    "strokeCount": 4,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character looks like a tree (木) with a line through it, representing a staff or walking stick made from wood.",
+    "created": "2026-01-31T13:24:38.918Z",
+    "tones": [
+      {
+        "word": "丈",
+        "pinyin": "zhàng",
+        "meaning": "elder, lord (term of respect); measure (unit of length, 10 chi)"
+      },
+      {
+        "word": "胀",
+        "pinyin": "zhàng",
+        "meaning": "to swell, to bloat"
+      },
+      {
+        "word": "仗",
+        "pinyin": "zhàng",
+        "meaning": "baton, weapon; rely on, depend on"
+      }
+    ],
+    "examples": [
+      {
+        "word": "拐杖",
+        "pinyin": "guǎizhàng",
+        "meaning": "crutch, walking stick"
+      },
+      {
+        "word": "手杖",
+        "pinyin": "shǒuzhàng",
+        "meaning": "walking stick, cane"
+      },
+      {
+        "word": "权杖",
+        "pinyin": "quánzhàng",
+        "meaning": "scepter"
+      }
+    ],
+    "similars": [
+      {
+        "word": "木",
+        "pinyin": "mù",
+        "meaning": "wood, tree"
+      },
+      {
+        "word": "丈",
+        "pinyin": "zhàng",
+        "meaning": "elder, lord"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml2cge9k39ccd5akk",
+    "index": 2058,
+    "symbol": "束",
+    "isRadical": false,
+    "pinyin": "shù",
+    "meaning": "to bind; to tie up; bundle; bunch; classifier for bunches or bundles",
+    "radical": "木 (mù) - tree, wood",
+    "category": "verb, noun, classifier",
+    "strokeCount": 8,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts a bundle of wood tied together. Imagine tying up firewood with a rope.",
+    "created": "2026-01-31T13:24:51.896Z",
+    "tones": [
+      {
+        "word": "束",
+        "pinyin": "shù",
+        "meaning": "to bind; bundle"
+      },
+      {
+        "word": "述",
+        "pinyin": "shù",
+        "meaning": "to state; to narrate"
+      },
+      {
+        "word": "树",
+        "pinyin": "shù",
+        "meaning": "tree"
+      },
+      {
+        "word": "数",
+        "pinyin": "shù",
+        "meaning": "number; to count"
+      }
+    ],
+    "examples": [
+      {
+        "word": "束缚",
+        "pinyin": "shùfù",
+        "meaning": "to bind; to restrain"
+      },
+      {
+        "word": "一束花",
+        "pinyin": "yī shù huā",
+        "meaning": "a bunch of flowers"
+      },
+      {
+        "word": "束之高阁",
+        "pinyin": "shù zhī gāo gé",
+        "meaning": "to shelve; to put aside indefinitely"
+      }
+    ],
+    "similars": [
+      {
+        "word": "隶",
+        "pinyin": "lì",
+        "meaning": "to belong to; subordinate"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml2ciyuiv8hfgqddv",
+    "index": 2059,
+    "symbol": "杜",
+    "isRadical": false,
+    "pinyin": "dù",
+    "meaning": "a surname; to stop, to prevent",
+    "radical": "木 (mù) - tree, wood",
+    "category": "noun, verb",
+    "strokeCount": 6,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '杜' depicts a tree (木) with a crossbar or barrier, suggesting the idea of stopping or preventing something related to wood or trees, like a dam or a fence. It's also a common Chinese surname.",
+    "created": "2026-01-31T13:26:51.882Z",
+    "tones": [
+      {
+        "word": "渡",
+        "pinyin": "dù",
+        "meaning": "to ferry across, to pass"
+      },
+      {
+        "word": "肚",
+        "pinyin": "dù",
+        "meaning": "belly, abdomen"
+      },
+      {
+        "word": "镀",
+        "pinyin": "dù",
+        "meaning": "to plate (with metal)"
+      }
+    ],
+    "examples": [
+      {
+        "word": "杜绝",
+        "pinyin": "dùjué",
+        "meaning": "to put an end to, to stop"
+      },
+      {
+        "word": "杜撰",
+        "pinyin": "dùzhuàn",
+        "meaning": "to fabricate, to make up"
+      }
+    ],
+    "similars": [
+      {
+        "word": "土",
+        "pinyin": "tǔ",
+        "meaning": "earth, soil"
+      },
+      {
+        "word": "缶",
+        "pinyin": "fǒu",
+        "meaning": "earthenware, jar"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml2cj582nqiluh801",
+    "index": 2059,
+    "symbol": "東",
+    "isRadical": false,
+    "pinyin": "dōng",
+    "meaning": "east",
+    "radical": "木 (mù) - tree, wood",
+    "category": "noun",
+    "strokeCount": 8,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "Imagine a tree (木) with the sun rising behind it, indicating the east.",
+    "created": "2026-01-31T13:27:00.146Z",
+    "tones": [
+      {
+        "word": "東",
+        "pinyin": "dōng",
+        "meaning": "east"
+      },
+      {
+        "word": "冬",
+        "pinyin": "dōng",
+        "meaning": "winter"
+      },
+      {
+        "word": "恫",
+        "pinyin": "dòng",
+        "meaning": "to frighten, to scare"
+      }
+    ],
+    "examples": [
+      {
+        "word": "東西",
+        "pinyin": "dōngxi",
+        "meaning": "thing, stuff"
+      },
+      {
+        "word": "東京",
+        "pinyin": "Dōngjīng",
+        "meaning": "Tokyo"
+      },
+      {
+        "word": "東方",
+        "pinyin": "dōngfāng",
+        "meaning": "orient, east"
+      }
+    ],
+    "similars": [
+      {
+        "word": "車",
+        "pinyin": "chē",
+        "meaning": "car, vehicle"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml2cjdr8s5b8l6i1",
+    "index": 2060,
+    "symbol": "杏",
+    "isRadical": false,
+    "pinyin": "xìng",
+    "meaning": "apricot",
+    "radical": "木 (mù) - tree, wood",
+    "category": "noun",
+    "strokeCount": 7,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character looks like a tree (木) with a person (人) standing next to it, perhaps picking fruit.",
+    "created": "2026-01-31T13:27:11.204Z",
+    "tones": [
+      {
+        "word": "幸",
+        "pinyin": "xìng",
+        "meaning": "fortunate, lucky"
+      },
+      {
+        "word": "性",
+        "pinyin": "xìng",
+        "meaning": "nature, character, gender"
+      },
+      {
+        "word": "信",
+        "pinyin": "xìn",
+        "meaning": "letter, trust, believe"
+      },
+      {
+        "word": "兴",
+        "pinyin": "xīng",
+        "meaning": "prosper, flourish"
+      }
+    ],
+    "examples": [
+      {
+        "word": "杏仁",
+        "pinyin": "xìngrén",
+        "meaning": "almond (literally 'apricot kernel')"
+      },
+      {
+        "word": "杏子",
+        "pinyin": "xìngzi",
+        "meaning": "apricot"
+      }
+    ],
+    "similars": [
+      {
+        "word": "呆",
+        "pinyin": "dāi",
+        "meaning": "foolish, blank"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml2cjo5z9pb5a17qu",
+    "index": 2060,
+    "symbol": "呆",
+    "isRadical": false,
+    "pinyin": "dāi",
+    "meaning": "to stay, to remain, dull, foolish",
+    "radical": "口 (mouth)",
+    "category": "verb, adjective",
+    "strokeCount": 7,
+    "isSimplified": true,
+    "traditionalForm": "獃",
+    "notes": "The character '呆' is composed of '口' (mouth) and '木' (tree). Imagine someone standing foolishly with their mouth open, like a tree, unable to move or think.",
+    "created": "2026-01-31T13:27:24.695Z",
+    "tones": [
+      {
+        "word": "呆",
+        "pinyin": "dāi",
+        "meaning": "to stay, to remain; dull, foolish"
+      },
+      {
+        "word": "代",
+        "pinyin": "dài",
+        "meaning": "to replace, to substitute; generation"
+      },
+      {
+        "word": "贷",
+        "pinyin": "dài",
+        "meaning": "to lend, to loan; credit"
+      },
+      {
+        "word": "待",
+        "pinyin": "dài",
+        "meaning": "to wait, to treat"
+      },
+      {
+        "word": "对",
+        "pinyin": "duì",
+        "meaning": "correct, right; to face, to treat"
+      }
+    ],
+    "examples": [
+      {
+        "word": "发呆",
+        "pinyin": "fādāi",
+        "meaning": "to space out, to be in a daze"
+      },
+      {
+        "word": "呆住",
+        "pinyin": "dāizhù",
+        "meaning": "to be stunned, to freeze in shock"
+      },
+      {
+        "word": "呆板",
+        "pinyin": "dāibǎn",
+        "meaning": "rigid, inflexible, dull"
+      }
+    ],
+    "similars": [
+      {
+        "word": "休",
+        "pinyin": "xiū",
+        "meaning": "to rest"
+      },
+      {
+        "word": "体",
+        "pinyin": "tǐ",
+        "meaning": "body"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml2cjws6b6qwjp9uk",
+    "index": 2061,
+    "symbol": "撰",
+    "isRadical": false,
+    "pinyin": "zhuàn",
+    "meaning": "to write, to compose, to compile",
+    "radical": "手 (shǒu) - hand",
+    "category": "verb",
+    "strokeCount": 13,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '撰' depicts a hand (手) holding a writing tool, emphasizing the act of writing or composing.",
+    "created": "2026-01-31T13:27:35.862Z",
+    "tones": [
+      {
+        "word": "传",
+        "pinyin": "chuán",
+        "meaning": "to pass on, to spread"
+      },
+      {
+        "word": "专",
+        "pinyin": "zhuān",
+        "meaning": "special, expert"
+      },
+      {
+        "word": "转",
+        "pinyin": "zhuǎn",
+        "meaning": "to turn, to revolve"
+      },
+      {
+        "word": "转",
+        "pinyin": "zhuàn",
+        "meaning": "to transfer, to rotate"
+      }
+    ],
+    "examples": [
+      {
+        "word": "撰写",
+        "pinyin": "zhuànxiě",
+        "meaning": "to write, to compile"
+      },
+      {
+        "word": "编撰",
+        "pinyin": "biānzhuàn",
+        "meaning": "to compile, to edit"
+      },
+      {
+        "word": "著撰",
+        "pinyin": "zhùzhuàn",
+        "meaning": "to write, to compose (literary)"
+      }
+    ],
+    "similars": [
+      {
+        "word": "撰",
+        "pinyin": "zhuàn",
+        "meaning": "to write, to compose, to compile"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml2ck3o33aawqp4nb",
+    "index": 2061,
+    "symbol": "权",
+    "isRadical": false,
+    "pinyin": "quán",
+    "meaning": "power, authority, right",
+    "radical": "木 (mù) - tree, wood",
+    "category": "noun",
+    "strokeCount": 6,
+    "isSimplified": true,
+    "traditionalForm": "權",
+    "notes": "The character '权' depicts a tree ('木') being weighed on a scale, symbolizing authority and the right to decide.",
+    "created": "2026-01-31T13:27:44.787Z",
+    "tones": [
+      {
+        "word": "全",
+        "pinyin": "quán",
+        "meaning": "whole, entire"
+      },
+      {
+        "word": "泉",
+        "pinyin": "quán",
+        "meaning": "spring, fountain"
+      },
+      {
+        "word": "劝",
+        "pinyin": "quàn",
+        "meaning": "to advise, to persuade"
+      }
+    ],
+    "examples": [
+      {
+        "word": "权力",
+        "pinyin": "quán lì",
+        "meaning": "power, authority"
+      },
+      {
+        "word": "权利",
+        "pinyin": "quán lì",
+        "meaning": "right, privilege"
+      },
+      {
+        "word": "权威",
+        "pinyin": "quán wēi",
+        "meaning": "authority, prestige"
+      },
+      {
+        "word": "治权",
+        "pinyin": "zhì quán",
+        "meaning": "right to govern"
+      }
+    ],
+    "similars": [
+      {
+        "word": "又",
+        "pinyin": "yòu",
+        "meaning": "again, also"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml2ckeujjq3p4vor7",
+    "index": 2062,
+    "symbol": "杞",
+    "isRadical": false,
+    "pinyin": "qǐ",
+    "meaning": "a type of Chinese willow; to worry; to fret",
+    "radical": "木 (mù) - tree, wood",
+    "category": "noun, verb",
+    "strokeCount": 7,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '杞' depicts a tree (木) with a small enclosure or mouth (口) on top, possibly representing a specific type of tree or a place associated with it. The meaning 'to worry' is a semantic extension, perhaps from the idea of being 'entangled' or 'stuck' like branches.",
+    "created": "2026-01-31T13:27:59.275Z",
+    "tones": [
+      {
+        "word": "起",
+        "pinyin": "qǐ",
+        "meaning": "to rise, to get up, to start"
+      },
+      {
+        "word": "乞",
+        "pinyin": "qǐ",
+        "meaning": "to beg"
+      },
+      {
+        "word": "岂",
+        "pinyin": "qǐ",
+        "meaning": "how could it be; why"
+      }
+    ],
+    "examples": [
+      {
+        "word": "杞人忧天",
+        "pinyin": "qǐ rén yōu tiān",
+        "meaning": "the man of Qi worried about the sky (an idiom for groundless fears)"
+      }
+    ],
+    "similars": [
+      {
+        "word": "已",
+        "pinyin": "yǐ",
+        "meaning": "already; stop"
+      },
+      {
+        "word": "己",
+        "pinyin": "jǐ",
+        "meaning": "self; oneself"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml2ckpo5yhoxbfgu5",
+    "index": 2062,
+    "symbol": "杵",
+    "isRadical": false,
+    "pinyin": "chǔ",
+    "meaning": "pestle; to prop up; to support",
+    "radical": "木 (mù) - tree, wood",
+    "category": "verb, noun",
+    "strokeCount": 6,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character looks like a tree (木) with a hand (扌) using it as a pestle to pound something.",
+    "created": "2026-01-31T13:28:13.301Z",
+    "tones": [
+      {
+        "word": "处",
+        "pinyin": "chǔ",
+        "meaning": "place; to handle; to deal with"
+      },
+      {
+        "word": "储",
+        "pinyin": "chǔ",
+        "meaning": "to store; to save; reserve"
+      },
+      {
+        "word": "触",
+        "pinyin": "chù",
+        "meaning": "to touch; to feel; to bump"
+      },
+      {
+        "word": "橱",
+        "pinyin": "chú",
+        "meaning": "cabinet; cupboard"
+      },
+      {
+        "word": "厨",
+        "pinyin": "chú",
+        "meaning": "kitchen"
+      },
+      {
+        "word": "雏",
+        "pinyin": "chú",
+        "meaning": "young bird; chick"
+      },
+      {
+        "word": "躇",
+        "pinyin": "chú",
+        "meaning": "to hesitate; to pace"
+      },
+      {
+        "word": "雏",
+        "pinyin": "chú",
+        "meaning": "young bird; chick"
+      }
+    ],
+    "examples": [
+      {
+        "word": "杵臼",
+        "pinyin": "chǔ jiù",
+        "meaning": "pestle and mortar"
+      },
+      {
+        "word": "支撑",
+        "pinyin": "zhī chēng",
+        "meaning": "to support; to prop up"
+      }
+    ],
+    "similars": [
+      {
+        "word": "予",
+        "pinyin": "yǔ",
+        "meaning": "to give"
+      },
+      {
+        "word": "才",
+        "pinyin": "cái",
+        "meaning": "talent; ability"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml2ckxxc3jp1lfxmc",
+    "index": 2063,
+    "symbol": "松",
+    "isRadical": false,
+    "pinyin": "sōng",
+    "meaning": "pine tree; loose",
+    "radical": "木 (mù) - tree, wood",
+    "category": "noun",
+    "strokeCount": 8,
+    "isSimplified": true,
+    "traditionalForm": "鬆",
+    "notes": "The character '松' is composed of '木' (wood/tree) on the left and '公' (gōng - public, male) on the right. Imagine a public tree or a tree made of wood.",
+    "created": "2026-01-31T13:28:24.000Z",
+    "tones": [
+      {
+        "word": "松",
+        "pinyin": "sōng",
+        "meaning": "pine tree; loose"
+      },
+      {
+        "word": "匆",
+        "pinyin": "cōng",
+        "meaning": "hurried; bustling"
+      },
+      {
+        "word": "葱",
+        "pinyin": "cōng",
+        "meaning": "scallion; green onion"
+      },
+      {
+        "word": "从",
+        "pinyin": "cóng",
+        "meaning": "from; to follow; to obey"
+      },
+      {
+        "word": "丛",
+        "pinyin": "cóng",
+        "meaning": "a cluster; a crowd; a thicket"
+      }
+    ],
+    "examples": [
+      {
+        "word": "松树",
+        "pinyin": "sōngshù",
+        "meaning": "pine tree"
+      },
+      {
+        "word": "放松",
+        "pinyin": "fàngsōng",
+        "meaning": "to relax; to loosen"
+      },
+      {
+        "word": "松懈",
+        "pinyin": "sōngxiè",
+        "meaning": "to slacken; to relax (efforts)"
+      }
+    ],
+    "similars": [
+      {
+        "word": "公",
+        "pinyin": "gōng",
+        "meaning": "public; male"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml2cl336udypdhznc",
+    "index": 2063,
+    "symbol": "极",
+    "isRadical": false,
+    "pinyin": "jí",
+    "meaning": "extreme; highest; utmost; to the greatest extent",
+    "radical": "木 (mù) - tree/wood",
+    "category": "adjective",
+    "strokeCount": 12,
+    "isSimplified": true,
+    "traditionalForm": "極",
+    "notes": "The character '极' depicts a tree ('木') with a pole or support ('及') at the top, symbolizing the highest point or extreme.",
+    "created": "2026-01-31T13:28:30.690Z",
+    "tones": [
+      {
+        "word": "集",
+        "pinyin": "jí",
+        "meaning": "to gather; to collect; collection"
+      },
+      {
+        "word": "急",
+        "pinyin": "jí",
+        "meaning": "urgent; anxious; rapid"
+      },
+      {
+        "word": "级",
+        "pinyin": "jí",
+        "meaning": "level; grade; step"
+      },
+      {
+        "word": "嫉",
+        "pinyin": "jí",
+        "meaning": "to be jealous; to envy"
+      },
+      {
+        "word": "籍",
+        "pinyin": "jí",
+        "meaning": "register; record; book"
+      }
+    ],
+    "examples": [
+      {
+        "word": "极其",
+        "pinyin": "jíqí",
+        "meaning": "extremely"
+      },
+      {
+        "word": "极点",
+        "pinyin": "jídiǎn",
+        "meaning": "extreme point; pole"
+      },
+      {
+        "word": "积极",
+        "pinyin": "jījí",
+        "meaning": "active; positive; enthusiastic"
+      },
+      {
+        "word": "极端",
+        "pinyin": "jíduān",
+        "meaning": "extreme; exceedingly"
+      }
+    ],
+    "similars": [
+      {
+        "word": "及",
+        "pinyin": "jí",
+        "meaning": "to reach; to extend to; and"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml2cl8kmpnfnr6rwa",
+    "index": 2064,
+    "symbol": "构",
+    "isRadical": false,
+    "pinyin": "gòu",
+    "meaning": "to construct, to build, to form, structure, framework",
+    "radical": "木 (mù) - tree, wood",
+    "category": "verb, noun",
+    "strokeCount": 11,
+    "isSimplified": true,
+    "traditionalForm": "構",
+    "notes": "The character '构' is composed of '木' (wood) on the left and '冓' on the right. Think of building a structure (构) using wood (木).",
+    "created": "2026-01-31T13:28:37.798Z",
+    "tones": [
+      {
+        "word": "购",
+        "pinyin": "gòu",
+        "meaning": "to buy, to purchase"
+      },
+      {
+        "word": "垢",
+        "pinyin": "gòu",
+        "meaning": "dirt, filth, obscenity"
+      },
+      {
+        "word": "够",
+        "pinyin": "gòu",
+        "meaning": "enough, sufficient"
+      }
+    ],
+    "examples": [
+      {
+        "word": "构成",
+        "pinyin": "gòuchéng",
+        "meaning": "to constitute, to form"
+      },
+      {
+        "word": "结构",
+        "pinyin": "jiégòu",
+        "meaning": "structure, composition"
+      },
+      {
+        "word": "构造",
+        "pinyin": "gòuzào",
+        "meaning": "to construct, structure"
+      },
+      {
+        "word": "构思",
+        "pinyin": "gòusī",
+        "meaning": "to conceive, to design"
+      }
+    ],
+    "similars": [
+      {
+        "word": "冓",
+        "pinyin": "gòu",
+        "meaning": "interlocking, to join"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml2cle2ptrvwe4tbo",
+    "index": 2064,
+    "symbol": "冓",
+    "isRadical": false,
+    "pinyin": "gou4",
+    "meaning": "to build, to construct",
+    "radical": "几 (jī) - table, low stand",
+    "category": "verb",
+    "strokeCount": 11,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts two '几' (tables) joined together, suggesting the idea of construction or building.",
+    "created": "2026-01-31T13:28:44.929Z",
+    "tones": [
+      {
+        "word": "构",
+        "pinyin": "gou4",
+        "meaning": "to construct, to build; structure"
+      },
+      {
+        "word": "购",
+        "pinyin": "gou4",
+        "meaning": "to buy, to purchase"
+      },
+      {
+        "word": "垢",
+        "pinyin": "gou4",
+        "meaning": "dirt, filth"
+      }
+    ],
+    "examples": [
+      {
+        "word": "冓件",
+        "pinyin": "gòujiàn",
+        "meaning": "building components"
+      },
+      {
+        "word": "冓架",
+        "pinyin": "gòujià",
+        "meaning": "framework, structure"
+      }
+    ],
+    "similars": [
+      {
+        "word": "几",
+        "pinyin": "jī",
+        "meaning": "small table, low stand"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml2cmlh77pn61mmw1",
+    "index": 2065,
+    "symbol": "枉",
+    "isRadical": false,
+    "pinyin": "wǎng",
+    "meaning": "crooked, unjust, wrong, to bend, to turn",
+    "radical": "木 (mù) - tree, wood. This radical often relates to trees, wood, or things made from wood, and can sometimes imply rigidity or a natural form.",
+    "category": "adjective, verb",
+    "strokeCount": 8,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '枉' depicts a tree ('木') that has been bent or distorted. Think of a tree that didn't grow straight, leading to a 'crooked' or 'unjust' outcome.",
+    "created": "2026-01-31T13:29:41.179Z",
+    "tones": [
+      {
+        "word": "网",
+        "pinyin": "wǎng",
+        "meaning": "net"
+      },
+      {
+        "word": "往",
+        "pinyin": "wǎng",
+        "meaning": "to go, to proceed"
+      },
+      {
+        "word": "忘",
+        "pinyin": "wàng",
+        "meaning": "to forget"
+      }
+    ],
+    "examples": [
+      {
+        "word": "枉费",
+        "pinyin": "wǎng fèi",
+        "meaning": "to waste (time, effort)"
+      },
+      {
+        "word": "枉顾",
+        "pinyin": "wǎng gù",
+        "meaning": "to disregard, to ignore (often used in formal contexts)"
+      },
+      {
+        "word": "枉法",
+        "pinyin": "wǎng fǎ",
+        "meaning": "to pervert justice, to act unjustly"
+      }
+    ],
+    "similars": [
+      {
+        "word": "往",
+        "pinyin": "wǎng",
+        "meaning": "to go, to proceed"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml2cn0z6ithw56ttv",
+    "index": 2065,
+    "symbol": "林",
+    "isRadical": false,
+    "pinyin": "lín",
+    "meaning": "forest; woods",
+    "radical": "木 (mù) - tree, wood",
+    "category": "noun",
+    "strokeCount": 8,
+    "isSimplified": true,
+    "traditionalForm": "",
+    "notes": "The character '林' is composed of two '木' (tree) radicals, visually representing a forest.",
+    "created": "2026-01-31T13:30:01.266Z",
+    "tones": [
+      {
+        "word": "临",
+        "pinyin": "lín",
+        "meaning": "to face; to arrive; to be present"
+      },
+      {
+        "word": "琳",
+        "pinyin": "lín",
+        "meaning": "beautiful jade"
+      },
+      {
+        "word": "霖",
+        "pinyin": "lín",
+        "meaning": "continuous rain"
+      }
+    ],
+    "examples": [
+      {
+        "word": "森林",
+        "pinyin": "sēnlín",
+        "meaning": "forest"
+      },
+      {
+        "word": "林业",
+        "pinyin": "línyè",
+        "meaning": "forestry"
+      },
+      {
+        "word": "丛林",
+        "pinyin": "cónglín",
+        "meaning": "jungle"
+      }
+    ],
+    "similars": [
+      {
+        "word": "森",
+        "pinyin": "sēn",
+        "meaning": "forest; dense"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml2cn5z845z7vie9r",
+    "index": 2066,
+    "symbol": "枣",
+    "isRadical": false,
+    "pinyin": "zǎo",
+    "meaning": "date (fruit)",
+    "radical": "木 (mù) - tree, wood",
+    "category": "noun",
+    "strokeCount": 9,
+    "isSimplified": true,
+    "traditionalForm": "棗",
+    "notes": "The character looks like a tree (木) with fruit hanging from it.",
+    "created": "2026-01-31T13:30:07.748Z",
+    "tones": [
+      {
+        "word": "早",
+        "pinyin": "zǎo",
+        "meaning": "early"
+      },
+      {
+        "word": "澡",
+        "pinyin": "zǎo",
+        "meaning": "bathe"
+      }
+    ],
+    "examples": [
+      {
+        "word": "红枣",
+        "pinyin": "hóng zǎo",
+        "meaning": "red date, jujube"
+      },
+      {
+        "word": "枣泥",
+        "pinyin": "zǎo ní",
+        "meaning": "date paste"
+      },
+      {
+        "word": "脆枣",
+        "pinyin": "cuì zǎo",
+        "meaning": "crispy date"
+      }
+    ],
+    "similars": [
+      {
+        "word": "奏",
+        "pinyin": "zòu",
+        "meaning": "play (music), perform"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml2cnasxi51fci1ur",
+    "index": 2066,
+    "symbol": "枫",
+    "isRadical": false,
+    "pinyin": "fēng",
+    "meaning": "maple",
+    "radical": "木 (mù) - tree, wood",
+    "category": "noun",
+    "strokeCount": 8,
+    "isSimplified": true,
+    "traditionalForm": "楓",
+    "notes": "The character '枫' is composed of '木' (tree) and '风' (wind). Imagine a maple tree swaying in the wind.",
+    "created": "2026-01-31T13:30:14.001Z",
+    "tones": [
+      {
+        "word": "风",
+        "pinyin": "fēng",
+        "meaning": "wind"
+      },
+      {
+        "word": "丰",
+        "pinyin": "fēng",
+        "meaning": "abundant, plentiful"
+      },
+      {
+        "word": "峰",
+        "pinyin": "fēng",
+        "meaning": "peak, summit"
+      },
+      {
+        "word": "缝",
+        "pinyin": "féng",
+        "meaning": "seam, to sew"
+      }
+    ],
+    "examples": [
+      {
+        "word": "枫叶",
+        "pinyin": "fēngyè",
+        "meaning": "maple leaf"
+      },
+      {
+        "word": "枫林",
+        "pinyin": "fēnglín",
+        "meaning": "maple forest"
+      }
+    ],
+    "similars": [
+      {
+        "word": "风",
+        "pinyin": "fēng",
+        "meaning": "wind"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml2cnt09bdxu8gy30",
+    "index": 2067,
+    "symbol": "枯",
+    "isRadical": false,
+    "pinyin": "kū",
+    "meaning": "withered; dry",
+    "radical": "木 (mù) - tree, wood",
+    "category": "adjective",
+    "strokeCount": 7,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts a tree (木) that is dying or has lost its leaves, hence 'withered' or 'dry'.",
+    "created": "2026-01-31T13:30:37.593Z",
+    "tones": [
+      {
+        "word": "哭",
+        "pinyin": "kū",
+        "meaning": "to cry"
+      },
+      {
+        "word": "窟",
+        "pinyin": "kū",
+        "meaning": "cave, hole"
+      }
+    ],
+    "examples": [
+      {
+        "word": "枯萎",
+        "pinyin": "kūwěi",
+        "meaning": "withered; shriveled"
+      },
+      {
+        "word": "枯燥",
+        "pinyin": "kūzào",
+        "meaning": "dry and dull; boring"
+      },
+      {
+        "word": "枯竭",
+        "pinyin": "kūjié",
+        "meaning": "dried up; exhausted"
+      }
+    ],
+    "similars": [
+      {
+        "word": "著",
+        "pinyin": "zhù",
+        "meaning": "to wear; to write; evident"
+      },
+      {
+        "word": "未",
+        "pinyin": "wèi",
+        "meaning": "not yet; have not"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml2cnxsvvsfsgw9r8",
+    "index": 2067,
+    "symbol": "柄",
+    "isRadical": false,
+    "pinyin": "bǐng",
+    "meaning": "handle, stem, power, authority",
+    "radical": "木 (mù) - tree, wood",
+    "category": "noun",
+    "strokeCount": 9,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '柄' depicts a tree ('木') with a handle ('又' - hand) attached, signifying the handle of a tool made from wood.",
+    "created": "2026-01-31T13:30:43.807Z",
+    "tones": [
+      {
+        "word": "丙",
+        "pinyin": "bǐng",
+        "meaning": "third of the ten Heavenly Stems; a surname"
+      },
+      {
+        "word": "饼",
+        "pinyin": "bǐng",
+        "meaning": "cake, pancake, cookie"
+      },
+      {
+        "word": "秉",
+        "pinyin": "bǐng",
+        "meaning": "to hold (esp. in both hands); to grasp; to seize; to support; to adopt (a belief); to take charge of"
+      },
+      {
+        "word": "炳",
+        "pinyin": "bǐng",
+        "meaning": "bright; luminous; to light; to illuminate"
+      }
+    ],
+    "examples": [
+      {
+        "word": "把柄",
+        "pinyin": "bǎbǐng",
+        "meaning": "handle; lever; (fig.) handle, grip, evidence, pretext"
+      },
+      {
+        "word": "权柄",
+        "pinyin": "quánbǐng",
+        "meaning": "power and authority"
+      },
+      {
+        "word": "柄状",
+        "pinyin": "bǐngzhuàng",
+        "meaning": "handle-shaped"
+      }
+    ],
+    "similars": [
+      {
+        "word": "木",
+        "pinyin": "mù",
+        "meaning": "tree, wood"
+      },
+      {
+        "word": "又",
+        "pinyin": "yòu",
+        "meaning": "again, and also"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml2co2vjhs0x5oyma",
+    "index": 2068,
+    "symbol": "染",
+    "isRadical": false,
+    "pinyin": "rǎn",
+    "meaning": "to dye; to catch (a disease)",
+    "radical": "水 (water)",
+    "category": "verb",
+    "strokeCount": 7,
+    "isSimplified": true,
+    "traditionalForm": "染",
+    "notes": "The character '染' combines '水' (water) and '先' (first/before). Imagine water being the first thing used to dye fabric, or water carrying a disease.",
+    "created": "2026-01-31T13:30:50.383Z",
+    "tones": [
+      {
+        "word": "染",
+        "pinyin": "rǎn",
+        "meaning": "to dye; to catch (a disease)"
+      },
+      {
+        "word": "冉",
+        "pinyin": "rǎn",
+        "meaning": "slowly; gradually; to add"
+      },
+      {
+        "word": "揽",
+        "pinyin": "lǎn",
+        "meaning": "to grasp; to seize; to pull"
+      }
+    ],
+    "examples": [
+      {
+        "word": "染色",
+        "pinyin": "rǎnsè",
+        "meaning": "to dye; to color"
+      },
+      {
+        "word": "染料",
+        "pinyin": "rǎnliào",
+        "meaning": "dye; pigment"
+      },
+      {
+        "word": "传染",
+        "pinyin": "chuánrǎn",
+        "meaning": "to infect; contagious"
+      }
+    ],
+    "similars": [
+      {
+        "word": "淡",
+        "pinyin": "dàn",
+        "meaning": "light (color); pale; weak"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml2co7fne2s10kyne",
+    "index": 2068,
+    "symbol": "柜",
+    "isRadical": false,
+    "pinyin": "guì",
+    "meaning": "cabinet, cupboard, counter",
+    "radical": "木 (mù) - tree, wood",
+    "category": "noun",
+    "strokeCount": 7,
+    "isSimplified": true,
+    "traditionalForm": "櫃",
+    "notes": "The character combines 'wood' (木) on the left and 'each' (每) on the right. Imagine a wooden cabinet where each shelf holds something.",
+    "created": "2026-01-31T13:30:56.291Z",
+    "tones": [
+      {
+        "word": "桂",
+        "pinyin": "guì",
+        "meaning": "cassia, laurel"
+      },
+      {
+        "word": "贵",
+        "pinyin": "guì",
+        "meaning": "expensive, valuable"
+      },
+      {
+        "word": "跪",
+        "pinyin": "guì",
+        "meaning": "to kneel"
+      }
+    ],
+    "examples": [
+      {
+        "word": "橱柜",
+        "pinyin": "chú guì",
+        "meaning": "cabinet, cupboard"
+      },
+      {
+        "word": "冰箱",
+        "pinyin": "bīng xiāng",
+        "meaning": "refrigerator (literally 'ice box/cabinet')"
+      },
+      {
+        "word": "酒柜",
+        "pinyin": "jiǔ guì",
+        "meaning": "wine cabinet"
+      },
+      {
+        "word": "书柜",
+        "pinyin": "shū guì",
+        "meaning": "bookshelf, bookcase"
+      }
+    ],
+    "similars": [
+      {
+        "word": "每",
+        "pinyin": "měi",
+        "meaning": "each, every"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml2coqh16qqa5r9sk",
+    "index": 2069,
+    "symbol": "查",
+    "isRadical": false,
+    "pinyin": "chá",
+    "meaning": "to investigate, to check, to look up",
+    "radical": "木 (mù) - tree, wood",
+    "category": "verb",
+    "strokeCount": 10,
+    "isSimplified": true,
+    "traditionalForm": "詧",
+    "notes": "The character '查' is composed of '木' (tree/wood) on the left and '且' (a phonetic component) on the right. Imagine checking a list of trees or wood types.",
+    "created": "2026-01-31T13:31:20.965Z",
+    "tones": [
+      {
+        "word": "茶",
+        "pinyin": "chá",
+        "meaning": "tea"
+      },
+      {
+        "word": "察",
+        "pinyin": "chá",
+        "meaning": "to examine, to observe"
+      },
+      {
+        "word": "莝",
+        "pinyin": "chá",
+        "meaning": "to weed"
+      }
+    ],
+    "examples": [
+      {
+        "word": "查字典",
+        "pinyin": "chá zìdiǎn",
+        "meaning": "to look up in a dictionary"
+      },
+      {
+        "word": "检查",
+        "pinyin": "jiǎnchá",
+        "meaning": "to check, to inspect"
+      },
+      {
+        "word": "调查",
+        "pinyin": "diàochá",
+        "meaning": "to investigate"
+      },
+      {
+        "word": "查阅",
+        "pinyin": "cháyùe",
+        "meaning": "to consult, to look up (information)"
+      }
+    ],
+    "similars": [
+      {
+        "word": "茶",
+        "pinyin": "chá",
+        "meaning": "tea"
+      },
+      {
+        "word": "界",
+        "pinyin": "jiè",
+        "meaning": "boundary, scope"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml2covpwfga1sw4wp",
+    "index": 2069,
+    "symbol": "柬",
+    "isRadical": false,
+    "pinyin": "jiān",
+    "meaning": "to deliberate; to plan; to choose; to send for",
+    "radical": "木 (mù) - tree, wood",
+    "category": "verb",
+    "strokeCount": 8,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '柬' is composed of '木' (tree) and '東' (east). Imagine planning or choosing wood from the east.",
+    "created": "2026-01-31T13:31:27.764Z",
+    "tones": [
+      {
+        "word": "监",
+        "pinyin": "jiān",
+        "meaning": "to supervise; to monitor"
+      },
+      {
+        "word": "兼",
+        "pinyin": "jiān",
+        "meaning": "to hold two or more jobs; to combine; also"
+      },
+      {
+        "word": "肩",
+        "pinyin": "jiān",
+        "meaning": "shoulder"
+      },
+      {
+        "word": "尖",
+        "pinyin": "jiān",
+        "meaning": "tip; point; sharp"
+      },
+      {
+        "word": "歼",
+        "pinyin": "jiān",
+        "meaning": "to annihilate; to wipe out"
+      }
+    ],
+    "examples": [
+      {
+        "word": "柬埔寨",
+        "pinyin": "jiǎnpǔzhài",
+        "meaning": "Cambodia"
+      }
+    ],
+    "similars": [
+      {
+        "word": "棟",
+        "pinyin": "dòng",
+        "meaning": "ridgepole; beam (traditional form of 栋)"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml2cp1dsrwxa9e6b4",
+    "index": 2070,
+    "symbol": "兼",
+    "isRadical": false,
+    "pinyin": "jiān",
+    "meaning": "and; also; moreover;兼; to hold (two or more jobs); to possess (multiple qualities)",
+    "radical": "八 (bā) - eight; split; divide",
+    "category": "conjunction, verb",
+    "strokeCount": 10,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '兼' visually combines '八' (eight, split) and '人' (person). Imagine a person holding or managing multiple things (split/divided tasks) simultaneously, hence 'and' or 'to hold two jobs'.",
+    "created": "2026-01-31T13:31:35.104Z",
+    "tones": [
+      {
+        "word": "尖",
+        "pinyin": "jiān",
+        "meaning": "point; tip; sharp"
+      },
+      {
+        "word": "肩",
+        "pinyin": "jiān",
+        "meaning": "shoulder"
+      },
+      {
+        "word": "监",
+        "pinyin": "jiān",
+        "meaning": "to supervise; to oversee"
+      },
+      {
+        "word": "艰",
+        "pinyin": "jiān",
+        "meaning": "difficult; arduous"
+      },
+      {
+        "word": "奸",
+        "pinyin": "jiān",
+        "meaning": "treacherous; traitor; evil"
+      },
+      {
+        "word": "歼",
+        "pinyin": "jiān",
+        "meaning": "to annihilate; to wipe out"
+      },
+      {
+        "word": "溅",
+        "pinyin": "jiàn",
+        "meaning": "to splash; to spatter"
+      }
+    ],
+    "examples": [
+      {
+        "word": "兼职",
+        "pinyin": "jiānzhí",
+        "meaning": "part-time job; to hold a part-time job"
+      },
+      {
+        "word": "兼任",
+        "pinyin": "jiānrèn",
+        "meaning": "to hold concurrently; to serve in a dual capacity"
+      },
+      {
+        "word": "兼顾",
+        "pinyin": "jiāngù",
+        "meaning": "to attend to both; to take care of two things at once"
+      },
+      {
+        "word": "兼而有之",
+        "pinyin": "jiān ér yǒu zhī",
+        "meaning": "to possess both qualities; to have both"
+      }
+    ],
+    "similars": [
+      {
+        "word": "分",
+        "pinyin": "fēn",
+        "meaning": "to divide; to separate"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml2cp6vs8d8h1r0r1",
+    "index": 2070,
+    "symbol": "埔",
+    "isRadical": false,
+    "pinyin": "pū",
+    "meaning": "to spread out, to open, to unfold",
+    "radical": "革 (gé) - leather, skin",
+    "category": "verb",
+    "strokeCount": 10,
+    "isSimplified": true,
+    "traditionalForm": "埔",
+    "notes": "The character '埔' is composed of '革' (leather) and '甫' (fǔ). Imagine spreading out a piece of leather, which relates to the meaning of unfolding or opening.",
+    "created": "2026-01-31T13:31:42.232Z",
+    "tones": [
+      {
+        "word": "铺",
+        "pinyin": "pū",
+        "meaning": "to spread, to pave, shop"
+      },
+      {
+        "word": "仆",
+        "pinyin": "pū",
+        "meaning": "to fall, to trip"
+      },
+      {
+        "word": "葡",
+        "pinyin": "pú",
+        "meaning": "grape"
+      },
+      {
+        "word": "普",
+        "pinyin": "pǔ",
+        "meaning": "general, universal"
+      },
+      {
+        "word": "浦",
+        "pinyin": "pǔ",
+        "meaning": "river bank, place name"
+      }
+    ],
+    "examples": [
+      {
+        "word": "开垦",
+        "pinyin": "kāi kěn",
+        "meaning": "to open up (land) for cultivation"
+      },
+      {
+        "word": "荒埔",
+        "pinyin": "huāng pū",
+        "meaning": "uncultivated land"
+      }
+    ],
+    "similars": [
+      {
+        "word": "甫",
+        "pinyin": "fǔ",
+        "meaning": "just, only, father (archaic)"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml2cptrpkbse9dfpq",
+    "index": 2071,
+    "symbol": "寨",
+    "isRadical": false,
+    "pinyin": "zhài",
+    "meaning": "stockade, fortified village, stronghold",
+    "radical": "木 (mù) - wood, tree. In this context, it suggests the construction of the stockade from wood.",
+    "category": "noun",
+    "strokeCount": 11,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "Think of a '寨' as a wooden fortress, like a stockade. The '木' radical emphasizes its construction from wood, and the '帝' part sounds a bit like 'gate' or 'state', hinting at a fortified place.",
+    "created": "2026-01-31T13:32:11.893Z",
+    "tones": [
+      {
+        "word": "宅",
+        "pinyin": "zhái",
+        "meaning": "residence, house"
+      },
+      {
+        "word": "债",
+        "pinyin": "zhài",
+        "meaning": "debt"
+      },
+      {
+        "word": "载",
+        "pinyin": "zài",
+        "meaning": "to carry, to load, year"
+      }
+    ],
+    "examples": [
+      {
+        "word": "山寨",
+        "pinyin": "shānzhài",
+        "meaning": "mountain stronghold, bandit's lair; also used for 'knockoff' or 'imitation' products"
+      },
+      {
+        "word": "营寨",
+        "pinyin": "yíngzhài",
+        "meaning": "camp, encampment"
+      }
+    ],
+    "similars": [
+      {
+        "word": "帝",
+        "pinyin": "dì",
+        "meaning": "emperor"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml2cs0obd3a7a5irk",
+    "index": 2071,
+    "symbol": "柱",
+    "isRadical": false,
+    "pinyin": "zhù",
+    "meaning": "pillar, column, post",
+    "radical": "木 (mù) - wood, tree",
+    "category": "noun",
+    "strokeCount": 9,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character looks like a pillar (the vertical strokes) made of wood (the radical).",
+    "created": "2026-01-31T13:33:54.155Z",
+    "tones": [
+      {
+        "word": "住",
+        "pinyin": "zhù",
+        "meaning": "to live, to reside"
+      },
+      {
+        "word": "助",
+        "pinyin": "zhù",
+        "meaning": "to help, to assist"
+      },
+      {
+        "word": "注",
+        "pinyin": "zhù",
+        "meaning": "to pour, to inject; to pay attention"
+      },
+      {
+        "word": "祝",
+        "pinyin": "zhù",
+        "meaning": "to wish, to bless"
+      },
+      {
+        "word": "贮",
+        "pinyin": "zhù",
+        "meaning": "to store, to save"
+      }
+    ],
+    "examples": [
+      {
+        "word": "石柱",
+        "pinyin": "shízhù",
+        "meaning": "stone pillar"
+      },
+      {
+        "word": "圆柱",
+        "pinyin": "yuánzhù",
+        "meaning": "cylinder, cylindrical pillar"
+      },
+      {
+        "word": "支柱",
+        "pinyin": "zhīzhù",
+        "meaning": "support, prop, pillar"
+      },
+      {
+        "word": "顶梁柱",
+        "pinyin": "dǐngliángzhù",
+        "meaning": "main pillar, backbone (fig.)"
+      }
+    ],
+    "similars": [
+      {
+        "word": "木",
+        "pinyin": "mù",
+        "meaning": "wood, tree"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml2cs6qs29rul138y",
+    "index": 2072,
+    "symbol": "柳",
+    "isRadical": false,
+    "pinyin": "liǔ",
+    "meaning": "willow",
+    "radical": "木 (mù) - tree, wood",
+    "category": "noun",
+    "strokeCount": 9,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '柳' depicts a tree with drooping branches, visually representing a willow tree.",
+    "created": "2026-01-31T13:34:02.020Z",
+    "tones": [
+      {
+        "word": "溜",
+        "pinyin": "liū",
+        "meaning": "to slip away, to slide"
+      },
+      {
+        "word": "留",
+        "pinyin": "liú",
+        "meaning": "to keep, to stay"
+      },
+      {
+        "word": "流",
+        "pinyin": "liú",
+        "meaning": "to flow"
+      }
+    ],
+    "examples": [
+      {
+        "word": "柳树",
+        "pinyin": "liǔshù",
+        "meaning": "willow tree"
+      },
+      {
+        "word": "垂柳",
+        "pinyin": "chuíliǔ",
+        "meaning": "weeping willow"
+      }
+    ],
+    "similars": [
+      {
+        "word": "卯",
+        "pinyin": "mǎo",
+        "meaning": "eighth earthly branch"
+      },
+      {
+        "word": "印",
+        "pinyin": "yìn",
+        "meaning": "seal, print"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml2csc51j3nhtiemc",
+    "index": 2072,
+    "symbol": "柴",
+    "isRadical": false,
+    "pinyin": "chái",
+    "meaning": "firewood, kindling",
+    "radical": "木 (mù) - tree, wood",
+    "category": "noun",
+    "strokeCount": 8,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character looks like a tree (木) with branches or firewood stacked on top.",
+    "created": "2026-01-31T13:34:09.013Z",
+    "tones": [
+      {
+        "word": "差",
+        "pinyin": "chā",
+        "meaning": "difference, error"
+      },
+      {
+        "word": "差",
+        "pinyin": "chà",
+        "meaning": "lack, poor, bad"
+      },
+      {
+        "word": "差",
+        "pinyin": "chāi",
+        "meaning": "send, dispatch"
+      },
+      {
+        "word": "宅",
+        "pinyin": "zhái",
+        "meaning": "residence, house"
+      }
+    ],
+    "examples": [
+      {
+        "word": "柴油",
+        "pinyin": "cháiyóu",
+        "meaning": "diesel fuel"
+      },
+      {
+        "word": "柴火",
+        "pinyin": "cháihuǒ",
+        "meaning": "firewood"
+      }
+    ],
+    "similars": [
+      {
+        "word": "未",
+        "pinyin": "wèi",
+        "meaning": "not yet, have not"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml2ctbu0v1bo58ou7",
+    "index": 2073,
+    "symbol": "栅",
+    "isRadical": false,
+    "pinyin": "zhà",
+    "meaning": "fence; railing; grate",
+    "radical": "木 (mù) - tree, wood",
+    "category": "noun",
+    "strokeCount": 11,
+    "isSimplified": true,
+    "traditionalForm": "柵",
+    "notes": "The character '栅' is composed of '木' (wood) on the left and '册' (a collection of bamboo slips, now meaning volume or book) on the right. Imagine wooden planks bound together like a book to form a fence.",
+    "created": "2026-01-31T13:34:55.272Z",
+    "tones": [
+      {
+        "word": "炸",
+        "pinyin": "zhà",
+        "meaning": "to explode; to fry"
+      },
+      {
+        "word": "诈",
+        "pinyin": "zhà",
+        "meaning": "to deceive; to cheat"
+      },
+      {
+        "word": "闸",
+        "pinyin": "zhá",
+        "meaning": "brake; sluice gate"
+      }
+    ],
+    "examples": [
+      {
+        "word": "栅栏",
+        "pinyin": "zhàlán",
+        "meaning": "railing; fence"
+      },
+      {
+        "word": "铁栅",
+        "pinyin": "tiězhà",
+        "meaning": "iron railing"
+      },
+      {
+        "word": "栅栏门",
+        "pinyin": "zhàlánmén",
+        "meaning": "gate with railings"
+      }
+    ],
+    "similars": [
+      {
+        "word": "册",
+        "pinyin": "cè",
+        "meaning": "volume; book;册"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml2cuzzouor5xn2ix",
+    "index": 2073,
+    "symbol": "标",
+    "isRadical": false,
+    "pinyin": "biāo",
+    "meaning": "mark, sign, standard, to mark, to indicate",
+    "radical": "木 (mù) - tree, wood",
+    "category": "verb, noun",
+    "strokeCount": 9,
+    "isSimplified": true,
+    "traditionalForm": "標",
+    "notes": "The character '标' depicts a tree ('木') with something on top, like a flag or a marker, signifying a standard or a sign.",
+    "created": "2026-01-31T13:36:13.236Z",
+    "tones": [
+      {
+        "word": "表",
+        "pinyin": "biǎo",
+        "meaning": "to show, to express, surface, table"
+      },
+      {
+        "word": "俵",
+        "pinyin": "biǎo",
+        "meaning": "to give, to bestow"
+      },
+      {
+        "word": "彪",
+        "pinyin": "biāo",
+        "meaning": "striped, pattern, brave"
+      },
+      {
+        "word": "漂",
+        "pinyin": "piāo",
+        "meaning": "to float, to drift"
+      },
+      {
+        "word": "票",
+        "pinyin": "piào",
+        "meaning": "ticket, vote"
+      }
+    ],
+    "examples": [
+      {
+        "word": "标准",
+        "pinyin": "biāozhǔn",
+        "meaning": "standard, criterion"
+      },
+      {
+        "word": "标志",
+        "pinyin": "biāozhì",
+        "meaning": "sign, symbol, badge"
+      },
+      {
+        "word": "目标",
+        "pinyin": "mùbiāo",
+        "meaning": "target, goal, objective"
+      },
+      {
+        "word": "强调",
+        "pinyin": "qiángdiào",
+        "meaning": "to emphasize, to stress"
+      },
+      {
+        "word": "商标",
+        "pinyin": "shāngbiāo",
+        "meaning": "trademark"
+      }
+    ],
+    "similars": [
+      {
+        "word": "未",
+        "pinyin": "wèi",
+        "meaning": "not yet, have not"
+      },
+      {
+        "word": "末",
+        "pinyin": "mò",
+        "meaning": "end, tip, powder"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml2e5cgu4pngjkv60",
+    "index": 2074,
+    "symbol": "杠",
+    "isRadical": false,
+    "pinyin": "gàng",
+    "meaning": "lever, bar, pole",
+    "radical": "木 (mù) - tree, wood",
+    "category": "noun",
+    "strokeCount": 6,
+    "isSimplified": true,
+    "traditionalForm": "槓",
+    "notes": "The character '杠' depicts a horizontal bar or pole, often associated with wood. Think of a wooden lever or a bar you might find in a gym.",
+    "created": "2026-01-31T14:12:15.582Z",
+    "tones": [
+      {
+        "word": "岗",
+        "pinyin": "gǎng",
+        "meaning": "watch post, position"
+      },
+      {
+        "word": "港",
+        "pinyin": "gǎng",
+        "meaning": "harbor, port"
+      },
+      {
+        "word": "刚",
+        "pinyin": "gāng",
+        "meaning": "hard, firm, strong"
+      },
+      {
+        "word": "钢",
+        "pinyin": "gāng",
+        "meaning": "steel"
+      },
+      {
+        "word": "纲",
+        "pinyin": "gāng",
+        "meaning": "outline, guiding principle"
+      },
+      {
+        "word": "赶",
+        "pinyin": "gǎn",
+        "meaning": "to catch up, to hurry"
+      },
+      {
+        "word": "敢",
+        "pinyin": "gǎn",
+        "meaning": "to dare"
+      }
+    ],
+    "examples": [
+      {
+        "word": "杠杆",
+        "pinyin": "gànggǎn",
+        "meaning": "lever"
+      },
+      {
+        "word": "旗杆",
+        "pinyin": "qígān",
+        "meaning": "flagpole"
+      },
+      {
+        "word": "平衡杠",
+        "pinyin": "pínghénggàng",
+        "meaning": "balance beam"
+      }
+    ],
+    "similars": [
+      {
+        "word": "夯",
+        "pinyin": "hāng",
+        "meaning": "rammer, to ram"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml2d3n44gqcfrdmnd",
+    "index": 2074,
+    "symbol": "栈",
+    "isRadical": false,
+    "pinyin": "zhàn",
+    "meaning": "station, depot, warehouse, pier",
+    "radical": "木 (mù) - tree, wood",
+    "category": "noun",
+    "strokeCount": 10,
+    "isSimplified": true,
+    "traditionalForm": "棧",
+    "notes": "The character '栈' is composed of '木' (wood) and '占' (to occupy). Imagine a wooden structure like a station or warehouse occupying a space.",
+    "created": "2026-01-31T13:42:56.452Z",
+    "tones": [
+      {
+        "word": "站",
+        "pinyin": "zhàn",
+        "meaning": "to stand; station"
+      },
+      {
+        "word": "占",
+        "pinyin": "zhàn",
+        "meaning": "to occupy; to predict"
+      },
+      {
+        "word": "战",
+        "pinyin": "zhàn",
+        "meaning": "war, battle"
+      }
+    ],
+    "examples": [
+      {
+        "word": "车站",
+        "pinyin": "chē zhàn",
+        "meaning": "station (bus, train)"
+      },
+      {
+        "word": "栈桥",
+        "pinyin": "zhàn qiáo",
+        "meaning": "pier, jetty"
+      },
+      {
+        "word": "货栈",
+        "pinyin": "huò zhàn",
+        "meaning": "warehouse, depot"
+      }
+    ],
+    "similars": [
+      {
+        "word": "战",
+        "pinyin": "zhàn",
+        "meaning": "war, battle"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml2d3t6pj3cgprr0t",
+    "index": 2074,
+    "symbol": "栏",
+    "isRadical": false,
+    "pinyin": "lán",
+    "meaning": "railing, fence, barrier, column",
+    "radical": "木 (mù) - tree, wood",
+    "category": "noun",
+    "strokeCount": 14,
+    "isSimplified": true,
+    "traditionalForm": "欄",
+    "notes": "The character '栏' is composed of '木' (wood) and '柬' (which sounds like 'lán' and can relate to selecting or gathering). Imagine wooden planks being gathered to form a fence or railing.",
+    "created": "2026-01-31T13:43:04.321Z",
+    "tones": [
+      {
+        "word": "蓝",
+        "pinyin": "lán",
+        "meaning": "blue"
+      },
+      {
+        "word": "篮",
+        "pinyin": "lán",
+        "meaning": "basket"
+      },
+      {
+        "word": "兰",
+        "pinyin": "lán",
+        "meaning": "orchid"
+      }
+    ],
+    "examples": [
+      {
+        "word": "栏杆",
+        "pinyin": "lángān",
+        "meaning": "railing, balustrade"
+      },
+      {
+        "word": "围栏",
+        "pinyin": "wéilán",
+        "meaning": "fence, enclosure"
+      },
+      {
+        "word": "专栏",
+        "pinyin": "zhuānlán",
+        "meaning": "special column (in a newspaper or magazine)"
+      },
+      {
+        "word": "栏目",
+        "pinyin": "lánmù",
+        "meaning": "column, section (of a newspaper, TV show, etc.)"
+      }
+    ],
+    "similars": [
+      {
+        "word": "柬",
+        "pinyin": "jiǎn",
+        "meaning": "to choose, to select"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml2d3zgp0xd75xqc1",
+    "index": 2075,
+    "symbol": "核",
+    "isRadical": false,
+    "pinyin": "hé",
+    "meaning": "nucleus, core, kernel",
+    "radical": "木 (mù) - tree, wood",
+    "category": "noun",
+    "strokeCount": 10,
+    "isSimplified": true,
+    "traditionalForm": "核",
+    "notes": "The character '核' is composed of '木' (tree/wood) and '亥' (hài). Imagine the core or kernel of a tree, which is its essential part.",
+    "created": "2026-01-31T13:43:12.457Z",
+    "tones": [
+      {
+        "word": "河",
+        "pinyin": "hé",
+        "meaning": "river"
+      },
+      {
+        "word": "合",
+        "pinyin": "hé",
+        "meaning": "to combine, to close"
+      },
+      {
+        "word": "荷",
+        "pinyin": "hé",
+        "meaning": "to carry, to bear; lotus"
+      },
+      {
+        "word": "贺",
+        "pinyin": "hè",
+        "meaning": "to congratulate"
+      },
+      {
+        "word": "赫",
+        "pinyin": "hè",
+        "meaning": "great, illustrious"
+      }
+    ],
+    "examples": [
+      {
+        "word": "核心",
+        "pinyin": "héxīn",
+        "meaning": "core, nucleus"
+      },
+      {
+        "word": "核算",
+        "pinyin": "hésuàn",
+        "meaning": "to calculate, to audit"
+      },
+      {
+        "word": "核实",
+        "pinyin": "héshí",
+        "meaning": "to verify, to check"
+      },
+      {
+        "word": "核武器",
+        "pinyin": "héwǔqì",
+        "meaning": "nuclear weapon"
+      }
+    ],
+    "similars": [
+      {
+        "word": "壳",
+        "pinyin": "ké",
+        "meaning": "shell, husk"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml2d455ndst7dupbg",
+    "index": 2075,
+    "symbol": "壳",
+    "isRadical": false,
+    "pinyin": "ké",
+    "meaning": "shell, carapace, husk",
+    "radical": "几 (jī) - table/shelf",
+    "category": "noun",
+    "strokeCount": 7,
+    "isSimplified": true,
+    "traditionalForm": "殼",
+    "notes": "The character looks like a shell or a container with a lid, representing its meaning.",
+    "created": "2026-01-31T13:43:19.835Z",
+    "tones": [
+      {
+        "word": "客",
+        "pinyin": "kè",
+        "meaning": "guest, customer"
+      },
+      {
+        "word": "刻",
+        "pinyin": "kè",
+        "meaning": "to carve, to engrave; moment"
+      },
+      {
+        "word": "克",
+        "pinyin": "kè",
+        "meaning": "to overcome, to defeat; gram"
+      },
+      {
+        "word": "咳",
+        "pinyin": "ké",
+        "meaning": "to cough"
+      }
+    ],
+    "examples": [
+      {
+        "word": "外壳",
+        "pinyin": "wài ké",
+        "meaning": "outer shell, casing"
+      },
+      {
+        "word": "贝壳",
+        "pinyin": "bèi ké",
+        "meaning": "seashell"
+      },
+      {
+        "word": "硬壳",
+        "pinyin": "yìng ké",
+        "meaning": "hard shell"
+      },
+      {
+        "word": "地壳",
+        "pinyin": "dì ké",
+        "meaning": "Earth's crust"
+      }
+    ],
+    "similars": [
+      {
+        "word": "几",
+        "pinyin": "jī",
+        "meaning": "how many; some; a few"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml2d4b3wh2t79d9lx",
+    "index": 2076,
+    "symbol": "格",
+    "isRadical": false,
+    "pinyin": "gé",
+    "meaning": "frame, pattern, standard, rule, to restrain, to fight back",
+    "radical": "木 (mù) - tree, wood",
+    "category": "noun, verb",
+    "strokeCount": 10,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '格' is composed of '木' (wood) on the left and '各' (gè - each, every) on the right. Imagine a wooden frame ('木') that applies to each ('各') item, setting a standard or rule.",
+    "created": "2026-01-31T13:43:27.548Z",
+    "tones": [
+      {
+        "word": "格",
+        "pinyin": "gé",
+        "meaning": "frame, pattern, standard, rule, to restrain, to fight back"
+      },
+      {
+        "word": "阁",
+        "pinyin": "gé",
+        "meaning": "pavilion, cabinet, to abdicate"
+      },
+      {
+        "word": "骼",
+        "pinyin": "gé",
+        "meaning": "skeleton"
+      },
+      {
+        "word": "葛",
+        "pinyin": "gé",
+        "meaning": "kudzu vine, surname Ge"
+      }
+    ],
+    "examples": [
+      {
+        "word": "性格",
+        "pinyin": "xìnggé",
+        "meaning": "nature, personality"
+      },
+      {
+        "word": "格式",
+        "pinyin": "géshì",
+        "meaning": "format, form, style"
+      },
+      {
+        "word": "严格",
+        "pinyin": "yángé",
+        "meaning": "strict, rigorous"
+      },
+      {
+        "word": "资格",
+        "pinyin": "zīgé",
+        "meaning": "qualification, eligibility"
+      },
+      {
+        "word": "格斗",
+        "pinyin": "gédòu",
+        "meaning": "to fight, to grapple, combat"
+      }
+    ],
+    "similars": [
+      {
+        "word": "各",
+        "pinyin": "gè",
+        "meaning": "each, every"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml2d4fztg7w87un2l",
+    "index": 2076,
+    "symbol": "栽",
+    "isRadical": false,
+    "pinyin": "zāi",
+    "meaning": "to plant; to grow; to cultivate; to establish; to set up",
+    "radical": "木 (mù) - tree, wood",
+    "category": "verb",
+    "strokeCount": 10,
+    "isSimplified": true,
+    "traditionalForm": "栽",
+    "notes": "The character '栽' depicts a tree ('木') being planted. The top part can be seen as a hand or tool helping to put the tree into the ground.",
+    "created": "2026-01-31T13:43:33.881Z",
+    "tones": [
+      {
+        "word": "在",
+        "pinyin": "zài",
+        "meaning": "at, in, on; to be present"
+      },
+      {
+        "word": "再",
+        "pinyin": "zài",
+        "meaning": "again, once more"
+      },
+      {
+        "word": "灾",
+        "pinyin": "zāi",
+        "meaning": "disaster, calamity"
+      },
+      {
+        "word": "哉",
+        "pinyin": "zāi",
+        "meaning": "exclamatory particle (literary)"
+      }
+    ],
+    "examples": [
+      {
+        "word": "栽种",
+        "pinyin": "zāizhòng",
+        "meaning": "to plant, to grow"
+      },
+      {
+        "word": "栽培",
+        "pinyin": "zāipéi",
+        "meaning": "to cultivate, to grow"
+      },
+      {
+        "word": "栽跟头",
+        "pinyin": "zāi gēntou",
+        "meaning": "to fall, to trip and fall"
+      }
+    ],
+    "similars": [
+      {
+        "word": "戴",
+        "pinyin": "dài",
+        "meaning": "to wear (hat, glasses, etc.); to put on; to bear"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml2d4llxqx6jjd4ov",
+    "index": 2077,
+    "symbol": "培",
+    "isRadical": false,
+    "pinyin": "péi",
+    "meaning": "to cultivate; to develop; to foster",
+    "radical": "土 (tǔ) - earth, soil",
+    "category": "verb",
+    "strokeCount": 11,
+    "isSimplified": true,
+    "traditionalForm": "培",
+    "notes": "The character '培' is composed of '土' (earth) and '咅' (a phonetic component). Imagine nurturing a plant by adding soil around its base to help it grow.",
+    "created": "2026-01-31T13:43:41.157Z",
+    "tones": [
+      {
+        "word": "陪",
+        "pinyin": "péi",
+        "meaning": "to accompany"
+      },
+      {
+        "word": "赔",
+        "pinyin": "péi",
+        "meaning": "to compensate; to pay for"
+      }
+    ],
+    "examples": [
+      {
+        "word": "培养",
+        "pinyin": "péiyǎng",
+        "meaning": "to cultivate; to train"
+      },
+      {
+        "word": "培植",
+        "pinyin": "péizhí",
+        "meaning": "to cultivate; to grow"
+      },
+      {
+        "word": "栽培",
+        "pinyin": "zāipéi",
+        "meaning": "to grow; to cultivate"
+      }
+    ],
+    "similars": [
+      {
+        "word": "陪",
+        "pinyin": "péi",
+        "meaning": "to accompany"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml2d4q3mxivmi19k7",
+    "index": 2077,
+    "symbol": "哉",
+    "isRadical": false,
+    "pinyin": "zāi",
+    "meaning": "an interjection expressing surprise or emphasis; used in classical Chinese",
+    "radical": "口 (kǒu) - mouth",
+    "category": "interjection",
+    "strokeCount": 10,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "This character is primarily used in classical Chinese and is rarely seen in modern Mandarin. It often appears at the end of a sentence to express surprise or emphasis, similar to 'ah!' or 'indeed!' in English. Think of it as an ancient exclamation.",
+    "created": "2026-01-31T13:43:46.978Z",
+    "tones": [
+      {
+        "word": "在",
+        "pinyin": "zài",
+        "meaning": "at, in, on; to be (present)"
+      },
+      {
+        "word": "再",
+        "pinyin": "zài",
+        "meaning": "again, once more"
+      },
+      {
+        "word": "在",
+        "pinyin": "zài",
+        "meaning": "to exist, to be"
+      },
+      {
+        "word": "在",
+        "pinyin": "zài",
+        "meaning": "to be located"
+      },
+      {
+        "word": "在",
+        "pinyin": "zài",
+        "meaning": "in the process of"
+      }
+    ],
+    "examples": [
+      {
+        "word": "",
+        "pinyin": "",
+        "meaning": ""
+      }
+    ],
+    "similars": [
+      {
+        "word": "栽",
+        "pinyin": "zāi",
+        "meaning": "to plant; to cultivate"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml2d4vtrz14socsmt",
+    "index": 2078,
+    "symbol": "戴",
+    "isRadical": false,
+    "pinyin": "dài",
+    "meaning": "to wear (a hat, glasses, etc.); to carry (on one's head); to assume (a role); to put on",
+    "radical": "革 (gé) - leather, skin",
+    "category": "verb",
+    "strokeCount": 17,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '戴' depicts a person wearing something on their head. The top part resembles a hat or head covering, and the bottom part signifies a person. It's often associated with the idea of 'carrying' or 'bearing' something, especially on the head.",
+    "created": "2026-01-31T13:43:54.399Z",
+    "tones": [
+      {
+        "word": "待",
+        "pinyin": "dài",
+        "meaning": "to wait, to treat"
+      },
+      {
+        "word": "贷",
+        "pinyin": "dài",
+        "meaning": "to loan, to borrow"
+      },
+      {
+        "word": "代",
+        "pinyin": "dài",
+        "meaning": "generation, to replace, to act on behalf of"
+      }
+    ],
+    "examples": [
+      {
+        "word": "戴帽子",
+        "pinyin": "dài màozi",
+        "meaning": "to wear a hat"
+      },
+      {
+        "word": "戴眼镜",
+        "pinyin": "dài yǎnjing",
+        "meaning": "to wear glasses"
+      },
+      {
+        "word": "戴口罩",
+        "pinyin": "dài kǒuzhào",
+        "meaning": "to wear a mask"
+      },
+      {
+        "word": "戴手套",
+        "pinyin": "dài shǒutào",
+        "meaning": "to wear gloves"
+      }
+    ],
+    "similars": [
+      {
+        "word": "陪",
+        "pinyin": "péi",
+        "meaning": "to accompany"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml2d6pi54ov4swe12",
+    "index": 2078,
+    "symbol": "桂",
+    "isRadical": false,
+    "pinyin": "guì",
+    "meaning": "cassia; cinnamon; fragrant tree",
+    "radical": "木 (mù) - tree, wood",
+    "category": "noun",
+    "strokeCount": 10,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '桂' depicts a tree (木) with a phonetic component '圭' (guī), which can be associated with 'precious' or 'earth'. Together, they evoke the image of a precious, fragrant tree like the cassia or cinnamon.",
+    "created": "2026-01-31T13:45:19.517Z",
+    "tones": [
+      {
+        "word": "贵",
+        "pinyin": "guì",
+        "meaning": "expensive; valuable; noble"
+      },
+      {
+        "word": "跪",
+        "pinyin": "guì",
+        "meaning": "to kneel"
+      },
+      {
+        "word": "馈",
+        "pinyin": "kuì",
+        "meaning": "to give (a gift); to present"
+      }
+    ],
+    "examples": [
+      {
+        "word": "桂花",
+        "pinyin": "guìhuā",
+        "meaning": "osmanthus flower"
+      },
+      {
+        "word": "桂林",
+        "pinyin": "Guìlín",
+        "meaning": "Guilin (city in China famous for its karst landscape)"
+      },
+      {
+        "word": "香桂",
+        "pinyin": "xiāngguì",
+        "meaning": "fragrant cassia"
+      }
+    ],
+    "similars": [
+      {
+        "word": "圭",
+        "pinyin": "guī",
+        "meaning": "jade tablet; surname"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml2d6wndl4bowl7kp",
+    "index": 2079,
+    "symbol": "桃",
+    "isRadical": false,
+    "pinyin": "táo",
+    "meaning": "peach",
+    "radical": "木 (mù) - tree, wood",
+    "category": "noun",
+    "strokeCount": 10,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '桃' depicts a tree ('木') with something growing on it, representing a peach. The top part resembles a small plant or sprout.",
+    "created": "2026-01-31T13:45:28.777Z",
+    "tones": [
+      {
+        "word": "淘",
+        "pinyin": "táo",
+        "meaning": "to wash (rice), to rinse; to dredge"
+      },
+      {
+        "word": "逃",
+        "pinyin": "táo",
+        "meaning": "to escape, to flee"
+      },
+      {
+        "word": "滔",
+        "pinyin": "tāo",
+        "meaning": "to overflow, to inundate"
+      }
+    ],
+    "examples": [
+      {
+        "word": "桃花",
+        "pinyin": "táo huā",
+        "meaning": "peach blossom"
+      },
+      {
+        "word": "桃子",
+        "pinyin": "táo zi",
+        "meaning": "peach (fruit)"
+      },
+      {
+        "word": "桃园",
+        "pinyin": "táo yuán",
+        "meaning": "peach garden"
+      }
+    ],
+    "similars": [
+      {
+        "word": "挑",
+        "pinyin": "tiāo",
+        "meaning": "to carry on a shoulder pole; to choose"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml2d7ps3gqt6y3kvy",
+    "index": 2079,
+    "symbol": "桅",
+    "isRadical": false,
+    "pinyin": "wéi",
+    "meaning": "mast (of a ship)",
+    "radical": "木 (mù) - tree, wood",
+    "category": "noun",
+    "strokeCount": 10,
+    "isSimplified": true,
+    "traditionalForm": "桅",
+    "notes": "The character '桅' is composed of '木' (wood) and '韦' (wéi). Imagine a tall wooden pole (木) used as a mast on a ship, which is a 'wéi' to stand tall.",
+    "created": "2026-01-31T13:46:06.531Z",
+    "tones": [
+      {
+        "word": "桅",
+        "pinyin": "wéi",
+        "meaning": "mast (of a ship)"
+      },
+      {
+        "word": "围",
+        "pinyin": "wéi",
+        "meaning": "to surround; to enclose"
+      },
+      {
+        "word": "违",
+        "pinyin": "wéi",
+        "meaning": "to violate; to go against"
+      },
+      {
+        "word": "萎",
+        "pinyin": "wěi",
+        "meaning": "to wither; to wilt"
+      }
+    ],
+    "examples": [
+      {
+        "word": "桅杆",
+        "pinyin": "wéigān",
+        "meaning": "mast (of a ship)"
+      },
+      {
+        "word": "主桅",
+        "pinyin": "zhǔwéi",
+        "meaning": "mainmast"
+      }
+    ],
+    "similars": [
+      {
+        "word": "韦",
+        "pinyin": "wéi",
+        "meaning": "tanned leather; surname"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml2d7vfl6ltq67nat",
+    "index": 2080,
+    "symbol": "案",
+    "isRadical": false,
+    "pinyin": "àn",
+    "meaning": "case, instance, record, table, desk",
+    "radical": "安 (ān) - peace, quiet, safe",
+    "category": "noun",
+    "strokeCount": 10,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '案' is composed of '安' (peace, quiet) and a horizontal stroke. Imagine a peaceful desk where important records are kept.",
+    "created": "2026-01-31T13:46:13.857Z",
+    "tones": [
+      {
+        "word": "安",
+        "pinyin": "ān",
+        "meaning": "peace, quiet, safe"
+      },
+      {
+        "word": "暗",
+        "pinyin": "àn",
+        "meaning": "dark, secret"
+      },
+      {
+        "word": "岸",
+        "pinyin": "àn",
+        "meaning": "bank, shore"
+      }
+    ],
+    "examples": [
+      {
+        "word": "案件",
+        "pinyin": "ànjiàn",
+        "meaning": "case (legal)"
+      },
+      {
+        "word": "方案",
+        "pinyin": "fāng'àn",
+        "meaning": "plan, proposal"
+      },
+      {
+        "word": "案头",
+        "pinyin": "àntóu",
+        "meaning": "desk"
+      },
+      {
+        "word": "公案",
+        "pinyin": "gōng'àn",
+        "meaning": "case (legal, esp. historical)"
+      }
+    ],
+    "similars": [
+      {
+        "word": "安",
+        "pinyin": "ān",
+        "meaning": "peace, quiet, safe"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml2djhwr44n6kgad3",
+    "index": 2080,
+    "symbol": "桐",
+    "isRadical": false,
+    "pinyin": "tóng",
+    "meaning": "Paulownia tree",
+    "radical": "木 (mù) - tree, wood",
+    "category": "noun",
+    "strokeCount": 10,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '桐' is composed of '木' (wood) on the left and '同' (together, same) on the right. Imagine a tree ('木') where many people gather together ('同') to admire it.",
+    "created": "2026-01-31T13:55:16.203Z",
+    "tones": [
+      {
+        "word": "童",
+        "pinyin": "tóng",
+        "meaning": "child"
+      },
+      {
+        "word": "铜",
+        "pinyin": "tóng",
+        "meaning": "copper"
+      },
+      {
+        "word": "筒",
+        "pinyin": "tǒng",
+        "meaning": "tube, pipe"
+      },
+      {
+        "word": "同",
+        "pinyin": "tóng",
+        "meaning": "same, together"
+      }
+    ],
+    "examples": [
+      {
+        "word": "梧桐",
+        "pinyin": "wútóng",
+        "meaning": "Firmiana simplex (a type of tree, often paired with '梧')"
+      }
+    ],
+    "similars": [
+      {
+        "word": "棟",
+        "pinyin": "dòng",
+        "meaning": "ridgepole (of a house)"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml2dl0cwwgnh9bdu1",
+    "index": 2081,
+    "symbol": "桥",
+    "isRadical": false,
+    "pinyin": "qiáo",
+    "meaning": "bridge",
+    "radical": "木 (mù) - tree, wood",
+    "category": "noun",
+    "strokeCount": 11,
+    "isSimplified": true,
+    "traditionalForm": "橋",
+    "notes": "The character '桥' depicts a bridge supported by wooden beams, visually represented by the '木' (wood) radical on the left and the '乔' phonetic component on the right, which sounds like 'qiáo'.",
+    "created": "2026-01-31T13:56:26.768Z",
+    "tones": [
+      {
+        "word": "乔",
+        "pinyin": "qiáo",
+        "meaning": "tall; lofty (often used in names)"
+      },
+      {
+        "word": "瞧",
+        "pinyin": "qiáo",
+        "meaning": "to see, to look"
+      },
+      {
+        "word": "樵",
+        "pinyin": "qiáo",
+        "meaning": "firewood; to chop wood"
+      }
+    ],
+    "examples": [
+      {
+        "word": "大桥",
+        "pinyin": "dàqiáo",
+        "meaning": "large bridge"
+      },
+      {
+        "word": "桥梁",
+        "pinyin": "qiáoliáng",
+        "meaning": "bridge (more formal)"
+      },
+      {
+        "word": "天桥",
+        "pinyin": "tiānqiáo",
+        "meaning": "pedestrian overpass"
+      },
+      {
+        "word": "桥头",
+        "pinyin": "qiáotóu",
+        "meaning": "bridgehead"
+      }
+    ],
+    "similars": [
+      {
+        "word": "乔",
+        "pinyin": "qiáo",
+        "meaning": "tall; lofty (often used in names)"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml2dl5wfdh6fq0h6k",
+    "index": 2081,
+    "symbol": "桨",
+    "isRadical": false,
+    "pinyin": "jiǎng",
+    "meaning": "oar, paddle",
+    "radical": "木 (mù) - tree, wood",
+    "category": "noun",
+    "strokeCount": 10,
+    "isSimplified": true,
+    "traditionalForm": "槳",
+    "notes": "The character looks like a tree (木) being used to paddle (the top part). Think of paddling a boat made of wood.",
+    "created": "2026-01-31T13:56:33.951Z",
+    "tones": [
+      {
+        "word": "奖",
+        "pinyin": "jiǎng",
+        "meaning": "prize, award"
+      },
+      {
+        "word": "讲",
+        "pinyin": "jiǎng",
+        "meaning": "to speak, to explain"
+      },
+      {
+        "word": "酱",
+        "pinyin": "jiàng",
+        "meaning": "sauce, paste"
+      }
+    ],
+    "examples": [
+      {
+        "word": "船桨",
+        "pinyin": "chuán jiǎng",
+        "meaning": "oar, paddle (for a boat)"
+      },
+      {
+        "word": "浆",
+        "pinyin": "jiāng",
+        "meaning": "liquid, pulp (often used in compounds like 豆浆 - soy milk)"
+      }
+    ],
+    "similars": [
+      {
+        "word": "茶",
+        "pinyin": "chá",
+        "meaning": "tea"
+      },
+      {
+        "word": "木",
+        "pinyin": "mù",
+        "meaning": "tree, wood"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml2dlente7nopxkz0",
+    "index": 2082,
+    "symbol": "桩",
+    "isRadical": false,
+    "pinyin": "zhuāng",
+    "meaning": "stake, post, pile, pillar",
+    "radical": "木 (mù) - tree, wood",
+    "category": "noun",
+    "strokeCount": 10,
+    "isSimplified": true,
+    "traditionalForm": "樁",
+    "notes": "The character '桩' is composed of '木' (wood) and '壮' (strong, robust). Imagine a strong wooden post or stake.",
+    "created": "2026-01-31T13:56:45.305Z",
+    "tones": [
+      {
+        "word": "庄",
+        "pinyin": "zhuāng",
+        "meaning": "village, manor, solemn"
+      },
+      {
+        "word": "装",
+        "pinyin": "zhuāng",
+        "meaning": "to dress, to pack, to install"
+      },
+      {
+        "word": "壮",
+        "pinyin": "zhuàng",
+        "meaning": "strong, robust, brave"
+      }
+    ],
+    "examples": [
+      {
+        "word": "木桩",
+        "pinyin": "mùzhuāng",
+        "meaning": "wooden stake"
+      },
+      {
+        "word": "电线杆",
+        "pinyin": "diànxiàn gān",
+        "meaning": "utility pole (literally 'electric wire pole', but often a post/pillar)"
+      },
+      {
+        "word": "桩子",
+        "pinyin": "zhuāngzi",
+        "meaning": "stake, post"
+      }
+    ],
+    "similars": [
+      {
+        "word": "壮",
+        "pinyin": "zhuàng",
+        "meaning": "strong, robust"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml2dlkn0m040yyvja",
+    "index": 2082,
+    "symbol": "桶",
+    "isRadical": false,
+    "pinyin": "tǒng",
+    "meaning": "bucket, tub, pail",
+    "radical": "木 (mù) - tree, wood",
+    "category": "noun",
+    "strokeCount": 11,
+    "isSimplified": true,
+    "traditionalForm": "桶",
+    "notes": "The character combines 'wood' (木) with 'a sound' (甬), suggesting a wooden container.",
+    "created": "2026-01-31T13:56:53.052Z",
+    "tones": [
+      {
+        "word": "童",
+        "pinyin": "tóng",
+        "meaning": "child"
+      },
+      {
+        "word": "筒",
+        "pinyin": "tǒng",
+        "meaning": "tube, pipe, cylinder"
+      },
+      {
+        "word": "统",
+        "pinyin": "tǒng",
+        "meaning": "to unite, to rule, system"
+      }
+    ],
+    "examples": [
+      {
+        "word": "水桶",
+        "pinyin": "shuǐtǒng",
+        "meaning": "water bucket"
+      },
+      {
+        "word": "垃圾桶",
+        "pinyin": "lājītǒng",
+        "meaning": "trash can, rubbish bin"
+      },
+      {
+        "word": "木桶",
+        "pinyin": "mùtǒng",
+        "meaning": "wooden bucket"
+      },
+      {
+        "word": "油桶",
+        "pinyin": "yóutǒng",
+        "meaning": "oil drum"
+      }
+    ],
+    "similars": [
+      {
+        "word": "筒",
+        "pinyin": "tǒng",
+        "meaning": "tube, pipe, cylinder"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml2dlpa4uwpplo3d7",
+    "index": 2083,
+    "symbol": "梅",
+    "isRadical": false,
+    "pinyin": "méi",
+    "meaning": "plum; apricot",
+    "radical": "木 (mù) - tree, wood",
+    "category": "noun",
+    "strokeCount": 11,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts a tree (木) with something hanging from it, representing a plum or apricot.",
+    "created": "2026-01-31T13:56:59.068Z",
+    "tones": [
+      {
+        "word": "眉",
+        "pinyin": "méi",
+        "meaning": "eyebrow"
+      },
+      {
+        "word": "每",
+        "pinyin": "měi",
+        "meaning": "each, every"
+      },
+      {
+        "word": "没",
+        "pinyin": "méi",
+        "meaning": "not have, not be"
+      }
+    ],
+    "examples": [
+      {
+        "word": "梅花",
+        "pinyin": "méihuā",
+        "meaning": "plum blossom"
+      },
+      {
+        "word": "酸梅",
+        "pinyin": "suānméi",
+        "meaning": "sour plum"
+      },
+      {
+        "word": "梅雨",
+        "pinyin": "méiyǔ",
+        "meaning": "plum rain (a rainy season in East Asia)"
+      }
+    ],
+    "similars": [
+      {
+        "word": "每",
+        "pinyin": "měi",
+        "meaning": "each, every"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml2dm80h18kfhkmpt",
+    "index": 2083,
+    "symbol": "梗",
+    "isRadical": false,
+    "pinyin": "gěng",
+    "meaning": "stem, stalk, trunk; to block, to hinder; joke, meme",
+    "radical": "木 (mù) - tree, wood",
+    "category": "noun, verb",
+    "strokeCount": 10,
+    "isSimplified": true,
+    "traditionalForm": "梗",
+    "notes": "The character '梗' is composed of '木' (tree) and '更' (more, to change). Imagine a tree's main stem ('木') that has grown 'more' ('更'), becoming a solid trunk that can 'block' or 'hinder' things. This 'stem' or 'trunk' concept evolved to mean a 'meme' or 'joke' that is often based on a shared understanding or a 'block' in conversation.",
+    "created": "2026-01-31T13:57:23.345Z",
+    "tones": [
+      {
+        "word": "耕",
+        "pinyin": "gēng",
+        "meaning": "to plow, to till"
+      },
+      {
+        "word": "工",
+        "pinyin": "gōng",
+        "meaning": "work, labor"
+      },
+      {
+        "word": "公",
+        "pinyin": "gōng",
+        "meaning": "public, common, fair"
+      },
+      {
+        "word": "功",
+        "pinyin": "gōng",
+        "meaning": "merit, achievement"
+      },
+      {
+        "word": "更",
+        "pinyin": "gēng",
+        "meaning": "more, to change, to replace"
+      },
+      {
+        "word": "弓",
+        "pinyin": "gōng",
+        "meaning": "bow (for archery)"
+      },
+      {
+        "word": "供",
+        "pinyin": "gōng",
+        "meaning": "to supply, to provide"
+      },
+      {
+        "word": "狗",
+        "pinyin": "gǒu",
+        "meaning": "dog"
+      },
+      {
+        "word": "够",
+        "pinyin": "gòu",
+        "meaning": "enough, sufficient"
+      }
+    ],
+    "examples": [
+      {
+        "word": "笑梗",
+        "pinyin": "xiào gěng",
+        "meaning": "joke, punchline"
+      },
+      {
+        "word": "梗图",
+        "pinyin": "gěng tú",
+        "meaning": "meme image"
+      },
+      {
+        "word": "梗概",
+        "pinyin": "gěng gài",
+        "meaning": "summary, outline"
+      },
+      {
+        "word": "梗塞",
+        "pinyin": "gěng sè",
+        "meaning": "infarction, blockage (medical)"
+      }
+    ],
+    "similars": [
+      {
+        "word": "更",
+        "pinyin": "gēng",
+        "meaning": "more, to change"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml2dmfhe334m1jpds",
+    "index": 2084,
+    "symbol": "梢",
+    "isRadical": false,
+    "pinyin": "shāo",
+    "meaning": "tip; end; twig",
+    "radical": "木 (mù) - tree, wood",
+    "category": "noun",
+    "strokeCount": 11,
+    "isSimplified": true,
+    "traditionalForm": "梢",
+    "notes": "The character depicts a tree (木) with a small element on top, representing the tip or end of a branch.",
+    "created": "2026-01-31T13:57:33.026Z",
+    "tones": [
+      {
+        "word": "烧",
+        "pinyin": "shāo",
+        "meaning": "to burn; to cook"
+      },
+      {
+        "word": "勺",
+        "pinyin": "sháo",
+        "meaning": "ladle; spoon"
+      },
+      {
+        "word": "韶",
+        "pinyin": "sháo",
+        "meaning": "beautiful; splendid; to praise"
+      },
+      {
+        "word": "哨",
+        "pinyin": "shào",
+        "meaning": "whistle; sentry"
+      }
+    ],
+    "examples": [
+      {
+        "word": "树梢",
+        "pinyin": "shùshāo",
+        "meaning": "treetop; tip of a branch"
+      },
+      {
+        "word": "梢头",
+        "pinyin": "shāotóu",
+        "meaning": "tip; end (of a branch, rope, etc.)"
+      },
+      {
+        "word": "末梢",
+        "pinyin": "mòshāo",
+        "meaning": "end; tip; extremity"
+      }
+    ],
+    "similars": [
+      {
+        "word": "稍",
+        "pinyin": "shāo",
+        "meaning": "slightly; a little"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml2dmkeloucmcz9sw",
+    "index": 2084,
+    "symbol": "梦",
+    "isRadical": false,
+    "pinyin": "mèng",
+    "meaning": "dream",
+    "radical": "乙 (yǐ) - second, or a phonetic component",
+    "category": "noun",
+    "strokeCount": 11,
+    "isSimplified": true,
+    "traditionalForm": "夢",
+    "notes": "The character '梦' (mèng) depicts a bed (夕 - night) with a person (一) sleeping on it, signifying a dream. The '乙' radical here acts more as a phonetic component.",
+    "created": "2026-01-31T13:57:39.405Z",
+    "tones": [
+      {
+        "word": "梦",
+        "pinyin": "mèng",
+        "meaning": "dream"
+      },
+      {
+        "word": "猛",
+        "pinyin": "měng",
+        "meaning": "fierce, violent"
+      },
+      {
+        "word": "懵",
+        "pinyin": "měng",
+        "meaning": "confused, dazed"
+      }
+    ],
+    "examples": [
+      {
+        "word": "梦想",
+        "pinyin": "mèngxiǎng",
+        "meaning": "dream, aspiration"
+      },
+      {
+        "word": "梦见",
+        "pinyin": "mèngjiàn",
+        "meaning": "to dream of"
+      },
+      {
+        "word": "梦话",
+        "pinyin": "mènghuà",
+        "meaning": "sleep talk"
+      },
+      {
+        "word": "噩梦",
+        "pinyin": "èmèng",
+        "meaning": "nightmare"
+      }
+    ],
+    "similars": [
+      {
+        "word": "昏",
+        "pinyin": "hūn",
+        "meaning": "dusk, faint"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml2dmycwbwzxiav5d",
+    "index": 2085,
+    "symbol": "噩",
+    "isRadical": false,
+    "pinyin": "è",
+    "meaning": "bad; evil; unfortunate; disaster",
+    "radical": "口 (mouth)",
+    "category": "adjective",
+    "strokeCount": 16,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "This character looks like a mouth (口) repeated twice, with two additional strokes above each mouth. The repetition and the extra strokes suggest something bad or unfortunate, like a double dose of bad news or a disaster.",
+    "created": "2026-01-31T13:57:57.488Z",
+    "tones": [
+      {
+        "word": "饿",
+        "pinyin": "è",
+        "meaning": "hungry"
+      },
+      {
+        "word": "呃",
+        "pinyin": "è",
+        "meaning": "eructation; hiccup"
+      }
+    ],
+    "examples": [
+      {
+        "word": "噩梦",
+        "pinyin": "èmèng",
+        "meaning": "nightmare"
+      }
+    ],
+    "similars": [
+      {
+        "word": "嚣",
+        "pinyin": "xiāo",
+        "meaning": "clamorous; noisy"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml2dn68a7t8g1up1q",
+    "index": 2085,
+    "symbol": "梧",
+    "isRadical": false,
+    "pinyin": "wú",
+    "meaning": "paulownia tree",
+    "radical": "木 (mù) - tree, wood",
+    "category": "noun",
+    "strokeCount": 10,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '梧' depicts a tree (木) with branches reaching upwards. It's often associated with the 'paulownia tree', known for its beauty and use in traditional crafts.",
+    "created": "2026-01-31T13:58:07.690Z",
+    "tones": [
+      {
+        "word": "无",
+        "pinyin": "wú",
+        "meaning": "not have, without, no"
+      },
+      {
+        "word": "吾",
+        "pinyin": "wú",
+        "meaning": "I, me (archaic)"
+      },
+      {
+        "word": "巫",
+        "pinyin": "wū",
+        "meaning": "shaman, witch"
+      }
+    ],
+    "examples": [
+      {
+        "word": "梧桐",
+        "pinyin": "wútóng",
+        "meaning": "paulownia tree"
+      }
+    ],
+    "similars": [
+      {
+        "word": "木",
+        "pinyin": "mù",
+        "meaning": "tree, wood"
+      },
+      {
+        "word": "林",
+        "pinyin": "lín",
+        "meaning": "woods, forest"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml2dnfbgbhvw10i75",
+    "index": 2086,
+    "symbol": "梨",
+    "isRadical": false,
+    "pinyin": "lí",
+    "meaning": "pear",
+    "radical": "木 (mù) - tree, wood",
+    "category": "noun",
+    "strokeCount": 11,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character looks like a tree (木) with fruit hanging from it. The top part resembles branches and leaves, and the bottom part represents the trunk and roots.",
+    "created": "2026-01-31T13:58:19.468Z",
+    "tones": [
+      {
+        "word": "离",
+        "pinyin": "lí",
+        "meaning": "to leave, to separate"
+      },
+      {
+        "word": "狸",
+        "pinyin": "lí",
+        "meaning": "wild cat, fox"
+      },
+      {
+        "word": "篱",
+        "pinyin": "lí",
+        "meaning": "fence"
+      }
+    ],
+    "examples": [
+      {
+        "word": "梨子",
+        "pinyin": "lízi",
+        "meaning": "pear (fruit)"
+      },
+      {
+        "word": "梨花",
+        "pinyin": "líhuā",
+        "meaning": "pear blossom"
+      },
+      {
+        "word": "雪梨",
+        "pinyin": "xuělí",
+        "meaning": "snow pear"
+      }
+    ],
+    "similars": [
+      {
+        "word": "利",
+        "pinyin": "lì",
+        "meaning": "sharp, beneficial"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml2dox4jf6ok9jd3v",
+    "index": 2086,
+    "symbol": "梯",
+    "isRadical": false,
+    "pinyin": "tī",
+    "meaning": "stair, ladder, step",
+    "radical": "木 (mù) - tree, wood",
+    "category": "noun",
+    "strokeCount": 12,
+    "isSimplified": true,
+    "traditionalForm": "梯",
+    "notes": "The character '梯' depicts a wooden ladder leaning against something. The '木' radical signifies its construction from wood, and the other components suggest steps or a climbing structure.",
+    "created": "2026-01-31T13:59:29.203Z",
+    "tones": [
+      {
+        "word": "踢",
+        "pinyin": "tī",
+        "meaning": "to kick"
+      },
+      {
+        "word": "低",
+        "pinyin": "dī",
+        "meaning": "low, to lower"
+      },
+      {
+        "word": "滴",
+        "pinyin": "dī",
+        "meaning": "drop (of liquid)"
+      }
+    ],
+    "examples": [
+      {
+        "word": "楼梯",
+        "pinyin": "lóutī",
+        "meaning": "stairs, staircase"
+      },
+      {
+        "word": "梯子",
+        "pinyin": "tīzi",
+        "meaning": "ladder"
+      },
+      {
+        "word": "云梯",
+        "pinyin": "yúntī",
+        "meaning": "cloud ladder (historical siege weapon); extension ladder"
+      },
+      {
+        "word": "扶梯",
+        "pinyin": "fútī",
+        "meaning": "escalator"
+      }
+    ],
+    "similars": [
+      {
+        "word": "梯",
+        "pinyin": "tī",
+        "meaning": "stair, ladder, step"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml2dp31grf212r5gz",
+    "index": 2087,
+    "symbol": "梱",
+    "isRadical": false,
+    "pinyin": "kǔn",
+    "meaning": "to bind; to tie; to bundle",
+    "radical": "木 (mù) - tree, wood",
+    "category": "verb",
+    "strokeCount": 10,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts a bundle of wood tied together. The '木' radical signifies wood, and the '门' (mén - door) component visually suggests something being enclosed or bound.",
+    "created": "2026-01-31T13:59:36.868Z",
+    "tones": [
+      {
+        "word": "困",
+        "pinyin": "kùn",
+        "meaning": "to trap; to surround; tired"
+      },
+      {
+        "word": "坤",
+        "pinyin": "kūn",
+        "meaning": "earth; female principle"
+      }
+    ],
+    "examples": [
+      {
+        "word": "捆绑",
+        "pinyin": "kǔnbǎng",
+        "meaning": "to tie up; to bind"
+      },
+      {
+        "word": "捆扎",
+        "pinyin": "kǔnzā",
+        "meaning": "to tie up; to bundle"
+      }
+    ],
+    "similars": [
+      {
+        "word": "困",
+        "pinyin": "kùn",
+        "meaning": "to trap; to surround; tired"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml2dp8el377550519",
+    "index": 2087,
+    "symbol": "梳",
+    "isRadical": false,
+    "pinyin": "shū",
+    "meaning": "to comb; to tidy up; a comb",
+    "radical": "木 (mù) - tree, wood. This radical often relates to trees, wood, or furniture.",
+    "category": "verb, noun",
+    "strokeCount": 10,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '梳' visually resembles a comb. The top part can be seen as hair, and the bottom part as the teeth of a comb. It's a traditional character, meaning its simplified form is different (though not commonly used in this specific case as '梳' is widely recognized).",
+    "created": "2026-01-31T13:59:43.821Z",
+    "tones": [
+      {
+        "word": "输",
+        "pinyin": "shū",
+        "meaning": "to lose; to transport"
+      },
+      {
+        "word": "书",
+        "pinyin": "shū",
+        "meaning": "book; letter"
+      },
+      {
+        "word": "舒",
+        "pinyin": "shū",
+        "meaning": "to relax; comfortable"
+      }
+    ],
+    "examples": [
+      {
+        "word": "梳头",
+        "pinyin": "shū tóu",
+        "meaning": "to comb one's hair"
+      },
+      {
+        "word": "梳子",
+        "pinyin": "shū zi",
+        "meaning": "comb"
+      },
+      {
+        "word": "梳理",
+        "pinyin": "shū lǐ",
+        "meaning": "to comb; to sort out; to tidy up"
+      }
+    ],
+    "similars": [
+      {
+        "word": "渔",
+        "pinyin": "yú",
+        "meaning": "fishing"
+      },
+      {
+        "word": "竖",
+        "pinyin": "shù",
+        "meaning": "vertical; to set upright"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml2drmq6d14nwqcnm",
+    "index": 2088,
+    "symbol": "检",
+    "isRadical": false,
+    "pinyin": "jiǎn",
+    "meaning": "to check, to examine, to inspect, to review",
+    "radical": "木 (mù) - tree, wood",
+    "category": "verb",
+    "strokeCount": 11,
+    "isSimplified": true,
+    "traditionalForm": "檢",
+    "notes": "The character '检' is composed of '木' (tree/wood) on the left and '佥' on the right. The '佥' part originally depicted people pointing, suggesting a collective inspection or checking. Imagine people checking the quality of wood from a tree.",
+    "created": "2026-01-31T14:01:35.694Z",
+    "tones": [
+      {
+        "word": "检",
+        "pinyin": "jiǎn",
+        "meaning": "to check, to examine"
+      },
+      {
+        "word": "渐",
+        "pinyin": "jiàn",
+        "meaning": "gradually"
+      },
+      {
+        "word": "件",
+        "pinyin": "jiàn",
+        "meaning": "item, component, clothes"
+      },
+      {
+        "word": "见",
+        "pinyin": "jiàn",
+        "meaning": "to see, to meet"
+      },
+      {
+        "word": "建",
+        "pinyin": "jiàn",
+        "meaning": "to build, to establish"
+      },
+      {
+        "word": "饯",
+        "pinyin": "jiàn",
+        "meaning": "to see off, farewell meal"
+      }
+    ],
+    "examples": [
+      {
+        "word": "检查",
+        "pinyin": "jiǎnchá",
+        "meaning": "to inspect, to check"
+      },
+      {
+        "word": "检阅",
+        "pinyin": "jiǎnyuè",
+        "meaning": "to review (troops, etc.)"
+      },
+      {
+        "word": "检讨",
+        "pinyin": "jiǎntǎo",
+        "meaning": "to discuss and criticize oneself"
+      },
+      {
+        "word": "搜检",
+        "pinyin": "sōujiǎn",
+        "meaning": "to search (a person or place)"
+      }
+    ],
+    "similars": [
+      {
+        "word": "捡",
+        "pinyin": "jiǎn",
+        "meaning": "to pick up, to collect"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml2dru49o8xp2lp04",
+    "index": 2088,
+    "symbol": "棉",
+    "isRadical": false,
+    "pinyin": "mián",
+    "meaning": "cotton",
+    "radical": "糸 (sī) - silk, thread",
+    "category": "noun",
+    "strokeCount": 13,
+    "isSimplified": true,
+    "traditionalForm": "棉",
+    "notes": "The character '棉' is composed of the 'silk' radical (糸) on the left and the phonetic component '门' (mén - door) on the right. Imagine threads (silk) coming out of a door, like cotton fibers.",
+    "created": "2026-01-31T14:01:45.273Z",
+    "tones": [
+      {
+        "word": "眠",
+        "pinyin": "mián",
+        "meaning": "to sleep"
+      },
+      {
+        "word": " Mian",
+        "pinyin": "mián",
+        "meaning": "to endure, to bear"
+      },
+      {
+        "word": " Mian",
+        "pinyin": "mián",
+        "meaning": "to face, to confront"
+      }
+    ],
+    "examples": [
+      {
+        "word": "棉花",
+        "pinyin": "miánhua",
+        "meaning": "cotton"
+      },
+      {
+        "word": "棉袄",
+        "pinyin": "mián'ǎo",
+        "meaning": "cotton-padded jacket"
+      },
+      {
+        "word": "棉被",
+        "pinyin": "miánbèi",
+        "meaning": "cotton quilt"
+      },
+      {
+        "word": "棉线",
+        "pinyin": "miánxiàn",
+        "meaning": "cotton thread"
+      }
+    ],
+    "similars": [
+      {
+        "word": "门",
+        "pinyin": "mén",
+        "meaning": "door"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml2drzrsmcndfqv23",
+    "index": 2089,
+    "symbol": "棋",
+    "isRadical": false,
+    "pinyin": "qí",
+    "meaning": "chess, checkers, board game",
+    "radical": "木 (mù) - wood, tree",
+    "category": "noun",
+    "strokeCount": 12,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '棋' depicts a board game, often made of wood. Imagine a wooden board with pieces on it.",
+    "created": "2026-01-31T14:01:52.600Z",
+    "tones": [
+      {
+        "word": "其",
+        "pinyin": "qí",
+        "meaning": "its, his, her, their; that; such; במה"
+      },
+      {
+        "word": "骑",
+        "pinyin": "qí",
+        "meaning": "to ride (a horse, bicycle, etc.); rider"
+      },
+      {
+        "word": "祈",
+        "pinyin": "qí",
+        "meaning": "to pray, to implore"
+      },
+      {
+        "word": "齐",
+        "pinyin": "qí",
+        "meaning": "even, uniform, neat; together"
+      }
+    ],
+    "examples": [
+      {
+        "word": "象棋",
+        "pinyin": "xiàngqí",
+        "meaning": "Chinese chess"
+      },
+      {
+        "word": "围棋",
+        "pinyin": "wéiqí",
+        "meaning": "Go (board game)"
+      },
+      {
+        "word": "棋子",
+        "pinyin": "qízǐ",
+        "meaning": "chess piece, game piece"
+      },
+      {
+        "word": "棋盘",
+        "pinyin": "qípán",
+        "meaning": "chessboard"
+      }
+    ],
+    "similars": [
+      {
+        "word": "其",
+        "pinyin": "qí",
+        "meaning": "its, his, her, their; that; such; במה"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml2ds6ki6danm4bhk",
+    "index": 2089,
+    "symbol": "棍",
+    "isRadical": false,
+    "pinyin": "gùn",
+    "meaning": "stick, club, rod",
+    "radical": "木 (mù) - tree, wood",
+    "category": "noun",
+    "strokeCount": 10,
+    "isSimplified": true,
+    "traditionalForm": "棍",
+    "notes": "The character '棍' is composed of '木' (wood) and '昆' (kūn - elder brother, insect). Imagine a wooden club ('木') that is quite large ('昆' can imply largeness or many).",
+    "created": "2026-01-31T14:02:01.410Z",
+    "tones": [
+      {
+        "word": "滚",
+        "pinyin": "gǔn",
+        "meaning": "to roll; to boil; get out!"
+      },
+      {
+        "word": " Gǔn",
+        "pinyin": "gǔn",
+        "meaning": "to roll; to boil; get out!"
+      }
+    ],
+    "examples": [
+      {
+        "word": "棍子",
+        "pinyin": "gùnzi",
+        "meaning": "stick, club"
+      },
+      {
+        "word": "木棍",
+        "pinyin": "mùgùn",
+        "meaning": "wooden stick"
+      },
+      {
+        "word": "棍棒",
+        "pinyin": "gùnbàng",
+        "meaning": "club, cudgel"
+      }
+    ],
+    "similars": [
+      {
+        "word": "昆",
+        "pinyin": "kūn",
+        "meaning": "elder brother; insect"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml2dscyqbms13dnl9",
+    "index": 2090,
+    "symbol": "棒",
+    "isRadical": false,
+    "pinyin": "bàng",
+    "meaning": "stick; club; rod; excellent; great",
+    "radical": "木 (mù) - tree, wood",
+    "category": "noun, adjective",
+    "strokeCount": 11,
+    "isSimplified": true,
+    "traditionalForm": "棒",
+    "notes": "The character '棒' is composed of '木' (wood) and '丰' (abundant, rich). Imagine a sturdy wooden stick that is abundant or very good.",
+    "created": "2026-01-31T14:02:09.698Z",
+    "tones": [
+      {
+        "word": "帮",
+        "pinyin": "bāng",
+        "meaning": "to help; to assist"
+      },
+      {
+        "word": "邦",
+        "pinyin": "bāng",
+        "meaning": "state; country"
+      },
+      {
+        "word": "榜",
+        "pinyin": "bǎng",
+        "meaning": "list;榜样 (role model)"
+      },
+      {
+        "word": "膀",
+        "pinyin": "bǎng",
+        "meaning": "wing; side (of body)"
+      },
+      {
+        "word": "伴",
+        "pinyin": "bàn",
+        "meaning": "companion; to accompany"
+      },
+      {
+        "word": "办",
+        "pinyin": "bàn",
+        "meaning": "to do; to manage; to handle"
+      }
+    ],
+    "examples": [
+      {
+        "word": "很棒",
+        "pinyin": "hěn bàng",
+        "meaning": "very good; excellent"
+      },
+      {
+        "word": "棒球",
+        "pinyin": "bàngqiú",
+        "meaning": "baseball"
+      },
+      {
+        "word": "一根棒",
+        "pinyin": "yī gēn bàng",
+        "meaning": "a stick"
+      }
+    ],
+    "similars": [
+      {
+        "word": "未",
+        "pinyin": "wèi",
+        "meaning": "not yet; have not"
+      },
+      {
+        "word": "末",
+        "pinyin": "mò",
+        "meaning": "end; final"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml2dskf4d0tbrt63f",
+    "index": 2090,
+    "symbol": "棘",
+    "isRadical": false,
+    "pinyin": "jí",
+    "meaning": "thorn; spine; prickle; painful; difficult",
+    "radical": "木 (mù) - tree, wood",
+    "category": "noun",
+    "strokeCount": 13,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '棘' depicts a tree ('木') with thorns ('やく') growing on it, symbolizing something prickly, painful, or difficult.",
+    "created": "2026-01-31T14:02:19.360Z",
+    "tones": [
+      {
+        "word": "集",
+        "pinyin": "jí",
+        "meaning": "to gather; to collect; collection"
+      },
+      {
+        "word": "极",
+        "pinyin": "jí",
+        "meaning": "extremely; highest point; pole"
+      },
+      {
+        "word": "急",
+        "pinyin": "jí",
+        "meaning": "urgent; anxious; rapid"
+      },
+      {
+        "word": "级",
+        "pinyin": "jí",
+        "meaning": "level; grade; step"
+      }
+    ],
+    "examples": [
+      {
+        "word": "荆棘",
+        "pinyin": "jīng jí",
+        "meaning": "thorns and brambles; difficulties"
+      },
+      {
+        "word": "棘手",
+        "pinyin": "jí shǒu",
+        "meaning": "difficult to handle; troublesome"
+      }
+    ],
+    "similars": [
+      {
+        "word": "束",
+        "pinyin": "shù",
+        "meaning": "to tie up; to bind; bundle"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml2dsrxlyy2a6qasa",
+    "index": 2091,
+    "symbol": "棚",
+    "isRadical": false,
+    "pinyin": "péng",
+    "meaning": "shelf; rack; shed; hangar; scaffold",
+    "radical": "木 (mù) - tree, wood",
+    "category": "noun",
+    "strokeCount": 14,
+    "isSimplified": true,
+    "traditionalForm": "棚",
+    "notes": "The character '棚' combines '木' (wood) on the left, representing the material, with '朋' (péng) on the right, which sounds like the character and can be loosely associated with 'friends' gathering or building something together, like a shed or shelf.",
+    "created": "2026-01-31T14:02:29.097Z",
+    "tones": [
+      {
+        "word": "朋",
+        "pinyin": "péng",
+        "meaning": "friend"
+      },
+      {
+        "word": "鹏",
+        "pinyin": "péng",
+        "meaning": "roc (mythical bird); great; vast"
+      },
+      {
+        "word": "捧",
+        "pinyin": "pěng",
+        "meaning": "to hold up in both hands; to hold; to carry (in both hands)"
+      }
+    ],
+    "examples": [
+      {
+        "word": "书架",
+        "pinyin": "shūjià",
+        "meaning": "bookshelf"
+      },
+      {
+        "word": "衣帽棚",
+        "pinyin": "yīmào péng",
+        "meaning": "coat and hat rack"
+      },
+      {
+        "word": "大棚",
+        "pinyin": "dà péng",
+        "meaning": "large shed; greenhouse"
+      },
+      {
+        "word": "脚手架",
+        "pinyin": "jiǎoshǒu jià",
+        "meaning": "scaffolding"
+      }
+    ],
+    "similars": [
+      {
+        "word": "朋",
+        "pinyin": "péng",
+        "meaning": "friend"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml2dsxrn5mwkhtys0",
+    "index": 2091,
+    "symbol": "棟",
+    "isRadical": false,
+    "pinyin": "dòng",
+    "meaning": "ridgepole; beam; house; building",
+    "radical": "木 (mù) - tree, wood",
+    "category": "noun",
+    "strokeCount": 12,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '棟' depicts a tree (木) that is tall enough to be a main beam or ridgepole of a house. Think of a sturdy tree forming the backbone of a building.",
+    "created": "2026-01-31T14:02:36.659Z",
+    "tones": [
+      {
+        "word": "動",
+        "pinyin": "dòng",
+        "meaning": "to move; to act; action"
+      },
+      {
+        "word": "凍",
+        "pinyin": "dòng",
+        "meaning": "to freeze; to feel cold"
+      },
+      {
+        "word": "洞",
+        "pinyin": "dòng",
+        "meaning": "cave; hole"
+      },
+      {
+        "word": "恫",
+        "pinyin": "dòng",
+        "meaning": "to frighten; to alarm"
+      }
+    ],
+    "examples": [
+      {
+        "word": "棟樑",
+        "pinyin": "dòngliáng",
+        "meaning": "ridgepole and beam; pillar of the state; outstanding person"
+      },
+      {
+        "word": "樓棟",
+        "pinyin": "lóudòng",
+        "meaning": "building (of a residential complex)"
+      }
+    ],
+    "similars": [
+      {
+        "word": "束",
+        "pinyin": "shù",
+        "meaning": "to tie; to bind; bundle"
+      },
+      {
+        "word": "棟",
+        "pinyin": "dòng",
+        "meaning": "ridgepole; beam; house; building"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml2dt3pfqebit9suy",
+    "index": 2092,
+    "symbol": "動",
+    "isRadical": false,
+    "pinyin": "dòng",
+    "meaning": "to move, to act, motion, action",
+    "radical": "力 (lì) - strength, power",
+    "category": "verb",
+    "strokeCount": 11,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '動' combines '重' (zhòng - heavy) and '力' (lì - strength). Imagine something heavy that requires strength to move.",
+    "created": "2026-01-31T14:02:44.355Z",
+    "tones": [
+      {
+        "word": "动",
+        "pinyin": "dòng",
+        "meaning": "to move, to act (simplified form)"
+      },
+      {
+        "word": "冻",
+        "pinyin": "dòng",
+        "meaning": "to freeze"
+      },
+      {
+        "word": "栋",
+        "pinyin": "dòng",
+        "meaning": "ridgepole; roof beam; classifier for houses"
+      },
+      {
+        "word": "恫",
+        "pinyin": "dòng",
+        "meaning": "to admonish"
+      }
+    ],
+    "examples": [
+      {
+        "word": "动作",
+        "pinyin": "dòngzuò",
+        "meaning": "action, movement"
+      },
+      {
+        "word": "感动",
+        "pinyin": "gǎndòng",
+        "meaning": "to be moved, to touch emotionally"
+      },
+      {
+        "word": "运动",
+        "pinyin": "yùndòng",
+        "meaning": "sport, exercise, to move"
+      },
+      {
+        "word": "活动",
+        "pinyin": "huódòng",
+        "meaning": "activity, to be active"
+      },
+      {
+        "word": "动机",
+        "pinyin": "dòngjī",
+        "meaning": "motive, motivation"
+      }
+    ],
+    "similars": [
+      {
+        "word": "重",
+        "pinyin": "zhòng",
+        "meaning": "heavy, serious"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml2dvqz4qgucvmhxr",
+    "index": 2092,
+    "symbol": "凍",
+    "isRadical": false,
+    "pinyin": "dòng",
+    "meaning": "to freeze; to feel cold",
+    "radical": "冫 (ice)",
+    "category": "verb",
+    "strokeCount": 10,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '凍' depicts ice (冫) on top of a mouth (口), suggesting a cold mouth from freezing temperatures.",
+    "created": "2026-01-31T14:04:47.824Z",
+    "tones": [
+      {
+        "word": "動",
+        "pinyin": "dòng",
+        "meaning": "to move"
+      },
+      {
+        "word": "洞",
+        "pinyin": "dòng",
+        "meaning": "hole"
+      },
+      {
+        "word": "棟",
+        "pinyin": "dòng",
+        "meaning": "ridgepole; classifier for houses"
+      },
+      {
+        "word": "定律",
+        "pinyin": "dìnglǜ",
+        "meaning": "law; rule"
+      }
+    ],
+    "examples": [
+      {
+        "word": "冷凍",
+        "pinyin": "lěngdòng",
+        "meaning": "to freeze; to refrigerate"
+      },
+      {
+        "word": "凍結",
+        "pinyin": "dòngjié",
+        "meaning": "to freeze; to congeal"
+      },
+      {
+        "word": "凍傷",
+        "pinyin": "dòngshāng",
+        "meaning": "frostbite"
+      }
+    ],
+    "similars": [
+      {
+        "word": "冷",
+        "pinyin": "lěng",
+        "meaning": "cold"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml2dw5e64x3c4t7mt",
+    "index": 2093,
+    "symbol": "傷",
+    "isRadical": false,
+    "pinyin": "shāng",
+    "meaning": "wound, injury, hurt",
+    "radical": "人 (rén) - person",
+    "category": "verb, noun",
+    "strokeCount": 10,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts a person (人) being struck by an arrow (啙, an archaic form of 伤). This visual helps remember it signifies injury or being wounded.",
+    "created": "2026-01-31T14:05:06.510Z",
+    "tones": [
+      {
+        "word": "商",
+        "pinyin": "shāng",
+        "meaning": "commerce, business; surname Shang"
+      },
+      {
+        "word": "孀",
+        "pinyin": "shuāng",
+        "meaning": "widow"
+      },
+      {
+        "word": "双",
+        "pinyin": "shuāng",
+        "meaning": "two, double, pair"
+      },
+      {
+        "word": "赏",
+        "pinyin": "shǎng",
+        "meaning": "to reward, to appreciate"
+      }
+    ],
+    "examples": [
+      {
+        "word": "受伤",
+        "pinyin": "shòushāng",
+        "meaning": "to be injured"
+      },
+      {
+        "word": "伤心",
+        "pinyin": "shāngxīn",
+        "meaning": "sad, to grieve"
+      },
+      {
+        "word": "伤害",
+        "pinyin": "shānghài",
+        "meaning": "to injure, to harm"
+      },
+      {
+        "word": "创伤",
+        "pinyin": "chuāngshāng",
+        "meaning": "trauma, wound"
+      }
+    ],
+    "similars": [
+      {
+        "word": "仿",
+        "pinyin": "fǎng",
+        "meaning": "to imitate, to resemble"
+      },
+      {
+        "word": "房",
+        "pinyin": "fáng",
+        "meaning": "house, room"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml2dwg9o8lo5mtyxm",
+    "index": 2093,
+    "symbol": "孀",
+    "isRadical": false,
+    "pinyin": "shuāng",
+    "meaning": "frost; double",
+    "radical": "雨 (rain)",
+    "category": "noun",
+    "strokeCount": 13,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '孀' depicts rain falling, forming frost. The two '口' (mouth) shapes can be seen as representing 'double' or 'pair'.",
+    "created": "2026-01-31T14:05:20.604Z",
+    "tones": [
+      {
+        "word": "双",
+        "pinyin": "shuāng",
+        "meaning": "double; pair; two; couple"
+      },
+      {
+        "word": "霜",
+        "pinyin": "shuāng",
+        "meaning": "frost"
+      },
+      {
+        "word": "爽",
+        "pinyin": "shuǎng",
+        "meaning": "cool; refreshing; pleasant"
+      }
+    ],
+    "examples": [
+      {
+        "word": "双语",
+        "pinyin": "shuāngyǔ",
+        "meaning": "bilingual"
+      },
+      {
+        "word": "一双",
+        "pinyin": "yī shuāng",
+        "meaning": "a pair"
+      },
+      {
+        "word": "霜降",
+        "pinyin": "shuāngjiàng",
+        "meaning": "frost's edge (solar term)"
+      }
+    ],
+    "similars": [
+      {
+        "word": "旁",
+        "pinyin": "páng",
+        "meaning": "side; beside"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml2dwpufp139bwmgy",
+    "index": 2094,
+    "symbol": "森",
+    "isRadical": false,
+    "pinyin": "sēn",
+    "meaning": "forest; woods",
+    "radical": "木 (mù) - tree, wood",
+    "category": "noun",
+    "strokeCount": 12,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '森' is composed of three '木' (tree) characters, visually representing a dense forest.",
+    "created": "2026-01-31T14:05:33.015Z",
+    "tones": [
+      {
+        "word": "森",
+        "pinyin": "sēn",
+        "meaning": "forest; woods"
+      },
+      {
+        "word": "僧",
+        "pinyin": "sēng",
+        "meaning": "monk"
+      },
+      {
+        "word": "叁",
+        "pinyin": "sān",
+        "meaning": "three (formal)"
+      }
+    ],
+    "examples": [
+      {
+        "word": "森林",
+        "pinyin": "sēnlín",
+        "meaning": "forest"
+      },
+      {
+        "word": "森严",
+        "pinyin": "sēnyán",
+        "meaning": "strict; rigid"
+      }
+    ],
+    "similars": [
+      {
+        "word": "林",
+        "pinyin": "lín",
+        "meaning": "woods; grove"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml2dxjake4xzkq86u",
+    "index": 2094,
+    "symbol": "僧",
+    "isRadical": false,
+    "pinyin": "sēng",
+    "meaning": "monk",
+    "radical": "人 (rén) - person",
+    "category": "noun",
+    "strokeCount": 12,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '僧' is composed of '人' (person) on the left and '曾' (céng - once, already) on the right. Imagine a person who has 'once' or 'already' dedicated their life to religious practice.",
+    "created": "2026-01-31T14:06:11.180Z",
+    "tones": [
+      {
+        "word": "增",
+        "pinyin": "zēng",
+        "meaning": "increase, add"
+      },
+      {
+        "word": "蒸",
+        "pinyin": "zhēng",
+        "meaning": "steam, evaporate"
+      },
+      {
+        "word": "征",
+        "pinyin": "zhēng",
+        "meaning": "conquer, levy"
+      },
+      {
+        "word": "挣",
+        "pinyin": "zhēng",
+        "meaning": "struggle, strive"
+      },
+      {
+        "word": "称",
+        "pinyin": "chēng",
+        "meaning": "call, name, weigh"
+      },
+      {
+        "word": "层",
+        "pinyin": "céng",
+        "meaning": "layer, storey"
+      },
+      {
+        "word": "橙",
+        "pinyin": "chéng",
+        "meaning": "orange (fruit/color)"
+      },
+      {
+        "word": "诚",
+        "pinyin": "chéng",
+        "meaning": "sincere, honest"
+      },
+      {
+        "word": "成",
+        "pinyin": "chéng",
+        "meaning": "become, accomplish"
+      },
+      {
+        "word": "城",
+        "pinyin": "chéng",
+        "meaning": "city, wall"
+      },
+      {
+        "word": "承",
+        "pinyin": "chéng",
+        "meaning": "undertake, receive"
+      },
+      {
+        "word": "程",
+        "pinyin": "chéng",
+        "meaning": "journey, procedure"
+      },
+      {
+        "word": "惩",
+        "pinyin": "chéng",
+        "meaning": "punish, deter"
+      },
+      {
+        "word": "呈",
+        "pinyin": "chéng",
+        "meaning": "present, show"
+      },
+      {
+        "word": "从",
+        "pinyin": "cóng",
+        "meaning": "from, follow"
+      },
+      {
+        "word": "丛",
+        "pinyin": "cóng",
+        "meaning": "cluster, gather"
+      },
+      {
+        "word": "愁",
+        "pinyin": "chóu",
+        "meaning": "worry, anxiety"
+      },
+      {
+        "word": "酬",
+        "pinyin": "chóu",
+        "meaning": "reward, respond"
+      },
+      {
+        "word": "畴",
+        "pinyin": "chóu",
+        "meaning": "field, former times"
+      },
+      {
+        "word": "抽",
+        "pinyin": "chōu",
+        "meaning": "pull out, draw"
+      },
+      {
+        "word": "酬",
+        "pinyin": "chóu",
+        "meaning": "reward, respond"
+      },
+      {
+        "word": "丑",
+        "pinyin": "chǒu",
+        "meaning": "clown, ugly"
+      },
+      {
+        "word": "臭",
+        "pinyin": "chòu",
+        "meaning": "smelly, bad"
+      },
+      {
+        "word": "崇",
+        "pinyin": "chóng",
+        "meaning": "esteem, high"
+      },
+      {
+        "word": "宠",
+        "pinyin": "chǒng",
+        "meaning": "favor, dote on"
+      },
+      {
+        "word": "种",
+        "pinyin": "zhǒng",
+        "meaning": "seed, kind"
+      },
+      {
+        "word": "重",
+        "pinyin": "zhòng",
+        "meaning": "heavy, serious"
+      },
+      {
+        "word": "众",
+        "pinyin": "zhòng",
+        "meaning": "crowd, many"
+      }
+    ],
+    "examples": [
+      {
+        "word": "和尚",
+        "pinyin": "héshang",
+        "meaning": "monk (Buddhist)"
+      },
+      {
+        "word": "尼姑",
+        "pinyin": "nígū",
+        "meaning": "nun (Buddhist)"
+      },
+      {
+        "word": "僧侣",
+        "pinyin": "sēnglǚ",
+        "meaning": "monk or nun"
+      }
+    ],
+    "similars": [
+      {
+        "word": "曾",
+        "pinyin": "céng",
+        "meaning": "once, already"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml2dxsjk6tv9hotvs",
+    "index": 2095,
+    "symbol": "叁",
+    "isRadical": false,
+    "pinyin": "sān",
+    "meaning": "three",
+    "radical": "人 (rén) - person",
+    "category": "numeral",
+    "strokeCount": 9,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "This is the traditional form of '三' (sān), meaning 'three'. It's often used in financial contexts to prevent alteration.",
+    "created": "2026-01-31T14:06:23.168Z",
+    "tones": [
+      {
+        "word": "三",
+        "pinyin": "sān",
+        "meaning": "three"
+      },
+      {
+        "word": "山",
+        "pinyin": "shān",
+        "meaning": "mountain"
+      },
+      {
+        "word": "散",
+        "pinyin": "sàn",
+        "meaning": "to scatter; to disperse"
+      }
+    ],
+    "examples": [
+      {
+        "word": "叁拾",
+        "pinyin": "sān shí",
+        "meaning": "thirty (financial)"
+      },
+      {
+        "word": "叁佰",
+        "pinyin": "sān bǎi",
+        "meaning": "three hundred (financial)"
+      }
+    ],
+    "similars": [
+      {
+        "word": "三",
+        "pinyin": "sān",
+        "meaning": "three (simplified)"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml2dxyivhmsa7kir9",
+    "index": 2095,
+    "symbol": "佰",
+    "isRadical": false,
+    "pinyin": "bǎi",
+    "meaning": "hundred; numerous",
+    "radical": "亻 (person)",
+    "category": "numeral",
+    "strokeCount": 7,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '佰' is composed of '亻' (person) and '白' (white/hundred). It signifies a large group of people, hence 'hundred' or 'numerous'. Think of a hundred people standing together.",
+    "created": "2026-01-31T14:06:30.919Z",
+    "tones": [
+      {
+        "word": "白",
+        "pinyin": "bái",
+        "meaning": "white; blank; to express; to state"
+      },
+      {
+        "word": "败",
+        "pinyin": "bài",
+        "meaning": "to defeat; to fail; to lose"
+      },
+      {
+        "word": "倍",
+        "pinyin": "bèi",
+        "meaning": "multiple; times (e.g., two times); to increase; to double"
+      }
+    ],
+    "examples": [
+      {
+        "word": "佰富",
+        "pinyin": "bǎifù",
+        "meaning": "a hundred times richer"
+      },
+      {
+        "word": "佰业",
+        "pinyin": "bǎiyè",
+        "meaning": "a hundred industries"
+      }
+    ],
+    "similars": [
+      {
+        "word": "白",
+        "pinyin": "bái",
+        "meaning": "white; blank"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml2dy48xoube63r4t",
+    "index": 2096,
+    "symbol": "惩",
+    "isRadical": false,
+    "pinyin": "chéng",
+    "meaning": "to punish; to discipline; to chastise",
+    "radical": "心 (xīn) - heart",
+    "category": "verb",
+    "strokeCount": 11,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character combines '刚' (gāng - firm, strong) on top and '心' (xīn - heart) at the bottom. It suggests that a firm heart or strong resolve is needed to administer punishment or discipline.",
+    "created": "2026-01-31T14:06:38.337Z",
+    "tones": [
+      {
+        "word": "成",
+        "pinyin": "chéng",
+        "meaning": "to become; to succeed; to finish"
+      },
+      {
+        "word": "程",
+        "pinyin": "chéng",
+        "meaning": "journey; trip; course"
+      },
+      {
+        "word": "诚",
+        "pinyin": "chéng",
+        "meaning": "sincere; honest"
+      },
+      {
+        "word": "城",
+        "pinyin": "chéng",
+        "meaning": "city; wall"
+      }
+    ],
+    "examples": [
+      {
+        "word": "惩罚",
+        "pinyin": "chéngfá",
+        "meaning": "punishment"
+      },
+      {
+        "word": "惩戒",
+        "pinyin": "chéngjiè",
+        "meaning": "to punish and admonish"
+      },
+      {
+        "word": "惩前毖后",
+        "pinyin": "chéng qián bì hòu",
+        "meaning": "to punish the past to warn the future"
+      }
+    ],
+    "similars": [
+      {
+        "word": "蹬",
+        "pinyin": "dēng",
+        "meaning": "to step on; to pedal"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml2dyay2kgu8l4bxe",
+    "index": 2096,
+    "symbol": "棱",
+    "isRadical": false,
+    "pinyin": "léng",
+    "meaning": "edge, angle, corner, facet",
+    "radical": "木 (mù) - tree, wood. This radical often relates to trees, wood, or things made from wood.",
+    "category": "noun",
+    "strokeCount": 11,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '棱' is composed of '木' (wood) on the left and '厽' on the right. Think of a wooden object with sharp edges or corners, like a wooden beam or a cut piece of lumber.",
+    "created": "2026-01-31T14:06:47.018Z",
+    "tones": [
+      {
+        "word": "冷",
+        "pinyin": "lěng",
+        "meaning": "cold"
+      },
+      {
+        "word": "愣",
+        "pinyin": "lèng",
+        "meaning": "to be stupid, to be dazed, to be dumbfounded"
+      }
+    ],
+    "examples": [
+      {
+        "word": "棱角",
+        "pinyin": "léngjiǎo",
+        "meaning": "edges and corners; angularity"
+      },
+      {
+        "word": "棱锥",
+        "pinyin": "léngzhuī",
+        "meaning": "pyramid (geometry)"
+      },
+      {
+        "word": "棱柱",
+        "pinyin": "léngzhù",
+        "meaning": "prism (geometry)"
+      }
+    ],
+    "similars": [
+      {
+        "word": "厽",
+        "pinyin": "lěi",
+        "meaning": "a type of ancient armor"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml2dyhm32ojbqwhxl",
+    "index": 2097,
+    "symbol": "厽",
+    "isRadical": false,
+    "pinyin": "lěi",
+    "meaning": "to pile up; to accumulate",
+    "radical": "山 (shān) - mountain",
+    "category": "verb",
+    "strokeCount": 7,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '厽' visually resembles a mountain (山) with something piled on top, suggesting the meaning of 'to pile up' or 'accumulate'.",
+    "created": "2026-01-31T14:06:55.659Z",
+    "tones": [
+      {
+        "word": "垒",
+        "pinyin": "lěi",
+        "meaning": "to build (a wall); rampart; barricade"
+      },
+      {
+        "word": "蕾",
+        "pinyin": "lěi",
+        "meaning": "bud (of a flower)"
+      }
+    ],
+    "examples": [
+      {
+        "word": "层层厽积",
+        "pinyin": "céng céng lěi jī",
+        "meaning": "to pile up layer upon layer"
+      }
+    ],
+    "similars": [
+      {
+        "word": "山",
+        "pinyin": "shān",
+        "meaning": "mountain"
+      },
+      {
+        "word": "垒",
+        "pinyin": "lěi",
+        "meaning": "to build (a wall); rampart; barricade"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml2e04t58q1ish4de",
+    "index": 2097,
+    "symbol": "棵",
+    "isRadical": false,
+    "pinyin": "kē",
+    "meaning": "tree; classifier for trees or plants",
+    "radical": "木 (mù) - tree, wood",
+    "category": "classifier",
+    "strokeCount": 10,
+    "isSimplified": true,
+    "traditionalForm": "棵",
+    "notes": "The character '棵' is composed of '木' (tree) on the left and '夫' (man) on the right. Imagine a man standing next to a tree, or a tree that has grown tall like a man.",
+    "created": "2026-01-31T14:08:12.377Z",
+    "tones": [
+      {
+        "word": "科",
+        "pinyin": "kē",
+        "meaning": "department, branch, course"
+      },
+      {
+        "word": "咳",
+        "pinyin": "ké",
+        "meaning": "to cough"
+      },
+      {
+        "word": "磕",
+        "pinyin": "kē",
+        "meaning": "to knock against, to bump"
+      }
+    ],
+    "examples": [
+      {
+        "word": "一棵树",
+        "pinyin": "yī kē shù",
+        "meaning": "one tree"
+      },
+      {
+        "word": "大树",
+        "pinyin": "dà shù",
+        "meaning": "big tree"
+      },
+      {
+        "word": "植树",
+        "pinyin": "zhí shù",
+        "meaning": "to plant trees"
+      }
+    ],
+    "similars": [
+      {
+        "word": "夫",
+        "pinyin": "fū",
+        "meaning": "man, husband"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml2e0eql7p92cre2y",
+    "index": 2098,
+    "symbol": "椒",
+    "isRadical": false,
+    "pinyin": "jiāo",
+    "meaning": "pepper; spice",
+    "radical": "赤 (chì) - red",
+    "category": "noun",
+    "strokeCount": 12,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '椒' depicts a plant with red fruits, symbolizing 'pepper' or 'spice'. The '赤' radical emphasizes its reddish color.",
+    "created": "2026-01-31T14:08:25.245Z",
+    "tones": [
+      {
+        "word": "交",
+        "pinyin": "jiāo",
+        "meaning": "to intersect; to mix; to hand over"
+      },
+      {
+        "word": "焦",
+        "pinyin": "jiāo",
+        "meaning": "scorched; burnt"
+      },
+      {
+        "word": "娇",
+        "pinyin": "jiāo",
+        "meaning": "tender; delicate; charming"
+      },
+      {
+        "word": "礁",
+        "pinyin": "jiāo",
+        "meaning": "reef"
+      }
+    ],
+    "examples": [
+      {
+        "word": "花椒",
+        "pinyin": "huājiāo",
+        "meaning": "Sichuan pepper"
+      },
+      {
+        "word": "胡椒",
+        "pinyin": "hújiāo",
+        "meaning": "pepper"
+      },
+      {
+        "word": "辣椒",
+        "pinyin": "làjiāo",
+        "meaning": "chili pepper"
+      }
+    ],
+    "similars": [
+      {
+        "word": "焦",
+        "pinyin": "jiāo",
+        "meaning": "scorched; burnt"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml2e0lmgyzvulvxzb",
+    "index": 2098,
+    "symbol": "椭",
+    "isRadical": false,
+    "pinyin": "tuǒ",
+    "meaning": "oval; elliptical",
+    "radical": "木 (mù) - tree, wood",
+    "category": "adjective",
+    "strokeCount": 12,
+    "isSimplified": true,
+    "traditionalForm": "橢",
+    "notes": "The character '椭' is composed of '木' (wood) on the left and '右' (right, but here phonetically suggesting 'tuǒ') on the right. Imagine an oval shape made of wood.",
+    "created": "2026-01-31T14:08:34.168Z",
+    "tones": [
+      {
+        "word": "妥",
+        "pinyin": "tuǒ",
+        "meaning": "proper; suitable; settled"
+      },
+      {
+        "word": "脱",
+        "pinyin": "tuō",
+        "meaning": "to take off; to escape; to shed"
+      }
+    ],
+    "examples": [
+      {
+        "word": "椭圆",
+        "pinyin": "tuǒyuán",
+        "meaning": "oval; ellipse"
+      },
+      {
+        "word": "椭圆形",
+        "pinyin": "tuǒxíngxíng",
+        "meaning": "oval shape"
+      }
+    ],
+    "similars": [
+      {
+        "word": "右",
+        "pinyin": "yòu",
+        "meaning": "right"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml2e0slni161cwojf",
+    "index": 2099,
+    "symbol": "椿",
+    "isRadical": false,
+    "pinyin": "chūn",
+    "meaning": "Ailanthus tree; spring",
+    "radical": "木 (mù) - tree, wood",
+    "category": "noun",
+    "strokeCount": 13,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '椿' is composed of '木' (wood/tree) and '春' (spring). It refers to the Ailanthus tree, often associated with spring.",
+    "created": "2026-01-31T14:08:43.212Z",
+    "tones": [
+      {
+        "word": "春",
+        "pinyin": "chūn",
+        "meaning": "spring"
+      },
+      {
+        "word": "膶",
+        "pinyin": "chūn",
+        "meaning": "fatty liver"
+      },
+      {
+        "word": "鶉",
+        "pinyin": "chún",
+        "meaning": "quail"
+      }
+    ],
+    "examples": [
+      {
+        "word": "椿象",
+        "pinyin": "chūn xiàng",
+        "meaning": "stink bug"
+      }
+    ],
+    "similars": [
+      {
+        "word": "春",
+        "pinyin": "chūn",
+        "meaning": "spring"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml2e1di3zg0ywxlzl",
+    "index": 2099,
+    "symbol": "楚",
+    "isRadical": false,
+    "pinyin": "chǔ",
+    "meaning": "to endure; to bear; to suffer; clear; distinct",
+    "radical": "木 (mù) - tree, wood",
+    "category": "verb",
+    "strokeCount": 13,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts a tree (木) with a crossbar, suggesting enduring hardship or standing firm. Think of a tree enduring the elements.",
+    "created": "2026-01-31T14:09:10.299Z",
+    "tones": [
+      {
+        "word": "处",
+        "pinyin": "chǔ",
+        "meaning": "place; to handle; to deal with"
+      },
+      {
+        "word": "杵",
+        "pinyin": "chǔ",
+        "meaning": "pestle; to pound"
+      },
+      {
+        "word": "橱",
+        "pinyin": "chú",
+        "meaning": "cabinet; cupboard"
+      },
+      {
+        "word": "厨",
+        "pinyin": "chú",
+        "meaning": "kitchen"
+      },
+      {
+        "word": "雏",
+        "pinyin": "chú",
+        "meaning": "chick; young bird"
+      }
+    ],
+    "examples": [
+      {
+        "word": "忍楚",
+        "pinyin": "rěn chǔ",
+        "meaning": "to endure suffering"
+      },
+      {
+        "word": "楚歌",
+        "pinyin": "chǔ gē",
+        "meaning": "songs of Chu (historical state); lament"
+      },
+      {
+        "word": "清清楚楚",
+        "pinyin": "qīng qīng chǔ chǔ",
+        "meaning": "very clear; distinct"
+      }
+    ],
+    "similars": [
+      {
+        "word": "者",
+        "pinyin": "zhě",
+        "meaning": "one who; that which; agent suffix"
+      },
+      {
+        "word": "者",
+        "pinyin": "zhě",
+        "meaning": "one who; that which; agent suffix"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml2e1jowsd6wumkfh",
+    "index": 2100,
+    "symbol": "業",
+    "isRadical": false,
+    "pinyin": "yè",
+    "meaning": "business, occupation, study, karma",
+    "radical": "Hè (行) - walk, go, act",
+    "category": "noun",
+    "strokeCount": 12,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '業' depicts a person working under a roof, symbolizing occupation or business. It can also refer to one's studies or even the concept of karma in Buddhism.",
+    "created": "2026-01-31T14:09:18.320Z",
+    "tones": [
+      {
+        "word": "葉",
+        "pinyin": "yè",
+        "meaning": "leaf"
+      },
+      {
+        "word": "液",
+        "pinyin": "yè",
+        "meaning": "liquid"
+      },
+      {
+        "word": "咽",
+        "pinyin": "yè",
+        "meaning": "to swallow"
+      },
+      {
+        "word": "曳",
+        "pinyin": "yè",
+        "meaning": "to drag, to pull"
+      }
+    ],
+    "examples": [
+      {
+        "word": "工業",
+        "pinyin": "gōngyè",
+        "meaning": "industry"
+      },
+      {
+        "word": "學業",
+        "pinyin": "xuéyè",
+        "meaning": "studies, academic work"
+      },
+      {
+        "word": "事業",
+        "pinyin": "shìyè",
+        "meaning": "enterprise, undertaking, career"
+      },
+      {
+        "word": "職業",
+        "pinyin": "zhíyè",
+        "meaning": "profession, occupation"
+      },
+      {
+        "word": "商業",
+        "pinyin": "shāngyè",
+        "meaning": "commerce, trade"
+      }
+    ],
+    "similars": [
+      {
+        "word": "建",
+        "pinyin": "jiàn",
+        "meaning": "to build"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml2e1osey1r3eh7gm",
+    "index": 2100,
+    "symbol": "楷",
+    "isRadical": false,
+    "pinyin": "kǎi",
+    "meaning": "model, standard, regular (script)",
+    "radical": "木 (mù) - tree, wood",
+    "category": "noun, adjective",
+    "strokeCount": 13,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '楷' depicts a tree (木) with a person (每, which sounds like 'měi' but here represents a phonetic component) standing beside it, suggesting a standard or model derived from nature or a well-established example.",
+    "created": "2026-01-31T14:09:24.926Z",
+    "tones": [
+      {
+        "word": "凯",
+        "pinyin": "kǎi",
+        "meaning": "triumphant, victorious"
+      },
+      {
+        "word": "慨",
+        "pinyin": "kǎi",
+        "meaning": "to sigh with emotion, to feel sad"
+      }
+    ],
+    "examples": [
+      {
+        "word": "楷模",
+        "pinyin": "kǎimó",
+        "meaning": "model, example, role model"
+      },
+      {
+        "word": "标准楷体",
+        "pinyin": "biāozhǔn kǎitǐ",
+        "meaning": "Standard Kai font (a common typeface)"
+      }
+    ],
+    "similars": [
+      {
+        "word": "每",
+        "pinyin": "měi",
+        "meaning": "each, every"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml2e1urppavmkmmdq",
+    "index": 2101,
+    "symbol": "楼",
+    "isRadical": false,
+    "pinyin": "lóu",
+    "meaning": "building; floor, multi-story structure",
+    "radical": "木 (mù) - tree, wood",
+    "category": "noun",
+    "strokeCount": 15,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '楼' depicts a multi-story building. The '木' radical signifies wood, the primary material for traditional buildings. Imagine a tall wooden structure.",
+    "created": "2026-01-31T14:09:32.677Z",
+    "tones": [
+      {
+        "word": "楼",
+        "pinyin": "lóu",
+        "meaning": "building; floor"
+      },
+      {
+        "word": "头",
+        "pinyin": "tóu",
+        "meaning": "head; top"
+      },
+      {
+        "word": "投",
+        "pinyin": "tóu",
+        "meaning": "to throw; to invest"
+      },
+      {
+        "word": "图",
+        "pinyin": "tú",
+        "meaning": "diagram; to plan"
+      },
+      {
+        "word": "途",
+        "pinyin": "tú",
+        "meaning": "way; route"
+      }
+    ],
+    "examples": [
+      {
+        "word": "大楼",
+        "pinyin": "dàlóu",
+        "meaning": "large building"
+      },
+      {
+        "word": "公寓楼",
+        "pinyin": "gōngyùlóu",
+        "meaning": "apartment building"
+      },
+      {
+        "word": "教学楼",
+        "pinyin": "jiàoxuélóu",
+        "meaning": "teaching building (school building)"
+      },
+      {
+        "word": "一楼",
+        "pinyin": "yīlóu",
+        "meaning": "first floor"
+      }
+    ],
+    "similars": [
+      {
+        "word": "搂",
+        "pinyin": "lǒu",
+        "meaning": "to hug; to embrace"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml2e1zv98gj9n16d9",
+    "index": 2101,
+    "symbol": "搂",
+    "isRadical": false,
+    "pinyin": "lǒu",
+    "meaning": "to hug; to embrace; to pull (down); to drag (away)",
+    "radical": "手 (shǒu) - hand",
+    "category": "verb",
+    "strokeCount": 11,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '搂' depicts a hand (手) reaching out to embrace or pull something closer. Imagine a hand forming a circle to hug someone.",
+    "created": "2026-01-31T14:09:39.285Z",
+    "tones": [
+      {
+        "word": "楼",
+        "pinyin": "lóu",
+        "meaning": "building; floor"
+      },
+      {
+        "word": "漏",
+        "pinyin": "lòu",
+        "meaning": "to leak; to miss"
+      },
+      {
+        "word": "陋",
+        "pinyin": "lòu",
+        "meaning": "poor; humble; crude"
+      }
+    ],
+    "examples": [
+      {
+        "word": "搂抱",
+        "pinyin": "lǒu bào",
+        "meaning": "to hug and embrace"
+      },
+      {
+        "word": "搂住",
+        "pinyin": "lǒu zhù",
+        "meaning": "to hold on to; to embrace tightly"
+      },
+      {
+        "word": "搂钱",
+        "pinyin": "lǒu qián",
+        "meaning": "to grab money (often illicitly)"
+      }
+    ],
+    "similars": [
+      {
+        "word": "楼",
+        "pinyin": "lóu",
+        "meaning": "building; floor"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml2e25uga0c5gkeut",
+    "index": 2102,
+    "symbol": "寓",
+    "isRadical": false,
+    "pinyin": "yù",
+    "meaning": "to reside in, to live in, to lodge, to imply, to mean",
+    "radical": "宀 (mián) - roof, house",
+    "category": "verb",
+    "strokeCount": 12,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '寓' depicts a house (宀) with a smaller element inside, suggesting something residing or being contained within a dwelling. It often relates to concepts of living, lodging, or implied meaning.",
+    "created": "2026-01-31T14:09:47.032Z",
+    "tones": [
+      {
+        "word": "遇",
+        "pinyin": "yù",
+        "meaning": "to meet, to encounter"
+      },
+      {
+        "word": "裕",
+        "pinyin": "yù",
+        "meaning": "abundant, rich"
+      },
+      {
+        "word": "玉",
+        "pinyin": "yù",
+        "meaning": "jade"
+      },
+      {
+        "word": "誉",
+        "pinyin": "yù",
+        "meaning": "reputation, praise"
+      }
+    ],
+    "examples": [
+      {
+        "word": "寓所",
+        "pinyin": "yùsuǒ",
+        "meaning": "residence, apartment"
+      },
+      {
+        "word": "寓意",
+        "pinyin": "yùyì",
+        "meaning": "implied meaning, moral"
+      },
+      {
+        "word": "寓言",
+        "pinyin": "yùyán",
+        "meaning": "fable"
+      }
+    ],
+    "similars": [
+      {
+        "word": "室",
+        "pinyin": "shì",
+        "meaning": "room, house"
+      },
+      {
+        "word": "家",
+        "pinyin": "jiā",
+        "meaning": "home, family"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml2e2fry5riu5zcnv",
+    "index": 2102,
+    "symbol": "概",
+    "isRadical": false,
+    "pinyin": "gài",
+    "meaning": "general; approximate; outline; to cover; to embrace; to include",
+    "radical": "木 (mù) - tree, wood",
+    "category": "adjective, verb",
+    "strokeCount": 12,
+    "isSimplified": true,
+    "traditionalForm": "概",
+    "notes": "The character '概' is composed of '木' (tree) and '既' (already). Imagine a tree that has already grown large, its branches extending to cover a wide area, thus representing the idea of 'general' or 'outline'.",
+    "created": "2026-01-31T14:09:59.902Z",
+    "tones": [
+      {
+        "word": "盖",
+        "pinyin": "gài",
+        "meaning": "to cover; lid; top"
+      },
+      {
+        "word": "溉",
+        "pinyin": "gài",
+        "meaning": "to irrigate; to water"
+      },
+      {
+        "word": "价",
+        "pinyin": "jià",
+        "meaning": "price; value"
+      },
+      {
+        "word": "尬",
+        "pinyin": "gà",
+        "meaning": "awkward; embarrassed"
+      }
+    ],
+    "examples": [
+      {
+        "word": "大概",
+        "pinyin": "dàgài",
+        "meaning": "approximately; probably"
+      },
+      {
+        "word": "概括",
+        "pinyin": "gàikuò",
+        "meaning": "to summarize; to generalize"
+      },
+      {
+        "word": "概念",
+        "pinyin": "gàiniàn",
+        "meaning": "concept; idea"
+      },
+      {
+        "word": "概览",
+        "pinyin": "gàilǎn",
+        "meaning": "overview; general survey"
+      }
+    ],
+    "similars": [
+      {
+        "word": "既",
+        "pinyin": "jì",
+        "meaning": "already; since; both...and..."
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml2e2mc9w7w7g76ft",
+    "index": 2103,
+    "symbol": "尬",
+    "isRadical": false,
+    "pinyin": "gà",
+    "meaning": "awkward; embarrassed",
+    "radical": "山 (shān) - mountain",
+    "category": "adjective",
+    "strokeCount": 7,
+    "isSimplified": true,
+    "traditionalForm": "尬",
+    "notes": "The character '尬' is composed of '山' (mountain) and '欠' (lack/yawn). Imagine being in an awkward situation on a mountain, feeling like you lack the words to say, or yawning from embarrassment.",
+    "created": "2026-01-31T14:10:08.409Z",
+    "tones": [
+      {
+        "word": "尬",
+        "pinyin": "gà",
+        "meaning": "awkward; embarrassed"
+      },
+      {
+        "word": "盖",
+        "pinyin": "gài",
+        "meaning": "to cover; lid; cap"
+      },
+      {
+        "word": "溉",
+        "pinyin": "gài",
+        "meaning": "to irrigate; to water"
+      },
+      {
+        "word": "概",
+        "pinyin": "gài",
+        "meaning": "general; approximate; overview"
+      }
+    ],
+    "examples": [
+      {
+        "word": "尴尬",
+        "pinyin": "gāngà",
+        "meaning": "awkward; embarrassed"
+      },
+      {
+        "word": "尬聊",
+        "pinyin": "gàliáo",
+        "meaning": "awkward chat; small talk that is uncomfortable"
+      },
+      {
+        "word": "尬演",
+        "pinyin": "gàyǎn",
+        "meaning": "awkward performance (often used humorously for bad acting)"
+      }
+    ],
+    "similars": [
+      {
+        "word": "欠",
+        "pinyin": "qiàn",
+        "meaning": "lack; owe; yawn"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml2e2rmibgxuc1rwa",
+    "index": 2103,
+    "symbol": "尴",
+    "isRadical": false,
+    "pinyin": "gān",
+    "meaning": "awkward; embarrassed",
+    "radical": "山 (shān) - mountain",
+    "category": "adjective",
+    "strokeCount": 12,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '山' (mountain) suggests a difficult or awkward situation, like being stuck on a mountain. The '甘' (gān) part, meaning sweet, is ironically placed, highlighting the unpleasantness of the awkwardness.",
+    "created": "2026-01-31T14:10:15.258Z",
+    "tones": [
+      {
+        "word": "干",
+        "pinyin": "gān",
+        "meaning": "dry; to shield; to interfere; to concern"
+      },
+      {
+        "word": "甘",
+        "pinyin": "gān",
+        "meaning": "sweet; willing"
+      },
+      {
+        "word": "竿",
+        "pinyin": "gān",
+        "meaning": "pole; rod"
+      },
+      {
+        "word": "肝",
+        "pinyin": "gān",
+        "meaning": "liver"
+      }
+    ],
+    "examples": [
+      {
+        "word": "尴尬",
+        "pinyin": "gāngà",
+        "meaning": "awkward; embarrassed"
+      }
+    ],
+    "similars": [
+      {
+        "word": "甘",
+        "pinyin": "gān",
+        "meaning": "sweet; willing"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml2e2wjdrqqqf7bec",
+    "index": 2104,
+    "symbol": "括",
+    "isRadical": false,
+    "pinyin": "kuò",
+    "meaning": "to include; to cover; to grasp; to hold; to surround",
+    "radical": "竹 (bamboo)",
+    "category": "verb",
+    "strokeCount": 10,
+    "isSimplified": true,
+    "traditionalForm": "擴",
+    "notes": "The 'bamboo' radical (竹) suggests the character originally related to bamboo strips used for writing or binding. The right side (actual sound component) implies grasping or enclosing.",
+    "created": "2026-01-31T14:10:21.625Z",
+    "tones": [
+      {
+        "word": "阔",
+        "pinyin": "kuò",
+        "meaning": "broad; wide; rich"
+      },
+      {
+        "word": "扩",
+        "pinyin": "kuò",
+        "meaning": "to expand; to enlarge"
+      },
+      {
+        "word": "块",
+        "pinyin": "kuài",
+        "meaning": "piece; lump; block; classifier for pieces, chunks"
+      }
+    ],
+    "examples": [
+      {
+        "word": "包括",
+        "pinyin": "bāokuò",
+        "meaning": "to include; to consist of"
+      },
+      {
+        "word": "涵盖",
+        "pinyin": "gàihán",
+        "meaning": "to cover; to encompass"
+      },
+      {
+        "word": "括弧",
+        "pinyin": "kuòhú",
+        "meaning": "parentheses; brackets"
+      }
+    ],
+    "similars": [
+      {
+        "word": "加",
+        "pinyin": "jiā",
+        "meaning": "to add; to increase"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml2e31j1wg20x1csb",
+    "index": 2104,
+    "symbol": "弧",
+    "isRadical": false,
+    "pinyin": "hú",
+    "meaning": "arc, bow",
+    "radical": "弓 (gōng) - bow, archery",
+    "category": "noun",
+    "strokeCount": 9,
+    "isSimplified": true,
+    "traditionalForm": "弧",
+    "notes": "The character '弧' is composed of the 'bow' radical (弓) on the left and '古' (gǔ - ancient) on the right. Imagine an ancient bow being drawn.",
+    "created": "2026-01-31T14:10:28.093Z",
+    "tones": [
+      {
+        "word": "呼",
+        "pinyin": "hū",
+        "meaning": "to call, to shout"
+      },
+      {
+        "word": "忽",
+        "pinyin": "hū",
+        "meaning": "suddenly, to neglect"
+      },
+      {
+        "word": "醐",
+        "pinyin": "hú",
+        "meaning": "clarified butter (in Buddhism)"
+      },
+      {
+        "word": "瑚",
+        "pinyin": "hú",
+        "meaning": "coral"
+      }
+    ],
+    "examples": [
+      {
+        "word": "弧线",
+        "pinyin": "húxiàn",
+        "meaning": "arc, curved line"
+      },
+      {
+        "word": "弓弧",
+        "pinyin": "gōnghú",
+        "meaning": "bow and arrow"
+      },
+      {
+        "word": "圆弧",
+        "pinyin": "yuánhú",
+        "meaning": "circular arc"
+      }
+    ],
+    "similars": [
+      {
+        "word": "古",
+        "pinyin": "gǔ",
+        "meaning": "ancient"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml2e37yeflrewi0xl",
+    "index": 2105,
+    "symbol": "扩",
+    "isRadical": false,
+    "pinyin": "kuò",
+    "meaning": "to expand, to broaden, to enlarge",
+    "radical": "手 (shǒu) - hand",
+    "category": "verb",
+    "strokeCount": 5,
+    "isSimplified": true,
+    "traditionalForm": "擴",
+    "notes": "The character '扩' is composed of the 'hand' radical (手) on the left and the phonetic component '咼' on the right. Imagine using your hands to 'expand' or 'broaden' something.",
+    "created": "2026-01-31T14:10:36.422Z",
+    "tones": [
+      {
+        "word": "括",
+        "pinyin": "kuò",
+        "meaning": "to include, to bind"
+      },
+      {
+        "word": "阔",
+        "pinyin": "kuò",
+        "meaning": "broad, wide, rich"
+      }
+    ],
+    "examples": [
+      {
+        "word": "扩大",
+        "pinyin": "kuòdà",
+        "meaning": "to expand, to enlarge"
+      },
+      {
+        "word": "扩展",
+        "pinyin": "kuòzhǎn",
+        "meaning": "to extend, to expand"
+      },
+      {
+        "word": "扩充",
+        "pinyin": "kuòchōng",
+        "meaning": "to expand, to augment"
+      },
+      {
+        "word": "扩建",
+        "pinyin": "kuòjiàn",
+        "meaning": "to expand (a building), to enlarge"
+      }
+    ],
+    "similars": [
+      {
+        "word": "括",
+        "pinyin": "kuò",
+        "meaning": "to include, to bind"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml2e3ek2zdepv86ww",
+    "index": 2105,
+    "symbol": "榜",
+    "isRadical": false,
+    "pinyin": "bǎng",
+    "meaning": "list;榜样 (bǎngyàng) - model, example; bulletin board; to post (a notice)",
+    "radical": "木 (mù) - tree, wood",
+    "category": "noun, verb",
+    "strokeCount": 12,
+    "isSimplified": true,
+    "traditionalForm": "榜",
+    "notes": "The character '榜' is composed of '木' (wood) on the left and '尚' (shàng - still, yet) on the right. Imagine a wooden signpost ('木') that is still ('尚') displaying a list of names or achievements.",
+    "created": "2026-01-31T14:10:44.978Z",
+    "tones": [
+      {
+        "word": "绑",
+        "pinyin": "bǎng",
+        "meaning": "to tie up, to bind"
+      },
+      {
+        "word": "棒",
+        "pinyin": "bàng",
+        "meaning": "stick, club; excellent, great"
+      },
+      {
+        "word": "膀",
+        "pinyin": "bǎng",
+        "meaning": "wing; arm"
+      }
+    ],
+    "examples": [
+      {
+        "word": "榜样",
+        "pinyin": "bǎngyàng",
+        "meaning": "model, example"
+      },
+      {
+        "word": "排行榜",
+        "pinyin": "páihángbǎng",
+        "meaning": "ranking list, chart"
+      },
+      {
+        "word": "张榜",
+        "pinyin": "zhāng bǎng",
+        "meaning": "to post a notice"
+      }
+    ],
+    "similars": [
+      {
+        "word": "榜",
+        "pinyin": "bǎng",
+        "meaning": "list; model"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml2e4h5xe0buke67p",
+    "index": 2106,
+    "symbol": "榫",
+    "isRadical": false,
+    "pinyin": "sǔn",
+    "meaning": "tenon (of a mortise and tenon joint)",
+    "radical": "木 (mù) - tree, wood",
+    "category": "noun",
+    "strokeCount": 9,
+    "isSimplified": true,
+    "traditionalForm": "榫",
+    "notes": "The character '榫' is composed of '木' (wood) and '分' (divide, separate). Imagine a piece of wood being divided or shaped to fit into another piece, like a tenon.",
+    "created": "2026-01-31T14:11:35.013Z",
+    "tones": [
+      {
+        "word": "损",
+        "pinyin": "sǔn",
+        "meaning": "to damage, to lose, to decrease"
+      },
+      {
+        "word": "算",
+        "pinyin": "suàn",
+        "meaning": "to calculate, to count"
+      },
+      {
+        "word": "蒜",
+        "pinyin": "suàn",
+        "meaning": "garlic"
+      },
+      {
+        "word": "窜",
+        "pinyin": "cuàn",
+        "meaning": "to flee, to escape"
+      }
+    ],
+    "examples": [
+      {
+        "word": "榫卯",
+        "pinyin": "sǔnmǎo",
+        "meaning": "mortise and tenon (joint)"
+      }
+    ],
+    "similars": [
+      {
+        "word": "木",
+        "pinyin": "mù",
+        "meaning": "tree, wood"
+      },
+      {
+        "word": "分",
+        "pinyin": "fēn",
+        "meaning": "to divide, to separate"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml2e4ymxk6m8n4ocv",
+    "index": 2106,
+    "symbol": "榷",
+    "isRadical": false,
+    "pinyin": "que4",
+    "meaning": "to monopolize; to control; to trade",
+    "radical": "木 (mù) - tree, wood",
+    "category": "verb",
+    "strokeCount": 14,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '榷' combines '木' (wood) and '革' (leather/skin). Historically, it related to wooden structures used for trade or control, like market stalls or toll gates, hence its meaning of monopolizing or controlling trade.",
+    "created": "2026-01-31T14:11:57.657Z",
+    "tones": [
+      {
+        "word": "却",
+        "pinyin": "què",
+        "meaning": "but, yet; to step back"
+      },
+      {
+        "word": "雀",
+        "pinyin": "què",
+        "meaning": "sparrow"
+      },
+      {
+        "word": "确",
+        "pinyin": "què",
+        "meaning": "true, real, certain"
+      },
+      {
+        "word": "quet",
+        "pinyin": "quet",
+        "meaning": "to monopolize; to control; to trade"
+      }
+    ],
+    "examples": [
+      {
+        "word": "榷酤",
+        "pinyin": "què gū",
+        "meaning": "to monopolize the sale of wine"
+      },
+      {
+        "word": "榷税",
+        "pinyin": "què shuì",
+        "meaning": "monopoly tax"
+      }
+    ],
+    "similars": [
+      {
+        "word": "革",
+        "pinyin": "gé",
+        "meaning": "leather; skin; to reform"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml2e54poipz7fgntu",
+    "index": 2107,
+    "symbol": "槐",
+    "isRadical": false,
+    "pinyin": "huái",
+    "meaning": "locust tree",
+    "radical": "木 (mù) - tree, wood",
+    "category": "noun",
+    "strokeCount": 10,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '槐' is composed of the 'tree' radical (木) on the left and '鬼' (guǐ - ghost) on the right. Imagine a spooky ghost haunting a locust tree.",
+    "created": "2026-01-31T14:12:05.532Z",
+    "tones": [
+      {
+        "word": "怀",
+        "pinyin": "huái",
+        "meaning": "to cherish, to harbor, bosom"
+      },
+      {
+        "word": "徊",
+        "pinyin": "huái",
+        "meaning": "to linger, to pace back and forth"
+      },
+      {
+        "word": "淮",
+        "pinyin": "Huái",
+        "meaning": "Huai River"
+      }
+    ],
+    "examples": [
+      {
+        "word": "槐树",
+        "pinyin": "huái shù",
+        "meaning": "locust tree"
+      },
+      {
+        "word": "国槐",
+        "pinyin": "guó huái",
+        "meaning": "Chinese scholar tree (a specific type of locust tree)"
+      }
+    ],
+    "similars": [
+      {
+        "word": "鬼",
+        "pinyin": "guǐ",
+        "meaning": "ghost, spirit"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml2e5wk5yt7ojvggl",
+    "index": 2107,
+    "symbol": "槓",
+    "isRadical": false,
+    "pinyin": "gàng",
+    "meaning": "lever; pole; bar; to play (a game)",
+    "radical": "木 (mù) - wood, tree",
+    "category": "noun, verb",
+    "strokeCount": 12,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '槓' visually combines '木' (wood) with '工' (work/labor), suggesting a wooden tool or implement used for work, like a lever or pole.",
+    "created": "2026-01-31T14:12:41.621Z",
+    "tones": [
+      {
+        "word": "岗",
+        "pinyin": "gǎng",
+        "meaning": "post; position; rank"
+      },
+      {
+        "word": "港",
+        "pinyin": "gǎng",
+        "meaning": "harbor; port"
+      },
+      {
+        "word": "刚",
+        "pinyin": "gāng",
+        "meaning": "hard; firm; strong; steel"
+      },
+      {
+        "word": "钢",
+        "pinyin": "gāng",
+        "meaning": "steel"
+      },
+      {
+        "word": "纲",
+        "pinyin": "gāng",
+        "meaning": "outline; program; guiding principle"
+      },
+      {
+        "word": "工",
+        "pinyin": "gōng",
+        "meaning": "work; labor; skill"
+      },
+      {
+        "word": "公",
+        "pinyin": "gōng",
+        "meaning": "public; common; fair"
+      },
+      {
+        "word": "功",
+        "pinyin": "gōng",
+        "meaning": "achievement; merit; success"
+      },
+      {
+        "word": "供",
+        "pinyin": "gōng",
+        "meaning": "to supply; to provide; to offer"
+      }
+    ],
+    "examples": [
+      {
+        "word": "杠杆",
+        "pinyin": "gàng gǎn",
+        "meaning": "lever"
+      },
+      {
+        "word": "操场",
+        "pinyin": "cāo chǎng",
+        "meaning": "playground"
+      },
+      {
+        "word": "打牌",
+        "pinyin": "dǎ pái",
+        "meaning": "to play cards"
+      }
+    ],
+    "similars": [
+      {
+        "word": "工",
+        "pinyin": "gōng",
+        "meaning": "work; labor"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml2e62nwblnxewx5c",
+    "index": 2108,
+    "symbol": "槽",
+    "isRadical": false,
+    "pinyin": "cáo",
+    "meaning": "trough, manger, groove, slot",
+    "radical": "木 (mù) - tree, wood",
+    "category": "noun",
+    "strokeCount": 13,
+    "isSimplified": true,
+    "traditionalForm": "槽",
+    "notes": "The character '槽' depicts a wooden trough. Imagine a tree (木) being carved into a long, hollow shape to hold feed for animals.",
+    "created": "2026-01-31T14:12:49.532Z",
+    "tones": [
+      {
+        "word": "操",
+        "pinyin": "cāo",
+        "meaning": "to grasp, to operate, to drill"
+      },
+      {
+        "word": "糙",
+        "pinyin": "cāo",
+        "meaning": "coarse, rough"
+      },
+      {
+        "word": "艚",
+        "pinyin": "cáo",
+        "meaning": "ancient sailing ship"
+      }
+    ],
+    "examples": [
+      {
+        "word": "食槽",
+        "pinyin": "shí cáo",
+        "meaning": "manger, feeding trough"
+      },
+      {
+        "word": "酒槽",
+        "pinyin": "jiǔ cáo",
+        "meaning": "lees, dregs of wine"
+      },
+      {
+        "word": "凹槽",
+        "pinyin": "āo cáo",
+        "meaning": "groove, slot, recess"
+      }
+    ],
+    "similars": [
+      {
+        "word": "漕",
+        "pinyin": "cáo",
+        "meaning": "to transport grain by boat, to paddle"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml2e8imzxrre0lkei",
+    "index": 2108,
+    "symbol": "樑",
+    "isRadical": false,
+    "pinyin": "liáng",
+    "meaning": "beam, bridge",
+    "radical": "木 (mù) - wood, tree",
+    "category": "noun",
+    "strokeCount": 11,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts a wooden beam, essential for building structures like bridges. Think of a 'long' wooden 'beam'.",
+    "created": "2026-01-31T14:14:43.547Z",
+    "tones": [
+      {
+        "word": "良",
+        "pinyin": "liáng",
+        "meaning": "good, virtuous"
+      },
+      {
+        "word": "凉",
+        "pinyin": "liáng",
+        "meaning": "cool"
+      },
+      {
+        "word": "量",
+        "pinyin": "liàng",
+        "meaning": "to measure, quantity"
+      }
+    ],
+    "examples": [
+      {
+        "word": "橋樑",
+        "pinyin": "qiáoliáng",
+        "meaning": "bridge"
+      },
+      {
+        "word": "屋樑",
+        "pinyin": "wūliáng",
+        "meaning": "roof beam"
+      },
+      {
+        "word": "棟樑",
+        "pinyin": "dòngliáng",
+        "meaning": "ridgepole; pillar of the state"
+      }
+    ],
+    "similars": [
+      {
+        "word": "梁",
+        "pinyin": "liáng",
+        "meaning": "beam, bridge (simplified)"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml2e9gidypgphffbo",
+    "index": 2109,
+    "symbol": "樓",
+    "isRadical": false,
+    "pinyin": "lóu",
+    "meaning": "building; floor, storey",
+    "radical": "木 (mù) - tree, wood",
+    "category": "noun",
+    "strokeCount": 15,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts a tall building with a roof, emphasizing its height and structure. Think of a 'towering' structure made of 'wood'.",
+    "created": "2026-01-31T14:15:27.445Z",
+    "tones": [
+      {
+        "word": "娄",
+        "pinyin": "lóu",
+        "meaning": "to involve; to drag"
+      },
+      {
+        "word": "陋",
+        "pinyin": "lòu",
+        "meaning": "ugly; poor; mean"
+      }
+    ],
+    "examples": [
+      {
+        "word": "大樓",
+        "pinyin": "dàlóu",
+        "meaning": "large building"
+      },
+      {
+        "word": "樓上",
+        "pinyin": "lóushàng",
+        "meaning": "upstairs"
+      },
+      {
+        "word": "樓下",
+        "pinyin": "lóuxià",
+        "meaning": "downstairs"
+      },
+      {
+        "word": "公寓樓",
+        "pinyin": "gōngyùlóu",
+        "meaning": "apartment building"
+      }
+    ],
+    "similars": [
+      {
+        "word": "搂",
+        "pinyin": "lōu",
+        "meaning": "to hug; to embrace"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml2e9m3osn2wyxshy",
+    "index": 2109,
+    "symbol": "模",
+    "isRadical": false,
+    "pinyin": "mó",
+    "meaning": "model, pattern, standard, type, mold",
+    "radical": "木 (mù) - tree, wood",
+    "category": "noun",
+    "strokeCount": 14,
+    "isSimplified": true,
+    "traditionalForm": "模",
+    "notes": "The character '模' combines '木' (wood) and '莫' (no, not). Think of a wooden model or pattern used to shape things, like a mold made from wood.",
+    "created": "2026-01-31T14:15:34.692Z",
+    "tones": [
+      {
+        "word": "摩",
+        "pinyin": "mó",
+        "meaning": "to rub, to chafe, to scour"
+      },
+      {
+        "word": "蘑",
+        "pinyin": "mó",
+        "meaning": "mushroom (in 蘑菇)"
+      },
+      {
+        "word": "谟",
+        "pinyin": "mó",
+        "meaning": "to plan, to scheme"
+      }
+    ],
+    "examples": [
+      {
+        "word": "模型",
+        "pinyin": "móxíng",
+        "meaning": "model, template"
+      },
+      {
+        "word": "模仿",
+        "pinyin": "mófǎng",
+        "meaning": "to imitate, to copy"
+      },
+      {
+        "word": "模具",
+        "pinyin": "mójù",
+        "meaning": "mold, die"
+      },
+      {
+        "word": "规模",
+        "pinyin": "guīmó",
+        "meaning": "scale, scope"
+      }
+    ],
+    "similars": [
+      {
+        "word": "模",
+        "pinyin": "mú",
+        "meaning": "pattern, standard (less common pronunciation)"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml2e9sa9nrkvw4348",
+    "index": 2110,
+    "symbol": "横",
+    "isRadical": false,
+    "pinyin": "héng",
+    "meaning": "horizontal; across; to lie on one's side",
+    "radical": "木 (mù) - tree, wood",
+    "category": "adjective, verb",
+    "strokeCount": 15,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '横' depicts a tree ('木') lying horizontally. Imagine a fallen tree across a path.",
+    "created": "2026-01-31T14:15:42.705Z",
+    "tones": [
+      {
+        "word": "横",
+        "pinyin": "héng",
+        "meaning": "horizontal; across; to lie on one's side"
+      },
+      {
+        "word": "衡",
+        "pinyin": "héng",
+        "meaning": "balance; scale; level"
+      },
+      {
+        "word": "宏",
+        "pinyin": "hóng",
+        "meaning": "grand; magnificent; vast"
+      },
+      {
+        "word": "红",
+        "pinyin": "hóng",
+        "meaning": "red; revolutionary"
+      },
+      {
+        "word": "虹",
+        "pinyin": "hóng",
+        "meaning": "rainbow"
+      },
+      {
+        "word": "惶",
+        "pinyin": "huáng",
+        "meaning": "fearful; alarmed"
+      },
+      {
+        "word": "皇",
+        "pinyin": "huáng",
+        "meaning": "emperor; sovereign; monarch"
+      },
+      {
+        "word": "黄",
+        "pinyin": "huáng",
+        "meaning": "yellow; to fall through"
+      },
+      {
+        "word": "凰",
+        "pinyin": "huáng",
+        "meaning": "phoenix (female)"
+      }
+    ],
+    "examples": [
+      {
+        "word": "横穿",
+        "pinyin": "héng chuān",
+        "meaning": "to cross (horizontally)"
+      },
+      {
+        "word": "横行",
+        "pinyin": "héng xíng",
+        "meaning": "to rampage; to move sideways"
+      },
+      {
+        "word": "横幅",
+        "pinyin": "héng fú",
+        "meaning": "banner; streamer"
+      },
+      {
+        "word": "横心",
+        "pinyin": "héng xīn",
+        "meaning": "stubborn; perverse"
+      }
+    ],
+    "similars": [
+      {
+        "word": "衡",
+        "pinyin": "héng",
+        "meaning": "balance; scale"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml2e9xt5v4frz5exw",
+    "index": 2110,
+    "symbol": "樵",
+    "isRadical": false,
+    "pinyin": "qiáo",
+    "meaning": "to cut wood; woodcutter",
+    "radical": "木 (mù) - tree, wood",
+    "category": "verb",
+    "strokeCount": 12,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts a person (亻) holding an axe ( প্রকৃতপক্ষে, the right part resembles an axe) to chop wood (木). It's a visual representation of cutting wood.",
+    "created": "2026-01-31T14:15:49.865Z",
+    "tones": [
+      {
+        "word": "桥",
+        "pinyin": "qiáo",
+        "meaning": "bridge"
+      },
+      {
+        "word": "乔",
+        "pinyin": "qiáo",
+        "meaning": "tall; lofty; to disguise"
+      },
+      {
+        "word": "悄",
+        "pinyin": "qiāo",
+        "meaning": "quiet; silent"
+      }
+    ],
+    "examples": [
+      {
+        "word": "樵夫",
+        "pinyin": "qiáofū",
+        "meaning": "woodcutter"
+      },
+      {
+        "word": "樵采",
+        "pinyin": "qiáocǎi",
+        "meaning": "to gather firewood"
+      }
+    ],
+    "similars": [
+      {
+        "word": "漂",
+        "pinyin": "piāo",
+        "meaning": "to float; to drift"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml2ea3e6dz0d4h6uy",
+    "index": 2111,
+    "symbol": "橋",
+    "isRadical": false,
+    "pinyin": "qiáo",
+    "meaning": "bridge",
+    "radical": "木 (mù) - tree, wood",
+    "category": "noun",
+    "strokeCount": 12,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '橋' depicts a wooden structure (木) spanning over something, like a bridge. Imagine a wooden plank used as a simple bridge.",
+    "created": "2026-01-31T14:15:57.102Z",
+    "tones": [
+      {
+        "word": "乔",
+        "pinyin": "qiáo",
+        "meaning": "tall; lofty; surname"
+      },
+      {
+        "word": "瞧",
+        "pinyin": "qiáo",
+        "meaning": "to see; to look at"
+      },
+      {
+        "word": "峭",
+        "pinyin": "qiào",
+        "meaning": "steep; sharp"
+      }
+    ],
+    "examples": [
+      {
+        "word": "大桥",
+        "pinyin": "dàqiáo",
+        "meaning": "bridge (large)"
+      },
+      {
+        "word": "桥梁",
+        "pinyin": "qiáoliáng",
+        "meaning": "bridge"
+      },
+      {
+        "word": "天桥",
+        "pinyin": "tiānqiáo",
+        "meaning": "overpass; pedestrian bridge"
+      },
+      {
+        "word": "桥头",
+        "pinyin": "qiáotóu",
+        "meaning": "bridgehead"
+      }
+    ],
+    "similars": [
+      {
+        "word": "娇",
+        "pinyin": "jiāo",
+        "meaning": "tender; delicate; pampered"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml2ea8mc2gt1cvh5j",
+    "index": 2111,
+    "symbol": "橙",
+    "isRadical": false,
+    "pinyin": "chéng",
+    "meaning": "orange (fruit or color)",
+    "radical": "木 (mù) - tree, wood",
+    "category": "noun",
+    "strokeCount": 11,
+    "isSimplified": true,
+    "traditionalForm": "橙",
+    "notes": "The character '橙' is composed of '木' (tree) on the left and '登' (climb, ascend) on the right. Imagine climbing a tree to pick oranges!",
+    "created": "2026-01-31T14:16:03.876Z",
+    "tones": [
+      {
+        "word": "成",
+        "pinyin": "chéng",
+        "meaning": "to become, to succeed, to complete"
+      },
+      {
+        "word": "诚",
+        "pinyin": "chéng",
+        "meaning": "sincere, honest"
+      },
+      {
+        "word": "程",
+        "pinyin": "chéng",
+        "meaning": "journey, route, program"
+      },
+      {
+        "word": "城",
+        "pinyin": "chéng",
+        "meaning": "city, wall"
+      },
+      {
+        "word": "澄",
+        "pinyin": "chéng",
+        "meaning": "clear, limpid"
+      }
+    ],
+    "examples": [
+      {
+        "word": "橙子",
+        "pinyin": "chéngzi",
+        "meaning": "orange (fruit)"
+      },
+      {
+        "word": "橙色",
+        "pinyin": "chéngsè",
+        "meaning": "orange (color)"
+      },
+      {
+        "word": "橘橙",
+        "pinyin": "jú chéng",
+        "meaning": "tangerine and orange"
+      }
+    ],
+    "similars": [
+      {
+        "word": "腾",
+        "pinyin": "téng",
+        "meaning": "to soar, to gallop"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml2eaeevugcf7ez51",
+    "index": 2112,
+    "symbol": "橘",
+    "isRadical": false,
+    "pinyin": "jú",
+    "meaning": "orange (fruit)",
+    "radical": "木 (mù) - tree, wood",
+    "category": "noun",
+    "strokeCount": 14,
+    "isSimplified": true,
+    "traditionalForm": "橘",
+    "notes": "The character '橘' is composed of '木' (tree) and '句' (sentence/phrase). Imagine an orange tree bearing fruit, with each fruit being a '句' of sweetness.",
+    "created": "2026-01-31T14:16:11.383Z",
+    "tones": [
+      {
+        "word": "菊",
+        "pinyin": "jú",
+        "meaning": "chrysanthemum"
+      },
+      {
+        "word": "鞠",
+        "pinyin": "jū",
+        "meaning": "leather ball; to raise; to educate"
+      },
+      {
+        "word": "居",
+        "pinyin": "jū",
+        "meaning": "to reside; to live; to be at"
+      },
+      {
+        "word": "拘",
+        "pinyin": "jū",
+        "meaning": "to restrain; to restrict"
+      },
+      {
+        "word": "狙",
+        "pinyin": "jū",
+        "meaning": "to spy on; monkey"
+      },
+      {
+        "word": "俱",
+        "pinyin": "jù",
+        "meaning": "together; both"
+      },
+      {
+        "word": "具",
+        "pinyin": "jù",
+        "meaning": "tool; utensil; to have"
+      },
+      {
+        "word": "據",
+        "pinyin": "jù",
+        "meaning": "to hold; to rely on"
+      }
+    ],
+    "examples": [
+      {
+        "word": "橘子",
+        "pinyin": "júzi",
+        "meaning": "orange (fruit)"
+      },
+      {
+        "word": "橙橘",
+        "pinyin": "chéngjú",
+        "meaning": "orange (color)"
+      },
+      {
+        "word": "橘红",
+        "pinyin": "júhóng",
+        "meaning": "tangerine peel (used in traditional Chinese medicine)"
+      }
+    ],
+    "similars": [
+      {
+        "word": "架",
+        "pinyin": "jià",
+        "meaning": "frame; shelf; to support"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml2eanirq5pijcalh",
+    "index": 2112,
+    "symbol": "據",
+    "isRadical": false,
+    "pinyin": "jù",
+    "meaning": "to rely on; to depend on; to be based on; to hold; to occupy; to seize",
+    "radical": "人 (rén) - person",
+    "category": "verb",
+    "strokeCount": 14,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '據' depicts a person (人) holding something (頁, head) firmly, suggesting the idea of relying on or holding onto something.",
+    "created": "2026-01-31T14:16:23.187Z",
+    "tones": [
+      {
+        "word": "聚",
+        "pinyin": "jù",
+        "meaning": "to gather; to assemble"
+      },
+      {
+        "word": "具",
+        "pinyin": "jù",
+        "meaning": "tool; utensil; to possess; to equip"
+      },
+      {
+        "word": "懼",
+        "pinyin": "jù",
+        "meaning": "to fear; to be afraid"
+      },
+      {
+        "word": "炬",
+        "pinyin": "jù",
+        "meaning": "torch"
+      },
+      {
+        "word": "踞",
+        "pinyin": "jù",
+        "meaning": "to crouch; to squat"
+      }
+    ],
+    "examples": [
+      {
+        "word": "根據",
+        "pinyin": "gēnjù",
+        "meaning": "according to; based on"
+      },
+      {
+        "word": "據說",
+        "pinyin": "jùshuō",
+        "meaning": "it is said; reportedly"
+      },
+      {
+        "word": "佔據",
+        "pinyin": "zhànjù",
+        "meaning": "to occupy; to hold"
+      },
+      {
+        "word": "依據",
+        "pinyin": "yījù",
+        "meaning": "to rely on; basis; grounds"
+      }
+    ],
+    "similars": [
+      {
+        "word": "獎",
+        "pinyin": "jiǎng",
+        "meaning": "award; prize"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml2easza5ra27upb8",
+    "index": 2113,
+    "symbol": "俱",
+    "isRadical": false,
+    "pinyin": "jù",
+    "meaning": "all, together, both",
+    "radical": "人 (rén) - person",
+    "category": "adverb",
+    "strokeCount": 10,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '俱' depicts two people (人) standing side-by-side, suggesting togetherness or 'all'.",
+    "created": "2026-01-31T14:16:30.262Z",
+    "tones": [
+      {
+        "word": "具",
+        "pinyin": "jù",
+        "meaning": "tool, possess, equip"
+      },
+      {
+        "word": "据",
+        "pinyin": "jù",
+        "meaning": "to occupy, to rely on, to report"
+      },
+      {
+        "word": "聚",
+        "pinyin": "jù",
+        "meaning": "to gather, to assemble"
+      },
+      {
+        "word": "惧",
+        "pinyin": "jù",
+        "meaning": "to fear, to be afraid"
+      }
+    ],
+    "examples": [
+      {
+        "word": "俱全",
+        "pinyin": "jù quán",
+        "meaning": "complete (in every aspect)"
+      },
+      {
+        "word": "俱乐部",
+        "pinyin": "jù lè bù",
+        "meaning": "club (organization)"
+      },
+      {
+        "word": "一应俱全",
+        "pinyin": "yī yìng jù quán",
+        "meaning": "all kinds of things are available"
+      }
+    ],
+    "similars": [
+      {
+        "word": "具",
+        "pinyin": "jù",
+        "meaning": "tool, possess, equip"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml2eaz7pvaxbwa85h",
+    "index": 2113,
+    "symbol": "懼",
+    "isRadical": false,
+    "pinyin": "jù",
+    "meaning": "to fear, to be afraid of, to revere",
+    "radical": "馬 (mǎ) - horse. The horse radical often relates to speed, power, or things associated with horses.",
+    "category": "verb",
+    "strokeCount": 17,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '懼' depicts a person (人) looking back in fear at a horse (馬) charging towards them. This visual can help remember the meaning of fear or dread.",
+    "created": "2026-01-31T14:16:38.341Z",
+    "tones": [
+      {
+        "word": "巨",
+        "pinyin": "jù",
+        "meaning": "huge, gigantic"
+      },
+      {
+        "word": "聚",
+        "pinyin": "jù",
+        "meaning": "to gather, to assemble"
+      },
+      {
+        "word": "據",
+        "pinyin": "jù",
+        "meaning": "to hold, to occupy, to rely on"
+      },
+      {
+        "word": "炬",
+        "pinyin": "jù",
+        "meaning": "torch"
+      }
+    ],
+    "examples": [
+      {
+        "word": "畏懼",
+        "pinyin": "wèi jù",
+        "meaning": "to fear, to dread"
+      },
+      {
+        "word": "恐懼",
+        "pinyin": "kǒng jù",
+        "meaning": "fear, to be afraid"
+      },
+      {
+        "word": "趨懼",
+        "pinyin": "qū jù",
+        "meaning": "to fear and flee"
+      }
+    ],
+    "similars": [
+      {
+        "word": "鹿",
+        "pinyin": "lù",
+        "meaning": "deer"
+      }
+    ],
+    "edited": true
   }
 ]
