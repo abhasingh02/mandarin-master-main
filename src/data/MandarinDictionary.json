@@ -134014,5 +134014,620 @@
       }
     ],
     "edited": true
+  },
+  {
+    "id": "ml2bxgspbd75a3cuv",
+    "index": 2048,
+    "symbol": "曹",
+    "isRadical": false,
+    "pinyin": "cáo",
+    "meaning": "a surname; a dynasty; a tomb",
+    "radical": "曰 (yuē) - to say, to speak",
+    "category": "noun",
+    "strokeCount": 11,
+    "isSimplified": true,
+    "traditionalForm": "曹",
+    "notes": "The character '曹' depicts a tomb (the top part) with a mouth (曰) inside, symbolizing speaking or lamenting within a tomb. It's often associated with the surname Cao.",
+    "created": "2026-01-31T13:10:08.713Z",
+    "tones": [
+      {
+        "word": "操",
+        "pinyin": "cāo",
+        "meaning": "to grasp, to hold; to operate; to exercise; to train; to employ; to use; to do; to manage; to take care of; to have sex"
+      },
+      {
+        "word": "糙",
+        "pinyin": "cāo",
+        "meaning": "coarse; rough"
+      },
+      {
+        "word": "艚",
+        "pinyin": "cáo",
+        "meaning": "a type of ancient ship"
+      }
+    ],
+    "examples": [
+      {
+        "word": "曹操",
+        "pinyin": "Cáo Cāo",
+        "meaning": "a famous warlord and politician of the late Eastern Han dynasty"
+      },
+      {
+        "word": "曹州",
+        "pinyin": "Cáo zhōu",
+        "meaning": "an ancient name for Heze city in Shandong province"
+      }
+    ],
+    "similars": [
+      {
+        "word": "曾",
+        "pinyin": "céng",
+        "meaning": "once; already; a surname"
+      },
+      {
+        "word": "最",
+        "pinyin": "zuì",
+        "meaning": "most; highest; greatest"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml2by2mxmr6h7idpu",
+    "index": 2049,
+    "symbol": "朋",
+    "isRadical": false,
+    "pinyin": "péng",
+    "meaning": "friend",
+    "radical": "月 (moon)",
+    "category": "noun",
+    "strokeCount": 8,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '朋' is composed of two '月' (moon) characters. In ancient times, shells were used as currency, and they were often strung together like moons. This imagery evolved to represent friendship, perhaps because friends would share or exchange these valuable items.",
+    "created": "2026-01-31T13:10:37.017Z",
+    "tones": [
+      {
+        "word": "鹏",
+        "pinyin": "péng",
+        "meaning": "roc (a mythical bird)"
+      },
+      {
+        "word": "棚",
+        "pinyin": "péng",
+        "meaning": "shed, shelter"
+      },
+      {
+        "word": "捧",
+        "pinyin": "pěng",
+        "meaning": "to hold or carry in both hands"
+      }
+    ],
+    "examples": [
+      {
+        "word": "朋友",
+        "pinyin": "péngyou",
+        "meaning": "friend"
+      },
+      {
+        "word": "友情",
+        "pinyin": "yǒuqíng",
+        "meaning": "friendship"
+      },
+      {
+        "word": "同学",
+        "pinyin": "tóngxué",
+        "meaning": "classmate"
+      }
+    ],
+    "similars": [
+      {
+        "word": "明",
+        "pinyin": "míng",
+        "meaning": "bright, clear"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml2bz5gd959evmf4v",
+    "index": 2049,
+    "symbol": "赫",
+    "isRadical": false,
+    "pinyin": "hè",
+    "meaning": "illustrious, grand, glorious",
+    "radical": "赤 (chì) - red, bare",
+    "category": "adjective",
+    "strokeCount": 11,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '赫' is composed of '赤' (red) and '克' (to overcome). Imagine a glorious victory that makes the whole world turn red with celebration!",
+    "created": "2026-01-31T13:11:27.325Z",
+    "tones": [
+      {
+        "word": "赫",
+        "pinyin": "hè",
+        "meaning": "illustrious, grand, glorious"
+      },
+      {
+        "word": "贺",
+        "pinyin": "hè",
+        "meaning": "to congratulate, to celebrate"
+      },
+      {
+        "word": "褐",
+        "pinyin": "hè",
+        "meaning": "brown, dark"
+      }
+    ],
+    "examples": [
+      {
+        "word": "赫赫",
+        "pinyin": "hè hè",
+        "meaning": "illustrious, glorious"
+      },
+      {
+        "word": "声名显赫",
+        "pinyin": "shēng míng xiǎn hè",
+        "meaning": "famous and influential"
+      }
+    ],
+    "similars": [
+      {
+        "word": "赤",
+        "pinyin": "chì",
+        "meaning": "red, bare"
+      },
+      {
+        "word": "克",
+        "pinyin": "kè",
+        "meaning": "to overcome, to restrain"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml2bzbt6f0dgmcnst",
+    "index": 2050,
+    "symbol": "捧",
+    "isRadical": false,
+    "pinyin": "pěng",
+    "meaning": "to hold or carry (a cup, etc.) in both hands; to hold up; to support",
+    "radical": "手 (shǒu) - hand",
+    "category": "verb",
+    "strokeCount": 12,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '捧' visually combines '手' (hand) on the left and '本' (root, origin) on the right. Imagine holding something precious (like a root or origin) with both hands.",
+    "created": "2026-01-31T13:11:35.562Z",
+    "tones": [
+      {
+        "word": "捧",
+        "pinyin": "pěng",
+        "meaning": "to hold or carry (a cup, etc.) in both hands; to hold up; to support"
+      },
+      {
+        "word": "朋",
+        "pinyin": "péng",
+        "meaning": "friend"
+      },
+      {
+        "word": "棚",
+        "pinyin": "péng",
+        "meaning": "shed; stall; shelf"
+      },
+      {
+        "word": "鹏",
+        "pinyin": "péng",
+        "meaning": "roc (mythical bird)"
+      }
+    ],
+    "examples": [
+      {
+        "word": "捧场",
+        "pinyin": "pěng chǎng",
+        "meaning": "to attend (a show, etc.) as an audience; to show support"
+      },
+      {
+        "word": "捧花",
+        "pinyin": "pěng huā",
+        "meaning": "bouquet"
+      },
+      {
+        "word": "捧腹大笑",
+        "pinyin": "pěng fù dà xiào",
+        "meaning": "to roar with laughter; to hold one's belly with laughter"
+      }
+    ],
+    "similars": [
+      {
+        "word": "捧",
+        "pinyin": "pěng",
+        "meaning": "to hold or carry (a cup, etc.) in both hands; to hold up; to support"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml2bzhgxaswoaah9i",
+    "index": 2050,
+    "symbol": "操",
+    "isRadical": false,
+    "pinyin": "cāo",
+    "meaning": "to grasp; to hold; to operate; to manage; to drill; to exercise; to manipulate; to handle; to play (a musical instrument)",
+    "radical": "手 (shǒu) - hand",
+    "category": "verb",
+    "strokeCount": 14,
+    "isSimplified": true,
+    "traditionalForm": "操",
+    "notes": "The character '操' is composed of the 'hand' radical (手) on the left and '喿' on the right. Think of 'hand' (手) 'operating' (操) something.",
+    "created": "2026-01-31T13:11:42.897Z",
+    "tones": [
+      {
+        "word": "糙",
+        "pinyin": "cāo",
+        "meaning": "coarse; rough"
+      },
+      {
+        "word": "漕",
+        "pinyin": "cáo",
+        "meaning": "to transport grain by boat"
+      },
+      {
+        "word": "艚",
+        "pinyin": "cāo",
+        "meaning": "ancient sailing ship"
+      }
+    ],
+    "examples": [
+      {
+        "word": "操作",
+        "pinyin": "cāozuò",
+        "meaning": "to operate; to manage"
+      },
+      {
+        "word": "训练",
+        "pinyin": "xùnliàn",
+        "meaning": "to train; to drill"
+      },
+      {
+        "word": "控制",
+        "pinyin": "kòngzhì",
+        "meaning": "to control"
+      },
+      {
+        "word": "手操",
+        "pinyin": "shǒucāo",
+        "meaning": "manual operation"
+      }
+    ],
+    "similars": [
+      {
+        "word": "槽",
+        "pinyin": "cáo",
+        "meaning": "trough; manger; groove"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml2bzn81ro0z1m7j6",
+    "index": 2051,
+    "symbol": "曽",
+    "isRadical": false,
+    "pinyin": "zēng",
+    "meaning": "to increase; to add; to accumulate",
+    "radical": "山 (mountain)",
+    "category": "verb",
+    "strokeCount": 10,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '曽' depicts a mountain (山) with something piled on top, suggesting accumulation or increase.",
+    "created": "2026-01-31T13:11:50.353Z",
+    "tones": [
+      {
+        "word": "增",
+        "pinyin": "zēng",
+        "meaning": "to increase; to add"
+      },
+      {
+        "word": "赠",
+        "pinyin": "zèng",
+        "meaning": "to give (as a gift); to present"
+      }
+    ],
+    "examples": [
+      {
+        "word": "增加",
+        "pinyin": "zēngjiā",
+        "meaning": "to increase; to add"
+      },
+      {
+        "word": "增长",
+        "pinyin": "zēngzhǎng",
+        "meaning": "to grow; to increase"
+      },
+      {
+        "word": "曾",
+        "pinyin": "céng",
+        "meaning": "once; already; (before name) former"
+      }
+    ],
+    "similars": [
+      {
+        "word": "曾",
+        "pinyin": "céng",
+        "meaning": "once; already; (before name) former"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml2c0w6x2avkv2j8x",
+    "index": 2051,
+    "symbol": "最",
+    "isRadical": false,
+    "pinyin": "zuì",
+    "meaning": "most, highest, greatest, extreme",
+    "radical": "曰 (yuē) - to say, to speak",
+    "category": "adverb",
+    "strokeCount": 12,
+    "isSimplified": true,
+    "traditionalForm": "最",
+    "notes": "The character '最' is composed of '日' (sun) and '一' (one) on top, with '月' (moon) below. The mnemonic is that the sun and moon are the highest and most prominent celestial bodies, representing the 'most' or 'highest' degree.",
+    "created": "2026-01-31T13:12:48.633Z",
+    "tones": [
+      {
+        "word": "罪",
+        "pinyin": "zuì",
+        "meaning": "crime, guilt, sin"
+      },
+      {
+        "word": "醉",
+        "pinyin": "zuì",
+        "meaning": "drunk, intoxicated"
+      },
+      {
+        "word": "嘴",
+        "pinyin": "zuǐ",
+        "meaning": "mouth, beak, snout"
+      }
+    ],
+    "examples": [
+      {
+        "word": "最好",
+        "pinyin": "zuì hǎo",
+        "meaning": "best, you'd better"
+      },
+      {
+        "word": "最近",
+        "pinyin": "zuì jìn",
+        "meaning": "recently, lately"
+      },
+      {
+        "word": "最多",
+        "pinyin": "zuì duō",
+        "meaning": "most, the largest number"
+      },
+      {
+        "word": "最快",
+        "pinyin": "zuì kuài",
+        "meaning": "fastest"
+      },
+      {
+        "word": "最美",
+        "pinyin": "zuì měi",
+        "meaning": "most beautiful"
+      }
+    ],
+    "similars": [
+      {
+        "word": "日",
+        "pinyin": "rì",
+        "meaning": "sun, day"
+      },
+      {
+        "word": "月",
+        "pinyin": "yuè",
+        "meaning": "moon, month"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml2c15igcovg1f6u3",
+    "index": 2052,
+    "symbol": "朗",
+    "isRadical": false,
+    "pinyin": "lǎng",
+    "meaning": "bright, clear, resonant",
+    "radical": "月 (moon)",
+    "category": "adjective",
+    "strokeCount": 10,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character combines '月' (moon) and '爿' (a bed or mat, representing something spread out). Imagine the moon's light spreading clearly across a surface.",
+    "created": "2026-01-31T13:13:00.712Z",
+    "tones": [
+      {
+        "word": "浪",
+        "pinyin": "làng",
+        "meaning": "wave"
+      },
+      {
+        "word": "ランチ",
+        "pinyin": "lǎnchī",
+        "meaning": "lunch"
+      },
+      {
+        "word": "懒",
+        "pinyin": "lǎn",
+        "meaning": "lazy"
+      },
+      {
+        "word": "览",
+        "pinyin": "lǎn",
+        "meaning": "to view, to look at"
+      },
+      {
+        "word": "缆",
+        "pinyin": "lǎn",
+        "meaning": "cable"
+      },
+      {
+        "word": "揽",
+        "pinyin": "lǎn",
+        "meaning": "to grasp, to pull"
+      },
+      {
+        "word": "辆",
+        "pinyin": "liàng",
+        "meaning": "measure word for vehicles"
+      }
+    ],
+    "examples": [
+      {
+        "word": "明朗",
+        "pinyin": "mínglǎng",
+        "meaning": "clear and bright"
+      },
+      {
+        "word": "爽朗",
+        "pinyin": "shuǎnglǎng",
+        "meaning": "clear and resonant (voice); cheerful"
+      },
+      {
+        "word": "朗读",
+        "pinyin": "lǎngdú",
+        "meaning": "to read aloud"
+      }
+    ],
+    "similars": [
+      {
+        "word": "项",
+        "pinyin": "xiàng",
+        "meaning": "item, term, neck"
+      },
+      {
+        "word": "项",
+        "pinyin": "xiàng",
+        "meaning": "item, term, neck"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml2c2foz43r1xr6jb",
+    "index": 2052,
+    "symbol": "朕",
+    "isRadical": false,
+    "pinyin": "zhèn",
+    "meaning": "I, me (imperial)",
+    "radical": "月 (moon)",
+    "category": "pronoun",
+    "strokeCount": 10,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "Historically, '朕' was used by the emperor to refer to himself. Think of the moon (月) as a symbol of royalty or a high status.",
+    "created": "2026-01-31T13:14:00.563Z",
+    "tones": [
+      {
+        "word": "镇",
+        "pinyin": "zhèn",
+        "meaning": "to suppress; to calm down; town"
+      },
+      {
+        "word": "震",
+        "pinyin": "zhèn",
+        "meaning": "to shake; to shock"
+      },
+      {
+        "word": "趁",
+        "pinyin": "chèn",
+        "meaning": "to take advantage of; to avail oneself of"
+      }
+    ],
+    "examples": [
+      {
+        "word": "朕兆",
+        "pinyin": "zhèn zhào",
+        "meaning": "omen; sign"
+      }
+    ],
+    "similars": [
+      {
+        "word": "肤",
+        "pinyin": "fū",
+        "meaning": "skin"
+      },
+      {
+        "word": "肤",
+        "pinyin": "fū",
+        "meaning": "skin"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml2c2mx8pm9vyffmn",
+    "index": 2053,
+    "symbol": "未",
+    "isRadical": false,
+    "pinyin": "wèi",
+    "meaning": "not yet; have not; still",
+    "radical": "木 (mù) - tree, wood",
+    "category": "adverb",
+    "strokeCount": 5,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "Think of a tree (木) that hasn't fully grown yet, hence 'not yet'. The top stroke represents a sprout not yet reaching its full potential.",
+    "created": "2026-01-31T13:14:09.932Z",
+    "tones": [
+      {
+        "word": "未",
+        "pinyin": "wèi",
+        "meaning": "not yet; have not"
+      },
+      {
+        "word": "卫",
+        "pinyin": "wèi",
+        "meaning": "guard; defend"
+      },
+      {
+        "word": "喂",
+        "pinyin": "wèi",
+        "meaning": "hello (on phone); hey!"
+      }
+    ],
+    "examples": [
+      {
+        "word": "未来",
+        "pinyin": "wèilái",
+        "meaning": "future"
+      },
+      {
+        "word": "从未",
+        "pinyin": "cóngwèi",
+        "meaning": "never"
+      },
+      {
+        "word": "未曾",
+        "pinyin": "wèicéng",
+        "meaning": "have not; not yet"
+      },
+      {
+        "word": "未完",
+        "pinyin": "wèiwán",
+        "meaning": "unfinished"
+      }
+    ],
+    "similars": [
+      {
+        "word": "末",
+        "pinyin": "mò",
+        "meaning": "end; tip; powder"
+      }
+    ],
+    "edited": true
   }
 ]
