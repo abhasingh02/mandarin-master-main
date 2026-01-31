@@ -19,7 +19,11 @@
                 <q-btn flat round dense icon="sync" />
                 <q-item-section>Vacab builder</q-item-section>
               </q-item>
-              <q-item clickable @click="exportFile()">
+               <q-item clickable @click="routePage('/words')">
+                <q-btn flat round dense icon="book" />
+                <q-item-section>Words Dictionary</q-item-section>
+              </q-item>
+              <q-item clickable @click="routePage('/exports')">
                 <q-btn flat round dense icon="download" />
                 <q-item-section>Export</q-item-section>
               </q-item>
@@ -69,6 +73,9 @@ import { useRouter } from 'vue-router'
 // import { useQuasar } from 'quasar'
 // import CryptoJS from 'crypto-js'
 import ImportExportMixin from '../mixins/import-export-mixin.js'
+import { loadCharacters } from 'src/api/character'
+  const characters = ref(loadCharacters())
+
 const showLogoutDialog = ref(false)
 const router = useRouter()
 // const $q = useQuasar()
@@ -116,7 +123,11 @@ function routePage(pageName) {
 
   // User is logged in → go to home
   // console.log('pageName', pageName)
+if(pageName==='/exports'){
 
+  exportFile(characters.value)
+  return
+}
   router.push(pageName)
 }
 

@@ -131847,7 +131847,7 @@
   },
   {
     "id": "ml0ru3bphz28bfagu",
-    "index": 2020,
+    "index": 2019,
     "symbol": "旭",
     "isRadical": false,
     "pinyin": "xù",
@@ -133324,6 +133324,693 @@
         "word": "倉",
         "pinyin": "cāng",
         "meaning": "granary"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml0wsj5syyv76nwhv",
+    "index": 2043,
+    "symbol": "替",
+    "isRadical": false,
+    "pinyin": "tì",
+    "meaning": "to replace, to substitute for, to act on behalf of, to change",
+    "radical": "人 (rén) - person",
+    "category": "verb",
+    "strokeCount": 10,
+    "isSimplified": true,
+    "traditionalForm": "替",
+    "notes": "The character '替' visually combines '人' (person) and '廴' (stride/walk slowly). Imagine a person walking slowly or striding to take someone else's place.",
+    "created": "2026-01-30T13:18:38.080Z",
+    "tones": [
+      {
+        "word": "替",
+        "pinyin": "tì",
+        "meaning": "to replace, to substitute for"
+      },
+      {
+        "word": "体",
+        "pinyin": "tǐ",
+        "meaning": "body, to embody"
+      },
+      {
+        "word": "惕",
+        "pinyin": "tì",
+        "meaning": "to fear, to be alarmed"
+      },
+      {
+        "word": "涕",
+        "pinyin": "tì",
+        "meaning": "tears, snot"
+      }
+    ],
+    "examples": [
+      {
+        "word": "代替",
+        "pinyin": "dàidì",
+        "meaning": "to replace, to substitute"
+      },
+      {
+        "word": "替补",
+        "pinyin": "tìbǔ",
+        "meaning": "substitute (in sports, etc.)"
+      },
+      {
+        "word": "调换",
+        "pinyin": "tiáohuàn",
+        "meaning": "to transfer and exchange"
+      },
+      {
+        "word": "替罪羊",
+        "pinyin": "tìzuìyáng",
+        "meaning": "scapegoat"
+      }
+    ],
+    "similars": [
+      {
+        "word": "市",
+        "pinyin": "shì",
+        "meaning": "market"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml0wst3yh1xbpevjo",
+    "index": 2043,
+    "symbol": "倉",
+    "isRadical": false,
+    "pinyin": "cāng",
+    "meaning": "warehouse, granary, storehouse",
+    "radical": "人 (rén) - person",
+    "category": "noun",
+    "strokeCount": 10,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts a person (人) standing inside a building with a roof (一) and walls, signifying a place for storage.",
+    "created": "2026-01-30T13:18:50.974Z",
+    "tones": [
+      {
+        "word": "蒼",
+        "pinyin": "cāng",
+        "meaning": "verdant, blue-grey"
+      },
+      {
+        "word": "艙",
+        "pinyin": "cāng",
+        "meaning": "cabin (of a ship or aircraft)"
+      },
+      {
+        "word": "娼",
+        "pinyin": "chāng",
+        "meaning": "prostitute"
+      },
+      {
+        "word": "窗",
+        "pinyin": "chuāng",
+        "meaning": "window"
+      },
+      {
+        "word": "瘡",
+        "pinyin": "chuāng",
+        "meaning": "sore, wound"
+      },
+      {
+        "word": "幢",
+        "pinyin": "chuáng",
+        "meaning": "a measure word for houses or buildings; a banner"
+      },
+      {
+        "word": "床",
+        "pinyin": "chuáng",
+        "meaning": "bed"
+      }
+    ],
+    "examples": [
+      {
+        "word": "倉庫",
+        "pinyin": "cāngkù",
+        "meaning": "warehouse"
+      },
+      {
+        "word": "糧倉",
+        "pinyin": "liángcāng",
+        "meaning": "granary"
+      },
+      {
+        "word": "車廂",
+        "pinyin": "chēxiāng",
+        "meaning": "carriage, compartment (of a train)"
+      }
+    ],
+    "similars": [
+      {
+        "word": "唐",
+        "pinyin": "táng",
+        "meaning": "dynasty; grand"
+      },
+      {
+        "word": "廩",
+        "pinyin": "lǐn",
+        "meaning": "granary"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml0wt0rwtflik109c",
+    "index": 2044,
+    "symbol": "庫",
+    "isRadical": false,
+    "pinyin": "kù",
+    "meaning": "storehouse, warehouse, vault",
+    "radical": "广 (guǎng) - shelter, wide",
+    "category": "noun",
+    "strokeCount": 13,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts a building (广) with a lid or cover (甫), suggesting a place for storage.",
+    "created": "2026-01-30T13:19:00.908Z",
+    "tones": [
+      {
+        "word": "酷",
+        "pinyin": "kù",
+        "meaning": "cruel, fierce; very (colloquial)"
+      },
+      {
+        "word": "褲",
+        "pinyin": "kù",
+        "meaning": "trousers, pants"
+      }
+    ],
+    "examples": [
+      {
+        "word": "倉庫",
+        "pinyin": "cāngkù",
+        "meaning": "warehouse, storehouse"
+      },
+      {
+        "word": "國庫",
+        "pinyin": "guókù",
+        "meaning": "treasury, national treasury"
+      },
+      {
+        "word": "彈藥庫",
+        "pinyin": "dànyàokù",
+        "meaning": "ammunition depot"
+      }
+    ],
+    "similars": [
+      {
+        "word": "府",
+        "pinyin": "fǔ",
+        "meaning": "mansion, government office"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml0wtf9ii002mdp4r",
+    "index": 2044,
+    "symbol": "廂",
+    "isRadical": false,
+    "pinyin": "xiāng",
+    "meaning": "wing (of a building); room; box; compartment",
+    "radical": "⻊ (foot/leg)",
+    "category": "noun",
+    "strokeCount": 12,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts a building (广) with a person (人) inside, suggesting a room or compartment within a larger structure. The 'foot' radical hints at the foundation or support of this space.",
+    "created": "2026-01-30T13:19:19.686Z",
+    "tones": [
+      {
+        "word": "香",
+        "pinyin": "xiāng",
+        "meaning": "fragrant; perfume"
+      },
+      {
+        "word": "相",
+        "pinyin": "xiāng",
+        "meaning": "mutual; reciprocal; appearance; minister"
+      },
+      {
+        "word": "镶",
+        "pinyin": "xiāng",
+        "meaning": "to inlay; to mount"
+      }
+    ],
+    "examples": [
+      {
+        "word": "车厢",
+        "pinyin": "chēxiāng",
+        "meaning": "carriage; compartment (of a train)"
+      },
+      {
+        "word": "厢房",
+        "pinyin": "xiāngfáng",
+        "meaning": "side room; wing room"
+      },
+      {
+        "word": "包装箱",
+        "pinyin": "bāozhuāngxiāng",
+        "meaning": "packing box"
+      }
+    ],
+    "similars": [
+      {
+        "word": "廊",
+        "pinyin": "láng",
+        "meaning": "corridor; hallway"
+      },
+      {
+        "word": "廊",
+        "pinyin": "láng",
+        "meaning": "corridor; hallway"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml0wwo7lnp95tx5j4",
+    "index": 2045,
+    "symbol": "曲",
+    "isRadical": false,
+    "pinyin": "qū",
+    "meaning": "crooked, bent, curved, winding, to bend, to turn",
+    "radical": "曰 (yuē) - to say, to speak",
+    "category": "adjective, verb",
+    "strokeCount": 6,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '曲' visually represents something bent or curved. Imagine a path that winds and turns.",
+    "created": "2026-01-30T13:21:51.249Z",
+    "tones": [
+      {
+        "word": "区",
+        "pinyin": "qū",
+        "meaning": "area, district"
+      },
+      {
+        "word": "驱",
+        "pinyin": "qū",
+        "meaning": "to drive, to propel"
+      },
+      {
+        "word": "屈",
+        "pinyin": "qū",
+        "meaning": "to bend, to yield, injustice"
+      },
+      {
+        "word": "躯",
+        "pinyin": "qū",
+        "meaning": "body, physique"
+      }
+    ],
+    "examples": [
+      {
+        "word": "弯曲",
+        "pinyin": "wān qū",
+        "meaning": "bent, curved"
+      },
+      {
+        "word": "曲折",
+        "pinyin": "qū zhé",
+        "meaning": "winding, tortuous, complicated"
+      },
+      {
+        "word": "曲折",
+        "pinyin": "qū zhé",
+        "meaning": "a twist and turn, complication"
+      },
+      {
+        "word": "曲棍球",
+        "pinyin": "qū gùn qiú",
+        "meaning": "hockey (field hockey)"
+      }
+    ],
+    "similars": [
+      {
+        "word": "由",
+        "pinyin": "yóu",
+        "meaning": "reason, cause; by"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml0wzc0oszdl3awy5",
+    "index": 2045,
+    "symbol": "采",
+    "isRadical": false,
+    "pinyin": "cǎi",
+    "meaning": "to pick, to pluck, to gather, to choose, to select",
+    "radical": "爪 (zhuǎ) - claw, hand",
+    "category": "verb",
+    "strokeCount": 8,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '采' depicts a hand (爪) reaching out to pluck something, like leaves or fruit. Imagine a hand gracefully plucking flowers.",
+    "created": "2026-01-30T13:23:55.416Z",
+    "tones": [
+      {
+        "word": "彩",
+        "pinyin": "cǎi",
+        "meaning": "color, variety, splendor"
+      },
+      {
+        "word": "踩",
+        "pinyin": "cǎi",
+        "meaning": "to step on, to tread"
+      },
+      {
+        "word": "材",
+        "pinyin": "cái",
+        "meaning": "material, timber, talent"
+      },
+      {
+        "word": "才",
+        "pinyin": "cái",
+        "meaning": "only, just, talented"
+      }
+    ],
+    "examples": [
+      {
+        "word": "采摘",
+        "pinyin": "cǎizhāi",
+        "meaning": "to pick, to pluck (fruit, flowers)"
+      },
+      {
+        "word": "采用",
+        "pinyin": "cǎiyòng",
+        "meaning": "to adopt, to use"
+      },
+      {
+        "word": "采访",
+        "pinyin": "cǎifǎng",
+        "meaning": "to interview"
+      },
+      {
+        "word": "采纳",
+        "pinyin": "cǎinà",
+        "meaning": "to accept, to adopt (a suggestion, advice)"
+      }
+    ],
+    "similars": [
+      {
+        "word": "菜",
+        "pinyin": "cài",
+        "meaning": "vegetable, dish"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml0wzssf3tv4ata6q",
+    "index": 2046,
+    "symbol": "踩",
+    "isRadical": false,
+    "pinyin": "cǎi",
+    "meaning": "to step on; to tread; to trample",
+    "radical": "足 (zú) - foot",
+    "category": "verb",
+    "strokeCount": 11,
+    "isSimplified": true,
+    "traditionalForm": "踩",
+    "notes": "The character '踩' combines '足' (foot) and '采' (to pick, to gather). Imagine using your foot to pick or step on something.",
+    "created": "2026-01-30T13:24:17.151Z",
+    "tones": [
+      {
+        "word": "彩",
+        "pinyin": "cǎi",
+        "meaning": "color; variety; splendor"
+      },
+      {
+        "word": "采",
+        "pinyin": "cǎi",
+        "meaning": "to pick; to pluck; to gather; to choose"
+      },
+      {
+        "word": "菜",
+        "pinyin": "cài",
+        "meaning": "vegetable; dish; cuisine"
+      }
+    ],
+    "examples": [
+      {
+        "word": "踩点",
+        "pinyin": "cǎi diǎn",
+        "meaning": "to arrive on time; to time one's arrival"
+      },
+      {
+        "word": "踩踏",
+        "pinyin": "cǎi tà",
+        "meaning": "to trample; to stampede"
+      },
+      {
+        "word": "踩油门",
+        "pinyin": "cǎi yóu mén",
+        "meaning": "to step on the gas pedal"
+      },
+      {
+        "word": "踩刹车",
+        "pinyin": "cǎi shā chē",
+        "meaning": "to step on the brake"
+      }
+    ],
+    "similars": [
+      {
+        "word": "采",
+        "pinyin": "cǎi",
+        "meaning": "to pick; to pluck"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml1tcytiuxz4umqfx",
+    "index": 2046,
+    "symbol": "廩",
+    "isRadical": false,
+    "pinyin": "lǐn",
+    "meaning": "granary; storehouse; provisions",
+    "radical": "广 (guǎng) - shelter, wide",
+    "category": "noun",
+    "strokeCount": 15,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts a building (广) with a roof, used for storing grain (represented by 禾). Think of a 'granary' as a wide, sheltered place for grain.",
+    "created": "2026-01-31T04:30:19.206Z",
+    "tones": [
+      {
+        "word": "凛",
+        "pinyin": "lǐn",
+        "meaning": "cold; severe; awe-inspiring"
+      },
+      {
+        "word": "吝",
+        "pinyin": "lìn",
+        "meaning": "stingy; miserly"
+      }
+    ],
+    "examples": [
+      {
+        "word": "粮廩",
+        "pinyin": "liáng lǐn",
+        "meaning": "grain storehouse"
+      },
+      {
+        "word": "廩给",
+        "pinyin": "lǐn jǐ",
+        "meaning": "to provide provisions; to supply food"
+      }
+    ],
+    "similars": [
+      {
+        "word": "广",
+        "pinyin": "guǎng",
+        "meaning": "wide; extensive"
+      },
+      {
+        "word": "厂",
+        "pinyin": "chǎng",
+        "meaning": "factory; plant"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml1tdh2wptwsu8ht3",
+    "index": 2047,
+    "symbol": "捆",
+    "isRadical": false,
+    "pinyin": "kǔn",
+    "meaning": "to tie up; to bind; to bundle",
+    "radical": "扌 (hand)",
+    "category": "verb",
+    "strokeCount": 11,
+    "isSimplified": true,
+    "traditionalForm": "綑",
+    "notes": "The character '捆' depicts a hand (扌) tying something up. Imagine a hand tightly binding a bundle of items.",
+    "created": "2026-01-31T04:30:42.872Z",
+    "tones": [
+      {
+        "word": "困",
+        "pinyin": "kùn",
+        "meaning": "to be trapped; to be stuck; tired"
+      },
+      {
+        "word": "坤",
+        "pinyin": "kūn",
+        "meaning": "earth; female"
+      }
+    ],
+    "examples": [
+      {
+        "word": "捆绑",
+        "pinyin": "kǔnbǎng",
+        "meaning": "to tie up; to bind"
+      },
+      {
+        "word": "捆扎",
+        "pinyin": "kǔnzā",
+        "meaning": "to tie up; to bundle"
+      },
+      {
+        "word": "捆住",
+        "pinyin": "kǔnzhù",
+        "meaning": "to tie up; to bind"
+      }
+    ],
+    "similars": [
+      {
+        "word": "困",
+        "pinyin": "kùn",
+        "meaning": "to be trapped; to be stuck; tired"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml1tg1p10frqmuklc",
+    "index": 2047,
+    "symbol": "更",
+    "isRadical": false,
+    "pinyin": "gēng",
+    "meaning": "more, further, to increase, to deepen, to change, to alter",
+    "radical": "日 (sun)",
+    "category": "adverb",
+    "strokeCount": 7,
+    "isSimplified": true,
+    "traditionalForm": "更多",
+    "notes": "The character '更' combines '日' (sun) and '攵' (strike/hit). Imagine the sun hitting something, causing it to change or become more intense. It often implies an increase or alteration.",
+    "created": "2026-01-31T04:32:42.901Z",
+    "tones": [
+      {
+        "word": "更",
+        "pinyin": "gēng",
+        "meaning": "more, further, to increase, to deepen, to change, to alter"
+      },
+      {
+        "word": "耕",
+        "pinyin": "gēng",
+        "meaning": "to plow, to till"
+      },
+      {
+        "word": "工",
+        "pinyin": "gōng",
+        "meaning": "work, labor, worker"
+      },
+      {
+        "word": "公",
+        "pinyin": "gōng",
+        "meaning": "public, official, fair"
+      }
+    ],
+    "examples": [
+      {
+        "word": "更加",
+        "pinyin": "gèng jiā",
+        "meaning": "even more"
+      },
+      {
+        "word": "更新",
+        "pinyin": "gēng xīn",
+        "meaning": "to update, to renew"
+      },
+      {
+        "word": "更正",
+        "pinyin": "gēng zhèng",
+        "meaning": "to correct"
+      },
+      {
+        "word": "夜更",
+        "pinyin": "yè gēng",
+        "meaning": "night watch"
+      }
+    ],
+    "similars": [
+      {
+        "word": "日",
+        "pinyin": "rì",
+        "meaning": "sun, day"
+      }
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml1tipjhe1yqcxl3l",
+    "index": 2048,
+    "symbol": "曼",
+    "isRadical": false,
+    "pinyin": "màn",
+    "meaning": "graceful; prolonged; to spread",
+    "radical": "又 (yòu) - again, right hand",
+    "category": "adjective",
+    "strokeCount": 11,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '曼' depicts a person (人) with an extra stroke (又) extending from their arm, suggesting a graceful, flowing movement or a prolonged action. Think of a dancer's extended arm.",
+    "created": "2026-01-31T04:34:47.117Z",
+    "tones": [
+      {
+        "word": "慢",
+        "pinyin": "màn",
+        "meaning": "slow"
+      },
+      {
+        "word": "蔓",
+        "pinyin": "màn",
+        "meaning": "vine; to spread"
+      }
+    ],
+    "examples": [
+      {
+        "word": "优美",
+        "pinyin": "yōuměi",
+        "meaning": "graceful; beautiful"
+      },
+      {
+        "word": "浪漫",
+        "pinyin": "làngmàn",
+        "meaning": "romantic"
+      },
+      {
+        "word": "拖延",
+        "pinyin": "tuōyán",
+        "meaning": "to procrastinate; to delay"
+      }
+    ],
+    "similars": [
+      {
+        "word": "每",
+        "pinyin": "měi",
+        "meaning": "every"
+      },
+      {
+        "word": "母",
+        "pinyin": "mǔ",
+        "meaning": "mother"
       }
     ],
     "edited": true

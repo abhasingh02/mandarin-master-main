@@ -21,6 +21,8 @@ export default function useFileMixin() {
   const characters = ref(loadCharacters())
 
   const exportFile = (data) => {
+    console.log('data',data);
+
     const SavedData=data ?? characters.value
 try {
         // Map your data to the 3 columns requested
@@ -73,21 +75,6 @@ try {
       $q.notify({ type: 'positive', message: `Exported as ${finalName}` })
     })
   }
-
-//   async function exportToExcel() {
-//   // Load the SheetJS library dynamically
-//   const XLSX = await import('https://cdn.sheetjs.com/xlsx-0.20.0/package/dist/xlsx.full.min.js');
-
-//   // Create a new worksheet from our JSON data
-//   const worksheet = XLSX.utils.json_to_sheet(formattedData);
-
-//   // Create a new workbook and add the worksheet
-//   const workbook = XLSX.utils.book_new();
-//   XLSX.utils.book_append_sheet(workbook, worksheet, "Vocabulary");
-
-//   // Export the file
-//   XLSX.writeFile(workbook, "Vocabulary_List.xlsx");
-// }
 
   const exportToJSONBin = async () => {
     $q.dialog({

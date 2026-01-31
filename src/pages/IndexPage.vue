@@ -17,7 +17,17 @@
     <q-btn color="primary" icon="volume_up" class="q-ma-sm" @click="speakCharacter" />
     <q-btn color="primary" class="q-ma-sm" label="Show All" @click="goToAllSymbols(false)" />
     <q-btn color="primary" class="q-ma-sm" label="Kangxi Radicals" @click="goToAllSymbols(true)" />
-
+<q-btn-dropdown color="primary" class="q-ma-sm" label="Export Data"><q-list>
+      <q-item clickable @click="exportFile(characters)">
+        <q-btn flat round dense icon="download" />
+        <q-item-section>Symbols</q-item-section>
+      </q-item>
+      <q-item clickable @click="exportFile(storeWordsCollection)">
+        <q-btn flat round dense icon="download" />
+        <q-item-section>Words</q-item-section>
+      </q-item>
+</q-list>
+</q-btn-dropdown>
     <div v-if="missingSymbols.length" class="text-center">
       <div class="text-bold text-secondary q-mb-xs">
         Missing characters (10 of {{ unexplained?.length }})
@@ -220,11 +230,14 @@ import { ref, computed, onMounted } from 'vue'
 import { useQuasar, copyToClipboard } from 'quasar'
 import { useRouter } from 'vue-router'
 import { useCharacterStore } from 'src/stores/characterStore'
-import { loadCharacters, showRadicals } from 'src/api/character'
+import { loadCharacters, showRadicals,loadWordsCollection } from 'src/api/character'
 import NewCharDialog from 'src/components/NewCharDialog.vue'
 import { GoogleGenerativeAI } from '@google/generative-ai'
 import { fetchCharacterInfoJson } from 'src/services/dictionary'
+import ImportExportMixin from 'src/mixins/import-export-mixin.js'
+
 import sentence from 'src/data/sentence.json'
+const { exportFile } = ImportExportMixin()
 
 const store = useCharacterStore()
 
@@ -232,6 +245,7 @@ const $q = useQuasar()
 const router = useRouter()
 const search = ref('')
 const characters = ref(loadCharacters())
+const storeWordsCollection = ref(loadWordsCollection())
 const radicals = ref(showRadicals())
 const showDialog = ref(false)
 const isTranslating = ref(false)
