@@ -19,15 +19,31 @@
     <q-btn color="primary" class="q-ma-sm" label="Kangxi Radicals" @click="goToAllSymbols(true)" />
     <q-btn-dropdown color="primary" class="q-ma-sm" label="Export Data"
       ><q-list>
-        <q-item clickable @click="exportFile(symbolsIndex)">
+        <q-item clickable @click="exportFile(symbolsIndex, 'symbolsDetailsData')">
           <q-btn flat round dense icon="download" />
           <q-item-section>Symbols</q-item-section>
         </q-item>
-        <q-item clickable @click="exportFile(storeWordsCollection)">
+        <q-item clickable @click="exportFile(storeWordsCollection, 'wordsCollectionData')">
           <q-btn flat round dense icon="download" />
           <q-item-section>Words</q-item-section>
         </q-item>
-        <q-item clickable @click="exportFile(characters)">
+        <q-item clickable @click="exportFile(characters, 'MandarinDictionary')">
+          <q-btn flat round dense icon="download" />
+          <q-item-section>Dictionary</q-item-section>
+        </q-item>
+      </q-list>
+    </q-btn-dropdown>
+    <q-btn-dropdown color="primary" class="q-ma-sm" label="Create Excel"
+      ><q-list>
+        <q-item clickable @click="exportExcel(symbolsIndex, 'symbolsDetailsData')">
+          <q-btn flat round dense icon="download" />
+          <q-item-section>Symbols</q-item-section>
+        </q-item>
+        <q-item clickable @click="exportExcel(storeWordsCollection, 'wordsCollectionData')">
+          <q-btn flat round dense icon="download" />
+          <q-item-section>Words</q-item-section>
+        </q-item>
+        <q-item clickable @click="exportExcel(characters, 'MandarinDictionary')">
           <q-btn flat round dense icon="download" />
           <q-item-section>Dictionary</q-item-section>
         </q-item>
@@ -247,7 +263,7 @@ import { fetchCharacterInfoJson } from 'src/services/dictionary'
 import ImportExportMixin from 'src/mixins/import-export-mixin.js'
 
 import sentence from 'src/data/sentence.json'
-const { exportFile } = ImportExportMixin()
+const { exportFile, exportExcel } = ImportExportMixin()
 
 const store = useCharacterStore()
 
