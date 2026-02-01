@@ -1,64 +1,121 @@
 const STORAGE_KEY = 'mandarin_characters'
+const WORDS_KEY = 'wordsCollection'
+const SYMBOLS_INDEX_KEY = 'mandarin_symbols_index'
+
 import radicals from 'src/data/kangxi-radicals-ready-only.json'
-import savedSymbols from 'src/data/MandarinDictionary.json'
-import wordsCollection from 'src/data/wordsCollection.json'
-
-    const existingWords = JSON.parse(localStorage.getItem('wordsCollection')) || [...wordsCollection]
-
-
-export function allCharacters() {
-  const map = new Map()
-
-  ;[...radicals, ...savedSymbols].forEach((item) => {
-    map.set(item.symbol, item) // symbol is unique key
-  })
-
-  return Array.from(map.values())
-}
+import baseCharacters from 'src/data/MandarinDictionary.json'
+import baseWords from 'src/data/wordsCollection.json'
+import baseSymbols from 'src/data/mandarinSymbolsIndex.json'
 
 export function showRadicals() {
   return radicals
 }
-export function loadCharacters() {
-  const data = savedSymbols || JSON.parse(localStorage.getItem(STORAGE_KEY)) || []
-  return data
-}
-export function loadWordsCollection() {
-  return existingWords || []
-}
 
-export function saveCharacters(characters) {
-  console.log('characters', characters)
+/* --------------------------------
+  NORMALIZER
+--------------------------------- */
+export function normalizeCharacter(char) {
+  const pick = (v) => (typeof v === 'string' ? v : v?.word)
 
-  localStorage.setItem(STORAGE_KEY, JSON.stringify(characters))
-}
-
-export function getCharDetails(symbol) {
-  const all = loadCharacters()
-  return all?.find((c) => c.symbol === symbol) || null
-}
-export function getRadDetails(symbol) {
-  const all = showRadicals()
-  return all?.find((c) => c.symbol === symbol) || null
-}
-
-export function addCharacter(newChar) {
-  const all = loadCharacters()
-  all.push(newChar)
-  saveCharacters(all)
-}
-
-// 🔹 Update an existing character
-export function updateCharacter(updatedChar) {
-  const all = loadCharacters()
-  const index = all.findIndex((c) => c.symbol === updatedChar.symbol)
-
-  if (index !== -1) {
-    all[index] = updatedChar
-  } else {
-    // If not found, add new character
-    all.push(updatedChar)
+  return {
+    ...char,
+    tones: (char.tones || []).map(pick).filter(Boolean),
+    similars: (char.similars || []).map(pick).filter(Boolean),
+    examples: [], // ❌ derived, never stored
   }
+}
+
+/* --------------------------------
+  LOADERS (BASE → LOCAL)
+--------------------------------- */
+export function loadCharacters() {
+  const local = JSON.parse(localStorage.getItem(STORAGE_KEY))
+  if (Array.isArray(local)) return local
+  return baseCharacters.map(normalizeCharacter)
+}
+
+export function loadWordsCollection() {
+  const local = JSON.parse(localStorage.getItem(WORDS_KEY))
+  if (Array.isArray(local)) return local
+  return [...baseWords]
+}
+
+export function loadSymbolsIndex() {
+  const local = JSON.parse(localStorage.getItem(SYMBOLS_INDEX_KEY))
+  if (Array.isArray(local)) return local
+
+  // fallback to bundled index
+  localStorage.setItem(SYMBOLS_INDEX_KEY, JSON.stringify(baseSymbols))
+  return [...baseSymbols]
+}
+
+/* --------------------------------
+  SAVERS
+--------------------------------- */
+export function saveCharacters(list) {
+  const normalized = list.map(normalizeCharacter)
+  localStorage.setItem(STORAGE_KEY, JSON.stringify(normalized))
+  syncSymbolsIndex(normalized)
+}
+
+export function saveWordsCollection(words) {
+  localStorage.setItem(WORDS_KEY, JSON.stringify(words))
+}
+
+export function saveSymbolsIndex(index) {
+  localStorage.setItem(SYMBOLS_INDEX_KEY, JSON.stringify(index))
+}
+
+/* --------------------------------
+  SYMBOL INDEX
+--------------------------------- */
+export function syncSymbolsIndex(characters = loadCharacters()) {
+  const index = characters.map((c) => ({
+    id: c.id,
+    symbol: c.symbol,
+    pinyin: c.pinyin,
+    meaning: c.meaning,
+  }))
+  saveSymbolsIndex(index)
+}
+
+export function symbolExists(symbol) {
+  return loadSymbolsIndex().some((s) => s.symbol === symbol)
+}
+
+/* --------------------------------
+  CRUD
+--------------------------------- */
+export function addCharacter(char) {
+  const all = loadCharacters()
+
+  if (all.some((c) => c.symbol === char.symbol)) return
+
+  all.push(normalizeCharacter(char))
+  saveCharacters(all)
+}
+
+export function updateCharacter(char) {
+  const all = loadCharacters()
+  const idx = all.findIndex((c) => c.symbol === char.symbol)
+
+  idx === -1 ? all.push(normalizeCharacter(char)) : (all[idx] = normalizeCharacter(char))
 
   saveCharacters(all)
+}
+
+/* --------------------------------
+  LOOKUPS
+--------------------------------- */
+export function getCharDetails(symbol) {
+  return loadCharacters().find((c) => c.symbol === symbol) || null
+}
+
+export function getRadDetails(symbol) {
+  return radicals.find((r) => r.symbol === symbol) || null
+}
+export function allCharacters() {
+  const map = new Map()
+  ;[...radicals, ...loadCharacters()].forEach((c) => map.set(c.symbol, c))
+  return [...map.values()]
 }
