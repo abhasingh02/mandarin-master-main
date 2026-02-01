@@ -48,10 +48,10 @@
     "meaning": "lid or top"
   },
   {
-    "id": "mkqz9kgoe6kl3599b",
+    "id": "ml46kdgwb631j6i9u",
     "symbol": "人",
     "pinyin": "rén",
-    "meaning": "person, human, people"
+    "meaning": "person, people"
   },
   {
     "id": "mkdmi9esidz5qy6hg",
@@ -13426,5 +13426,557 @@
     "symbol": "擊",
     "pinyin": "jī",
     "meaning": "to strike, to hit, to attack, to fight"
+  },
+  {
+    "id": "ml46hvry0zihfuvu1",
+    "symbol": "款",
+    "pinyin": "kuǎn",
+    "meaning": "sum of money; funds; style; mode; item; clause; sincere"
+  },
+  {
+    "id": "ml46j6g38ald2gybo",
+    "symbol": "贯",
+    "pinyin": "guàn",
+    "meaning": "to pass through, to penetrate, to connect, to run through, to pervade"
+  },
+  {
+    "id": "ml46k4i5wr0tgln06",
+    "symbol": "敗",
+    "pinyin": "bài",
+    "meaning": "to be defeated, to lose, to fail"
+  },
+  {
+    "id": "ml46l6ngd6l82jkbn",
+    "symbol": "枕",
+    "pinyin": "zhěn",
+    "meaning": "pillow"
+  },
+  {
+    "id": "ml46leoipol7h7dzq",
+    "symbol": "诊",
+    "pinyin": "zhěn",
+    "meaning": "to diagnose, to examine"
+  },
+  {
+    "id": "ml46lk5vpjd8tzzes",
+    "symbol": "缜",
+    "pinyin": "zhěn",
+    "meaning": "careful; meticulous; dense"
+  },
+  {
+    "id": "ml46lpudwi1801dm3",
+    "symbol": "真",
+    "pinyin": "zhēn",
+    "meaning": "real, true, genuine"
+  },
+  {
+    "id": "ml46lw98dadzd2buo",
+    "symbol": "珍",
+    "pinyin": "zhēn",
+    "meaning": "precious, rare, valuable"
+  },
+  {
+    "id": "ml46m1kdf7823apqh",
+    "symbol": "贞",
+    "pinyin": "zhēn",
+    "meaning": "chaste, virtuous, loyal, honest"
+  },
+  {
+    "id": "ml46m7zwl5lfoaaby",
+    "symbol": "针",
+    "pinyin": "zhēn",
+    "meaning": "needle; pin"
+  },
+  {
+    "id": "ml46mevoulf246c4z",
+    "symbol": "斟",
+    "pinyin": "zhēn",
+    "meaning": "to pour (wine); to deliberate; to consider"
+  },
+  {
+    "id": "ml46mnp4veatg4vjm",
+    "symbol": "词",
+    "pinyin": "cí",
+    "meaning": "word; term; expression; phrase; speech; language"
+  },
+  {
+    "id": "ml46mtsukhk53kubj",
+    "symbol": "辞",
+    "pinyin": "cí",
+    "meaning": "word, language, speech, to resign, to decline"
+  },
+  {
+    "id": "ml46n6vz7tf1royb0",
+    "symbol": "機",
+    "pinyin": "jī",
+    "meaning": "machine, opportunity, crucial"
+  },
+  {
+    "id": "ml46ncyz4xobbo4cz",
+    "symbol": "雞",
+    "pinyin": "jī",
+    "meaning": "chicken"
+  },
+  {
+    "id": "ml46nk0w2o67fddgr",
+    "symbol": "積",
+    "pinyin": "jī",
+    "meaning": "to accumulate; to store up; to amass; classifier for layers or stacks"
+  },
+  {
+    "id": "ml46oamlsr31kmv6q",
+    "symbol": "危機",
+    "pinyin": "wēijī",
+    "meaning": "crisis"
+  },
+  {
+    "id": "ml46ozf69ylai2q0k",
+    "symbol": "斬",
+    "pinyin": "zhǎn",
+    "meaning": "to cut down, to slay, to chop"
+  },
+  {
+    "id": "ml46p8cgsw931qouq",
+    "symbol": "盞",
+    "pinyin": "zhǎn",
+    "meaning": "small cup; lamp; measure word for lamps"
+  },
+  {
+    "id": "ml46pf1ah87dke4wv",
+    "symbol": "闡",
+    "pinyin": "chǎn",
+    "meaning": "to explain, to expound, to open, to unfold"
+  },
+  {
+    "id": "ml46pljpsp8f90z3o",
+    "symbol": "產",
+    "pinyin": "chǎn",
+    "meaning": "to produce, to give birth, product, output, result, wealth, property"
+  },
+  {
+    "id": "ml46pya4ite6ionef",
+    "symbol": "婦",
+    "pinyin": "fù",
+    "meaning": "woman, wife, married woman"
+  },
+  {
+    "id": "ml46qwg568xr3fa5y",
+    "symbol": "橱",
+    "pinyin": "chú",
+    "meaning": "cabinet, cupboard, wardrobe"
+  },
+  {
+    "id": "ml46r3h4n64t9nn9w",
+    "symbol": "雏",
+    "pinyin": "chú",
+    "meaning": "chick, young bird, fledgling"
+  },
+  {
+    "id": "ml46rbbai70q0m79c",
+    "symbol": "除",
+    "pinyin": "chú",
+    "meaning": "to remove; to divide; to exclude; to eliminate; to wipe out; to guard"
+  },
+  {
+    "id": "ml46rnnd7izlkg8nv",
+    "symbol": "欢",
+    "pinyin": "huān",
+    "meaning": "happy, joyous, glad"
+  },
+  {
+    "id": "ml46ru5zjtnguscwa",
+    "symbol": "还",
+    "pinyin": "hái",
+    "meaning": "still, yet, also, in addition"
+  },
+  {
+    "id": "ml46s8yupiyrdrm7c",
+    "symbol": "欣",
+    "pinyin": "xīn",
+    "meaning": "happy, joyous, glad"
+  },
+  {
+    "id": "ml46sm2njnkpleje2",
+    "symbol": "欧",
+    "pinyin": "ōu",
+    "meaning": "Europe; European"
+  },
+  {
+    "id": "ml46ss8pnfbm3n7r7",
+    "symbol": "鸥",
+    "pinyin": "ōu",
+    "meaning": "seagull"
+  },
+  {
+    "id": "ml46t44gtkxpdldh1",
+    "symbol": "欺",
+    "pinyin": "qī",
+    "meaning": "to deceive; to cheat; to bully"
+  },
+  {
+    "id": "ml46t9pc8u8s5jqbz",
+    "symbol": "漆",
+    "pinyin": "qī",
+    "meaning": "lacquer; varnish; paint"
+  },
+  {
+    "id": "ml46tfu3r5lfmwzpy",
+    "symbol": "骑",
+    "pinyin": "qí",
+    "meaning": "to ride (a horse, bicycle, etc.); to sit astride"
+  },
+  {
+    "id": "ml46tn0dp5nr5fja1",
+    "symbol": "齐",
+    "pinyin": "qí",
+    "meaning": "even, equal, same, all, together"
+  },
+  {
+    "id": "ml46ucrzc5ufn3yfc",
+    "symbol": "歇",
+    "pinyin": "xiē",
+    "meaning": "to rest, to cease, to stop"
+  },
+  {
+    "id": "ml46uj5gh47wp108n",
+    "symbol": "邪",
+    "pinyin": "xié",
+    "meaning": "evil, wicked, sinister, unorthodox"
+  },
+  {
+    "id": "ml46uu8rh5dmz3te7",
+    "symbol": "凄",
+    "pinyin": "qī",
+    "meaning": "cold, miserable, bleak"
+  },
+  {
+    "id": "ml46v0v61rd7qf1e1",
+    "symbol": "栖",
+    "pinyin": "qī",
+    "meaning": "to perch; to roost; to inhabit; to live; dwelling place"
+  },
+  {
+    "id": "ml46vcqlxbao2zijm",
+    "symbol": "歉",
+    "pinyin": "qiàn",
+    "meaning": "apology, regret, to feel sorry"
+  },
+  {
+    "id": "ml46vnartb8ma8v1u",
+    "symbol": "陷",
+    "pinyin": "xiàn",
+    "meaning": "to sink; to fall into (a trap, etc.); to be trapped; to fall (for a trick, etc.)"
+  },
+  {
+    "id": "ml46vtm1pfmptuhef",
+    "symbol": "线",
+    "pinyin": "xiàn",
+    "meaning": "line; thread; string; wire"
+  },
+  {
+    "id": "ml46w0t4k38f66xa5",
+    "symbol": "践",
+    "pinyin": "jiàn",
+    "meaning": "to tread; to practice; to fulfill"
+  },
+  {
+    "id": "ml46w7bko1yy536ow",
+    "symbol": "荐",
+    "pinyin": "jiàn",
+    "meaning": "recommend; introduce; praise; offer (sacrifice)"
+  },
+  {
+    "id": "ml46wdpy9tfb7k2vh",
+    "symbol": "渐",
+    "pinyin": "jiàn",
+    "meaning": "gradually; progressively; step by step"
+  },
+  {
+    "id": "ml46wjkvqo4zjrhgy",
+    "symbol": "溅",
+    "pinyin": "jiàn",
+    "meaning": "to splash; to spatter"
+  },
+  {
+    "id": "ml46wymyhmam9i4tk",
+    "symbol": "歷",
+    "pinyin": "lì",
+    "meaning": "experience; to pass through; calendar"
+  },
+  {
+    "id": "ml46xftew3omh3bcc",
+    "symbol": "歼",
+    "pinyin": "jiān",
+    "meaning": "annihilate; destroy"
+  },
+  {
+    "id": "ml46xudpvez7f6vqm",
+    "symbol": "监",
+    "pinyin": "jiān",
+    "meaning": "to supervise, to oversee, to monitor"
+  },
+  {
+    "id": "ml46y1x64z8un7qug",
+    "symbol": "肩",
+    "pinyin": "jiān",
+    "meaning": "shoulder"
+  },
+  {
+    "id": "ml46y8yog9m2cppjl",
+    "symbol": "艰",
+    "pinyin": "jiān",
+    "meaning": "difficult, hard, arduous"
+  },
+  {
+    "id": "ml46ynutg7l6qu3xq",
+    "symbol": "殆",
+    "pinyin": "dài",
+    "meaning": "danger; to endanger; to be near death; almost"
+  },
+  {
+    "id": "ml46yz7vtvqnrghm3",
+    "symbol": "殉",
+    "pinyin": "xùn",
+    "meaning": "to die for a cause; to be martyred; to be buried alive with the dead"
+  },
+  {
+    "id": "ml46z50oew9aw0tbs",
+    "symbol": "训",
+    "pinyin": "xùn",
+    "meaning": "to train, to discipline, to educate"
+  },
+  {
+    "id": "ml46zc74s6m2x5a56",
+    "symbol": "讯",
+    "pinyin": "xùn",
+    "meaning": "to inform, to tell, news"
+  },
+  {
+    "id": "ml46zi11zfars6lue",
+    "symbol": "汛",
+    "pinyin": "xùn",
+    "meaning": "flood; torrent; rush"
+  },
+  {
+    "id": "ml46znrquhcybyj7x",
+    "symbol": "迅",
+    "pinyin": "xùn",
+    "meaning": "fast, rapid, quick"
+  },
+  {
+    "id": "ml4702h02qjfv22vb",
+    "symbol": "殲",
+    "pinyin": "jiān",
+    "meaning": "annihilate; wipe out; destroy"
+  },
+  {
+    "id": "ml470azw9nsxgq0hi",
+    "symbol": "監",
+    "pinyin": "jiān",
+    "meaning": "to supervise, to oversee, to monitor, prison"
+  },
+  {
+    "id": "ml470k8g22lo4l0zx",
+    "symbol": "緘",
+    "pinyin": "jiān",
+    "meaning": "to seal; to bind; to close; secret"
+  },
+  {
+    "id": "ml470qnegfkr4mb21",
+    "symbol": "煎",
+    "pinyin": "jiān",
+    "meaning": "to pan-fry, to fry in a shallow pan"
+  },
+  {
+    "id": "ml4718w4qmahz2bym",
+    "symbol": "蠊",
+    "pinyin": "lian",
+    "meaning": "cockroach"
+  },
+  {
+    "id": "ml471eabc5h5t91r3",
+    "symbol": "涟",
+    "pinyin": "lián",
+    "meaning": "Ripple, wave"
+  },
+  {
+    "id": "ml471jop5tsgof1xx",
+    "symbol": "连",
+    "pinyin": "lián",
+    "meaning": "to link; to connect; to join; continuous; in succession"
+  },
+  {
+    "id": "ml471pf49z60irwdd",
+    "symbol": "联",
+    "pinyin": "lián",
+    "meaning": "to link; to connect; to join; to unite"
+  },
+  {
+    "id": "ml478grytbi0bo02y",
+    "symbol": "殺",
+    "pinyin": "shā",
+    "meaning": "to kill"
+  },
+  {
+    "id": "ml478p54bm6a3762k",
+    "symbol": "莎",
+    "pinyin": "shā",
+    "meaning": "interjection; sound of silk; name of a place"
+  },
+  {
+    "id": "ml478wl28a3ir15u7",
+    "symbol": "砂",
+    "pinyin": "shā",
+    "meaning": "sand"
+  },
+  {
+    "id": "ml47938ny7lche87s",
+    "symbol": "沙",
+    "pinyin": "shā",
+    "meaning": "sand"
+  },
+  {
+    "id": "ml47c89zfd04kljr7",
+    "symbol": "帘",
+    "pinyin": "lián",
+    "meaning": "curtain, screen"
+  },
+  {
+    "id": "ml47ckykdosf1azjj",
+    "symbol": "廉",
+    "pinyin": "lián",
+    "meaning": "honest, integrity, honorable"
+  },
+  {
+    "id": "ml47cxdwucgdn78lp",
+    "symbol": "戮",
+    "pinyin": "lù",
+    "meaning": "to kill; to slaughter; to die"
+  },
+  {
+    "id": "ml47d2ygt6gsbjzwg",
+    "symbol": "陆",
+    "pinyin": "lù",
+    "meaning": "land, continent"
+  },
+  {
+    "id": "ml47d9mrkmosy2wkk",
+    "symbol": "露",
+    "pinyin": "lù",
+    "meaning": "dew; to reveal; to show; to hide (in classical Chinese)"
+  },
+  {
+    "id": "ml47dmuthy9acs9m2",
+    "symbol": "檢",
+    "pinyin": "jiǎn",
+    "meaning": "to check, to examine, to inspect, to look up"
+  },
+  {
+    "id": "ml47dw7c93xxjy4tk",
+    "symbol": "減",
+    "pinyin": "jiǎn",
+    "meaning": "to reduce, decrease, subtract, lower, lessen"
+  },
+  {
+    "id": "ml47efgf156yf0u4v",
+    "symbol": "薦",
+    "pinyin": "jiàn",
+    "meaning": "to recommend; to present; to introduce"
+  },
+  {
+    "id": "ml47emlqsmmpnfjyk",
+    "symbol": "谂",
+    "pinyin": "shěn",
+    "meaning": "to admonish; to advise; to remind"
+  },
+  {
+    "id": "ml47ftexduwbedri9",
+    "symbol": "價",
+    "pinyin": "jià",
+    "meaning": "price, value"
+  },
+  {
+    "id": "ml47fzpq4y30f0wl3",
+    "symbol": "稼",
+    "pinyin": "jià",
+    "meaning": "to sow, to plant, to grow (crops)"
+  },
+  {
+    "id": "ml47gbe36cadvznwn",
+    "symbol": "揀",
+    "pinyin": "jiǎn",
+    "meaning": "to choose, to select, to pick"
+  },
+  {
+    "id": "ml47gmn8k7lyijixh",
+    "symbol": "段",
+    "pinyin": "duàn",
+    "meaning": "section, segment, paragraph, stage, part, measure word for long sections of time, or for abilities/qualities"
+  },
+  {
+    "id": "ml47gx4dbeashvkp7",
+    "symbol": "缎",
+    "pinyin": "duàn",
+    "meaning": "satin, silk"
+  },
+  {
+    "id": "ml47hazfqapl60bmc",
+    "symbol": "某",
+    "pinyin": "mǒu",
+    "meaning": "certain; some; a certain one"
+  },
+  {
+    "id": "ml47hhnq3eeuucggw",
+    "symbol": "蚪",
+    "pinyin": "dǒu",
+    "meaning": "tadpole"
+  },
+  {
+    "id": "ml47husthfyx9slod",
+    "symbol": "殷",
+    "pinyin": "yīn",
+    "meaning": "abundant, rich, plentiful; to press, to urge; surname Yin"
+  },
+  {
+    "id": "ml47i1hqtk5jo5fz3",
+    "symbol": "阴",
+    "pinyin": "yīn",
+    "meaning": "yin; negative; female; moon; cloudy; dark"
+  },
+  {
+    "id": "ml47i9gflmsbiviph",
+    "symbol": "阝",
+    "pinyin": "fù",
+    "meaning": "mound; mound of earth; village; surname"
+  },
+  {
+    "id": "ml47io0qwtwj4i8df",
+    "symbol": "殼",
+    "pinyin": "ké",
+    "meaning": "shell, husk, carapace, case"
+  },
+  {
+    "id": "ml47iz2is1kyaxhy9",
+    "symbol": "殿",
+    "pinyin": "diàn",
+    "meaning": "palace; temple; hall"
+  },
+  {
+    "id": "ml47j9yu5cp1q3yj4",
+    "symbol": "毁",
+    "pinyin": "huǐ",
+    "meaning": "to destroy, to ruin, to damage"
+  },
+  {
+    "id": "ml47jjjy3db7fvt9e",
+    "symbol": "每",
+    "pinyin": "měi",
+    "meaning": "every; each"
+  },
+  {
+    "id": "ml47jq4ieg3ff9tlw",
+    "symbol": "美",
+    "pinyin": "měi",
+    "meaning": "beautiful, good, pleasing"
   }
 ]
