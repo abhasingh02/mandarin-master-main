@@ -19,34 +19,18 @@ export default function useFileMixin() {
   const $q = useQuasar()
   const characters = ref(loadCharacters())
 
-  const exportFile = (data) => {
+  const exportFile = (data, defaultName) => {
     console.log('data', data)
 
     const SavedData = data ?? characters.value
-    try {
-      // Map your data to the 3 columns requested
-      const rows = SavedData.map((item) => ({
-        Symbol: item.symbol,
-        Meaning: item.meaning,
-        Pinyin: item.pinyin,
-      }))
 
-      // Use the XLSX object safely
-      const ws = XLSX.utils.json_to_sheet(rows)
-      const wb = XLSX.utils.book_new()
-      XLSX.utils.book_append_sheet(wb, ws, 'Data')
-
-      XLSX.writeFile(wb, 'Export.xlsx')
-    } catch (error) {
-      console.error('Export failed:', error)
-    }
-    const filenameInput = ref('MandarinDictionary')
+    const filenameInput = defaultName || 'MandarinDictionary'
 
     $q.dialog({
       title: 'Export File',
       message: 'Enter file name',
       prompt: {
-        model: filenameInput.value,
+        model: filenameInput,
         type: 'text',
       },
       cancel: true,
@@ -73,6 +57,29 @@ export default function useFileMixin() {
       store.setFlashcards(newFile)
       $q.notify({ type: 'positive', message: `Exported as ${finalName}` })
     })
+  }
+
+  const exportExcel = (data, defaultName) => {
+    console.log('data', data)
+    const SavedData = data ?? [...characters.value]
+    try {
+      // Map your data to the 3 columns requested
+      const rows = SavedData.map((item) => ({
+        Symbol: item.symbol,
+        Meaning: item.meaning,
+        Pinyin: item.pinyin,
+      }))
+
+      // Use the XLSX object safely
+      const ws = XLSX.utils.json_to_sheet(rows)
+      const wb = XLSX.utils.book_new()
+      XLSX.utils.book_append_sheet(wb, ws, 'Data')
+
+      // XLSX.writeFile(wb, 'Export.xlsx')
+      XLSX.writeFile(wb, `${defaultName}.xlsx`)
+    } catch (error) {
+      console.error('Export failed:', error)
+    }
   }
 
   const download = (data, filename) => {
@@ -114,6 +121,7 @@ export default function useFileMixin() {
 
   return {
     exportFile,
+    exportExcel,
     // exportToJSONBin,
     importFromJSONBin,
     exportCharacters() {

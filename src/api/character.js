@@ -55,6 +55,8 @@ export function loadSymbolsIndex() {
 export function saveCharacters(list) {
   const normalized = list.map(normalizeCharacter)
   localStorage.setItem(STORAGE_KEY, JSON.stringify(normalized))
+  console.log('characters', normalized)
+
   syncSymbolsIndex(normalized)
 }
 

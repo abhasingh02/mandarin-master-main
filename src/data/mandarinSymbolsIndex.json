@@ -13110,105 +13110,321 @@
     "meaning": "to fear, to be afraid of, to revere"
   },
   {
-    "id": "ml2eh9htbwxvx27zw",
-    "symbol": "钉",
-    "pinyin": "dīng",
-    "meaning": "nail, to nail"
-  },
-  {
-    "id": "ml2j5ur569scqhlze",
-    "symbol": "佔",
-    "pinyin": "zhàn",
-    "meaning": "to occupy, to hold, to take up"
-  },
-  {
-    "id": "ml2jd2dh12ywmpunn",
-    "symbol": "機",
-    "pinyin": "jī",
-    "meaning": "machine, opportunity, crucial"
-  },
-  {
-    "id": "ml2lpwejdr3761rgr",
-    "symbol": "幾",
-    "pinyin": "jǐ",
-    "meaning": "how many; a few; some"
-  },
-  {
-    "id": "ml2ltu70on43lptty",
-    "symbol": "擊",
-    "pinyin": "jī",
-    "meaning": "to strike, to hit, to attack"
-  },
-  {
-    "id": "ml2m03eub8pzzvq18",
-    "symbol": "敗",
-    "pinyin": "bài",
-    "meaning": "to be defeated, to lose, to fail"
-  },
-  {
-    "id": "ml2m7hl4pum34wr6p",
-    "symbol": "會",
-    "pinyin": "huì",
-    "meaning": "to be able to; can; will; to meet; to gather"
-  },
-  {
-    "id": "ml2m9jhwye2iuxkex",
-    "symbol": "將",
-    "pinyin": "jiāng",
-    "meaning": "will, shall, about to, future, commander, general, important, principal"
-  },
-  {
-    "id": "ml2mks1dz7tlpv5u5",
-    "symbol": "匯",
-    "pinyin": "huì",
-    "meaning": "to converge; to gather; to collect; to pay (money)"
-  },
-  {
-    "id": "ml2msn50k0clzb4oq",
-    "symbol": "欣",
-    "pinyin": "xīn",
-    "meaning": "happy, joyous, delighted"
-  },
-  {
-    "id": "26e5698e-7ef6-4d5c-a9ad-d689978f1609",
-    "symbol": "",
-    "pinyin": "",
-    "meaning": ""
-  },
-  {
-    "id": "ml43yn3vttu35ogg3",
+    "id": "ml44zkv6j398ml0r9",
     "symbol": "圳",
     "pinyin": "zhèn",
     "meaning": "ridge (of a field); embankment; dyke; city street"
   },
   {
-    "id": "ml44loqr875w42cbv",
-    "symbol": "橱",
-    "pinyin": "chú",
-    "meaning": "cabinet, cupboard, wardrobe"
+    "id": "ml44zw4bea5wca14e",
+    "symbol": "疹",
+    "pinyin": "zhěn",
+    "meaning": "rash, spots"
   },
   {
-    "id": "ml44mohwb90aqsau6",
-    "symbol": "独",
-    "pinyin": "dú",
-    "meaning": "alone, single, solitary, on one's own"
+    "id": "ml459dzbs3x9o5flm",
+    "symbol": "觉",
+    "pinyin": "jué",
+    "meaning": "to feel; to sense; to awaken; to become aware"
   },
   {
-    "id": "ml44mwgq7ixzr4bmk",
-    "symbol": "渡",
-    "pinyin": "dù",
-    "meaning": "to ferry across; to cross; to pass"
+    "id": "ml45as87shmxoymct",
+    "symbol": "绝",
+    "pinyin": "jué",
+    "meaning": "to cut off, to sever, to die, to disappear, absolutely, by no means"
   },
   {
-    "id": "ml44njgt90mznjzjl",
-    "symbol": "缎",
-    "pinyin": "duàn",
-    "meaning": "satin, silk ribbon"
+    "id": "ml45bmm6rijpeo6ek",
+    "symbol": "佔",
+    "pinyin": "zhàn",
+    "meaning": "to occupy, to hold, to take up"
   },
   {
-    "id": "ml44nqf6w32vra03z",
-    "symbol": "段",
-    "pinyin": "duàn",
-    "meaning": "section, segment, paragraph, stage, part, measure word for long sections of time, or for abilities/qualities"
+    "id": "ml45buynsnsxbr057",
+    "symbol": "站",
+    "pinyin": "zhàn",
+    "meaning": "to stand; to halt; station; post; stage; (railway) station"
+  },
+  {
+    "id": "ml45c0s7bw4icf9js",
+    "symbol": "瞻",
+    "pinyin": "zhān",
+    "meaning": "to look at; to gaze at; to look forward to"
+  },
+  {
+    "id": "ml45c6p5xxx6ghsl9",
+    "symbol": "沾",
+    "pinyin": "zhān",
+    "meaning": "to moisten, to dip, to dye, to be stained with"
+  },
+  {
+    "id": "ml45cd8goq69g67wr",
+    "symbol": "粘",
+    "pinyin": "nián",
+    "meaning": "sticky, glutinous, to paste, to glue"
+  },
+  {
+    "id": "ml45cjqckjs5o64bc",
+    "symbol": "拈",
+    "pinyin": "niān",
+    "meaning": "to pick up (with fingers); to pinch"
+  },
+  {
+    "id": "ml45cpfmdgr1s5a7t",
+    "symbol": "蔫",
+    "pinyin": "niān",
+    "meaning": "withered; dried up; dejected; dispirited"
+  },
+  {
+    "id": "ml45d6qhq8aq0ewnl",
+    "symbol": "草",
+    "pinyin": "cǎo",
+    "meaning": "grass; straw; draft (of a document)"
+  },
+  {
+    "id": "ml45ddiv47m3csi38",
+    "symbol": "炒",
+    "pinyin": "chǎo",
+    "meaning": "to stir-fry"
+  },
+  {
+    "id": "ml45dtut83qtwiidl",
+    "symbol": "匯",
+    "pinyin": "huì",
+    "meaning": "to converge; to gather; to collect; to pay (money)"
+  },
+  {
+    "id": "ml45e2rzypexg615h",
+    "symbol": "會",
+    "pinyin": "huì",
+    "meaning": "to be able to; can; will; to meet; to gather"
+  },
+  {
+    "id": "ml45e94gzynthl7bb",
+    "symbol": "繪",
+    "pinyin": "huì",
+    "meaning": "to draw, to paint, to depict, to describe"
+  },
+  {
+    "id": "ml45eff5argynj54j",
+    "symbol": "賄",
+    "pinyin": "huì",
+    "meaning": "to bribe"
+  },
+  {
+    "id": "ml45em2l0ozsts4dc",
+    "symbol": "毀",
+    "pinyin": "huǐ",
+    "meaning": "to destroy; to ruin; to damage"
+  },
+  {
+    "id": "ml45ez04hkekxsbxe",
+    "symbol": "悔",
+    "pinyin": "huǐ",
+    "meaning": "to regret, to repent"
+  },
+  {
+    "id": "ml45f6a56d3hmxj3j",
+    "symbol": "贿",
+    "pinyin": "huì",
+    "meaning": "bribe, corrupt"
+  },
+  {
+    "id": "ml45ff4nfi2y0l13k",
+    "symbol": "绘",
+    "pinyin": "huì",
+    "meaning": "to draw, to paint, to depict"
+  },
+  {
+    "id": "ml45i1zhytx61ssb4",
+    "symbol": "卉",
+    "pinyin": "huì",
+    "meaning": "grass; plants; herbs"
+  },
+  {
+    "id": "ml45iev4wnikbl543",
+    "symbol": "圖",
+    "pinyin": "tú",
+    "meaning": "diagram, chart, map, plan, to plan, to map"
+  },
+  {
+    "id": "ml45iouaypxrffslm",
+    "symbol": "途",
+    "pinyin": "tú",
+    "meaning": "way, route, path, journey"
+  },
+  {
+    "id": "ml45iv8n23fgvax7t",
+    "symbol": "涂",
+    "pinyin": "tú",
+    "meaning": "to smear; to paint; to daub"
+  },
+  {
+    "id": "ml45je57nvkyi15zs",
+    "symbol": "塗",
+    "pinyin": "tú",
+    "meaning": "to smear; to paint; to apply (ointment, etc.)"
+  },
+  {
+    "id": "ml45m6msotxpm1kva",
+    "symbol": "壞",
+    "pinyin": "huài",
+    "meaning": "bad, evil, wicked, spoil, ruin"
+  },
+  {
+    "id": "ml45mq2r2oxb66bfr",
+    "symbol": "懷",
+    "pinyin": "huái",
+    "meaning": "to cherish, to harbor, to think of, to miss"
+  },
+  {
+    "id": "ml45mwqjdrtvvsx91",
+    "symbol": "淮",
+    "pinyin": "huái",
+    "meaning": "the Huai River"
+  },
+  {
+    "id": "ml45nou9k40k38q4l",
+    "symbol": "將",
+    "pinyin": "jiāng",
+    "meaning": "will, shall, about to, future, commander, general, important, principal"
+  },
+  {
+    "id": "ml45nzcvg88amo4qz",
+    "symbol": "薑",
+    "pinyin": "jiāng",
+    "meaning": "ginger"
+  },
+  {
+    "id": "ml45o6aqkrjdnj3q1",
+    "symbol": "獎",
+    "pinyin": "jiǎng",
+    "meaning": "award, prize, reward, commendation"
+  },
+  {
+    "id": "ml45rn6gmgudq59jy",
+    "symbol": "勵",
+    "pinyin": "lì",
+    "meaning": "to encourage, to urge, to inspire"
+  },
+  {
+    "id": "ml45sdy6bh790vwag",
+    "symbol": "曆",
+    "pinyin": "lì",
+    "meaning": "calendar; chronology; to experience"
+  },
+  {
+    "id": "ml45sy5p159l8d6lp",
+    "symbol": "崛",
+    "pinyin": "jué",
+    "meaning": "to rise abruptly; to emerge; steep; lofty"
+  },
+  {
+    "id": "ml45taxkkwgfihc8l",
+    "symbol": "幾",
+    "pinyin": "jǐ",
+    "meaning": "how many; a few; some"
+  },
+  {
+    "id": "ml45tmzyzirqwi6zi",
+    "symbol": "個",
+    "pinyin": "gè",
+    "meaning": "measure word for people or objects; single; individual"
+  },
+  {
+    "id": "ml45tto2ywds2u16q",
+    "symbol": "咯",
+    "pinyin": "lo",
+    "meaning": "interjection; sound of laughter; particle indicating surprise or doubt"
+  },
+  {
+    "id": "ml45u1hpa3xcn444f",
+    "symbol": "洛",
+    "pinyin": "luò",
+    "meaning": "to fall; to drop; to sink; to cause to fall"
+  },
+  {
+    "id": "ml45ub93vgzf6nfho",
+    "symbol": "落",
+    "pinyin": "luò",
+    "meaning": "to fall, to drop, to descend, to settle, to land"
+  },
+  {
+    "id": "ml45uhir2btqu29v7",
+    "symbol": "络",
+    "pinyin": "luò",
+    "meaning": "to network; to connect; to network; net; net-like"
+  },
+  {
+    "id": "ml45up6tk6dutsz76",
+    "symbol": "骆",
+    "pinyin": "luò",
+    "meaning": "camel"
+  },
+  {
+    "id": "ml45uzxokug5brj6v",
+    "symbol": "懊",
+    "pinyin": "ào",
+    "meaning": "vexed; annoyed; distressed"
+  },
+  {
+    "id": "ml45v7wnhjvyb5wpo",
+    "symbol": "奥",
+    "pinyin": "ào",
+    "meaning": "mysterious, profound, deep"
+  },
+  {
+    "id": "ml45vdn4msznfwg7g",
+    "symbol": "澳",
+    "pinyin": "ào",
+    "meaning": "Australia; bay, gulf"
+  },
+  {
+    "id": "ml45vnhlq8z124oxv",
+    "symbol": "傲",
+    "pinyin": "ào",
+    "meaning": "arrogant, proud, haughty, conceited"
+  },
+  {
+    "id": "ml45vv3meh0szgeth",
+    "symbol": "激",
+    "pinyin": "jī",
+    "meaning": "to incite; to arouse; to excite; to stimulate; to urge; to inspire"
+  },
+  {
+    "id": "ml45w1q5k8q67o7c6",
+    "symbol": "饥",
+    "pinyin": "jī",
+    "meaning": "hunger, starve"
+  },
+  {
+    "id": "ml45w8rdz35c1fz2f",
+    "symbol": "积",
+    "pinyin": "jī",
+    "meaning": "to accumulate; to store; classifier for preserved meats"
+  },
+  {
+    "id": "ml45wp905f1k00897",
+    "symbol": "街",
+    "pinyin": "jiē",
+    "meaning": "street"
+  },
+  {
+    "id": "ml45wxfnp9gofyz66",
+    "symbol": "阶",
+    "pinyin": "jiē",
+    "meaning": "step, stair, level, grade"
+  },
+  {
+    "id": "ml45x5sni6tuu64dw",
+    "symbol": "解",
+    "pinyin": "jiě",
+    "meaning": "to untie, to solve, to explain, to loosen, to break down"
+  },
+  {
+    "id": "ml45xi6i7w5sa4k4r",
+    "symbol": "擊",
+    "pinyin": "jī",
+    "meaning": "to strike, to hit, to attack, to fight"
   }
 ]
