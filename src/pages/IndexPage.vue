@@ -17,17 +17,22 @@
     <q-btn color="primary" icon="volume_up" class="q-ma-sm" @click="speakCharacter" />
     <q-btn color="primary" class="q-ma-sm" label="Show All" @click="goToAllSymbols(false)" />
     <q-btn color="primary" class="q-ma-sm" label="Kangxi Radicals" @click="goToAllSymbols(true)" />
-<q-btn-dropdown color="primary" class="q-ma-sm" label="Export Data"><q-list>
-      <q-item clickable @click="exportFile(characters)">
-        <q-btn flat round dense icon="download" />
-        <q-item-section>Symbols</q-item-section>
-      </q-item>
-      <q-item clickable @click="exportFile(storeWordsCollection)">
-        <q-btn flat round dense icon="download" />
-        <q-item-section>Words</q-item-section>
-      </q-item>
-</q-list>
-</q-btn-dropdown>
+    <q-btn-dropdown color="primary" class="q-ma-sm" label="Export Data"
+      ><q-list>
+        <q-item clickable @click="exportFile(symbolsIndex)">
+          <q-btn flat round dense icon="download" />
+          <q-item-section>Symbols</q-item-section>
+        </q-item>
+        <q-item clickable @click="exportFile(storeWordsCollection)">
+          <q-btn flat round dense icon="download" />
+          <q-item-section>Words</q-item-section>
+        </q-item>
+        <q-item clickable @click="exportFile(characters)">
+          <q-btn flat round dense icon="download" />
+          <q-item-section>Dictionary</q-item-section>
+        </q-item>
+      </q-list>
+    </q-btn-dropdown>
     <div v-if="missingSymbols.length" class="text-center">
       <div class="text-bold text-secondary q-mb-xs">
         Missing characters (10 of {{ unexplained?.length }})
@@ -230,7 +235,12 @@ import { ref, computed, onMounted } from 'vue'
 import { useQuasar, copyToClipboard } from 'quasar'
 import { useRouter } from 'vue-router'
 import { useCharacterStore } from 'src/stores/characterStore'
-import { loadCharacters, showRadicals,loadWordsCollection } from 'src/api/character'
+import {
+  loadCharacters,
+  showRadicals,
+  loadWordsCollection,
+  loadSymbolsIndex,
+} from 'src/api/character'
 import NewCharDialog from 'src/components/NewCharDialog.vue'
 import { GoogleGenerativeAI } from '@google/generative-ai'
 import { fetchCharacterInfoJson } from 'src/services/dictionary'
@@ -247,6 +257,7 @@ const search = ref('')
 const characters = ref(loadCharacters())
 const storeWordsCollection = ref(loadWordsCollection())
 const radicals = ref(showRadicals())
+const symbolsIndex = ref(loadSymbolsIndex())
 const showDialog = ref(false)
 const isTranslating = ref(false)
 const sourceText = ref('')
@@ -264,7 +275,10 @@ const unexplained = ref([])
 
 onMounted(async () => {
   try {
-    unexplained.value = findUnexplainedSymbols(characters.value).missingSymbols
+    unexplained.value = findUnexplainedSymbols(
+      characters.value,
+      storeWordsCollection.value,
+    ).missingSymbols
     console.log('unexplained', unexplained.value)
 
     // Fetches the JSON file provided in the context
@@ -274,7 +288,7 @@ onMounted(async () => {
     if (store.translatedText) {
       analyzeCharacters(store.translatedText)
     }
-    console.log('sentence', sentence)
+    // console.log('sentence', sentence)
   } catch (err) {
     console.error('Error loading sentences:', err)
   }
@@ -612,47 +626,68 @@ const isChineseChar = (char) => /[\u4E00-\u9FFF\u3400-\u4DBF]/.test(char)
  * Find characters used in tones, examples, similars
  * that are NOT defined as symbol anywhere in the file
  */
-function findUnexplainedSymbols(dataArray) {
+function findUnexplainedSymbols(characters, wordsCollection) {
   const explained = new Set()
   const used = new Set()
 
-  // 1️⃣ Collect all explained symbols
-  dataArray.forEach((item) => {
-    if (item.symbol) {
-      explained.add(item.symbol.trim())
+  /* -----------------------------
+   1️⃣ Explained = dictionary symbols
+  ------------------------------ */
+  characters.forEach((item) => {
+    if (item?.symbol && typeof item.symbol === 'string') {
+      explained.add(item.symbol)
     }
   })
-console.log('explained',explained)
 
-  // Helper to extract characters from any word string
+  /* -----------------------------
+   Helpers
+  ------------------------------ */
   const extractChars = (text = '') => {
-    for (const char of text) {
-      if (isChineseChar(char)) {
-        used.add(char)
-      }
+    if (typeof text !== 'string') return
+    for (const ch of text) {
+      if (isChineseChar(ch)) used.add(ch)
     }
   }
 
-  // 2️⃣ Scan tones, examples, similars
-  dataArray.forEach((item) => {
-    // 👉 tones[].word
-    item.tones?.forEach((t) => {
-      extractChars(t.word)
-    })
+  const extractFromEntry = (entry) => {
+    if (!entry) return
+    if (typeof entry === 'string') extractChars(entry)
+    else extractChars(entry.word)
+  }
 
-    // 👉 examples[].word
-    item.examples?.forEach((ex) => {
-      extractChars(ex.word)
-    })
-
-    // 👉 similars[].word
-    item.similars?.forEach((s) => {
-      extractChars(s.word)
-    })
+  /* -----------------------------
+   2️⃣ Scan tones & similars
+  ------------------------------ */
+  characters.forEach((item) => {
+    item.tones?.forEach(extractFromEntry)
+    item.similars?.forEach(extractFromEntry)
   })
 
-  // 3️⃣ Find missing
-  const missing = [...used].filter((char) => !explained.has(char))
+  /* -----------------------------
+   3️⃣ Scan wordsCollection (EXAMPLES)
+  ------------------------------ */
+  wordsCollection.forEach((word) => {
+    // prefer structured symbols if present
+    if (Array.isArray(word.symbols)) {
+      word.symbols.forEach((s) => {
+        if (s?.char && isChineseChar(s.char)) {
+          used.add(s.char)
+        }
+      })
+    } else {
+      // fallback to mandarinWord text
+      extractChars(word.mandarinWord)
+    }
+  })
+
+  /* -----------------------------
+   4️⃣ Missing = used − explained
+  ------------------------------ */
+  const missing = [...used].filter((ch) => !explained.has(ch))
+
+  console.log('used:', used.size)
+  console.log('explained:', explained.size)
+  console.log('missing:', missing.length)
 
   return {
     explainedCount: explained.size,

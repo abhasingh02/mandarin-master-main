@@ -1,18 +1,17 @@
 // src/mixins/fileMixin.js
 import { ref } from 'vue'
 import { useQuasar } from 'quasar'
-import * as XLSX from 'xlsx';
-import { loadCharacters, saveCharacters } from 'src/api/character'
+import * as XLSX from 'xlsx'
+import { loadCharacters, loadWordsCollection, loadSymbolsIndex } from 'src/api/character'
 import { useCharacterStore } from 'src/stores/characterStore'
 // const $q = useQuasar();
 const store = useCharacterStore()
-
 
 const BIN_ID = '69265642d0ea881f400062d8' // replace with your bin
 const API_KEY = '$2a$10$lfWsE2xzXWvxtfqWhqFICuErdKOvW2tOmunO2OoSG35dB08WJnmkG' // replace with your key
 
 const READ_URL = `https://api.jsonbin.io/v3/b/${BIN_ID}/latest`
-const UPDATE_URL = `https://api.jsonbin.io/v3/b/${BIN_ID}`
+// const UPDATE_URL = `https://api.jsonbin.io/v3/b/${BIN_ID}`
 // const formattedData =ref([])
 const localData = ref([]) // your local JSON data (can be any structure)
 
@@ -21,26 +20,26 @@ export default function useFileMixin() {
   const characters = ref(loadCharacters())
 
   const exportFile = (data) => {
-    console.log('data',data);
+    console.log('data', data)
 
-    const SavedData=data ?? characters.value
-try {
-        // Map your data to the 3 columns requested
-        const rows = SavedData.map(item => ({
-          "Symbol": item.symbol,
-          "Meaning": item.meaning,
-          "Pinyin": item.pinyin
-        }));
+    const SavedData = data ?? characters.value
+    try {
+      // Map your data to the 3 columns requested
+      const rows = SavedData.map((item) => ({
+        Symbol: item.symbol,
+        Meaning: item.meaning,
+        Pinyin: item.pinyin,
+      }))
 
-        // Use the XLSX object safely
-        const ws = XLSX.utils.json_to_sheet(rows);
-        const wb = XLSX.utils.book_new();
-        XLSX.utils.book_append_sheet(wb, ws, "Data");
+      // Use the XLSX object safely
+      const ws = XLSX.utils.json_to_sheet(rows)
+      const wb = XLSX.utils.book_new()
+      XLSX.utils.book_append_sheet(wb, ws, 'Data')
 
-        XLSX.writeFile(wb, "Export.xlsx");
-      } catch (error) {
-        console.error("Export failed:", error);
-      }
+      XLSX.writeFile(wb, 'Export.xlsx')
+    } catch (error) {
+      console.error('Export failed:', error)
+    }
     const filenameInput = ref('MandarinDictionary')
 
     $q.dialog({
@@ -76,38 +75,13 @@ try {
     })
   }
 
-  const exportToJSONBin = async () => {
-    $q.dialog({
-      title: 'Export File',
-      message:
-        'Are you sure you want to export your data to the cloud? This will overwrite existing data.',
-      cancel: true,
-      persistent: true,
-    }).onOk(async (filename) => {
-      // ← make this async
-      try {
-        const response = await fetch(UPDATE_URL, {
-          method: 'PUT',
-          headers: {
-            'Content-Type': 'application/json',
-            'X-Master-Key': API_KEY,
-          },
-          body: JSON.stringify(characters.value),
-        })
-
-        if (!response.ok) throw new Error('Upload failed')
-
-        $q.notify({
-          type: 'positive',
-          message: `Exported "${filename}" to cloud successfully!`,
-        })
-      } catch (error) {
-        $q.notify({
-          type: 'negative',
-          message: 'Export failed: ' + error,
-        })
-      }
-    })
+  const download = (data, filename) => {
+    const blob = new Blob([JSON.stringify(data, null, 2)], { type: 'application/json' })
+    const a = document.createElement('a')
+    a.href = URL.createObjectURL(blob)
+    a.download = filename
+    a.click()
+    URL.revokeObjectURL(a.href)
   }
 
   const importFromJSONBin = async () => {
@@ -125,7 +99,7 @@ try {
       localData.value = json.record // JSONBin stores actual data under "record"
       console.log('localData', localData)
       characters.value = localData.value
-      saveCharacters(characters.value)
+      // saveCharacters(characters.value)
       $q.notify({
         type: 'positive',
         message: 'Imported from cloud successfully!',
@@ -140,7 +114,16 @@ try {
 
   return {
     exportFile,
-    exportToJSONBin,
+    // exportToJSONBin,
     importFromJSONBin,
+    exportCharacters() {
+      download(loadCharacters(), 'MandarinDictionary.json')
+    },
+    exportWords() {
+      download(loadWordsCollection(), 'wordsCollection.json')
+    },
+    exportSymbolsIndex() {
+      download(loadSymbolsIndex(), 'mandarinSymbolsIndex.json')
+    },
   }
 }

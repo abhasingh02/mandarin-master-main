@@ -156,7 +156,15 @@
 <script setup>
 import { ref, onMounted, computed } from 'vue'
 import { useRouter, useRoute } from 'vue-router'
-import { addCharacter, updateCharacter, loadCharacters, showRadicals, loadWordsCollection } from 'src/api/character'
+import {
+  addCharacter,
+  updateCharacter,
+  loadCharacters,
+  showRadicals,
+  loadWordsCollection,
+  loadSymbolsIndex,
+  saveSymbolsIndex,
+} from 'src/api/character'
 import { useCharacterStore } from 'src/stores/characterStore'
 import { fetchCharacterInfoJson } from 'src/services/dictionary'
 import { useQuasar } from 'quasar'
@@ -250,6 +258,41 @@ async function SaveDetails(char) {
   } catch (error) {
     console.log('Error saving character details:', error)
     loading.value = false
+  }
+}
+function addTonesAndSimilarsToSymbolsIndex(charData) {
+  const symbolsIndex = loadSymbolsIndex()
+
+  const ensureSymbol = (entry) => {
+    if (!entry?.word) return null
+
+    const symbol = entry.word.trim()
+    if (!symbol) return null
+
+    const exists = symbolsIndex.some((s) => s.symbol === symbol)
+
+    if (!exists) {
+      symbolsIndex.push({
+        id: store.uniqueId(),
+        symbol,
+        pinyin: entry.pinyin || '',
+        meaning: entry.meaning || '',
+      })
+    }
+
+    return symbol
+  }
+
+  const tonesSymbols = charData.tones.map(ensureSymbol).filter(Boolean)
+
+  const similarSymbols = charData.similars.map(ensureSymbol).filter(Boolean)
+
+  // persist updated symbols index
+  saveSymbolsIndex(symbolsIndex)
+
+  return {
+    tones: tonesSymbols,
+    similars: similarSymbols,
   }
 }
 
@@ -361,7 +404,7 @@ async function saveCharacter() {
 
   // 🔹 NEW: Add examples to Words Collection
   await addExamplesToWordsCollection(charData)
-
+  await addTonesAndSimilarsToSymbolsIndex(charData)
   // Save character
   if (route.query.symbol && route.query.editing) {
     updateCharacter(charData)
@@ -371,7 +414,8 @@ async function saveCharacter() {
     $q.notify({ message: '✅ Character saved successfully!', color: 'positive' })
   }
 
-  router.push('/home')
+  router.push(`/char/${charData.symbol}`)
+  // router.push('/home')
 }
 
 /**
@@ -382,7 +426,7 @@ async function addExamplesToWordsCollection(charData) {
   try {
     // Filter out empty examples
     const validExamples = charData.examples.filter(
-      (ex) => ex.word?.trim() && ex.pinyin?.trim() && ex.meaning?.trim()
+      (ex) => ex.word?.trim() && ex.pinyin?.trim() && ex.meaning?.trim(),
     )
 
     if (validExamples.length === 0) {
@@ -428,7 +472,7 @@ async function addExamplesToWordsCollection(charData) {
 
     // Save updated collection to localStorage
     if (addedCount > 0) {
-      console.log('existingWords',loadWordsCollection());
+      console.log('existingWords', loadWordsCollection())
 
       localStorage.setItem('wordsCollection', JSON.stringify(existingWords))
       $q.notify({
