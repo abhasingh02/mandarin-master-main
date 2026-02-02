@@ -65843,5 +65843,206 @@
       "串"
     ],
     "edited": true
+  },
+  {
+    "id": "ml5abpp79dx76qynz",
+    "index": 2511,
+    "symbol": "涌",
+    "isRadical": false,
+    "pinyin": "yǒng",
+    "meaning": "to surge; to gush; to pour forth",
+    "radical": "氵 (water)",
+    "category": "verb",
+    "strokeCount": 8,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '涌' depicts water (氵) surging upwards, like a fountain or a wave. Imagine water gushing out from a source.",
+    "created": "2026-02-02T14:48:32.731Z",
+    "tones": [
+      "勇",
+      "咏",
+      "永"
+    ],
+    "examples": [],
+    "similars": [
+      "恿"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml5ac760xogxxl5hs",
+    "index": 2512,
+    "symbol": "涉",
+    "isRadical": false,
+    "pinyin": "shè",
+    "meaning": "to wade; to pass through; to involve; to concern",
+    "radical": "水 (shuǐ) - water",
+    "category": "verb",
+    "strokeCount": 11,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '涉' depicts water (水) and a foot (止), suggesting the action of wading through water.",
+    "created": "2026-02-02T14:48:55.368Z",
+    "tones": [
+      "设",
+      "射",
+      "社"
+    ],
+    "examples": [],
+    "similars": [
+      "萍"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml5ach4s449d6uqac",
+    "index": 2513,
+    "symbol": "萍",
+    "isRadical": false,
+    "pinyin": "píng",
+    "meaning": "duckweed; floating; nomadic",
+    "radical": "艹 (grass)",
+    "category": "noun",
+    "strokeCount": 11,
+    "isSimplified": true,
+    "traditionalForm": "萍",
+    "notes": "The grass radical (艹) suggests something related to plants. The character '平' (píng - flat, level) is its phonetic component, hinting at the way duckweed floats flat on water.",
+    "created": "2026-02-02T14:49:08.284Z",
+    "tones": [
+      "平",
+      "瓶",
+      "评",
+      "坪"
+    ],
+    "examples": [],
+    "similars": [
+      "萍"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml5ad8upvlgivbak8",
+    "index": 2514,
+    "symbol": "评",
+    "isRadical": false,
+    "pinyin": "píng",
+    "meaning": "to comment, to criticize, to judge, to review",
+    "radical": "言 (yán) - speech, words",
+    "category": "verb",
+    "strokeCount": 12,
+    "isSimplified": true,
+    "traditionalForm": "評",
+    "notes": "The '言' radical on the left signifies speech or words. The right side, '平' (píng), means flat or level, suggesting a balanced or fair judgment or comment.",
+    "created": "2026-02-02T14:49:44.209Z",
+    "tones": [
+      "平",
+      "瓶",
+      "坪",
+      "萍"
+    ],
+    "examples": [],
+    "similars": [
+      "平"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml5adoct1s1b6puy1",
+    "index": 2515,
+    "symbol": "润",
+    "isRadical": false,
+    "pinyin": "rùn",
+    "meaning": "moist, sleek, glossy, to moisten, to enrich",
+    "radical": "氵 (water)",
+    "category": "verb",
+    "strokeCount": 10,
+    "isSimplified": true,
+    "traditionalForm": "潤",
+    "notes": "The character '润' is composed of the water radical '氵' and the phonetic component '闰'. Think of water ('氵') making something smooth and glossy, like a well-oiled machine ('闰' can be associated with 'run' in English for a mnemonic).",
+    "created": "2026-02-02T14:50:04.301Z",
+    "tones": [
+      "润",
+      "闰"
+    ],
+    "examples": [],
+    "similars": [
+      "闰"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml5aengsoogky36wx",
+    "index": 2516,
+    "symbol": "闰",
+    "isRadical": false,
+    "pinyin": "rùn",
+    "meaning": "leap (in leap year)",
+    "radical": " ⻂ (chuò) - meaning 'to walk slowly' or 'to drag one's feet', hinting at the extra day being added slowly or unexpectedly.",
+    "category": "noun",
+    "strokeCount": 7,
+    "isSimplified": true,
+    "traditionalForm": "閏",
+    "notes": "The character '闰' is composed of '王' (king/royalty) and '门' (door/gate). Imagine a king adding an extra day through a special gate, hence 'leap'.",
+    "created": "2026-02-02T14:50:49.804Z",
+    "tones": [
+      "润",
+      "饪"
+    ],
+    "examples": [],
+    "similars": [
+      "门"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml5aexbunua2pt31i",
+    "index": 2517,
+    "symbol": "饪",
+    "isRadical": false,
+    "pinyin": "rèn",
+    "meaning": "to cook; to prepare food",
+    "radical": "金 (jīn) - gold/metal. In this context, it likely relates to cooking utensils or the process of cooking.",
+    "category": "verb",
+    "strokeCount": 9,
+    "isSimplified": true,
+    "traditionalForm": "飪",
+    "notes": "The character '饪' is composed of '金' (gold/metal) and '门' (door). Imagine a metal door to a kitchen where food is prepared.",
+    "created": "2026-02-02T14:51:02.586Z",
+    "tones": [
+      "任",
+      "认",
+      "韧"
+    ],
+    "examples": [],
+    "similars": [
+      "门"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml5af9mdeg683xeze",
+    "index": 2518,
+    "symbol": "韧",
+    "isRadical": false,
+    "pinyin": "rèn",
+    "meaning": "toughness, tenacity, resilience",
+    "radical": "革 (gé) - leather, skin",
+    "category": "adjective",
+    "strokeCount": 10,
+    "isSimplified": true,
+    "traditionalForm": "韌",
+    "notes": "The character '韧' combines '革' (leather) and '力' (strength). Think of tough leather that requires strength to break, representing resilience and toughness.",
+    "created": "2026-02-02T14:51:18.517Z",
+    "tones": [
+      "任",
+      "认",
+      "润",
+      "刃"
+    ],
+    "examples": [],
+    "similars": [
+      "软"
+    ],
+    "edited": true
   }
 ]
