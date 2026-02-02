@@ -65631,5 +65631,217 @@
       "宵"
     ],
     "edited": true
+  },
+  {
+    "id": "ml53vr11grn8ymy4s",
+    "index": 2503,
+    "symbol": "浸",
+    "isRadical": false,
+    "pinyin": "jìn",
+    "meaning": "to soak; to immerse; to steep; to dive",
+    "radical": "氵 (water)",
+    "category": "verb",
+    "strokeCount": 11,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '浸' is composed of the water radical '氵' on the left and the phonetic component '晋' (jìn) on the right. Imagine water (氵) 'advancing' or 'progressing' (晋) into something, leading to it being soaked or immersed.",
+    "created": "2026-02-02T11:48:10.261Z",
+    "tones": [
+      "近",
+      "尽",
+      "进",
+      "劲"
+    ],
+    "examples": [],
+    "similars": [
+      "深"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml53wd8ooqm1rm5uy",
+    "index": 2504,
+    "symbol": "消",
+    "isRadical": false,
+    "pinyin": "xiāo",
+    "meaning": "to eliminate, to dispel, to dissolve, to pass (time)",
+    "radical": "水 (shuǐ) - water",
+    "category": "verb",
+    "strokeCount": 10,
+    "isSimplified": true,
+    "traditionalForm": "消",
+    "notes": "The character '消' visually combines '水' (water) with '肖' (xiāo, meaning 'resemble' or 'portrait'). Imagine water dissolving or washing away something, like a portrait, to remember its meaning of elimination or passing.",
+    "created": "2026-02-02T11:48:39.048Z",
+    "tones": [
+      "消",
+      "宵",
+      "销",
+      "嚣"
+    ],
+    "examples": [],
+    "similars": [
+      "肖"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml53wwlk1xxu8fq5j",
+    "index": 2505,
+    "symbol": "肖",
+    "isRadical": false,
+    "pinyin": "xiāo",
+    "meaning": "resemble, resemble, be like",
+    "radical": "月 (moon, flesh)",
+    "category": "verb",
+    "strokeCount": 7,
+    "isSimplified": true,
+    "traditionalForm": "彇",
+    "notes": "The character '肖' is often used in names and can be remembered by thinking of a moon (月) that resembles something else, perhaps a face or a reflection.",
+    "created": "2026-02-02T11:49:04.136Z",
+    "tones": [
+      "消",
+      "销",
+      "宵"
+    ],
+    "examples": [],
+    "similars": [
+      "削"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml53x5h47m7aez30q",
+    "index": 2506,
+    "symbol": "销",
+    "isRadical": false,
+    "pinyin": "xiāo",
+    "meaning": "to sell; to melt; to dissolve; to wear away",
+    "radical": "钅 (metal)",
+    "category": "verb",
+    "strokeCount": 11,
+    "isSimplified": true,
+    "traditionalForm": "銷",
+    "notes": "The character '销' is composed of the 'metal' radical (钅) and the phonetic component '肖' (xiāo). Think of metal melting or dissolving, which relates to its meaning.",
+    "created": "2026-02-02T11:49:15.640Z",
+    "tones": [
+      "消",
+      "宵",
+      "嚣"
+    ],
+    "examples": [],
+    "similars": [
+      "消",
+      "肖"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml53xj2x7jkhefcyq",
+    "index": 2507,
+    "symbol": "涎",
+    "isRadical": false,
+    "pinyin": "xián",
+    "meaning": "drool, saliva",
+    "radical": "氵 (water)",
+    "category": "noun",
+    "strokeCount": 10,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '涎' is composed of the 'water' radical (氵) on the left and '先' (xiān - first, before) on the right. Imagine water (氵) coming out before (先) you eat something delicious, like drool.",
+    "created": "2026-02-02T11:49:33.273Z",
+    "tones": [
+      "闲",
+      "贤",
+      "弦",
+      "陷"
+    ],
+    "examples": [],
+    "similars": [
+      "诞"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml53xsil2p674g153",
+    "index": 2508,
+    "symbol": "闲",
+    "isRadical": false,
+    "pinyin": "xián",
+    "meaning": "leisure, idle, free, unused",
+    "radical": "门 (mén) - door",
+    "category": "adjective",
+    "strokeCount": 7,
+    "isSimplified": true,
+    "traditionalForm": "閒",
+    "notes": "The character '闲' is composed of '门' (door) and '木' (tree). Imagine a tree by the door, suggesting a relaxed, leisurely scene.",
+    "created": "2026-02-02T11:49:45.501Z",
+    "tones": [
+      "闲",
+      "贤",
+      "衔",
+      "陷",
+      "线",
+      "现"
+    ],
+    "examples": [],
+    "similars": [
+      "间"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml53ycw7kojwrd18r",
+    "index": 2509,
+    "symbol": "浮",
+    "isRadical": false,
+    "pinyin": "fú",
+    "meaning": "to float; to drift; to wander",
+    "radical": "氵 (water)",
+    "category": "verb",
+    "strokeCount": 11,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '浮' depicts water (氵) with a 'yù' (羽) component, suggesting something light or airy floating on water.",
+    "created": "2026-02-02T11:50:11.911Z",
+    "tones": [
+      "福",
+      "符",
+      "幅",
+      "扶",
+      "抚",
+      "腐"
+    ],
+    "examples": [],
+    "similars": [
+      "胞",
+      "泡"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml53ys5j60b7n3bez",
+    "index": 2510,
+    "symbol": "涓",
+    "isRadical": false,
+    "pinyin": "juān",
+    "meaning": "trickle, drop, small stream",
+    "radical": "氵 (water)",
+    "category": "noun",
+    "strokeCount": 10,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '涓' depicts water (氵) flowing, suggesting a small amount or trickle. Think of a tiny stream of water.",
+    "created": "2026-02-02T11:50:31.687Z",
+    "tones": [
+      "涓",
+      "捐",
+      "卷",
+      "倦"
+    ],
+    "examples": [],
+    "similars": [
+      "串"
+    ],
+    "edited": true
   }
 ]

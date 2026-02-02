@@ -146733,5 +146733,385 @@
         "clickable": true
       }
     ]
+  },
+  {
+    "id": "wc1770032894522_0",
+    "mandarinWord": "浸泡",
+    "pinyin": "jìn pào",
+    "meaning": "to soak; to steep",
+    "category": "verb",
+    "createdDate": "2026-02-02T11:48:14.522Z",
+    "symbols": [
+      {
+        "char": "浸",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "泡",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770032894522_1",
+    "mandarinWord": "浸入",
+    "pinyin": "jìn rù",
+    "meaning": "to immerse; to soak into",
+    "category": "verb",
+    "createdDate": "2026-02-02T11:48:14.522Z",
+    "symbols": [
+      {
+        "char": "浸",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "入",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770032894523_2",
+    "mandarinWord": "浸湿",
+    "pinyin": "jìn shī",
+    "meaning": "to soak wet",
+    "category": "verb",
+    "createdDate": "2026-02-02T11:48:14.523Z",
+    "symbols": [
+      {
+        "char": "浸",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "湿",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770032929232_2",
+    "mandarinWord": "消化",
+    "pinyin": "xiāohuà",
+    "meaning": "to digest",
+    "category": "verb",
+    "createdDate": "2026-02-02T11:48:49.232Z",
+    "symbols": [
+      {
+        "char": "消",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "化",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770032929233_3",
+    "mandarinWord": "消散",
+    "pinyin": "xiāosàn",
+    "meaning": "to dissipate, to disperse",
+    "category": "verb",
+    "createdDate": "2026-02-02T11:48:49.233Z",
+    "symbols": [
+      {
+        "char": "消",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "散",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770032929233_4",
+    "mandarinWord": "消磨",
+    "pinyin": "xiāomó",
+    "meaning": "to wear away, to pass (time)",
+    "category": "verb",
+    "createdDate": "2026-02-02T11:48:49.233Z",
+    "symbols": [
+      {
+        "char": "消",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "磨",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770032946129_0",
+    "mandarinWord": "肖像",
+    "pinyin": "xiàoxiàng",
+    "meaning": "portrait",
+    "category": "verb",
+    "createdDate": "2026-02-02T11:49:06.129Z",
+    "symbols": [
+      {
+        "char": "肖",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "像",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770032946130_1",
+    "mandarinWord": "不肖",
+    "pinyin": "bùxiào",
+    "meaning": "unworthy, unlike (one's parents)",
+    "category": "verb",
+    "createdDate": "2026-02-02T11:49:06.130Z",
+    "symbols": [
+      {
+        "char": "不",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "肖",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770032957260_2",
+    "mandarinWord": "销毁",
+    "pinyin": "xiāohuǐ",
+    "meaning": "to destroy; to burn",
+    "category": "verb",
+    "createdDate": "2026-02-02T11:49:17.260Z",
+    "symbols": [
+      {
+        "char": "销",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "毁",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770032957261_3",
+    "mandarinWord": "熔销",
+    "pinyin": "róngxiāo",
+    "meaning": "to melt and dissolve",
+    "category": "verb",
+    "createdDate": "2026-02-02T11:49:17.261Z",
+    "symbols": [
+      {
+        "char": "熔",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "销",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770032975605_0",
+    "mandarinWord": "涎水",
+    "pinyin": "xiánshuǐ",
+    "meaning": "drool, saliva",
+    "category": "noun",
+    "createdDate": "2026-02-02T11:49:35.605Z",
+    "symbols": [
+      {
+        "char": "涎",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "水",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770032987336_0",
+    "mandarinWord": "有空",
+    "pinyin": "yǒu kòng",
+    "meaning": "to have free time",
+    "category": "adjective",
+    "createdDate": "2026-02-02T11:49:47.336Z",
+    "symbols": [
+      {
+        "char": "有",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "空",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770032987336_2",
+    "mandarinWord": "闲话",
+    "pinyin": "xián huà",
+    "meaning": "gossip, idle talk",
+    "category": "adjective",
+    "createdDate": "2026-02-02T11:49:47.336Z",
+    "symbols": [
+      {
+        "char": "闲",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "话",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770032987337_3",
+    "mandarinWord": "闲置",
+    "pinyin": "xián zhì",
+    "meaning": "to leave unused, to be idle",
+    "category": "adjective",
+    "createdDate": "2026-02-02T11:49:47.337Z",
+    "symbols": [
+      {
+        "char": "闲",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "置",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770033013999_0",
+    "mandarinWord": "浮动",
+    "pinyin": "fúdòng",
+    "meaning": "to float; to move up and down; floating",
+    "category": "verb",
+    "createdDate": "2026-02-02T11:50:13.999Z",
+    "symbols": [
+      {
+        "char": "浮",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "动",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770033013999_1",
+    "mandarinWord": "漂浮",
+    "pinyin": "piāofú",
+    "meaning": "to float; to drift",
+    "category": "verb",
+    "createdDate": "2026-02-02T11:50:13.999Z",
+    "symbols": [
+      {
+        "char": "漂",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "浮",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770033014000_2",
+    "mandarinWord": "浮现",
+    "pinyin": "fúxiàn",
+    "meaning": "to emerge; to appear",
+    "category": "verb",
+    "createdDate": "2026-02-02T11:50:14.000Z",
+    "symbols": [
+      {
+        "char": "浮",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "现",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770033014000_3",
+    "mandarinWord": "浮夸",
+    "pinyin": "fúkuā",
+    "meaning": "exaggerated; boastful",
+    "category": "verb",
+    "createdDate": "2026-02-02T11:50:14.000Z",
+    "symbols": [
+      {
+        "char": "浮",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "夸",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770033033769_0",
+    "mandarinWord": "涓涓",
+    "pinyin": "juān juān",
+    "meaning": "trickling, flowing gently (of water)",
+    "category": "noun",
+    "createdDate": "2026-02-02T11:50:33.769Z",
+    "symbols": [
+      {
+        "char": "涓",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "涓",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
   }
 ]
