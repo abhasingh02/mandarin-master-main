@@ -156508,5 +156508,110 @@
         "clickable": true
       }
     ]
+  },
+  {
+    "id": "wc1770126943962_1",
+    "mandarinWord": "飞流直下三千尺，疑是银河落九天",
+    "pinyin": "fēi liú zhí xià sān qiān chǐ, yí shì yín hé luò jiǔ tiān",
+    "meaning": "A torrent plunges straight down three thousand feet, as if the Milky Way falls from the ninth heaven. (A famous line describing a waterfall)",
+    "category": "noun",
+    "createdDate": "2026-02-03T13:55:43.962Z",
+    "symbols": [
+      {
+        "char": "飞",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "流",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "直",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "下",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "三",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "千",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "尺",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "，",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "疑",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "是",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "银",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "河",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "落",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "九",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "天",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770126961454_1",
+    "mandarinWord": "瀚海",
+    "pinyin": "hànhǎi",
+    "meaning": "vast sea (often refers to deserts or large bodies of water)",
+    "category": "adjective",
+    "createdDate": "2026-02-03T13:56:01.454Z",
+    "symbols": [
+      {
+        "char": "瀚",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "海",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
   }
 ]

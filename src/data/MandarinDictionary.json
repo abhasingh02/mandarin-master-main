@@ -70696,5 +70696,56 @@
       "彻"
     ],
     "edited": true
+  },
+  {
+    "id": "ml6nvlkyk4zqymepi",
+    "index": 2698,
+    "symbol": "瀑",
+    "isRadical": false,
+    "pinyin": "pù",
+    "meaning": "waterfall",
+    "radical": "水 (water)",
+    "category": "noun",
+    "strokeCount": 14,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '瀑' is composed of the radical '水' (water) on the left and '复' (repeat/complex) on the right. Imagine water ('水') falling down repeatedly or in a complex way, forming a waterfall.",
+    "created": "2026-02-03T13:55:41.698Z",
+    "tones": [
+      "铺",
+      "葡",
+      "普",
+      "瀑"
+    ],
+    "examples": [],
+    "similars": [
+      "复"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml6nvzbpse1db5018",
+    "index": 2699,
+    "symbol": "瀚",
+    "isRadical": false,
+    "pinyin": "hàn",
+    "meaning": "vast, boundless, great",
+    "radical": "氵 (water)",
+    "category": "adjective",
+    "strokeCount": 16,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '瀚' is composed of the 'water' radical (氵) on the left and '瀚' on the right. Imagine a vast body of water, like an ocean, that is boundless and immense.",
+    "created": "2026-02-03T13:55:59.509Z",
+    "tones": [
+      "汉",
+      "汗",
+      "罕"
+    ],
+    "examples": [],
+    "similars": [
+      "瀚"
+    ],
+    "edited": true
   }
 ]
