@@ -1,9 +1,7 @@
 <template>
   <q-page class="q-pa-md">
     <!-- Header -->
-    <div class="text-h5 text-weight-bold q-mb-md text-primary">
-      Words Dictionary
-    </div>
+    <div class="text-h5 text-weight-bold q-mb-md text-primary">Words Dictionary</div>
 
     <!-- Search and Filter -->
     <div class="row q-mb-md q-gutter-md">
@@ -20,19 +18,9 @@
         </template>
       </q-input>
 
-      <q-btn
-        color="primary"
-        icon="search"
-        label="Search"
-        @click="performSearch"
-      />
+      <q-btn color="primary" icon="search" label="Search" @click="performSearch" />
 
-      <q-btn
-        color="secondary"
-        icon="clear"
-        label="Clear"
-        @click="clearSearch"
-      />
+      <q-btn color="secondary" icon="clear" label="Clear" @click="clearSearch" />
     </div>
 
     <!-- Word Count -->
@@ -42,65 +30,49 @@
       </q-chip>
     </div>
     <!-- Custom Pagination -->
-<div
-  v-if="totalPages > 1"
-  class="row items-center justify-center q-mt-lg q-gutter-xs"
->
-  <!-- First -->
-  <q-btn
-    icon="first_page"
-    flat
-    round
-    :disable="currentPage === 1"
-    @click="currentPage = 1"
-  />
+    <div v-if="totalPages > 1" class="row items-center justify-center q-mt-lg q-gutter-xs">
+      <!-- First -->
+      <q-btn icon="first_page" flat round :disable="currentPage === 1" @click="currentPage = 1" />
 
-  <!-- Previous -->
-  <q-btn
-    icon="chevron_left"
-    flat
-    round
-    :disable="currentPage === 1"
-    @click="currentPage--"
-  />
+      <!-- Previous -->
+      <q-btn icon="chevron_left" flat round :disable="currentPage === 1" @click="currentPage--" />
 
-  <!-- Leading dots -->
-  <span v-if="visiblePages[0] > 1">...</span>
+      <!-- Leading dots -->
+      <span v-if="visiblePages[0] > 1">...</span>
 
-  <!-- Page numbers -->
-  <q-btn
-    v-for="page in visiblePages"
-    :key="page"
-    round
-    flat
-    :label="page"
-    :class="page===currentPage?'text-purple':'text-primary text-caption'"
-    :unelevated="page === currentPage"
-    @click="currentPage = page"
-  />
+      <!-- Page numbers -->
+      <q-btn
+        v-for="page in visiblePages"
+        :key="page"
+        round
+        flat
+        :label="page"
+        :class="page === currentPage ? 'text-purple' : 'text-primary text-caption'"
+        :unelevated="page === currentPage"
+        @click="currentPage = page"
+      />
 
-  <!-- Trailing dots -->
-  <span v-if="visiblePages.at(-1) < totalPages">...</span>
+      <!-- Trailing dots -->
+      <span v-if="visiblePages.at(-1) < totalPages">...</span>
 
-  <!-- Next -->
-  <q-btn
-    icon="chevron_right"
-    flat
-    round
-    :disable="currentPage === totalPages"
-    @click="currentPage++"
-  />
+      <!-- Next -->
+      <q-btn
+        icon="chevron_right"
+        flat
+        round
+        :disable="currentPage === totalPages"
+        @click="currentPage++"
+      />
 
-  <!-- Last -->
-  <q-btn
-    icon="last_page"
-    flat
-    round
-    :disable="currentPage === totalPages"
-    @click="currentPage = totalPages"
-  />
-</div>
-
+      <!-- Last -->
+      <q-btn
+        icon="last_page"
+        flat
+        round
+        :disable="currentPage === totalPages"
+        @click="currentPage = totalPages"
+      />
+    </div>
 
     <!-- Words Grid/List -->
     <div v-if="filteredWords.length > 0" class="row q-gutter-md">
@@ -130,11 +102,7 @@
           <div class="q-mb-md">
             <div class="text-caption text-grey-7 q-mb-xs">Characters</div>
             <div class="row q-gutter-xs">
-              <div
-                v-for="(symbol, idx) in word.symbols"
-                :key="idx"
-                class="character-chip"
-              >
+              <div v-for="(symbol, idx) in word.symbols" :key="idx" class="character-chip">
                 <q-btn
                   flat
                   round
@@ -143,9 +111,7 @@
                   class="char-btn"
                   @click="onCharacterClick(symbol)"
                 >
-                  <q-tooltip>
-                    {{ symbol.char }} ({{ symbol.pinyin }})
-                  </q-tooltip>
+                  <q-tooltip> {{ symbol.char }} ({{ symbol.pinyin }}) </q-tooltip>
                 </q-btn>
               </div>
             </div>
@@ -168,11 +134,8 @@
     <!-- Empty State -->
     <div v-else class="text-center q-pa-lg">
       <q-icon name="search_off" size="64px" color="grey-5" />
-      <div class="text-h6 text-grey-7 q-mt-md">
-        No words found matching "{{ searchQuery }}"
-      </div>
+      <div class="text-h6 text-grey-7 q-mt-md">No words found matching "{{ searchQuery }}"</div>
     </div>
-
   </q-page>
 </template>
 
@@ -180,7 +143,7 @@
 import { ref, computed, onMounted } from 'vue'
 import { useRouter } from 'vue-router'
 // import { useCharacterStore } from 'src/stores/characterStore'
-import wordsCollection from 'src/data/wordsCollection.json'
+import wordsCollection from 'src/data/wordsCollectionData.json'
 
 const router = useRouter()
 // const store = useCharacterStore()
@@ -210,9 +173,7 @@ const filteredWords = computed(() => {
   })
 })
 
-const totalPages = computed(() =>
-  Math.ceil(filteredWords.value.length / itemsPerPage.value)
-)
+const totalPages = computed(() => Math.ceil(filteredWords.value.length / itemsPerPage.value))
 
 const visiblePages = computed(() => {
   const range = 1
@@ -231,12 +192,8 @@ const visiblePages = computed(() => {
 
   start = Math.max(start, 1)
 
-  return Array.from(
-    { length: end - start + 1 },
-    (_, i) => start + i
-  )
+  return Array.from({ length: end - start + 1 }, (_, i) => start + i)
 })
-
 
 const paginatedWords = computed(() => {
   const start = (currentPage.value - 1) * itemsPerPage.value

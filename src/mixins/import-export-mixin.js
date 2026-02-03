@@ -128,10 +128,10 @@ export default function useFileMixin() {
       download(loadCharacters(), 'MandarinDictionary.json')
     },
     exportWords() {
-      download(loadWordsCollection(), 'wordsCollection.json')
+      download(loadWordsCollection(), 'wordsCollectionData.json')
     },
     exportSymbolsIndex() {
-      download(loadSymbolsIndex(), 'mandarinSymbolsIndex.json')
+      download(loadSymbolsIndex(), 'symbolsDetailsData.json')
     },
   }
 }

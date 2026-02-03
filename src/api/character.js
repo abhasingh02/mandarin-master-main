@@ -4,8 +4,8 @@ const SYMBOLS_INDEX_KEY = 'mandarin_symbols_index'
 
 import radicals from 'src/data/kangxi-radicals-ready-only.json'
 import baseCharacters from 'src/data/MandarinDictionary.json'
-import baseWords from 'src/data/wordsCollection.json'
-import baseSymbols from 'src/data/mandarinSymbolsIndex.json'
+import baseWords from 'src/data/wordsCollectionData.json'
+import baseSymbols from 'src/data/symbolsDetailsData.json'
 
 export function showRadicals() {
   return radicals

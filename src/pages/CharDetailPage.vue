@@ -214,7 +214,7 @@ function loadCharacter(symbol) {
     return
   }
 
-  // 🔑 build examples from wordsCollection.json
+  // 🔑 build examples from wordsCollectionData.json
   const examples = loadWordsCollection()
     .filter((word) => word.symbols?.some((s) => s.char === symbol))
     .map((word) => ({
