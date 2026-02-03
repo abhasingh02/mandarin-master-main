@@ -70747,5 +70747,262 @@
       "瀚"
     ],
     "edited": true
+  },
+  {
+    "id": "ml6zp0lmzo5mdpw7p",
+    "index": 2700,
+    "symbol": "灌",
+    "isRadical": false,
+    "pinyin": "guàn",
+    "meaning": "to irrigate; to pour; to stuff",
+    "radical": "氵 (water)",
+    "category": "verb",
+    "strokeCount": 14,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '灌' combines the water radical (氵) with the phonetic component '贯' (guàn). Imagine water flowing through a channel (贯) to irrigate fields.",
+    "created": "2026-02-03T19:26:29.962Z",
+    "tones": [
+      "灌",
+      "贯",
+      "惯"
+    ],
+    "examples": [],
+    "similars": [
+      "贯",
+      "惯"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml6zpjesxtphw2xwj",
+    "index": 2701,
+    "symbol": "潮",
+    "isRadical": false,
+    "pinyin": "cháo",
+    "meaning": "tide, current, trend, Guangdong/Guangxi (abbr.)",
+    "radical": "氵 (water radical) - Represents water, liquid, or a body of water.",
+    "category": "noun",
+    "strokeCount": 13,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '潮' depicts waves (represented by the water radical 氵) moving towards the shore, symbolizing the ebb and flow of tides and, by extension, trends and currents.",
+    "created": "2026-02-03T19:26:54.340Z",
+    "tones": [
+      "朝",
+      "巢",
+      "超",
+      "嘲"
+    ],
+    "examples": [],
+    "similars": [
+      "漂"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml6zpqr4pd4sf07l0",
+    "index": 2702,
+    "symbol": "超",
+    "isRadical": false,
+    "pinyin": "chāo",
+    "meaning": "to surpass, to exceed, to overtake",
+    "radical": "走 (zǒu) - to walk, to go",
+    "category": "verb",
+    "strokeCount": 10,
+    "isSimplified": true,
+    "traditionalForm": "超",
+    "notes": "The character '超' is composed of the radical '走' (walk) on the left and '召' (zhào - to summon, to call) on the right. Imagine someone walking so fast they 'surpass' or 'exceed' normal speed, as if summoned to go quickly.",
+    "created": "2026-02-03T19:27:03.856Z",
+    "tones": [
+      "超",
+      "朝",
+      "潮",
+      "巢"
+    ],
+    "examples": [],
+    "similars": [
+      "召"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml6zq82gg1imp2r73",
+    "index": 2703,
+    "symbol": "漪",
+    "isRadical": false,
+    "pinyin": "yī",
+    "meaning": "ripples; undulations; to ripple",
+    "radical": "氵 (water)",
+    "category": "noun, verb",
+    "strokeCount": 14,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '漪' depicts water (氵) with ripples spreading outwards. Imagine the 'water' radical creating 'ripples' on the surface.",
+    "created": "2026-02-03T19:27:26.296Z",
+    "tones": [
+      "衣",
+      "依",
+      "揖"
+    ],
+    "examples": [],
+    "similars": [
+      "衣"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml6zqsoogiksnrqzh",
+    "index": 2704,
+    "symbol": "偃",
+    "isRadical": false,
+    "pinyin": "yǎn",
+    "meaning": "to lie down, to crouch, to cease, to stop",
+    "radical": "人 (rén) - person",
+    "category": "verb",
+    "strokeCount": 11,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts a person (人) lying down or resting. The top part resembles a person's head and shoulders, and the bottom part shows them reclining.",
+    "created": "2026-02-03T19:27:53.016Z",
+    "tones": [
+      "掩",
+      "眼",
+      "演",
+      "咽"
+    ],
+    "examples": [],
+    "similars": [
+      "免"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml6zr792owcw9pbgr",
+    "index": 2705,
+    "symbol": "卝",
+    "isRadical": false,
+    "pinyin": "guàn",
+    "meaning": "a surname; a type of ancient sacrificial vessel",
+    "radical": "八 (bā) - eight; split",
+    "category": "noun",
+    "strokeCount": 5,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '卝' resembles two '八' (eight) characters split apart, suggesting a division or opening. It's primarily used in names and historical contexts.",
+    "created": "2026-02-03T19:28:11.894Z",
+    "tones": [
+      "冠",
+      "贯",
+      "惯"
+    ],
+    "examples": [],
+    "similars": [
+      "八"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml6zrmi28dban05jf",
+    "index": 2706,
+    "symbol": "員",
+    "isRadical": false,
+    "pinyin": "yuán",
+    "meaning": "member, participant, employee, factor",
+    "radical": "貝 (bèi) - shell, wealth, valuables",
+    "category": "noun",
+    "strokeCount": 10,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '員' depicts a person (口) inside a treasure chest (貝), symbolizing someone who is part of a group or organization, often associated with wealth or resources.",
+    "created": "2026-02-03T19:28:31.658Z",
+    "tones": [
+      "圆",
+      "元",
+      "原",
+      "援",
+      "猿"
+    ],
+    "examples": [],
+    "similars": [
+      "圆"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml6zs1ppmaecdnezp",
+    "index": 2707,
+    "symbol": "岭",
+    "isRadical": false,
+    "pinyin": "lǐng",
+    "meaning": "mountain ridge; range of mountains",
+    "radical": "山 (shān) - mountain",
+    "category": "noun",
+    "strokeCount": 7,
+    "isSimplified": true,
+    "traditionalForm": "嶺",
+    "notes": "The character '岭' depicts a mountain ('山') with a line ('一') representing a ridge or a path over it. Think of it as a mountain with a distinct high point or crest.",
+    "created": "2026-02-03T19:28:51.373Z",
+    "tones": [
+      "领",
+      "另"
+    ],
+    "examples": [],
+    "similars": [
+      "山"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml6zsep9ijnncz6zm",
+    "index": 2708,
+    "symbol": "愫",
+    "isRadical": false,
+    "pinyin": "sù",
+    "meaning": "sincere, genuine, honest",
+    "radical": "忄 (heart)",
+    "category": "adjective",
+    "strokeCount": 11,
+    "isSimplified": true,
+    "traditionalForm": "愫",
+    "notes": "The 'heart' radical (忄) suggests that sincerity comes from the heart. The right side (累) hints at the effort or burden involved in being truly honest.",
+    "created": "2026-02-03T19:29:08.205Z",
+    "tones": [
+      "诉",
+      "宿",
+      "溯",
+      "粟"
+    ],
+    "examples": [],
+    "similars": [
+      "累"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml6zsndug3vujsqop",
+    "index": 2709,
+    "symbol": "粟",
+    "isRadical": false,
+    "pinyin": "sù",
+    "meaning": "grain, especially millet",
+    "radical": "米 (mǐ) - rice, grain",
+    "category": "noun",
+    "strokeCount": 12,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts grains of rice or millet. The top part resembles a plant with grains, and the bottom part represents the grains themselves.",
+    "created": "2026-02-03T19:29:19.458Z",
+    "tones": [
+      "宿",
+      "塑",
+      "肃",
+      "诉"
+    ],
+    "examples": [],
+    "similars": [
+      "米"
+    ],
+    "edited": true
   }
 ]
