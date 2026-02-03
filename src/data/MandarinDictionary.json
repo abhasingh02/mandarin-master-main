@@ -66044,5 +66044,4657 @@
       "软"
     ],
     "edited": true
+  },
+  {
+    "id": "ml5iziokxwthw6d6f",
+    "index": 2519,
+    "symbol": "泽",
+    "isRadical": false,
+    "pinyin": "zé",
+    "meaning": "marsh; pool; lake; luster; brilliance; glory; to benefit; to favor; to bestow",
+    "radical": "氵 (water)",
+    "category": "noun, verb",
+    "strokeCount": 8,
+    "isSimplified": true,
+    "traditionalForm": "澤",
+    "notes": "The character '泽' depicts water (氵) flowing into a basin or depression, forming a pool or marsh. It also carries the meaning of 'benefit' or 'favor', like water benefiting all things.",
+    "created": "2026-02-02T18:51:00.308Z",
+    "tones": [
+      "则",
+      "责",
+      "择"
+    ],
+    "examples": [],
+    "similars": [
+      "测"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml5izsegbkhs8ugbd",
+    "index": 2520,
+    "symbol": "责",
+    "isRadical": false,
+    "pinyin": "zé",
+    "meaning": "duty, responsibility, blame",
+    "radical": "贝 (bèi) - shell, wealth, valuables",
+    "category": "noun, verb",
+    "strokeCount": 10,
+    "isSimplified": true,
+    "traditionalForm": "責",
+    "notes": "The character '责' combines '贝' (shell/wealth) with '朿' (thorns/to prick). Imagine being pricked by thorns when you have a responsibility or owe something, leading to the meaning of duty, blame, or responsibility.",
+    "created": "2026-02-02T18:51:12.904Z",
+    "tones": [
+      "责",
+      "则",
+      "择",
+      "賎"
+    ],
+    "examples": [],
+    "similars": [
+      "则"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml5j02nkzecluzpjc",
+    "index": 2521,
+    "symbol": "賎",
+    "isRadical": false,
+    "pinyin": "jian",
+    "meaning": "low, mean, base, vulgar",
+    "radical": "貝 (bèi) - shell, wealth, valuable",
+    "category": "adjective",
+    "strokeCount": 15,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '賎' depicts a shell (貝) with a downward stroke, symbolizing something low or base, often related to wealth or value.",
+    "created": "2026-02-02T18:51:26.192Z",
+    "tones": [
+      "贱",
+      "渐",
+      "鉴",
+      "溅",
+      "荐"
+    ],
+    "examples": [],
+    "similars": [
+      "贱"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml5j0e4uv9z354wmo",
+    "index": 2522,
+    "symbol": "贱",
+    "isRadical": false,
+    "pinyin": "jiàn",
+    "meaning": "cheap; low; humble; mean; base",
+    "radical": "贝 (bèi) - shell, wealth, valuables",
+    "category": "adjective",
+    "strokeCount": 5,
+    "isSimplified": true,
+    "traditionalForm": "賤",
+    "notes": "The character '贱' is composed of '贝' (shell/wealth) and '犬' (dog). Historically, dogs and shells were considered valuable, but placing them together suggests something of low value or a base nature, hence 'cheap' or 'mean'.",
+    "created": "2026-02-02T18:51:41.070Z",
+    "tones": [
+      "见",
+      "建",
+      "件",
+      "荐"
+    ],
+    "examples": [],
+    "similars": [
+      "犬"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml5j12bvnqnopasm8",
+    "index": 2523,
+    "symbol": "咎",
+    "isRadical": false,
+    "pinyin": "jiù",
+    "meaning": "fault, blame, error, crime",
+    "radical": "口 (mouth)",
+    "category": "noun",
+    "strokeCount": 10,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '咎' depicts a mouth (口) with something inside, suggesting a hidden fault or something that should not be spoken of, leading to blame.",
+    "created": "2026-02-02T18:52:12.427Z",
+    "tones": [
+      "久",
+      "救",
+      "就",
+      "舅",
+      "旧"
+    ],
+    "examples": [],
+    "similars": [
+      "廋"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml5j1auf55quzm92b",
+    "index": 2524,
+    "symbol": "舅",
+    "isRadical": false,
+    "pinyin": "jiù",
+    "meaning": "maternal uncle",
+    "radical": "人 (rén) - person",
+    "category": "noun",
+    "strokeCount": 10,
+    "isSimplified": true,
+    "traditionalForm": "舅",
+    "notes": "The character '舅' is composed of '日' (rì - sun) and '儿' (ér - child). Imagine a child looking up at the sun, representing a maternal uncle who is like a father figure.",
+    "created": "2026-02-02T18:52:23.463Z",
+    "tones": [
+      "久",
+      "救",
+      "旧",
+      "就",
+      "究"
+    ],
+    "examples": [],
+    "similars": [
+      "男"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml5j1jmr9eyeldnac",
+    "index": 2525,
+    "symbol": "究",
+    "isRadical": false,
+    "pinyin": "jiū",
+    "meaning": "to research, to investigate, to study carefully",
+    "radical": "宀 (mián) - roof",
+    "category": "verb",
+    "strokeCount": 7,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The 'roof' radical (宀) suggests a place of dwelling or covering, while the 'qiu' (巛) part visually resembles flowing water or a winding path, implying a deep and thorough investigation or exploration.",
+    "created": "2026-02-02T18:52:34.851Z",
+    "tones": [
+      "九",
+      "久",
+      "救",
+      "就",
+      "旧",
+      "舅"
+    ],
+    "examples": [],
+    "similars": [
+      "穴"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml5j1z81gytpd68vv",
+    "index": 2526,
+    "symbol": "涛",
+    "isRadical": false,
+    "pinyin": "tāo",
+    "meaning": "large waves",
+    "radical": "氵 (water)",
+    "category": "noun",
+    "strokeCount": 10,
+    "isSimplified": true,
+    "traditionalForm": "濤",
+    "notes": "The character '涛' is composed of the 'water' radical (氵) on the left and '寿' (shòu - longevity) on the right. Imagine waves (water) that are so vast they seem to stretch for a long life (longevity).",
+    "created": "2026-02-02T18:52:55.057Z",
+    "tones": [
+      "滔",
+      "韬",
+      "掏"
+    ],
+    "examples": [],
+    "similars": [
+      "滔"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml5j2aoadxjffd2fn",
+    "index": 2527,
+    "symbol": "滔",
+    "isRadical": false,
+    "pinyin": "tāo",
+    "meaning": "overflow; surge; flood",
+    "radical": "氵 (water)",
+    "category": "verb",
+    "strokeCount": 11,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '滔' depicts water (氵) surging and overflowing, like a flood. Imagine water gushing out uncontrollably.",
+    "created": "2026-02-02T18:53:09.898Z",
+    "tones": [
+      "桃",
+      "逃",
+      "淘",
+      "萄"
+    ],
+    "examples": [],
+    "similars": [
+      "盗",
+      "悼"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml63hemwfqwrqt8u2",
+    "index": 2528,
+    "symbol": "涨",
+    "isRadical": false,
+    "pinyin": "zhǎng",
+    "meaning": "to rise; to grow; to increase",
+    "radical": "水 (water)",
+    "category": "verb",
+    "strokeCount": 10,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '涨' is composed of '水' (water) and '长' (grow/long). Imagine water levels rising or growing, like in a flood or a rising tide.",
+    "created": "2026-02-03T04:24:47.192Z",
+    "tones": [
+      "涨",
+      "张",
+      "长",
+      "常",
+      "张",
+      "长"
+    ],
+    "examples": [],
+    "similars": [
+      "张"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml63hx267iiw33k6f",
+    "index": 2529,
+    "symbol": "掏",
+    "isRadical": false,
+    "pinyin": "tāo",
+    "meaning": "to take out, to fish out, to scoop out",
+    "radical": "手 (shǒu) - hand",
+    "category": "verb",
+    "strokeCount": 11,
+    "isSimplified": true,
+    "traditionalForm": "掏",
+    "notes": "The character '掏' is composed of the 'hand' radical (手) on the left and the phonetic component '匋' on the right. Imagine using your hand to 'scoop out' or 'take out' something.",
+    "created": "2026-02-03T04:25:11.070Z",
+    "tones": [
+      "涛",
+      "韬",
+      "滔"
+    ],
+    "examples": [],
+    "similars": [
+      "匜",
+      "匫"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml63i8h724w5i1rf4",
+    "index": 2530,
+    "symbol": "韬",
+    "isRadical": false,
+    "pinyin": "tāo",
+    "meaning": "to cover; to hide; to wrap; to conceal",
+    "radical": "革 (gé) - leather, skin",
+    "category": "verb",
+    "strokeCount": 15,
+    "isSimplified": true,
+    "traditionalForm": "韜",
+    "notes": "The character 韬 depicts a sword (剑) hidden within a sheath (革). It suggests the idea of concealing or covering something valuable, like a sword, which was often a symbol of power or status.",
+    "created": "2026-02-03T04:25:25.867Z",
+    "tones": [
+      "它",
+      "他",
+      "她",
+      "胎",
+      "塌"
+    ],
+    "examples": [],
+    "similars": [
+      "革"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml63ii1dkylyn5tf7",
+    "index": 2531,
+    "symbol": "胎",
+    "isRadical": false,
+    "pinyin": "tāi",
+    "meaning": "fetus, womb",
+    "radical": "月 (moon, flesh)",
+    "category": "noun",
+    "strokeCount": 10,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character combines '月' (flesh/moon) and '台' (platform/stage). Imagine a fetus developing within the womb, like something precious on a platform, under the moon (representing time/cycles).",
+    "created": "2026-02-03T04:25:38.257Z",
+    "tones": [
+      "他",
+      "她",
+      "它",
+      "苔"
+    ],
+    "examples": [],
+    "similars": [
+      "台"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml63iu6cuytlzfj9l",
+    "index": 2532,
+    "symbol": "苔",
+    "isRadical": false,
+    "pinyin": "tāi",
+    "meaning": "moss",
+    "radical": "艹 (grass radical)",
+    "category": "noun",
+    "strokeCount": 8,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The grass radical (艹) on top signifies its plant nature. Imagine a small patch of moss (苔) growing on a tiny island (小).",
+    "created": "2026-02-03T04:25:53.988Z",
+    "tones": [
+      "他",
+      "她",
+      "它",
+      "塌"
+    ],
+    "examples": [],
+    "similars": [
+      "他"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml63j8ih0sxpspk68",
+    "index": 2533,
+    "symbol": "匫",
+    "isRadical": false,
+    "pinyin": "wū",
+    "meaning": "a type of ancient wine vessel",
+    "radical": "匚 (fāng) - box, chest, compartment",
+    "category": "noun",
+    "strokeCount": 11,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '匫' depicts a container, specifically an ancient wine vessel. Think of the '匚' radical as a box holding something precious, like wine.",
+    "created": "2026-02-03T04:26:12.569Z",
+    "tones": [
+      "乌",
+      "屋",
+      "污",
+      "呜"
+    ],
+    "examples": [],
+    "similars": [
+      "医",
+      "匹"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml63jopabziujictm",
+    "index": 2534,
+    "symbol": "涵",
+    "isRadical": false,
+    "pinyin": "hán",
+    "meaning": "to contain; to include; to hold; to immerse",
+    "radical": "氵 (shuǐ) - Water radical, signifying a connection to water or liquids.",
+    "category": "verb",
+    "strokeCount": 11,
+    "isSimplified": true,
+    "traditionalForm": "涵",
+    "notes": "The character '涵' is composed of the water radical '氵' on the left and '函' on the right. Think of water (氵) being contained within a box or envelope (函), suggesting the meaning of 'to contain' or 'to hold'.",
+    "created": "2026-02-03T04:26:33.550Z",
+    "tones": [
+      "寒",
+      "韩",
+      "含",
+      "喊",
+      "罕"
+    ],
+    "examples": [],
+    "similars": [
+      "函"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml63k13en75snjjqt",
+    "index": 2535,
+    "symbol": "韩",
+    "isRadical": false,
+    "pinyin": "hán",
+    "meaning": "Korea; Korean",
+    "radical": "韦 (wéi) - leather; to protect",
+    "category": "Proper Noun",
+    "strokeCount": 11,
+    "isSimplified": true,
+    "traditionalForm": "韓",
+    "notes": "The character '韩' is composed of '韦' (wéi), meaning leather or to protect, and '阝' (fù), a variant of '阜' (fù), meaning abundant or high. The combination historically related to a state in ancient China, and later became associated with Korea.",
+    "created": "2026-02-03T04:26:49.610Z",
+    "tones": [
+      "寒",
+      "含",
+      "函",
+      "喊",
+      "罕",
+      "汗"
+    ],
+    "examples": [],
+    "similars": [
+      "韦"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml6h7tuw21vr7lm49",
+    "index": 2536,
+    "symbol": "淄",
+    "isRadical": false,
+    "pinyin": "zī",
+    "meaning": "name of a city in Shandong province; damp; wet",
+    "radical": "水 (shuǐ) - water",
+    "category": "noun",
+    "strokeCount": 11,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '淄' is composed of the water radical (水) on the left and the phonetic component '甾' on the right. The water radical hints at its association with water or dampness. It's primarily known as the name of a city in China.",
+    "created": "2026-02-03T10:49:14.984Z",
+    "tones": [
+      "资",
+      "姿",
+      "疵"
+    ],
+    "examples": [],
+    "similars": [
+      "甾"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml6ha5dyagjkbjt5b",
+    "index": 2537,
+    "symbol": "资",
+    "isRadical": false,
+    "pinyin": "zī",
+    "meaning": "assets, resources, capital, to finance, to provide",
+    "radical": "贝 (bèi) - shell, wealth, money",
+    "category": "noun, verb",
+    "strokeCount": 11,
+    "isSimplified": true,
+    "traditionalForm": "貲",
+    "notes": "The character '资' is composed of '贝' (shell, money) and '次' (next, second). The '贝' radical signifies wealth or value, and the '次' part helps with pronunciation. Think of it as 'money' (贝) that comes 'next' (次) or is available as a resource.",
+    "created": "2026-02-03T10:51:03.238Z",
+    "tones": [
+      "兹",
+      "菑",
+      "咨"
+    ],
+    "examples": [],
+    "similars": [
+      "次"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml6hb03f1z3dpjx0i",
+    "index": 2538,
+    "symbol": "菑",
+    "isRadical": false,
+    "pinyin": "zī",
+    "meaning": "newly cultivated land; to cultivate land",
+    "radical": "艸 (grass)",
+    "category": "noun, verb",
+    "strokeCount": 11,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '菑' depicts grass (艸) growing on land, symbolizing new beginnings or newly cultivated land. Think of fresh grass sprouting on newly tilled soil.",
+    "created": "2026-02-03T10:51:43.036Z",
+    "tones": [
+      "资",
+      "咨",
+      "淄"
+    ],
+    "examples": [],
+    "similars": [
+      "茬",
+      "茇"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml6hb7vnkjxf9qsj9",
+    "index": 2539,
+    "symbol": "茬",
+    "isRadical": false,
+    "pinyin": "chá",
+    "meaning": "stubborn; obstinate; to argue; to bicker; stubble; stump",
+    "radical": "艹 (grass radical) - signifies plants or things growing from the ground.",
+    "category": "noun, verb",
+    "strokeCount": 10,
+    "isSimplified": true,
+    "traditionalForm": "茬",
+    "notes": "Think of 'grass' (艹) growing stubbornly, making it hard to plow (茶 - tea, sounds similar). It's like a persistent weed or an argument that won't end.",
+    "created": "2026-02-03T10:51:53.123Z",
+    "tones": [
+      "茶",
+      "查",
+      "岔",
+      "差"
+    ],
+    "examples": [],
+    "similars": [
+      "茶"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml6hbm36swng016pu",
+    "index": 2540,
+    "symbol": "茇",
+    "isRadical": false,
+    "pinyin": "bá",
+    "meaning": "a type of fragrant herb; rush",
+    "radical": "艸 (grass)",
+    "category": "noun",
+    "strokeCount": 7,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The 'grass' radical (艸) at the top suggests this character relates to plants. The bottom part (犮) is a phonetic component, but its original meaning is obscure. Think of a fragrant grass growing.",
+    "created": "2026-02-03T10:52:11.538Z",
+    "tones": [
+      "拔",
+      "魃"
+    ],
+    "examples": [],
+    "similars": [
+      "犮"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml6hbrofo3ux8de2t",
+    "index": 2541,
+    "symbol": "魃",
+    "isRadical": false,
+    "pinyin": "bá",
+    "meaning": "a type of female demon or monster, often associated with drought",
+    "radical": "�� (fú) - meaning 'to walk' or 'to step', suggesting movement or action, which can be metaphorically linked to the restless nature of a spirit or demon.",
+    "category": "noun",
+    "strokeCount": 13,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '魃' combines the radical '��' (fú - to walk) with '火' (huǒ - fire). Imagine a demon that walks with fire, bringing drought and heat.",
+    "created": "2026-02-03T10:52:18.783Z",
+    "tones": [
+      "拔",
+      "扒",
+      "吧"
+    ],
+    "examples": [],
+    "similars": [
+      "鬼",
+      "魅"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml6hbxv9j9zy3thqh",
+    "index": 2542,
+    "symbol": "魅",
+    "isRadical": false,
+    "pinyin": "mèi",
+    "meaning": "bewitch, enchant, charm",
+    "radical": "鬼 (guǐ) - ghost, spirit",
+    "category": "verb",
+    "strokeCount": 12,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '魅' combines '鬼' (ghost) and '未' (not yet). Imagine a ghost that hasn't fully manifested, its spectral presence enchanting or bewitching those who encounter it.",
+    "created": "2026-02-03T10:52:26.805Z",
+    "tones": [
+      "妹",
+      "寐"
+    ],
+    "examples": [],
+    "similars": [
+      "鬼",
+      "未"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml6hc8qlvc29jqa8o",
+    "index": 2543,
+    "symbol": "淫",
+    "isRadical": false,
+    "pinyin": "yín",
+    "meaning": "lewd, lustful, excessive, indulge",
+    "radical": "氵 (water)",
+    "category": "adjective, verb",
+    "strokeCount": 11,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character combines 'water' (氵) on the left, suggesting a flow or abundance, with 'yín' (廴) on the right, which can relate to walking or extending. Together, it implies an excessive flow or indulgence, often in a negative or unrestrained sense.",
+    "created": "2026-02-03T10:52:40.893Z",
+    "tones": [
+      "银",
+      "吟",
+      "殷"
+    ],
+    "examples": [],
+    "similars": [
+      "廴"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml6hce4038aveg1ca",
+    "index": 2544,
+    "symbol": "银",
+    "isRadical": false,
+    "pinyin": "yín",
+    "meaning": "silver",
+    "radical": "钅 (metal)",
+    "category": "noun",
+    "strokeCount": 11,
+    "isSimplified": true,
+    "traditionalForm": "銀",
+    "notes": "The character '银' is composed of the radical '钅' (metal) and the phonetic component '艮' (gèn). Think of silver as a precious metal.",
+    "created": "2026-02-03T10:52:47.856Z",
+    "tones": [
+      "吟",
+      "殷",
+      "尹"
+    ],
+    "examples": [],
+    "similars": [
+      "艮"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml6hcobpt190dg11s",
+    "index": 2545,
+    "symbol": "渔",
+    "isRadical": false,
+    "pinyin": "yú",
+    "meaning": "fish; to fish",
+    "radical": "氵 (water)",
+    "category": "verb",
+    "strokeCount": 11,
+    "isSimplified": true,
+    "traditionalForm": "漁",
+    "notes": "The character '渔' depicts a fish swimming in water. The '氵' radical signifies water, and the '鱼' part represents the fish itself. Imagine a fish (鱼) in water (氵) to remember this character for fishing.",
+    "created": "2026-02-03T10:53:01.093Z",
+    "tones": [
+      "余",
+      "娱",
+      "虞",
+      "隅",
+      "愚"
+    ],
+    "examples": [],
+    "similars": [
+      "予"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml6i7u7xqqj2pteex",
+    "index": 2546,
+    "symbol": "虞",
+    "isRadical": false,
+    "pinyin": "yú",
+    "meaning": "foresee; caution; state (ancient)",
+    "radical": "虞 (yú - to guard, to beware)",
+    "category": "noun, verb",
+    "strokeCount": 13,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '虞' depicts a person (人) looking over a field (田) with a roof (宀) overhead, suggesting vigilance and foresight, like guarding a harvest.",
+    "created": "2026-02-03T11:17:15.069Z",
+    "tones": [
+      "余",
+      "娱",
+      "渔",
+      "愚",
+      "隅"
+    ],
+    "examples": [],
+    "similars": [
+      "惑"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml6i90zq9954nk5i2",
+    "index": 2547,
+    "symbol": "隅",
+    "isRadical": false,
+    "pinyin": "yú",
+    "meaning": "corner; nook; remote place",
+    "radical": "阜 (fù) - mound, abundant",
+    "category": "noun",
+    "strokeCount": 15,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '隅' depicts a corner formed by two walls (阝, derived from 阜, meaning mound or abundant, suggesting a large structure) and a person ( oldal) standing in that corner. Think of a person standing in a remote, hilly corner.",
+    "created": "2026-02-03T11:18:10.502Z",
+    "tones": [
+      "余",
+      "娱",
+      "虞",
+      "愚",
+      "舆"
+    ],
+    "examples": [],
+    "similars": [
+      "阴",
+      "阳"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml6i96xs2heyd7e8x",
+    "index": 2548,
+    "symbol": "舆",
+    "isRadical": false,
+    "pinyin": "yú",
+    "meaning": "public opinion, the masses, vehicle, carriage",
+    "radical": "舆 (yú) - cart, carriage",
+    "category": "noun",
+    "strokeCount": 17,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '舆' depicts a carriage or cart, symbolizing public opinion or the masses who are 'transported' by societal trends or leadership. Think of a large public carriage carrying many people.",
+    "created": "2026-02-03T11:18:18.208Z",
+    "tones": [
+      "余",
+      "娱",
+      "愚",
+      "虞",
+      "隅"
+    ],
+    "examples": [],
+    "similars": [
+      "贾"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml6iazqfpefkei259",
+    "index": 2549,
+    "symbol": "渊",
+    "isRadical": false,
+    "pinyin": "yuān",
+    "meaning": "abyss, deep, profound",
+    "radical": "氵 (water)",
+    "category": "noun",
+    "strokeCount": 10,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '渊' depicts water (氵) flowing into a deep pool or abyss. Think of a deep, vast body of water.",
+    "created": "2026-02-03T11:19:42.183Z",
+    "tones": [
+      "元",
+      "员",
+      "圆",
+      "猿",
+      "冤"
+    ],
+    "examples": [],
+    "similars": [
+      "渐",
+      "渔"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml6ibd08loye4hjb7",
+    "index": 2550,
+    "symbol": "混",
+    "isRadical": false,
+    "pinyin": "hùn",
+    "meaning": "to mix; to blend; to confuse; to muddle; to hang out (with); to get by",
+    "radical": "氵 (water)",
+    "category": "verb",
+    "strokeCount": 11,
+    "isSimplified": true,
+    "traditionalForm": "混",
+    "notes": "The water radical (氵) suggests mixing or blending. The right side (昆) sounds like 'kun' and can be remembered as 'con'fusing things together.",
+    "created": "2026-02-03T11:19:59.384Z",
+    "tones": [
+      "混",
+      "昏",
+      "婚",
+      "痕"
+    ],
+    "examples": [],
+    "similars": [
+      "昆"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml6ic8yararwui10d",
+    "index": 2551,
+    "symbol": "渗",
+    "isRadical": false,
+    "pinyin": "shèn",
+    "meaning": "to seep; to permeate; to ooze",
+    "radical": "氵 (Water)",
+    "category": "verb",
+    "strokeCount": 11,
+    "isSimplified": true,
+    "traditionalForm": "滲",
+    "notes": "The water radical (氵) on the left hints at the meaning of liquids seeping or permeating. The right side (甚) contributes to the sound and suggests 'very' or 'extremely', implying a thorough process of seeping.",
+    "created": "2026-02-03T11:20:40.786Z",
+    "tones": [
+      "甚",
+      "肾",
+      "慎"
+    ],
+    "examples": [],
+    "similars": [
+      "渐"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml6iceh7bvefj9lfx",
+    "index": 2552,
+    "symbol": "肾",
+    "isRadical": false,
+    "pinyin": "shèn",
+    "meaning": "kidney",
+    "radical": "月 (meat/moon)",
+    "category": "noun",
+    "strokeCount": 10,
+    "isSimplified": true,
+    "traditionalForm": "腎",
+    "notes": "The character '肾' is composed of '月' (often representing meat in compounds) and '又' (a hand). It visually suggests a hand holding a piece of meat, which can be a mnemonic for the kidney, an organ associated with vitality and essence in traditional Chinese medicine.",
+    "created": "2026-02-03T11:20:47.947Z",
+    "tones": [
+      "慎",
+      "蜃"
+    ],
+    "examples": [],
+    "similars": [
+      "月",
+      "又"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml6ickr1jw73xzuop",
+    "index": 2553,
+    "symbol": "蜃",
+    "isRadical": false,
+    "pinyin": "shèn",
+    "meaning": "mirage; large clam; python",
+    "radical": "虫 (chóng) - insect, worm, reptile",
+    "category": "noun",
+    "strokeCount": 12,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '蜃' depicts a large clam or sea creature. It's famously associated with 'mirage' (海市蜃楼 - hǎi shì shèn lóu), which literally translates to 'sea market clam tower', suggesting an illusory or fantastical sight.",
+    "created": "2026-02-03T11:20:56.077Z",
+    "tones": [
+      "慎",
+      "肾",
+      "葚"
+    ],
+    "examples": [],
+    "similars": [
+      "账",
+      "账"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml6ifqoi26rtqq5ul",
+    "index": 2554,
+    "symbol": "葚",
+    "isRadical": false,
+    "pinyin": "shèn",
+    "meaning": "mulberry",
+    "radical": "艸 (grass)",
+    "category": "noun",
+    "strokeCount": 13,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '葚' depicts grass (艸) growing over a bowl (皿), symbolizing a ripe fruit or berry that has fallen and spread out.",
+    "created": "2026-02-03T11:23:23.730Z",
+    "tones": [
+      "甚",
+      "肾"
+    ],
+    "examples": [],
+    "similars": [
+      "禁"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml6ihs5pryx85ib61",
+    "index": 2555,
+    "symbol": "甚",
+    "isRadical": false,
+    "pinyin": "shèn",
+    "meaning": "very, extremely, so, much",
+    "radical": "甘 (gān) - sweet, willing",
+    "category": "adverb",
+    "strokeCount": 12,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '甚' is composed of '甘' (sweet) and '匹' (horse). Imagine a horse that is so sweet it makes you feel 'very' happy.",
+    "created": "2026-02-03T11:24:58.957Z",
+    "tones": [
+      "甚",
+      "审",
+      "闪",
+      "陕",
+      "铲"
+    ],
+    "examples": [],
+    "similars": [
+      "甘"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml6ijcw06yvpxp27q",
+    "index": 2556,
+    "symbol": "铲",
+    "isRadical": false,
+    "pinyin": "chǎn",
+    "meaning": "to shovel; to scoop; spade",
+    "radical": "钅 (gold)",
+    "category": "verb",
+    "strokeCount": 14,
+    "isSimplified": true,
+    "traditionalForm": "剷",
+    "notes": "The character looks like a shovel (the top part) digging into the ground (the bottom part). The 'gold' radical hints at its use in tools, often made of metal.",
+    "created": "2026-02-03T11:26:12.480Z",
+    "tones": [
+      "产",
+      "阐"
+    ],
+    "examples": [],
+    "similars": [
+      "忏"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml6ijj40rxr1km3mh",
+    "index": 2557,
+    "symbol": "阐",
+    "isRadical": false,
+    "pinyin": "chǎn",
+    "meaning": "to explain, to elaborate, to open up, to unfold",
+    "radical": "门 (mén) - door",
+    "category": "verb",
+    "strokeCount": 11,
+    "isSimplified": true,
+    "traditionalForm": "闡",
+    "notes": "The 'door' radical (门) suggests opening or revealing something, which ties into the meaning of explaining or elaborating.",
+    "created": "2026-02-03T11:26:20.544Z",
+    "tones": [
+      "产",
+      "铲",
+      "阐"
+    ],
+    "examples": [],
+    "similars": [
+      "间"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml6ijtxcurl1oura5",
+    "index": 2558,
+    "symbol": "桑",
+    "isRadical": false,
+    "pinyin": "sāng",
+    "meaning": "mulberry tree; mulberry",
+    "radical": "木 (mù) - tree, wood",
+    "category": "noun",
+    "strokeCount": 10,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '桑' depicts a tree (木) with branches extending outwards, symbolizing a mulberry tree.",
+    "created": "2026-02-03T11:26:34.560Z",
+    "tones": [
+      "三",
+      "伤",
+      "商",
+      "赏"
+    ],
+    "examples": [],
+    "similars": [
+      "想"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml6ik0569xm62g36e",
+    "index": 2559,
+    "symbol": "赏",
+    "isRadical": false,
+    "pinyin": "shǎng",
+    "meaning": "to appreciate; to enjoy; to reward",
+    "radical": "贝 (bèi) - shell, wealth, precious",
+    "category": "verb",
+    "strokeCount": 11,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '赏' combines '贝' (shell/wealth) and '尚' (still/esteem). Imagine appreciating something precious (贝) that is still highly regarded (尚). It often relates to enjoying something valuable or giving rewards.",
+    "created": "2026-02-03T11:26:42.618Z",
+    "tones": [
+      "赏",
+      "尚",
+      "上",
+      "伤"
+    ],
+    "examples": [],
+    "similars": [
+      "尚"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml6ikaottldex9ou0",
+    "index": 2560,
+    "symbol": "忏",
+    "isRadical": false,
+    "pinyin": "chàn",
+    "meaning": "repent, regret",
+    "radical": "忄 (heart)",
+    "category": "verb",
+    "strokeCount": 6,
+    "isSimplified": true,
+    "traditionalForm": "懺",
+    "notes": "The character combines 'heart' (忄) with 'simple' (单). Imagine your heart feeling simple or pure after repenting.",
+    "created": "2026-02-03T11:26:56.285Z",
+    "tones": [
+      "产",
+      "阐",
+      "颤"
+    ],
+    "examples": [],
+    "similars": [
+      "单"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml6ikhnzyx95dru7h",
+    "index": 2561,
+    "symbol": "颤",
+    "isRadical": false,
+    "pinyin": "chàn",
+    "meaning": "to tremble, to shake, to shiver",
+    "radical": "革 (gé) - leather, skin",
+    "category": "verb",
+    "strokeCount": 15,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts a person (人) standing on a horse (马), suggesting instability or shaking. The '革' radical emphasizes the idea of something being worn or moved, leading to trembling.",
+    "created": "2026-02-03T11:27:05.327Z",
+    "tones": [
+      "产",
+      "阐",
+      "颤",
+      "颤"
+    ],
+    "examples": [],
+    "similars": [
+      "感",
+      "恳"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml6ikz023o427w2ve",
+    "index": 2562,
+    "symbol": "栗",
+    "isRadical": false,
+    "pinyin": "lì",
+    "meaning": "chestnut",
+    "radical": "木 (mù) - tree, wood",
+    "category": "noun",
+    "strokeCount": 10,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '栗' depicts a tree ('木') with a small element on top, perhaps representing a chestnut fruit hanging from a branch.",
+    "created": "2026-02-03T11:27:27.794Z",
+    "tones": [
+      "力",
+      "利",
+      "历",
+      "立"
+    ],
+    "examples": [],
+    "similars": [
+      "鼻"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml6ilvph1be2kftp2",
+    "index": 2563,
+    "symbol": "淀",
+    "isRadical": false,
+    "pinyin": "diàn",
+    "meaning": "sediment, silt, precipitate",
+    "radical": "氵 (water)",
+    "category": "noun",
+    "strokeCount": 11,
+    "isSimplified": true,
+    "traditionalForm": "澱",
+    "notes": "The water radical (氵) suggests a connection to liquids. The character '定' (dìng - to fix, to settle) within it hints at something settling or becoming fixed in the water, like sediment.",
+    "created": "2026-02-03T11:28:10.181Z",
+    "tones": [
+      "店",
+      "电",
+      "垫",
+      "奠"
+    ],
+    "examples": [],
+    "similars": [
+      "淡"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml6im5yy8q8supwnm",
+    "index": 2564,
+    "symbol": "淆",
+    "isRadical": false,
+    "pinyin": "xiáo",
+    "meaning": "to confuse; to mix up; to blur",
+    "radical": "氵 (water)",
+    "category": "verb",
+    "strokeCount": 11,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The water radical (氵) suggests that things are mixed up or blurred, like water that has become unclear. The right side (爻) also contributes to the meaning of confusion or intermingling.",
+    "created": "2026-02-03T11:28:23.482Z",
+    "tones": [
+      "淆",
+      "爻",
+      "浇"
+    ],
+    "examples": [],
+    "similars": [
+      "效",
+      "教"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml6io4oplmah1jvkg",
+    "index": 2565,
+    "symbol": "淇",
+    "isRadical": false,
+    "pinyin": "qí",
+    "meaning": "River name; abundant",
+    "radical": "水 (water)",
+    "category": "noun",
+    "strokeCount": 10,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '淇' is composed of the 'water' radical (水) on the left and '其' on the right. The '其' part can be remembered as a phonetic component, sounding like 'chee'. Together, they evoke the image of abundant water, like a river.",
+    "created": "2026-02-03T11:29:55.129Z",
+    "tones": [
+      "棋",
+      "骑",
+      "祈",
+      "齐",
+      "脐"
+    ],
+    "examples": [],
+    "similars": [
+      "其"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml6ip18lk90c5s375",
+    "index": 2566,
+    "symbol": "脐",
+    "isRadical": false,
+    "pinyin": "qí",
+    "meaning": "navel, belly button",
+    "radical": "月 (yuè) - moon, flesh",
+    "category": "noun",
+    "strokeCount": 6,
+    "isSimplified": true,
+    "traditionalForm": "臍",
+    "notes": "The character '脐' depicts a navel, often associated with the 'flesh' or body. Think of the moon's shape to remember the curve of a belly button.",
+    "created": "2026-02-03T11:30:37.317Z",
+    "tones": [
+      "期",
+      "骑",
+      "棋",
+      "祈",
+      "齐"
+    ],
+    "examples": [],
+    "similars": [
+      "齐"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml6irx7urhh9t8oh5",
+    "index": 2567,
+    "symbol": "淋",
+    "isRadical": false,
+    "pinyin": "lín",
+    "meaning": "to drench; to pour; to drip",
+    "radical": "氵 (water radical) - signifies water or liquid.",
+    "category": "verb",
+    "strokeCount": 11,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '淋' depicts water (氵) falling on the ground (林). Imagine rain falling and drenching the forest.",
+    "created": "2026-02-03T11:32:52.074Z",
+    "tones": [
+      "临",
+      "邻",
+      "琳",
+      "林"
+    ],
+    "examples": [],
+    "similars": [
+      "林"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml6is2oqdwtnnc4vs",
+    "index": 2568,
+    "symbol": "邻",
+    "isRadical": false,
+    "pinyin": "lín",
+    "meaning": "neighbor",
+    "radical": "阝 (hill, mound)",
+    "category": "noun",
+    "strokeCount": 7,
+    "isSimplified": true,
+    "traditionalForm": "鄰",
+    "notes": "The character '邻' is composed of '阝' (hill) and '亻' (person). Imagine a person living on a hill, which represents a neighbor.",
+    "created": "2026-02-03T11:32:59.162Z",
+    "tones": [
+      "临",
+      "淋",
+      "鳞"
+    ],
+    "examples": [],
+    "similars": [
+      "邻"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml6is8ca482pnzbpa",
+    "index": 2569,
+    "symbol": "鳞",
+    "isRadical": false,
+    "pinyin": "lín",
+    "meaning": "scale (of fish, reptile, etc.)",
+    "radical": "鱼 (yú) - fish",
+    "category": "noun",
+    "strokeCount": 22,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '鳞' depicts a fish (鱼) with scales. Imagine a fish covered in many small, overlapping scales.",
+    "created": "2026-02-03T11:33:06.490Z",
+    "tones": [
+      "临",
+      "淋",
+      "邻",
+      "琳"
+    ],
+    "examples": [],
+    "similars": [
+      "渔"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml6ise70a37qpo5h4",
+    "index": 2570,
+    "symbol": "琳",
+    "isRadical": false,
+    "pinyin": "lín",
+    "meaning": "gem; beautiful jade",
+    "radical": "王 (wáng) - king, jade",
+    "category": "noun",
+    "strokeCount": 12,
+    "isSimplified": true,
+    "traditionalForm": "琳",
+    "notes": "The character '琳' is composed of the 'king' radical (王) on the left and '林' (forest) on the right. Imagine a beautiful jade found in a forest.",
+    "created": "2026-02-03T11:33:14.076Z",
+    "tones": [
+      "林",
+      "霖",
+      "鳞"
+    ],
+    "examples": [],
+    "similars": [
+      "林"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml6isk7pdgjsj3nvx",
+    "index": 2571,
+    "symbol": "霖",
+    "isRadical": false,
+    "pinyin": "lín",
+    "meaning": "continuous rain; downpour",
+    "radical": "雨 (yǔ) - rain",
+    "category": "noun",
+    "strokeCount": 16,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts rain falling from clouds. The top part resembles clouds, and the bottom part represents falling rain.",
+    "created": "2026-02-03T11:33:21.877Z",
+    "tones": [
+      "林",
+      "琳",
+      "邻"
+    ],
+    "examples": [],
+    "similars": [
+      "需"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml6isr3eoysqhlhqy",
+    "index": 2572,
+    "symbol": "需",
+    "isRadical": false,
+    "pinyin": "xū",
+    "meaning": "to need, to require, to demand, important",
+    "radical": "而 (ér) - and, but, while; signifies a connection or progression",
+    "category": "verb",
+    "strokeCount": 12,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '需' visually combines '雨' (rain) on top and '而' (and/but) on the bottom. Imagine needing something urgently when it's raining, and the 'and/but' part suggests a condition or a consequence.",
+    "created": "2026-02-03T11:33:30.794Z",
+    "tones": [
+      "须",
+      "虚",
+      "墟"
+    ],
+    "examples": [],
+    "similars": [
+      "雨"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml6itz8io2dntaanl",
+    "index": 2573,
+    "symbol": "虚",
+    "isRadical": false,
+    "pinyin": "xū",
+    "meaning": "empty, void, vacant, unreal, false",
+    "radical": "行 (xíng) - to walk, to go, to move",
+    "category": "adjective",
+    "strokeCount": 10,
+    "isSimplified": true,
+    "traditionalForm": "虛",
+    "notes": "The character '虚' is composed of '行' (to walk) and '小' (small). Imagine someone walking a small, empty path, leading to a feeling of emptiness or void.",
+    "created": "2026-02-03T11:34:28.002Z",
+    "tones": [
+      "须",
+      "需",
+      "墟"
+    ],
+    "examples": [],
+    "similars": [
+      "贷"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml6iuc93hw0gg2gbk",
+    "index": 2574,
+    "symbol": "须",
+    "isRadical": false,
+    "pinyin": "xū",
+    "meaning": "must, to need, to wait",
+    "radical": "须 (xū) - beard, to wait. This character's radical is related to 'beard' or 'chin', often implying something that hangs down or is necessary.",
+    "category": "verb",
+    "strokeCount": 12,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '须' looks like a person with a beard, which is something that 'must' be present or 'waited' for to grow. Think of a wise old man with a long beard.",
+    "created": "2026-02-03T11:34:44.871Z",
+    "tones": [
+      "需",
+      "墟"
+    ],
+    "examples": [],
+    "similars": [
+      "领",
+      "项"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml6iujsl7qxatijz1",
+    "index": 2575,
+    "symbol": "项",
+    "isRadical": false,
+    "pinyin": "xiàng",
+    "meaning": "item, term, clause, sentence, aspect, direction, surname Xiang",
+    "radical": "项 (xiàng) - meaning 'neck' or 'item', often related to things that are 'hung' or 'supported'.",
+    "category": "noun",
+    "strokeCount": 9,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "Think of the character '项' as representing an 'item' or 'thing' that is 'hung' or 'supported' from above, like a necklace (项链) or an item on a list.",
+    "created": "2026-02-03T11:34:54.645Z",
+    "tones": [
+      "象",
+      "像",
+      "享",
+      "想"
+    ],
+    "examples": [],
+    "similars": [
+      "须"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml6iuv09qcxetqsm8",
+    "index": 2576,
+    "symbol": "淌",
+    "isRadical": false,
+    "pinyin": "tǎng",
+    "meaning": "to flow; to ooze",
+    "radical": "氵 (water)",
+    "category": "verb",
+    "strokeCount": 11,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts water (氵) flowing (尚). Imagine water flowing over a shelf (尚).",
+    "created": "2026-02-03T11:35:09.177Z",
+    "tones": [
+      "躺",
+      "烫",
+      "糖",
+      "唐",
+      "膛",
+      "镗",
+      "搪"
+    ],
+    "examples": [],
+    "similars": [
+      "尚"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml6iv1isjulaec1eb",
+    "index": 2577,
+    "symbol": "镗",
+    "isRadical": false,
+    "pinyin": "táng",
+    "meaning": "to bore (a hole); to sound (of gongs and drums)",
+    "radical": "钅 (jīn) - metal",
+    "category": "verb",
+    "strokeCount": 14,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character combines 'metal' (钅) with 'anger' (堂). Imagine using a metal tool to angrily bore a hole, or the loud, resonant sound of metal gongs and drums.",
+    "created": "2026-02-03T11:35:17.620Z",
+    "tones": [
+      "堂",
+      "糖",
+      "唐",
+      "谈",
+      "弹",
+      "坦",
+      "叹"
+    ],
+    "examples": [],
+    "similars": [
+      "堂"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml6ivc5vy23qbdj8y",
+    "index": 2578,
+    "symbol": "谈",
+    "isRadical": false,
+    "pinyin": "tán",
+    "meaning": "to talk, to chat, to discuss",
+    "radical": "讠 (Speech)",
+    "category": "verb",
+    "strokeCount": 7,
+    "isSimplified": true,
+    "traditionalForm": "談",
+    "notes": "The character '言' (speech) is on the left, and '炎' (flame) is on the right. Imagine a fiery discussion or passionate speech.",
+    "created": "2026-02-03T11:35:31.411Z",
+    "tones": [
+      "谈",
+      "坛",
+      "弹",
+      "坦",
+      "叹"
+    ],
+    "examples": [],
+    "similars": [
+      "谰"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml6ivjsqrxwf1pyg1",
+    "index": 2579,
+    "symbol": "谰",
+    "isRadical": false,
+    "pinyin": "lán",
+    "meaning": "deceitful; false; slanderous",
+    "radical": "言 (yán) - speech, words",
+    "category": "adjective",
+    "strokeCount": 19,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The '言' radical (speech) combined with '监' (jiān - to supervise, but here contributing sound and a sense of 'looking over' to imply scrutiny or false accusation) suggests words that are scrutinized or falsely accused.",
+    "created": "2026-02-03T11:35:41.306Z",
+    "tones": [
+      "蓝",
+      "婪",
+      "澜",
+      "褴"
+    ],
+    "examples": [],
+    "similars": [
+      "监"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml6ivqgojcjudzx9c",
+    "index": 2580,
+    "symbol": "澜",
+    "isRadical": false,
+    "pinyin": "lán",
+    "meaning": "large waves, billows",
+    "radical": "氵 (water)",
+    "category": "noun",
+    "strokeCount": 15,
+    "isSimplified": true,
+    "traditionalForm": "瀾",
+    "notes": "The character '澜' is composed of the water radical '氵' and the phonetic component '阑' (lán). Imagine large waves ('氵') overwhelming or blocking ('阑') a path.",
+    "created": "2026-02-03T11:35:49.944Z",
+    "tones": [
+      "兰",
+      "蓝",
+      "婪"
+    ],
+    "examples": [],
+    "similars": [
+      "阑"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml6iw1kushn9rffa4",
+    "index": 2581,
+    "symbol": "蓝",
+    "isRadical": false,
+    "pinyin": "lán",
+    "meaning": "blue",
+    "radical": "艸 (grass)",
+    "category": "adjective",
+    "strokeCount": 11,
+    "isSimplified": true,
+    "traditionalForm": "藍",
+    "notes": "The character '蓝' is composed of the grass radical '艸' on top, signifying its original connection to plants, and the phonetic component '监' (jiān), which sounds similar to 'lán'. Think of blue flowers growing from grass.",
+    "created": "2026-02-03T11:36:04.350Z",
+    "tones": [
+      "兰",
+      "拦",
+      "婪"
+    ],
+    "examples": [],
+    "similars": [
+      "监"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml6ixk1si1b305on9",
+    "index": 2582,
+    "symbol": "搪",
+    "isRadical": false,
+    "pinyin": "táng",
+    "meaning": "to shield, to ward off, to resist, to endure",
+    "radical": "扌 (hand)",
+    "category": "verb",
+    "strokeCount": 13,
+    "isSimplified": true,
+    "traditionalForm": "搪",
+    "notes": "The 'hand' radical (扌) suggests an action of using hands to block or resist something. The right side (唐) is a phonetic component, but its meaning of 'grand' or 'splendid' doesn't directly relate to the character's core meaning of resistance.",
+    "created": "2026-02-03T11:37:14.944Z",
+    "tones": [
+      "唐",
+      "糖",
+      "膛",
+      "烫",
+      "躺"
+    ],
+    "examples": [],
+    "similars": [
+      "唐",
+      "淌"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml6iypxef65jzjjsz",
+    "index": 2583,
+    "symbol": "淳",
+    "isRadical": false,
+    "pinyin": "chún",
+    "meaning": "pure; honest; sincere",
+    "radical": "氵 (water)",
+    "category": "adjective",
+    "strokeCount": 11,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '淳' combines '氵' (water) and '屯' (to store, to garrison). Imagine pure water being stored or kept safe, representing sincerity and purity.",
+    "created": "2026-02-03T11:38:09.218Z",
+    "tones": [
+      "纯",
+      "唇",
+      "椿"
+    ],
+    "examples": [],
+    "similars": [
+      "纯"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml6iz6ru1dpg10jk7",
+    "index": 2584,
+    "symbol": "纯",
+    "isRadical": false,
+    "pinyin": "chún",
+    "meaning": "pure, unadulterated, genuine",
+    "radical": "纟 (silk)",
+    "category": "adjective",
+    "strokeCount": 7,
+    "isSimplified": true,
+    "traditionalForm": "純",
+    "notes": "The 'silk' radical (纟) suggests something fine and pure, like silk thread. The '屯' (tún) part sounds like 'tune', as in a pure, well-tuned sound.",
+    "created": "2026-02-03T11:38:31.050Z",
+    "tones": [
+      "纯",
+      "椿",
+      "春",
+      "醇",
+      "唇"
+    ],
+    "examples": [],
+    "similars": [
+      "钝"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml6izo7c5u1k9ma6g",
+    "index": 2585,
+    "symbol": "醇",
+    "isRadical": false,
+    "pinyin": "chún",
+    "meaning": "mellow; pure; unadulterated",
+    "radical": "酉 (yǒu) - wine vessel",
+    "category": "adjective",
+    "strokeCount": 11,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '醇' is composed of the 'wine vessel' radical (酉) and the phonetic component '純' (chún). The presence of the wine radical suggests a connection to alcoholic beverages, and '醇' specifically refers to the mellow, pure taste of aged wine.",
+    "created": "2026-02-03T11:38:53.640Z",
+    "tones": [
+      "纯",
+      "椿",
+      "唇",
+      "鹑"
+    ],
+    "examples": [],
+    "similars": [
+      "纯"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml6izv0yoe4xaki6r",
+    "index": 2586,
+    "symbol": "鹑",
+    "isRadical": false,
+    "pinyin": "chún",
+    "meaning": "quail",
+    "radical": "鸟 (niǎo) - bird",
+    "category": "noun",
+    "strokeCount": 11,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '鹑' is composed of the 'bird' radical (鸟) on the left and '春' (chūn - spring) on the right. Imagine a bird that appears in spring.",
+    "created": "2026-02-03T11:39:02.482Z",
+    "tones": [
+      "春",
+      "唇",
+      "纯"
+    ],
+    "examples": [],
+    "similars": [
+      "春"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml6j07q3vgh9pih77",
+    "index": 2587,
+    "symbol": "渣",
+    "isRadical": false,
+    "pinyin": "zhā",
+    "meaning": "dregs, residue, scum, worthless person",
+    "radical": "氵 (water)",
+    "category": "noun",
+    "strokeCount": 11,
+    "isSimplified": true,
+    "traditionalForm": "渣",
+    "notes": "The water radical (氵) suggests liquid or residue. Think of 'dregs' as what's left at the bottom of a liquid container.",
+    "created": "2026-02-03T11:39:18.939Z",
+    "tones": [
+      "查",
+      "茶",
+      "扎",
+      "喳"
+    ],
+    "examples": [],
+    "similars": [
+      "假"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml6j0ht9qpent1fax",
+    "index": 2588,
+    "symbol": "渥",
+    "isRadical": false,
+    "pinyin": "wò",
+    "meaning": "moisten; soak; generous",
+    "radical": "水 (shuǐ) - water",
+    "category": "verb",
+    "strokeCount": 11,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '渥' combines '水' (water) with '宅' (house). Imagine water flowing into a house, suggesting a soaking or moistening effect. It can also imply generosity, like water generously flowing.",
+    "created": "2026-02-03T11:39:32.013Z",
+    "tones": [
+      "沃",
+      "卧",
+      "斡"
+    ],
+    "examples": [],
+    "similars": [
+      "惑"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml6j0sliabo438z8q",
+    "index": 2589,
+    "symbol": "渠",
+    "isRadical": false,
+    "pinyin": "qú",
+    "meaning": "ditch, canal; to lead to, to go to",
+    "radical": "水 (shuǐ) - water",
+    "category": "noun, verb",
+    "strokeCount": 11,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts a ditch or canal, with the '水' radical emphasizing its connection to water. The character '且' (qiě) at the bottom can be thought of as a phonetic component, and visually it might resemble a person standing by a ditch.",
+    "created": "2026-02-03T11:39:45.991Z",
+    "tones": [
+      "区",
+      "屈",
+      "驱",
+      "趣",
+      "曲"
+    ],
+    "examples": [],
+    "similars": [
+      "且"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml6j0y1ge7azkkruf",
+    "index": 2590,
+    "symbol": "趣",
+    "isRadical": false,
+    "pinyin": "qù",
+    "meaning": "interest, fun, taste, zest",
+    "radical": "走 (zǒu) - to walk, to go",
+    "category": "noun",
+    "strokeCount": 15,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '趣' is composed of '走' (to walk) and '取' (to take). Imagine taking a walk to find something interesting or fun.",
+    "created": "2026-02-03T11:39:53.044Z",
+    "tones": [
+      "去",
+      "趣"
+    ],
+    "examples": [],
+    "similars": [
+      "取"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml6j1bxfnnqis2yxl",
+    "index": 2591,
+    "symbol": "渦",
+    "isRadical": false,
+    "pinyin": "wō",
+    "meaning": "whirlpool, vortex",
+    "radical": "氵 (water)",
+    "category": "noun",
+    "strokeCount": 13,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '渦' depicts water (氵) forming a vortex. Imagine water swirling down a drain.",
+    "created": "2026-02-03T11:40:11.043Z",
+    "tones": [
+      "窩",
+      "喔"
+    ],
+    "examples": [],
+    "similars": [
+      "萬"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml6j1j21o5ej1zo7d",
+    "index": 2592,
+    "symbol": "窩",
+    "isRadical": false,
+    "pinyin": "wō",
+    "meaning": "nest; den; hole; lair; to crouch; to curl up",
+    "radical": "穴 (xuè) - cave, hole",
+    "category": "noun, verb",
+    "strokeCount": 14,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character looks like a cave (穴) with something inside, representing a nest or den.",
+    "created": "2026-02-03T11:40:20.281Z",
+    "tones": [
+      "窩",
+      "喔",
+      "哦",
+      "渦"
+    ],
+    "examples": [],
+    "similars": [
+      "穴"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml6j1xg0bs39ae5qt",
+    "index": 2593,
+    "symbol": "温",
+    "isRadical": false,
+    "pinyin": "wēn",
+    "meaning": "warm, temperature",
+    "radical": "氵 (water radical) - signifies a connection to liquids or temperature.",
+    "category": "adjective",
+    "strokeCount": 10,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '温' combines the water radical '氵' with the phonetic component '昷'. Imagine water (氵) being heated to a comfortable temperature (昷).",
+    "created": "2026-02-03T11:40:38.928Z",
+    "tones": [
+      "文",
+      "闻",
+      "问",
+      "吻"
+    ],
+    "examples": [],
+    "similars": [
+      "昏"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml6j2mpwpfb9uholc",
+    "index": 2594,
+    "symbol": "湍",
+    "isRadical": false,
+    "pinyin": "tuān",
+    "meaning": "rapid current, turbulent",
+    "radical": "川 (chuān) - river, stream",
+    "category": "adjective",
+    "strokeCount": 12,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '湍' depicts a river ('川') with water flowing rapidly, indicated by the three dots (representing water) on top. Think of a 'turbulent' river.",
+    "created": "2026-02-03T11:41:11.684Z",
+    "tones": [
+      "湍",
+      "抟",
+      "抟",
+      "團"
+    ],
+    "examples": [],
+    "similars": [
+      "川",
+      "泉"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml6j2tns7r6xtpm70",
+    "index": 2595,
+    "symbol": "團",
+    "isRadical": false,
+    "pinyin": "tuán",
+    "meaning": "group, organization, society, ball, lump, round",
+    "radical": "囗 (wéi) - enclosure, to surround",
+    "category": "noun",
+    "strokeCount": 12,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '團' depicts a group of people (口) enclosed within a boundary (囗), signifying unity and togetherness. Think of a 'round' group or a 'ball' of people.",
+    "created": "2026-02-03T11:41:20.680Z",
+    "tones": [
+      "抟",
+      "湍",
+      "抟",
+      "團"
+    ],
+    "examples": [],
+    "similars": [
+      "國",
+      "園"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml6j3lo9awhr3ey9m",
+    "index": 2596,
+    "symbol": "園",
+    "isRadical": false,
+    "pinyin": "yuán",
+    "meaning": "garden, park, orchard",
+    "radical": "囗 (wéi) - enclosure, surround",
+    "category": "noun",
+    "strokeCount": 13,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts an enclosure (囗) around a 'rice field' (田), symbolizing a cultivated area like a garden or park.",
+    "created": "2026-02-03T11:41:56.985Z",
+    "tones": [
+      "圆",
+      "员",
+      "元",
+      "猿"
+    ],
+    "examples": [],
+    "similars": [
+      "圆"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml6j3z89kg7jmk3ls",
+    "index": 2597,
+    "symbol": "圓",
+    "isRadical": false,
+    "pinyin": "yuán",
+    "meaning": "round, circular, complete",
+    "radical": "囗 (wéi) - enclosure, to surround",
+    "category": "adjective",
+    "strokeCount": 12,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '圓' depicts a circle within an enclosure, symbolizing completeness or a full round shape. Think of a full moon (月) enclosed (囗).",
+    "created": "2026-02-03T11:42:14.553Z",
+    "tones": [
+      "元",
+      "员",
+      "园",
+      "玩",
+      "完"
+    ],
+    "examples": [],
+    "similars": [
+      "員",
+      "园"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml6j472scodsrm9tz",
+    "index": 2598,
+    "symbol": "玩",
+    "isRadical": false,
+    "pinyin": "wán",
+    "meaning": "to play; to play with; to amuse oneself; to have fun",
+    "radical": "王 (wáng) - king; jade. In this context, it might suggest something precious or royal that one plays with.",
+    "category": "verb",
+    "strokeCount": 9,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '玩' depicts a hand (王 radical is a variation of 手) holding a shell or cowrie (元). Shells were ancient forms of currency, so 'playing' with them implies amusement or leisure, perhaps even gambling.",
+    "created": "2026-02-03T11:42:24.724Z",
+    "tones": [
+      "完",
+      "丸"
+    ],
+    "examples": [],
+    "similars": [
+      "玉"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml6j4jn49d9jwcwlp",
+    "index": 2599,
+    "symbol": "渺",
+    "isRadical": false,
+    "pinyin": "miǎo",
+    "meaning": "tiny, minuscule, negligible",
+    "radical": "米 (mǐ) - rice; grain",
+    "category": "adjective",
+    "strokeCount": 11,
+    "isSimplified": true,
+    "traditionalForm": "渺",
+    "notes": "The character '渺' is composed of the 'rice' radical (米) and the phonetic component '少' (shǎo - few, less). Imagine a tiny grain of rice, so small it's almost negligible.",
+    "created": "2026-02-03T11:42:41.008Z",
+    "tones": [
+      "秒",
+      "妙"
+    ],
+    "examples": [],
+    "similars": [
+      "少"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml6j4pkoymapl2wwi",
+    "index": 2600,
+    "symbol": "秒",
+    "isRadical": false,
+    "pinyin": "miǎo",
+    "meaning": "second (time unit)",
+    "radical": "禾 (hé) - grain, specifically rice; often relates to agriculture or time.",
+    "category": "noun",
+    "strokeCount": 10,
+    "isSimplified": true,
+    "traditionalForm": "秒",
+    "notes": "The character '秒' is composed of '示' (shì - to show, reveal) and '禾' (hé - grain). The original meaning related to the smallest unit of time, like a grain falling. Think of 'showing' the passage of time with falling grains.",
+    "created": "2026-02-03T11:42:48.696Z",
+    "tones": [
+      "妙",
+      "渺"
+    ],
+    "examples": [],
+    "similars": [
+      "少",
+      "妙"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml6j51ehxbl3cab5z",
+    "index": 2601,
+    "symbol": "湖",
+    "isRadical": false,
+    "pinyin": "hú",
+    "meaning": "lake",
+    "radical": "氵 (water)",
+    "category": "noun",
+    "strokeCount": 11,
+    "isSimplified": true,
+    "traditionalForm": "湖",
+    "notes": "The character '湖' depicts water (氵) surrounding a '胡' (hu) sound, suggesting a large body of water like a lake.",
+    "created": "2026-02-03T11:43:04.025Z",
+    "tones": [
+      "呼",
+      "糊",
+      "醐"
+    ],
+    "examples": [],
+    "similars": [
+      "胡"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml6j5crez8aujklar",
+    "index": 2602,
+    "symbol": "糊",
+    "isRadical": false,
+    "pinyin": "hú",
+    "meaning": "paste; sticky; confused; muddled",
+    "radical": "米 (mǐ) - rice",
+    "category": "verb, adjective",
+    "strokeCount": 13,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '糊' is composed of the 'rice' radical (米) on the left and the phonetic component '胡' (hú) on the right. Imagine rice being cooked into a sticky paste, which can also make one's thoughts feel sticky or confused.",
+    "created": "2026-02-03T11:43:18.746Z",
+    "tones": [
+      "胡",
+      "壶",
+      "呼",
+      "忽"
+    ],
+    "examples": [],
+    "similars": [
+      "胡"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml6j5ijruylxq9dqu",
+    "index": 2603,
+    "symbol": "胡",
+    "isRadical": false,
+    "pinyin": "hú",
+    "meaning": "What, why, how; surname; non-Han people",
+    "radical": "月 (yuè) - moon",
+    "category": "pronoun, interjection, noun, adjective, surname",
+    "strokeCount": 9,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '胡' often appears in questions, like '胡说' (húshuō - nonsense). Think of the moon (月) being covered by something, leading to confusion or questions.",
+    "created": "2026-02-03T11:43:26.247Z",
+    "tones": [
+      "呼",
+      "糊",
+      "瑚",
+      "壶"
+    ],
+    "examples": [],
+    "similars": [
+      "古",
+      "吉"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml6j5otnpv1ky2cpz",
+    "index": 2604,
+    "symbol": "瑚",
+    "isRadical": false,
+    "pinyin": "hú",
+    "meaning": "coral",
+    "radical": "玉 (yù) - jade",
+    "category": "noun",
+    "strokeCount": 13,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '瑚' depicts jade (玉) and a mouth (口), suggesting something precious or valuable, like coral, which was often associated with jade in ancient China.",
+    "created": "2026-02-03T11:43:34.379Z",
+    "tones": [
+      "呼",
+      "糊",
+      "醐"
+    ],
+    "examples": [],
+    "similars": [
+      "琥"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml6j5tqygs83sd69a",
+    "index": 2605,
+    "symbol": "醐",
+    "isRadical": false,
+    "pinyin": "hú",
+    "meaning": "thick cream; curdled milk; essence",
+    "radical": "革 (gé) - leather, skin, to renovate",
+    "category": "noun",
+    "strokeCount": 16,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character 醐 depicts a pig (豕) on top of leather (革), suggesting something rich or essential derived from animal products, like cream or essence.",
+    "created": "2026-02-03T11:43:40.762Z",
+    "tones": [
+      "湖",
+      "糊",
+      "葫",
+      "壶"
+    ],
+    "examples": [],
+    "similars": [
+      "糊"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml6j5z5hxbg6akwbs",
+    "index": 2606,
+    "symbol": "葫",
+    "isRadical": false,
+    "pinyin": "hú",
+    "meaning": "gourd",
+    "radical": "艸 (grass)",
+    "category": "noun",
+    "strokeCount": 10,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character looks like a plant (grass radical) with a bulbous shape, like a gourd.",
+    "created": "2026-02-03T11:43:47.765Z",
+    "tones": [
+      "呼",
+      "糊",
+      "瑚"
+    ],
+    "examples": [],
+    "similars": [
+      "福"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml6j6b3mcytl5q7zb",
+    "index": 2607,
+    "symbol": "湛",
+    "isRadical": false,
+    "pinyin": "zhàn",
+    "meaning": "deep; profound; clear; serene",
+    "radical": "氵 (water)",
+    "category": "adjective",
+    "strokeCount": 12,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '湛' combines the water radical '氵' with '占' (to occupy, to divine). Imagine water that is so deep and clear it seems to 'occupy' or 'dominate' the space, reflecting a sense of profound stillness.",
+    "created": "2026-02-03T11:44:03.250Z",
+    "tones": [
+      "占",
+      "瞻",
+      "盏",
+      "展",
+      "站",
+      "战",
+      "颤"
+    ],
+    "examples": [],
+    "similars": [
+      "占"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml6j6gxfojpmm7vk6",
+    "index": 2608,
+    "symbol": "盏",
+    "isRadical": false,
+    "pinyin": "zhǎn",
+    "meaning": "small cup; classifier for lamps",
+    "radical": "皿 (mǐn) - plate, vessel",
+    "category": "noun",
+    "strokeCount": 14,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts a lamp (the top part) on a stand (the bottom part). Think of a small, elegant lamp.",
+    "created": "2026-02-03T11:44:10.803Z",
+    "tones": [
+      "展",
+      "斩",
+      "崭"
+    ],
+    "examples": [],
+    "similars": [
+      "献"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml6j6ly505ofmghrr",
+    "index": 2609,
+    "symbol": "崭",
+    "isRadical": false,
+    "pinyin": "zhǎn",
+    "meaning": "new, fresh, original",
+    "radical": "山 (shān) - mountain",
+    "category": "adjective",
+    "strokeCount": 10,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '崭' combines '山' (mountain) and '早' (early). Imagine climbing a mountain early in the morning to see a fresh, new sunrise.",
+    "created": "2026-02-03T11:44:17.309Z",
+    "tones": [
+      "展",
+      "斩",
+      "盏"
+    ],
+    "examples": [],
+    "similars": [
+      "早"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml6j7a093jgrea7uu",
+    "index": 2610,
+    "symbol": "湾",
+    "isRadical": false,
+    "pinyin": "wān",
+    "meaning": "bay, gulf, bend",
+    "radical": "氵 (water)",
+    "category": "noun",
+    "strokeCount": 11,
+    "isSimplified": true,
+    "traditionalForm": "灣",
+    "notes": "The character '湾' depicts water (氵) on the left and a '弯' (wān - bend, curve) on the right. Imagine a bay as a bend in the water.",
+    "created": "2026-02-03T11:44:48.489Z",
+    "tones": [
+      "弯",
+      "完",
+      "玩",
+      "丸"
+    ],
+    "examples": [],
+    "similars": [
+      "弯"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml6j8hl9fkto39ku4",
+    "index": 2611,
+    "symbol": "溃",
+    "isRadical": false,
+    "pinyin": "kuì",
+    "meaning": "to burst; to break; to collapse; to disintegrate",
+    "radical": "氵 (water)",
+    "category": "verb",
+    "strokeCount": 11,
+    "isSimplified": true,
+    "traditionalForm": "潰",
+    "notes": "The character '溃' depicts water (氵) flowing out and breaking through a wall (圥). Imagine a dam bursting, leading to collapse and disintegration.",
+    "created": "2026-02-03T11:45:44.973Z",
+    "tones": [
+      "溃",
+      "傀",
+      "馈"
+    ],
+    "examples": [],
+    "similars": [
+      "决",
+      "逃"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml6j8sjldrf96mmi4",
+    "index": 2612,
+    "symbol": "馈",
+    "isRadical": false,
+    "pinyin": "kuì",
+    "meaning": "to give (as a gift); to present; to donate",
+    "radical": "食 (shí) - food, to eat",
+    "category": "verb",
+    "strokeCount": 15,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '馈' depicts food being given away. The '食' radical signifies food, and the '贵' (guì - expensive, noble) component suggests the value or importance of the gift.",
+    "created": "2026-02-03T11:45:59.169Z",
+    "tones": [
+      "馈",
+      "块",
+      "快",
+      "溃"
+    ],
+    "examples": [],
+    "similars": [
+      "贵"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml6j902xcz8z3pmtm",
+    "index": 2613,
+    "symbol": "贵",
+    "isRadical": false,
+    "pinyin": "guì",
+    "meaning": "expensive; valuable; noble",
+    "radical": "贝 (bèi) - shell, wealth, valuables",
+    "category": "adjective",
+    "strokeCount": 9,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '贵' combines '贝' (shell, representing wealth) and '寸' (cun, an inch, representing a small measure or control). Think of something valuable being measured or controlled, hence 'expensive' or 'noble'.",
+    "created": "2026-02-03T11:46:08.937Z",
+    "tones": [
+      "桂",
+      "跪",
+      "馈"
+    ],
+    "examples": [],
+    "similars": [
+      "兑"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml6j96gn4gcb3rm2w",
+    "index": 2614,
+    "symbol": "跪",
+    "isRadical": false,
+    "pinyin": "guì",
+    "meaning": "to kneel",
+    "radical": "石 (shí) - stone, rock. In this context, it might imply a hard or unyielding posture, or perhaps a connection to ancient rituals performed on stone.",
+    "category": "verb",
+    "strokeCount": 10,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character visually depicts a person (人) kneeling on the ground (儿). Imagine someone kneeling on a stone (石) to show respect or submission.",
+    "created": "2026-02-03T11:46:17.207Z",
+    "tones": [
+      "桂",
+      "贵",
+      "馈"
+    ],
+    "examples": [],
+    "similars": [
+      "兑"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml6j9hdo0wtjf4k76",
+    "index": 2615,
+    "symbol": "源",
+    "isRadical": false,
+    "pinyin": "yuán",
+    "meaning": "source, origin, root",
+    "radical": "氵 (water)",
+    "category": "noun",
+    "strokeCount": 13,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '源' depicts water (氵) flowing from a mountain (原). Think of a river's source originating from the mountains.",
+    "created": "2026-02-03T11:46:31.356Z",
+    "tones": [
+      "元",
+      "圆",
+      "员",
+      "援",
+      "袁"
+    ],
+    "examples": [],
+    "similars": [
+      "原"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml6j9o3pp9ancff0d",
+    "index": 2616,
+    "symbol": "袁",
+    "isRadical": false,
+    "pinyin": "yuán",
+    "meaning": "a surname; long robe",
+    "radical": "衣 (yī) - clothing",
+    "category": "noun",
+    "strokeCount": 10,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '袁' depicts a long robe, representing clothing. The top part resembles a person wearing a robe, and the bottom part shows the flowing fabric.",
+    "created": "2026-02-03T11:46:40.069Z",
+    "tones": [
+      "元",
+      "原",
+      "员",
+      "圆"
+    ],
+    "examples": [],
+    "similars": [
+      "衣"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml6j9yuey6soz9rjb",
+    "index": 2617,
+    "symbol": "溜",
+    "isRadical": false,
+    "pinyin": "liū",
+    "meaning": "to slip; to slide; to stroll; smooth; slippery",
+    "radical": "水 (shuǐ) - water",
+    "category": "verb, adjective",
+    "strokeCount": 11,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '溜' depicts water (水) flowing smoothly, suggesting slipperiness or a smooth, flowing motion. Think of water 'slipping' or 'sliding' along.",
+    "created": "2026-02-03T11:46:53.990Z",
+    "tones": [
+      "溜",
+      "刘",
+      "留",
+      "流",
+      "硫"
+    ],
+    "examples": [],
+    "similars": [
+      "廋"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml6ja6e3fg16g6lto",
+    "index": 2618,
+    "symbol": "留",
+    "isRadical": false,
+    "pinyin": "liú",
+    "meaning": "to leave, to stay, to keep, to reserve",
+    "radical": "田 (tián) - field",
+    "category": "verb",
+    "strokeCount": 10,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '留' depicts a building (卯) with a field (田) inside, suggesting a place to stay or leave things behind.",
+    "created": "2026-02-03T11:47:03.771Z",
+    "tones": [
+      "流",
+      "瘤",
+      "硫"
+    ],
+    "examples": [],
+    "similars": [
+      "卯"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml6jachlk4yicgvto",
+    "index": 2619,
+    "symbol": "瘤",
+    "isRadical": false,
+    "pinyin": "liú",
+    "meaning": "tumor, abnormal growth, swelling",
+    "radical": "疒 (disease)",
+    "category": "noun",
+    "strokeCount": 11,
+    "isSimplified": true,
+    "traditionalForm": "瘤",
+    "notes": "The character depicts a disease (疒) causing a growth (留 - to stay/remain). Think of a tumor as something that 'stays' or 'remains' on the body due to illness.",
+    "created": "2026-02-03T11:47:11.673Z",
+    "tones": [
+      "留",
+      "流",
+      "硫"
+    ],
+    "examples": [],
+    "similars": [
+      "留",
+      "流"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml6jai2mt8s5byyuq",
+    "index": 2620,
+    "symbol": "硫",
+    "isRadical": false,
+    "pinyin": "liú",
+    "meaning": "sulfur",
+    "radical": "石 (shí) - stone, rock",
+    "category": "noun",
+    "strokeCount": 11,
+    "isSimplified": true,
+    "traditionalForm": "硫",
+    "notes": "The character '硫' is composed of the 'stone' radical (石) and the phonetic component '留' (liú). This suggests that sulfur, a naturally occurring element, was historically associated with rocks or minerals.",
+    "created": "2026-02-03T11:47:18.910Z",
+    "tones": [
+      "流",
+      "留",
+      "刘"
+    ],
+    "examples": [],
+    "similars": [
+      "留"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml6jboi05268rs0bg",
+    "index": 2621,
+    "symbol": "溢",
+    "isRadical": false,
+    "pinyin": "yì",
+    "meaning": "to overflow; to exceed",
+    "radical": "氵 (water)",
+    "category": "verb",
+    "strokeCount": 12,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '溢' depicts water (氵) overflowing from a container (皿). Imagine water spilling out, exceeding its bounds.",
+    "created": "2026-02-03T11:48:13.897Z",
+    "tones": [
+      "义",
+      "艺",
+      "意",
+      "亿",
+      "易"
+    ],
+    "examples": [],
+    "similars": [
+      "满",
+      "溺"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml6jf9oerg2r08qbe",
+    "index": 2622,
+    "symbol": "满",
+    "isRadical": false,
+    "pinyin": "mǎn",
+    "meaning": "full, filled, satisfied, complete",
+    "radical": "氵 (water) + 卝 (grass, sprout)",
+    "category": "adjective, verb, adverb",
+    "strokeCount": 13,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '满' depicts water (氵) overflowing from a container, suggesting fullness. The '卝' part originally represented sprouting grass, adding to the sense of abundance.",
+    "created": "2026-02-03T11:51:01.310Z",
+    "tones": [
+      "满",
+      "慢",
+      "曼",
+      "谩"
+    ],
+    "examples": [],
+    "similars": [
+      "盗",
+      "卝"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml6jfs9jvfgnsdbpc",
+    "index": 2623,
+    "symbol": "谩",
+    "isRadical": false,
+    "pinyin": "màn",
+    "meaning": "to deceive; to cheat; to insult",
+    "radical": "言 (yán) - speech, words",
+    "category": "verb",
+    "strokeCount": 13,
+    "isSimplified": true,
+    "traditionalForm": "謾",
+    "notes": "The '言' radical on the left signifies speech or words, and the '曼' on the right suggests something drawn out or spread, hinting at the idea of prolonged deception or insult.",
+    "created": "2026-02-03T11:51:25.399Z",
+    "tones": [
+      "慢",
+      "漫",
+      "蔓"
+    ],
+    "examples": [],
+    "similars": [
+      "漫",
+      "蔓"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml6jg2qxb9zn4hbey",
+    "index": 2624,
+    "symbol": "漫",
+    "isRadical": false,
+    "pinyin": "màn",
+    "meaning": "to overflow; to submerge; to inundate; to spread; to soak; unrestrained; liberal; romantic",
+    "radical": "水 (shuǐ) - water",
+    "category": "adjective, verb",
+    "strokeCount": 14,
+    "isSimplified": true,
+    "traditionalForm": "漫",
+    "notes": "The character '漫' combines the water radical '水' with the phonetic component '算' (suàn - to calculate). Imagine water overflowing or spreading, like a calculation gone wrong or a flood. This helps remember its meaning of 'overflowing' or 'spreading'.",
+    "created": "2026-02-03T11:51:38.985Z",
+    "tones": [
+      "慢",
+      "曼",
+      "蔓"
+    ],
+    "examples": [],
+    "similars": [
+      "算"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml6jg96zs8zqybrth",
+    "index": 2625,
+    "symbol": "蔓",
+    "isRadical": false,
+    "pinyin": "màn",
+    "meaning": "to spread, to ramble, vine",
+    "radical": "艹 (grass radical) - Signifies plants, vegetation, or things related to grass.",
+    "category": "verb/noun",
+    "strokeCount": 14,
+    "isSimplified": true,
+    "traditionalForm": "蔓",
+    "notes": "The grass radical (艹) on top suggests a plant. The bottom part (曼) sounds like 'man' and visually suggests something spreading out or extending, like vines.",
+    "created": "2026-02-03T11:51:47.339Z",
+    "tones": [
+      "慢",
+      "漫",
+      "曼"
+    ],
+    "examples": [],
+    "similars": [
+      "曼"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml6jgmnp5zpr9qjsb",
+    "index": 2626,
+    "symbol": "溪",
+    "isRadical": false,
+    "pinyin": "xī",
+    "meaning": "stream, creek",
+    "radical": "水 (shuǐ) - water",
+    "category": "noun",
+    "strokeCount": 10,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '溪' depicts water (水) flowing between rocks or in a valley, forming a small stream. Imagine water flowing down a mountain path.",
+    "created": "2026-02-03T11:52:04.789Z",
+    "tones": [
+      "西",
+      "息",
+      "析",
+      "稀",
+      "矽"
+    ],
+    "examples": [],
+    "similars": [
+      "奚"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml6jgt5yvbfhzwahq",
+    "index": 2627,
+    "symbol": "稀",
+    "isRadical": false,
+    "pinyin": "xī",
+    "meaning": "sparse; rare; thin; watery",
+    "radical": "禾 (hé) - grain, specifically millet. Represents growth and harvest.",
+    "category": "adjective",
+    "strokeCount": 12,
+    "isSimplified": true,
+    "traditionalForm": "犧",
+    "notes": "The character '稀' is composed of '禾' (grain) on the left and '希' (hope, few) on the right. Imagine sparse grain fields, giving you 'few' or 'rare' hopes for a good harvest. This can help remember its meaning of 'sparse' or 'rare'.",
+    "created": "2026-02-03T11:52:13.222Z",
+    "tones": [
+      "西",
+      "吸",
+      "析",
+      "夕",
+      "息",
+      "袭"
+    ],
+    "examples": [],
+    "similars": [
+      "希"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml6jgzebig5ypb95v",
+    "index": 2628,
+    "symbol": "袭",
+    "isRadical": false,
+    "pinyin": "xí",
+    "meaning": "to attack by surprise; to inherit; to receive",
+    "radical": "衣 (yī) - clothing",
+    "category": "verb",
+    "strokeCount": 10,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '袭' depicts clothing (衣) falling over someone, suggesting the idea of receiving or inheriting something, or a surprise attack where one is 'covered' by the enemy.",
+    "created": "2026-02-03T11:52:21.299Z",
+    "tones": [
+      "席",
+      "媳",
+      "昔"
+    ],
+    "examples": [],
+    "similars": [
+      "夷",
+      "复"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml6jhhnf3mjbjh77d",
+    "index": 2629,
+    "symbol": "奚",
+    "isRadical": false,
+    "pinyin": "xī",
+    "meaning": "ancient state of China; to laugh; to smile",
+    "radical": "大 (dà) - big, great",
+    "category": "noun, verb",
+    "strokeCount": 10,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '奚' depicts a person (人) with a large head (大), suggesting a smile or laughter. It historically refers to an ancient state in northern China.",
+    "created": "2026-02-03T11:52:44.955Z",
+    "tones": [
+      "西",
+      "吸",
+      "析",
+      "稀",
+      "昔"
+    ],
+    "examples": [],
+    "similars": [
+      "奏"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml6jhuow0q37mhoeu",
+    "index": 2630,
+    "symbol": "溯",
+    "isRadical": false,
+    "pinyin": "sù",
+    "meaning": "to row, to trace back, to seek",
+    "radical": "氵 (water)",
+    "category": "verb",
+    "strokeCount": 11,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The water radical (氵) suggests a flow or movement, like tracing something back through time or water. The character visually evokes the idea of moving upstream or following a source.",
+    "created": "2026-02-03T11:53:01.856Z",
+    "tones": [
+      "宿",
+      "诉",
+      "塑",
+      "肃",
+      "愫"
+    ],
+    "examples": [],
+    "similars": [
+      "需"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml6ji2sxwgo9pbqbj",
+    "index": 2631,
+    "symbol": "诉",
+    "isRadical": false,
+    "pinyin": "sù",
+    "meaning": "to tell; to inform; to complain; to sue",
+    "radical": "言 (yán) - speech, words",
+    "category": "verb",
+    "strokeCount": 10,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '诉' depicts a mouth (口) speaking words (言), emphasizing the act of telling or complaining. Think of 'suing' someone as a formal way of 'telling' a court about a grievance.",
+    "created": "2026-02-03T11:53:12.369Z",
+    "tones": [
+      "诉",
+      "宿",
+      "塑",
+      "肃",
+      "溯"
+    ],
+    "examples": [],
+    "similars": [
+      "请"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml6jiaqsscw0xh1bp",
+    "index": 2632,
+    "symbol": "请",
+    "isRadical": false,
+    "pinyin": "qǐng",
+    "meaning": "to invite; to request; to ask; please",
+    "radical": "讠 (Speech)",
+    "category": "verb",
+    "strokeCount": 11,
+    "isSimplified": true,
+    "traditionalForm": "請",
+    "notes": "The character '请' is composed of '讠' (speech) and '青' (green/young). It signifies asking or inviting someone, which inherently involves speech. The '青' part can be remembered as asking someone to be 'green' or 'young' (fresh) for an invitation.",
+    "created": "2026-02-03T11:53:22.660Z",
+    "tones": [
+      "请",
+      "顷",
+      "请",
+      "请",
+      "请"
+    ],
+    "examples": [],
+    "similars": [
+      "清"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml6jilkoovau8xhgt",
+    "index": 2633,
+    "symbol": "溶",
+    "isRadical": false,
+    "pinyin": "róng",
+    "meaning": "melt; dissolve",
+    "radical": "氵 (water)",
+    "category": "verb",
+    "strokeCount": 11,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '溶' depicts water (氵) flowing and spreading, suggesting the idea of melting or dissolving.",
+    "created": "2026-02-03T11:53:36.696Z",
+    "tones": [
+      "容",
+      "荣",
+      "茸"
+    ],
+    "examples": [],
+    "similars": [
+      "熔"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml6jirem2oggmkdkl",
+    "index": 2634,
+    "symbol": "荣",
+    "isRadical": false,
+    "pinyin": "róng",
+    "meaning": "glory, honor, flourish, prosper",
+    "radical": "艹 (grass)",
+    "category": "noun, verb",
+    "strokeCount": 9,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '荣' depicts grass growing luxuriantly, symbolizing flourishing and prosperity. Think of a field of grass 'growing' to 'glory'.",
+    "created": "2026-02-03T11:53:44.254Z",
+    "tones": [
+      "融",
+      "容",
+      "茸",
+      "熔"
+    ],
+    "examples": [],
+    "similars": [
+      "営"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml6jiwkf17p2qoupg",
+    "index": 2635,
+    "symbol": "茸",
+    "isRadical": false,
+    "pinyin": "róng",
+    "meaning": "fungus, mushroom, soft hair, down",
+    "radical": "艹 (grass radical) - Represents plants, grass, or vegetation.",
+    "category": "noun",
+    "strokeCount": 11,
+    "isSimplified": true,
+    "traditionalForm": "茸",
+    "notes": "The grass radical (艹) on top suggests something related to plants. The bottom part (耳, ear) can be a mnemonic for the soft, downy texture of young plants or fungi, like soft ears of grass or the fuzzy surface of a mushroom.",
+    "created": "2026-02-03T11:53:50.943Z",
+    "tones": [
+      "容",
+      "荣",
+      "溶",
+      "融",
+      "瞳"
+    ],
+    "examples": [],
+    "similars": [
+      "耳"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml6jkd9tnjq401qxo",
+    "index": 2636,
+    "symbol": "融",
+    "isRadical": false,
+    "pinyin": "róng",
+    "meaning": "to melt; to fuse; to blend; harmonious",
+    "radical": "虫 (chóng) - insect, worm",
+    "category": "verb",
+    "strokeCount": 13,
+    "isSimplified": true,
+    "traditionalForm": "融",
+    "notes": "The character '融' combines '虫' (insect) and '\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b<0xC2><0xA0>",
+    "created": "2026-02-03T11:54:59.249Z",
+    "tones": [
+      "容",
+      "荣",
+      "溶",
+      "戎",
+      "茸",
+      "茕"
+    ],
+    "examples": [],
+    "similars": [
+      "童",
+      "筒"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml6jkiy3b596cmzoi",
+    "index": 2637,
+    "symbol": "茕",
+    "isRadical": false,
+    "pinyin": "qióng",
+    "meaning": "alone, solitary",
+    "radical": "艸 (cǎo) - grass, herb",
+    "category": "adjective",
+    "strokeCount": 10,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts grass growing alone, emphasizing solitude. The top part (艸) represents grass, and the bottom part (共) suggests 'together' but here it's isolated.",
+    "created": "2026-02-03T11:55:06.603Z",
+    "tones": [
+      "琼",
+      "茕"
+    ],
+    "examples": [],
+    "similars": [
+      "共"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml6jknswt43aif8ex",
+    "index": 2638,
+    "symbol": "琼",
+    "isRadical": false,
+    "pinyin": "qióng",
+    "meaning": "fine jade; beautiful",
+    "radical": "王 (wáng) - King, jade",
+    "category": "noun",
+    "strokeCount": 12,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '琼' depicts a king (王) holding a piece of jade (玉). It signifies preciousness and beauty, often associated with fine jade.",
+    "created": "2026-02-03T11:55:12.896Z",
+    "tones": [
+      "穷",
+      "茕"
+    ],
+    "examples": [],
+    "similars": [
+      "王",
+      "玉"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml6jkuyce9q8wc0np",
+    "index": 2639,
+    "symbol": "穷",
+    "isRadical": false,
+    "pinyin": "qióng",
+    "meaning": "poor, destitute, impoverished",
+    "radical": "穴 (xuè) - cave, hole, burrow",
+    "category": "adjective",
+    "strokeCount": 11,
+    "isSimplified": true,
+    "traditionalForm": "窮",
+    "notes": "The character '穷' depicts a cave (穴) with a roof (冖) and a person (八, representing legs) inside, suggesting someone trapped or confined in a poor dwelling.",
+    "created": "2026-02-03T11:55:22.164Z",
+    "tones": [
+      "穷",
+      "琼"
+    ],
+    "examples": [],
+    "similars": [
+      "空",
+      "穴"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml6jl8tfq1lj25lxr",
+    "index": 2640,
+    "symbol": "溺",
+    "isRadical": false,
+    "pinyin": "nì",
+    "meaning": "drown; immerse; indulge",
+    "radical": "氵 (water)",
+    "category": "verb",
+    "strokeCount": 12,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts water (氵) and a baby (子). Imagine a baby drowning in water, which helps remember the meaning of 'drown' or being 'immersed'.",
+    "created": "2026-02-03T11:55:40.131Z",
+    "tones": [
+      "腻",
+      "拟",
+      "逆",
+      "拟"
+    ],
+    "examples": [],
+    "similars": [
+      "逐",
+      "逐"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml6jlezlr7uorokbw",
+    "index": 2641,
+    "symbol": "腻",
+    "isRadical": false,
+    "pinyin": "nì",
+    "meaning": "greasy, oily, rich, sticky, tired of",
+    "radical": "肉 (ròu) - flesh, meat",
+    "category": "adjective",
+    "strokeCount": 16,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '腻' combines '肉' (meat) with '带' (belt/carry). Imagine meat that has been carried around so long it's become greasy and unappealing, making you tired of it.",
+    "created": "2026-02-03T11:55:48.129Z",
+    "tones": [
+      "腻",
+      "逆",
+      "拟",
+      "泥",
+      "尼",
+      "铌"
+    ],
+    "examples": [],
+    "similars": [
+      "带"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml6jrahuh1qakfyzg",
+    "index": 2642,
+    "symbol": "滁",
+    "isRadical": false,
+    "pinyin": "chú",
+    "meaning": "to eliminate, to dispel, to remove",
+    "radical": "水 (water)",
+    "category": "verb",
+    "strokeCount": 11,
+    "isSimplified": true,
+    "traditionalForm": "滁",
+    "notes": "The character '滁' combines the water radical (水) with the phonetic component '除' (chú). Think of water washing away or dispelling something.",
+    "created": "2026-02-03T12:00:22.242Z",
+    "tones": [
+      "除",
+      "厨",
+      "雏",
+      "橱"
+    ],
+    "examples": [],
+    "similars": [
+      "除"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml6jrop3c76nc1sq5",
+    "index": 2643,
+    "symbol": "滅",
+    "isRadical": false,
+    "pinyin": "miè",
+    "meaning": "to extinguish, to destroy, to put out",
+    "radical": "火 (huǒ) - fire",
+    "category": "verb",
+    "strokeCount": 13,
+    "isSimplified": true,
+    "traditionalForm": "滅",
+    "notes": "The character '滅' depicts fire ('火') consuming something, symbolizing destruction or extinguishing.",
+    "created": "2026-02-03T12:00:40.647Z",
+    "tones": [
+      "灭",
+      "蔑"
+    ],
+    "examples": [],
+    "similars": [
+      "戒"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml6jrtxy2oqmc04zv",
+    "index": 2644,
+    "symbol": "蔑",
+    "isRadical": false,
+    "pinyin": "miè",
+    "meaning": "to despise, to scorn, to belittle",
+    "radical": "革 (gé) - leather, skin, to reform",
+    "category": "verb",
+    "strokeCount": 13,
+    "isSimplified": true,
+    "traditionalForm": "蔑",
+    "notes": "The character '蔑' combines '革' (leather/skin) and ' संपादित' (to edit/compile). Imagine editing or compiling something with a leather-bound book, suggesting a meticulous and perhaps dismissive attitude towards the content.",
+    "created": "2026-02-03T12:00:47.446Z",
+    "tones": [
+      "蔑",
+      "灭",
+      "镊"
+    ],
+    "examples": [],
+    "similars": [
+      "灭"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml6jrzc2x33j04b1x",
+    "index": 2645,
+    "symbol": "镊",
+    "isRadical": false,
+    "pinyin": "nì",
+    "meaning": "to pluck; to pick; tweezers",
+    "radical": "人 (rén) - person",
+    "category": "verb, noun",
+    "strokeCount": 11,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts a person (人) using a tool (often represented by the right part) to pluck or pick something. Think of a person using tweezers.",
+    "created": "2026-02-03T12:00:54.434Z",
+    "tones": [
+      "腻",
+      "逆",
+      "溺"
+    ],
+    "examples": [],
+    "similars": [
+      "隶"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml6js5qoidmp2zmx8",
+    "index": 2646,
+    "symbol": "逆",
+    "isRadical": false,
+    "pinyin": "nì",
+    "meaning": "reverse, opposite, contrary, to rebel",
+    "radical": "屮 (chè) - sprout, grass; signifies growth or vegetation",
+    "category": "verb, adjective",
+    "strokeCount": 12,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '逆' depicts a person (丶) turning away from the path (辶), symbolizing going against or in the opposite direction. Think of it as 'going against the grain'.",
+    "created": "2026-02-03T12:01:02.736Z",
+    "tones": [
+      "逆",
+      "腻",
+      "拟",
+      "泥",
+      "尼"
+    ],
+    "examples": [],
+    "similars": [
+      "返",
+      "返"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml6jschs4dybonpxx",
+    "index": 2647,
+    "symbol": "返",
+    "isRadical": false,
+    "pinyin": "fǎn",
+    "meaning": "to return, to go back, to send back",
+    "radical": "辵 (chuò) - to walk slowly, to advance",
+    "category": "verb",
+    "strokeCount": 6,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '返' depicts a person (represented by the '止' component, though it's part of the radical here) moving away from a path (the '辶' radical), signifying a return or going back.",
+    "created": "2026-02-03T12:01:11.488Z",
+    "tones": [
+      "反",
+      "返"
+    ],
+    "examples": [],
+    "similars": [
+      "反"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml6jsqtel1wpyin37",
+    "index": 2648,
+    "symbol": "滋",
+    "isRadical": false,
+    "pinyin": "zī",
+    "meaning": "to grow; to nourish; to increase",
+    "radical": "氵 (water radical) - signifies liquid, flow, or connection to water.",
+    "category": "verb",
+    "strokeCount": 12,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '滋' visually combines '氵' (water) and '次' (next, second). Think of water nourishing something to help it grow or increase, like a plant getting 'water' and then 'growing' to the 'next' stage.",
+    "created": "2026-02-03T12:01:30.050Z",
+    "tones": [
+      "资",
+      "疵",
+      "茨",
+      "辞",
+      "次"
+    ],
+    "examples": [],
+    "similars": [
+      "次"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml6jsxlud53rinh7h",
+    "index": 2649,
+    "symbol": "疵",
+    "isRadical": false,
+    "pinyin": "cī",
+    "meaning": "flaw, defect, blemish",
+    "radical": "二 (èr) - two; double",
+    "category": "noun",
+    "strokeCount": 7,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '疵' depicts two lines (二) above a mouth (口), suggesting a flaw or defect in speech or expression.",
+    "created": "2026-02-03T12:01:38.850Z",
+    "tones": [
+      "次",
+      "茨",
+      "辞",
+      "慈",
+      "词",
+      "雌"
+    ],
+    "examples": [],
+    "similars": [
+      "次"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml6jt5ihrs8kp0kk9",
+    "index": 2650,
+    "symbol": "茨",
+    "isRadical": false,
+    "pinyin": "cí",
+    "meaning": "thatch; reed; surname",
+    "radical": "艸 (grass, plant)",
+    "category": "noun",
+    "strokeCount": 6,
+    "isSimplified": true,
+    "traditionalForm": "茨",
+    "notes": "The character '茨' depicts grass or reeds growing. Think of a thatched roof made of grass.",
+    "created": "2026-02-03T12:01:49.097Z",
+    "tones": [
+      "慈",
+      "辞",
+      "次"
+    ],
+    "examples": [],
+    "similars": [
+      "艾",
+      "芝"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml6jtde02loiu7ph5",
+    "index": 2651,
+    "symbol": "艾",
+    "isRadical": false,
+    "pinyin": "ài",
+    "meaning": "artemisia (mugwort); to regret; to lament; to console",
+    "radical": "艾 (ài) - meaning 'mugwort' or 'wormwood', often associated with fragrance or burning.",
+    "category": "noun, verb",
+    "strokeCount": 5,
+    "isSimplified": true,
+    "traditionalForm": "艾",
+    "notes": "The character '艾' visually combines 'yì' (meaning 'stop' or 'prevent') and 'shì' (meaning 'is' or 'this'). Think of mugwort being used to ward off insects or evil spirits, thus 'preventing' harm.",
+    "created": "2026-02-03T12:01:59.304Z",
+    "tones": [
+      "爱",
+      "隘"
+    ],
+    "examples": [],
+    "similars": [
+      "美",
+      "受"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml6jtjeyvn6ckzeua",
+    "index": 2652,
+    "symbol": "隘",
+    "isRadical": false,
+    "pinyin": "ài",
+    "meaning": "pass; barrier; narrow; tight",
+    "radical": "阜 (fù) - mound, abundant",
+    "category": "noun",
+    "strokeCount": 12,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '隘' depicts a narrow mountain pass, emphasizing the idea of being restricted or blocked. Think of a narrow mountain path (阜) that is difficult to pass through.",
+    "created": "2026-02-03T12:02:07.114Z",
+    "tones": [
+      "爱",
+      "艾",
+      "薆"
+    ],
+    "examples": [],
+    "similars": [
+      "碍"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml6jtpfiac1rghp6i",
+    "index": 2653,
+    "symbol": "薆",
+    "isRadical": false,
+    "pinyin": "ài",
+    "meaning": "to love; to like; to be fond of",
+    "radical": "艸 (cǎo) - grass; herb",
+    "category": "verb",
+    "strokeCount": 15,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '爱' (ài) is the simplified form. The top part resembles grass (艸), signifying growth and vitality, often associated with the flourishing of love. The bottom part represents a heart (心), the seat of emotions.",
+    "created": "2026-02-03T12:02:14.910Z",
+    "tones": [
+      "爱",
+      "艾",
+      "碍"
+    ],
+    "examples": [],
+    "similars": [
+      "爱"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml6jtuxqcyv4ieb6j",
+    "index": 2654,
+    "symbol": "碍",
+    "isRadical": false,
+    "pinyin": "ài",
+    "meaning": "to hinder, to obstruct, to impede",
+    "radical": "石 (stone)",
+    "category": "verb",
+    "strokeCount": 10,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '碍' combines '石' (stone) and '帝' (emperor). Imagine a stone blocking the emperor's path, hindering his progress.",
+    "created": "2026-02-03T12:02:22.046Z",
+    "tones": [
+      "爱",
+      "艾",
+      "隘"
+    ],
+    "examples": [],
+    "similars": [
+      "矮"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml6ju1kn9el1m6d2x",
+    "index": 2655,
+    "symbol": "矮",
+    "isRadical": false,
+    "pinyin": "ǎi",
+    "meaning": "short (height)",
+    "radical": "矢 (arrow, dart)",
+    "category": "adjective",
+    "strokeCount": 13,
+    "isSimplified": true,
+    "traditionalForm": "矮",
+    "notes": "The character '矮' is composed of the radical '矢' (arrow) and the phonetic component '委'. Imagine an arrow that fell short, hence 'short'.",
+    "created": "2026-02-03T12:02:30.647Z",
+    "tones": [
+      "爱",
+      "艾",
+      "哎",
+      "癌"
+    ],
+    "examples": [],
+    "similars": [
+      "委"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml6ju9yekjoe860tr",
+    "index": 2656,
+    "symbol": "癌",
+    "isRadical": false,
+    "pinyin": "ái",
+    "meaning": "cancer",
+    "radical": "山 (shān) - mountain. In this context, it might metaphorically represent a large, imposing, or destructive mass.",
+    "category": "noun",
+    "strokeCount": 16,
+    "isSimplified": true,
+    "traditionalForm": "癌",
+    "notes": "The character combines '山' (mountain) and '癌' (a phonetic component also related to illness). The '山' radical can be seen as representing a large, potentially harmful growth, while the phonetic part hints at sickness.",
+    "created": "2026-02-03T12:02:41.510Z",
+    "tones": [
+      "癌",
+      "哀",
+      "哎",
+      "挨"
+    ],
+    "examples": [],
+    "similars": [
+      "咽"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml6julvh1reaxmnib",
+    "index": 2657,
+    "symbol": "滓",
+    "isRadical": false,
+    "pinyin": "zǐ",
+    "meaning": "dregs, sediment, scum",
+    "radical": "水 (water)",
+    "category": "noun",
+    "strokeCount": 11,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '滓' is composed of '水' (water) and '此' (this). Imagine sediment or dregs settling at the bottom of a container of water.",
+    "created": "2026-02-03T12:02:56.957Z",
+    "tones": [
+      "紫",
+      "子",
+      "此"
+    ],
+    "examples": [],
+    "similars": [
+      "此"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml6jvd0y83vr6o233",
+    "index": 2658,
+    "symbol": "滚",
+    "isRadical": false,
+    "pinyin": "gǔn",
+    "meaning": "to roll; to boil; get out!",
+    "radical": "土 (earth, soil)",
+    "category": "verb",
+    "strokeCount": 12,
+    "isSimplified": true,
+    "traditionalForm": "滾",
+    "notes": "The character '滚' depicts something rolling down a hill. The '土' radical (earth) emphasizes the ground or surface it rolls upon. Imagine a ball of earth rolling away.",
+    "created": "2026-02-03T12:03:32.146Z",
+    "tones": [
+      "滚",
+      "哏",
+      "棍"
+    ],
+    "examples": [],
+    "similars": [
+      "已",
+      "己"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml6jvo2i8y19i3inj",
+    "index": 2659,
+    "symbol": "滤",
+    "isRadical": false,
+    "pinyin": "lǜ",
+    "meaning": "to filter; to strain",
+    "radical": "氵 (water)",
+    "category": "verb",
+    "strokeCount": 15,
+    "isSimplified": true,
+    "traditionalForm": "濾",
+    "notes": "The 'water' radical (氵) on the left hints at its meaning related to liquids. The right side, 虑 (lǜ), means 'to consider' or 'to worry', and can be a mnemonic for the sound and the idea of 'straining' out impurities.",
+    "created": "2026-02-03T12:03:46.458Z",
+    "tones": [
+      "律",
+      "虑",
+      "绿"
+    ],
+    "examples": [],
+    "similars": [
+      "虑"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml6jvtwb8mqvk9j40",
+    "index": 2660,
+    "symbol": "虑",
+    "isRadical": false,
+    "pinyin": "lǜ",
+    "meaning": "to consider, to think about, to worry",
+    "radical": "虚 (xū) - empty, void",
+    "category": "verb",
+    "strokeCount": 13,
+    "isSimplified": true,
+    "traditionalForm": "慮",
+    "notes": "The character '虑' is composed of '虚' (empty) and '心' (heart). Imagine an empty heart that is constantly thinking or worrying about things.",
+    "created": "2026-02-03T12:03:54.011Z",
+    "tones": [
+      "律",
+      "绿",
+      "戮",
+      "露",
+      "路"
+    ],
+    "examples": [],
+    "similars": [
+      "虚"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml6jvzu8skxa3mfrs",
+    "index": 2661,
+    "symbol": "绿",
+    "isRadical": false,
+    "pinyin": "lǜ",
+    "meaning": "green",
+    "radical": "纟 (silk)",
+    "category": "adjective",
+    "strokeCount": 11,
+    "isSimplified": true,
+    "traditionalForm": "綠",
+    "notes": "The 'silk' radical (纟) hints at the dyeing of fabrics, and the 'avalanche' (录) component sounds like 'record' and visually suggests something flowing or abundant, like the color green in nature.",
+    "created": "2026-02-03T12:04:01.712Z",
+    "tones": [
+      "律",
+      "录",
+      "路",
+      "露"
+    ],
+    "examples": [],
+    "similars": [
+      "录"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml6jwaxl95dc8sbbi",
+    "index": 2662,
+    "symbol": "滞",
+    "isRadical": false,
+    "pinyin": "zhì",
+    "meaning": "stagnant, viscous, to stop, to delay",
+    "radical": "氵 (water)",
+    "category": "adjective, verb",
+    "strokeCount": 12,
+    "isSimplified": true,
+    "traditionalForm": "滯",
+    "notes": "The character '滞' combines the water radical '氵' with the phonetic component '帝'. Imagine water becoming thick and slow (stagnant) because of something blocking it, leading to a delay.",
+    "created": "2026-02-03T12:04:16.089Z",
+    "tones": [
+      "制",
+      "治",
+      "智",
+      "致",
+      "窒"
+    ],
+    "examples": [],
+    "similars": [
+      "帝"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml6jwlgp73ey0afpb",
+    "index": 2663,
+    "symbol": "窒",
+    "isRadical": false,
+    "pinyin": "zhì",
+    "meaning": "to block, to stop up, to suffocate",
+    "radical": "穴 (xuè) - cave, hole",
+    "category": "verb",
+    "strokeCount": 11,
+    "isSimplified": true,
+    "traditionalForm": "窒",
+    "notes": "The character '窒' combines the 'cave' radical (穴) with the phonetic component '至' (zhì - to arrive). Imagine arriving at a cave (穴) that is completely blocked or stopped up (至), preventing further entry, leading to a feeling of suffocation.",
+    "created": "2026-02-03T12:04:29.737Z",
+    "tones": [
+      "至",
+      "制",
+      "治",
+      "智",
+      "志",
+      "直"
+    ],
+    "examples": [],
+    "similars": [
+      "至"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml6jww89hgig06oic",
+    "index": 2664,
+    "symbol": "滥",
+    "isRadical": false,
+    "pinyin": "làn",
+    "meaning": "excessive, indiscriminate, overflow",
+    "radical": "水 (water)",
+    "category": "adjective, verb",
+    "strokeCount": 12,
+    "isSimplified": true,
+    "traditionalForm": "濫",
+    "notes": "The character '滥' is composed of the 'water' radical (水) on the left and '监' (jiān - to supervise, to observe) on the right. Imagine water overflowing or being used excessively, like a flood that's hard to supervise or control.",
+    "created": "2026-02-03T12:04:43.689Z",
+    "tones": [
+      "烂",
+      "懒",
+      "览",
+      "蓝",
+      "兰"
+    ],
+    "examples": [],
+    "similars": [
+      "监"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml6jx2gfhatvtq2n1",
+    "index": 2665,
+    "symbol": "览",
+    "isRadical": false,
+    "pinyin": "lǎn",
+    "meaning": "to view, to look at, to see",
+    "radical": "见 (jiàn) - to see",
+    "category": "verb",
+    "strokeCount": 15,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '览' combines '山' (mountain) and '见' (to see). Imagine seeing a vast landscape from a mountaintop.",
+    "created": "2026-02-03T12:04:51.759Z",
+    "tones": [
+      "览",
+      "缆",
+      "懒",
+      "谰"
+    ],
+    "examples": [],
+    "similars": [
+      "见"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml6jx75xsqs8yj73m",
+    "index": 2666,
+    "symbol": "缆",
+    "isRadical": false,
+    "pinyin": "lǎn",
+    "meaning": "cable, rope",
+    "radical": "糸 (mì) - silk, thread",
+    "category": "noun",
+    "strokeCount": 15,
+    "isSimplified": true,
+    "traditionalForm": "纜",
+    "notes": "The 'silk' radical (糸) suggests the character relates to threads or ropes. The right side (览) hints at 'looking' or 'viewing', perhaps like looking at a long rope or cable.",
+    "created": "2026-02-03T12:04:57.861Z",
+    "tones": [
+      "览",
+      "懒",
+      "揽"
+    ],
+    "examples": [],
+    "similars": [
+      "览"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml6jxk2mxodntqib7",
+    "index": 2667,
+    "symbol": "浏",
+    "isRadical": false,
+    "pinyin": "liú",
+    "meaning": "to flow; to rinse",
+    "radical": "氵 (water)",
+    "category": "verb",
+    "strokeCount": 7,
+    "isSimplified": true,
+    "traditionalForm": "瀏",
+    "notes": "The water radical (氵) on the left hints at the meaning of flowing or rinsing. The right side, 留 (liú), also pronounced 'liú', means 'to stay' or 'to keep', suggesting a continuous flow.",
+    "created": "2026-02-03T12:05:14.590Z",
+    "tones": [
+      "流",
+      "留",
+      "瘤",
+      "馏"
+    ],
+    "examples": [],
+    "similars": [
+      "留"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml6jxyxwixnzhr6yz",
+    "index": 2668,
+    "symbol": "馏",
+    "isRadical": false,
+    "pinyin": "liú",
+    "meaning": "to steam; to distill",
+    "radical": "饣 (shí) - food/cuisine",
+    "category": "verb",
+    "strokeCount": 15,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts food (饣) being cooked by steam (留). The 'leave' component (留) hints at the process of leaving something to steam or distill.",
+    "created": "2026-02-03T12:05:33.860Z",
+    "tones": [
+      "留",
+      "流",
+      "刘",
+      "瘤"
+    ],
+    "examples": [],
+    "similars": [
+      "留"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml6jya4kqfwly8yna",
+    "index": 2669,
+    "symbol": "滩",
+    "isRadical": false,
+    "pinyin": "tān",
+    "meaning": "beach, sandbank, shoal",
+    "radical": "氵 (water)",
+    "category": "noun",
+    "strokeCount": 12,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '滩' depicts water (氵) flowing onto sand (难, meaning difficult, suggesting the difficulty of crossing or the unevenness of the terrain). Imagine water making a difficult path on the sand.",
+    "created": "2026-02-03T12:05:48.356Z",
+    "tones": [
+      "贪",
+      "摊",
+      "谈",
+      "坛",
+      "弹",
+      "坦",
+      "探"
+    ],
+    "examples": [],
+    "similars": [
+      "难"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml6jymmx454657nk1",
+    "index": 2670,
+    "symbol": "摊",
+    "isRadical": false,
+    "pinyin": "tān",
+    "meaning": "to spread out; to unfold; to display; stall; booth",
+    "radical": "扌 (hand)",
+    "category": "verb, noun",
+    "strokeCount": 12,
+    "isSimplified": true,
+    "traditionalForm": "攤",
+    "notes": "The character '摊' is composed of the 'hand' radical (扌) on the left and the phonetic component '难' (nán - difficult) on the right. Imagine using your hand to spread out something that might be difficult, like a large blanket or a food stall.",
+    "created": "2026-02-03T12:06:04.569Z",
+    "tones": [
+      "摊",
+      "滩",
+      "坍"
+    ],
+    "examples": [],
+    "similars": [
+      "难"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml6jysm1arpoyf580",
+    "index": 2671,
+    "symbol": "坍",
+    "isRadical": false,
+    "pinyin": "tān",
+    "meaning": "to collapse, to fall down",
+    "radical": "石 (shí) - stone, rock",
+    "category": "verb",
+    "strokeCount": 7,
+    "isSimplified": true,
+    "traditionalForm": "坍",
+    "notes": "The character '坍' depicts a collapsing structure (like a building) built on a stone foundation, emphasizing the instability and fall.",
+    "created": "2026-02-03T12:06:12.313Z",
+    "tones": [
+      "摊",
+      "贪",
+      "滩"
+    ],
+    "examples": [],
+    "similars": [
+      "抬"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml6jyy9wavjzuiqhk",
+    "index": 2672,
+    "symbol": "贪",
+    "isRadical": false,
+    "pinyin": "tān",
+    "meaning": "greedy; avaricious; covetous",
+    "radical": "贝 (bèi) - shell, wealth, valuables",
+    "category": "adjective",
+    "strokeCount": 12,
+    "isSimplified": true,
+    "traditionalForm": "貪",
+    "notes": "The character '贪' is composed of '今' (jīn - now, today) and '贝' (bèi - shell, wealth). Imagine someone wanting more wealth ('贝') even 'now' ('今'), highlighting greed.",
+    "created": "2026-02-03T12:06:19.652Z",
+    "tones": [
+      "滩",
+      "坍",
+      "摊"
+    ],
+    "examples": [],
+    "similars": [
+      "贫"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml6jz9to5r7vovjmj",
+    "index": 2673,
+    "symbol": "演",
+    "isRadical": false,
+    "pinyin": "yǎn",
+    "meaning": "to perform, to develop, to evolve, to play (a role)",
+    "radical": " 氵 (water)",
+    "category": "verb",
+    "strokeCount": 14,
+    "isSimplified": true,
+    "traditionalForm": "演",
+    "notes": "The character '演' combines the water radical (氵) with the phonetic component '妎'. The water radical can sometimes imply a flow or development, fitting the meaning of 'to develop' or 'to evolve'. The phonetic component '妎' (yǎn) provides the sound.",
+    "created": "2026-02-03T12:06:34.620Z",
+    "tones": [
+      "眼",
+      "咽",
+      "掩",
+      "偃"
+    ],
+    "examples": [],
+    "similars": [
+      "隐"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml6jzgw9a2cjoeaw1",
+    "index": 2674,
+    "symbol": "眼",
+    "isRadical": false,
+    "pinyin": "yǎn",
+    "meaning": "eye",
+    "radical": "目 (mù) - eye",
+    "category": "noun",
+    "strokeCount": 11,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character looks like an eye with a dot in the middle, representing the pupil.",
+    "created": "2026-02-03T12:06:43.785Z",
+    "tones": [
+      "眼",
+      "掩",
+      "演",
+      "咽"
+    ],
+    "examples": [],
+    "similars": [
+      "眉"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml6jznirtlpjaqr3a",
+    "index": 2675,
+    "symbol": "眉",
+    "isRadical": false,
+    "pinyin": "méi",
+    "meaning": "eyebrow",
+    "radical": "目 (mù) - eye",
+    "category": "noun",
+    "strokeCount": 6,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character looks like an eye with a curved line above it, representing an eyebrow.",
+    "created": "2026-02-03T12:06:52.371Z",
+    "tones": [
+      "没",
+      "梅"
+    ],
+    "examples": [],
+    "similars": [
+      "每"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml6kumrwjvyqhjksf",
+    "index": 2676,
+    "symbol": "滿",
+    "isRadical": false,
+    "pinyin": "mǎn",
+    "meaning": "full, filled, satisfied",
+    "radical": "水 (water)",
+    "category": "adjective",
+    "strokeCount": 13,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '滿' depicts a vessel (represented by the top part) overflowing with water (the bottom part, '水'). This visual helps remember its meaning of 'full' or 'overflowing'.",
+    "created": "2026-02-03T12:30:57.740Z",
+    "tones": [
+      "滿",
+      "螨",
+      "娩",
+      "勉",
+      "免"
+    ],
+    "examples": [],
+    "similars": [
+      "簡",
+      "間"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml6kuvhbpq5mwdqd8",
+    "index": 2677,
+    "symbol": "螨",
+    "isRadical": false,
+    "pinyin": "mǎn",
+    "meaning": "mite; tick",
+    "radical": "虫 (chóng) - insect, worm",
+    "category": "noun",
+    "strokeCount": 17,
+    "isSimplified": true,
+    "traditionalForm": "蟎",
+    "notes": "The character '螨' is composed of the 'insect' radical (虫) and the phonetic component '曼' (màn). Think of a tiny insect (虫) that is 'long' or 'drawn out' (曼) in its presence, like a mite.",
+    "created": "2026-02-03T12:31:09.023Z",
+    "tones": [
+      "满",
+      "蔓",
+      "慢"
+    ],
+    "examples": [],
+    "similars": [
+      "曼"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml6kv6g2hi1w0o2g6",
+    "index": 2678,
+    "symbol": "漂",
+    "isRadical": false,
+    "pinyin": "piāo",
+    "meaning": "to float; to drift; to wander; to loiter; to wash (clothes)",
+    "radical": "水 (shuǐ) - water",
+    "category": "verb",
+    "strokeCount": 13,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '漂' features the 'water' radical on the left, hinting at its association with floating or washing. The right side, '票' (piào), can be thought of as a phonetic component, but also visually suggests something light like a ticket or a leaf drifting on water.",
+    "created": "2026-02-03T12:31:23.234Z",
+    "tones": [
+      "飘",
+      "票",
+      "撇"
+    ],
+    "examples": [],
+    "similars": [
+      "飘"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml6kvfezogw0px5p4",
+    "index": 2679,
+    "symbol": "飘",
+    "isRadical": false,
+    "pinyin": "piāo",
+    "meaning": "to float; to drift; to flutter",
+    "radical": " विभागा (bù - section, department)",
+    "category": "verb",
+    "strokeCount": 14,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '飘' depicts something light and airy, like a flag fluttering in the wind. The top part resembles wind (风), and the bottom part suggests movement or a banner.",
+    "created": "2026-02-03T12:31:34.859Z",
+    "tones": [
+      "漂",
+      "票"
+    ],
+    "examples": [],
+    "similars": [
+      "漂"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml6kw0jpwarjfs20w",
+    "index": 2680,
+    "symbol": "漕",
+    "isRadical": false,
+    "pinyin": "cáo",
+    "meaning": "to transport (grain) by boat; to paddle",
+    "radical": "氵 (water)",
+    "category": "verb",
+    "strokeCount": 12,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts water (氵) and a tool (早) used for transporting grain by boat. Imagine 'rowing' (漕) a boat carrying 'early' (早) grain.",
+    "created": "2026-02-03T12:32:02.245Z",
+    "tones": [
+      "操",
+      "糙",
+      "艚"
+    ],
+    "examples": [],
+    "similars": [
+      "早"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml6kw6fuqyf7j9y14",
+    "index": 2681,
+    "symbol": "糙",
+    "isRadical": false,
+    "pinyin": "cāo",
+    "meaning": "coarse; rough",
+    "radical": "米 (mǐ) - rice",
+    "category": "adjective",
+    "strokeCount": 15,
+    "isSimplified": true,
+    "traditionalForm": "糙",
+    "notes": "The character '糙' is composed of '米' (rice) and '蚤' (flea). Imagine rough rice grains that might have fleas on them, or think of rice that is not finely milled and feels coarse.",
+    "created": "2026-02-03T12:32:09.882Z",
+    "tones": [
+      "操",
+      "槽",
+      "艚"
+    ],
+    "examples": [],
+    "similars": [
+      "澡"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml6kwdo9mkhpez6w7",
+    "index": 2682,
+    "symbol": "艚",
+    "isRadical": false,
+    "pinyin": "lóng",
+    "meaning": "large sailing ship",
+    "radical": "舟 (zhōu) - boat",
+    "category": "noun",
+    "strokeCount": 15,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character combines 'boat' (舟) with 'dragon' (龙), suggesting a large, majestic ship, perhaps like a dragon boat.",
+    "created": "2026-02-03T12:32:19.257Z",
+    "tones": [
+      "龙",
+      "聋",
+      "咙"
+    ],
+    "examples": [],
+    "similars": [
+      "隆"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml6kwlisyhr79d976",
+    "index": 2683,
+    "symbol": "龙",
+    "isRadical": false,
+    "pinyin": "lóng",
+    "meaning": "dragon",
+    "radical": "龙 (dragon)",
+    "category": "noun",
+    "strokeCount": 5,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '龙' depicts a stylized dragon, a powerful and auspicious creature in Chinese culture. Imagine a long, serpentine body with claws and a fierce head.",
+    "created": "2026-02-03T12:32:29.428Z",
+    "tones": [
+      "隆",
+      "聋",
+      "咙"
+    ],
+    "examples": [],
+    "similars": [
+      "童"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml6kwxpn45nory5u6",
+    "index": 2684,
+    "symbol": "隆",
+    "isRadical": false,
+    "pinyin": "lóng",
+    "meaning": "grand, great, prosperous, to rise, to flourish",
+    "radical": "阜 (fù) - mound, abundant",
+    "category": "adjective",
+    "strokeCount": 11,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '隆' depicts a large mound or hill, symbolizing grandeur and prosperity. Think of a 'long' and impressive hill signifying a flourishing state.",
+    "created": "2026-02-03T12:32:45.227Z",
+    "tones": [
+      "龙",
+      "笼",
+      "聋",
+      "咙"
+    ],
+    "examples": [],
+    "similars": [
+      "阜"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml6kx3naz6shwvd4j",
+    "index": 2685,
+    "symbol": "笼",
+    "isRadical": false,
+    "pinyin": "lóng",
+    "meaning": "cage, basket, box, to put in a cage",
+    "radical": "竹 (zhú) - bamboo",
+    "category": "noun, verb",
+    "strokeCount": 11,
+    "isSimplified": true,
+    "traditionalForm": "籠",
+    "notes": "The character '笼' is composed of the 'bamboo' radical on top, representing the material used to make cages, and '龙' (dragon) on the bottom, which sounds similar to 'lóng' and visually suggests something enclosed or powerful within.",
+    "created": "2026-02-03T12:32:52.918Z",
+    "tones": [
+      "龙",
+      "聋",
+      "咙",
+      "窿"
+    ],
+    "examples": [],
+    "similars": [
+      "龙"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml6kxfwpzwmpaozjy",
+    "index": 2686,
+    "symbol": "窿",
+    "isRadical": false,
+    "pinyin": "lóng",
+    "meaning": "hole, cavity, cave",
+    "radical": "穴 (xuè) - cave, hole",
+    "category": "noun",
+    "strokeCount": 14,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '窿' is composed of '穴' (cave) and '工' (work). Imagine a cave that requires work to dig or maintain, hence a hole or cavity.",
+    "created": "2026-02-03T12:33:08.809Z",
+    "tones": [
+      "龙",
+      "笼",
+      "浓",
+      "农"
+    ],
+    "examples": [],
+    "similars": [
+      "穴",
+      "空"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml6kxtr07knv3dlsn",
+    "index": 2687,
+    "symbol": "漩",
+    "isRadical": false,
+    "pinyin": "xuán",
+    "meaning": "whirlpool, eddy, vortex",
+    "radical": "水 (shuǐ) - water",
+    "category": "noun",
+    "strokeCount": 15,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '漩' is composed of the 'water' radical (水) on the left, signifying its connection to water, and the phonetic component '叚' (jiǎ) on the right, which sounds similar to 'xuán'. Imagine water swirling (漩) around something.",
+    "created": "2026-02-03T12:33:26.748Z",
+    "tones": [
+      "旋",
+      "玄",
+      "悬"
+    ],
+    "examples": [],
+    "similars": [
+      "烦",
+      "缓"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml6ky07810e7mobr1",
+    "index": 2688,
+    "symbol": "烦",
+    "isRadical": false,
+    "pinyin": "fán",
+    "meaning": "to be annoyed, to be worried, vexed",
+    "radical": "火 (huǒ) - fire",
+    "category": "verb",
+    "strokeCount": 13,
+    "isSimplified": true,
+    "traditionalForm": "煩",
+    "notes": "The character '烦' depicts fire (火) on top of a person (页, head). Imagine a person with a fiery temper, easily annoyed or worried.",
+    "created": "2026-02-03T12:33:35.108Z",
+    "tones": [
+      "烦",
+      "凡",
+      "帆",
+      "翻"
+    ],
+    "examples": [],
+    "similars": [
+      "页"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml6ky63kc2trtdkh0",
+    "index": 2689,
+    "symbol": "翻",
+    "isRadical": false,
+    "pinyin": "fān",
+    "meaning": "to turn over, to flip, to overturn, to translate",
+    "radical": "扌 (shǒu) - hand",
+    "category": "verb",
+    "strokeCount": 14,
+    "isSimplified": true,
+    "traditionalForm": "飜",
+    "notes": "The hand radical (扌) suggests an action performed by the hand, like flipping or turning something over. Imagine using your hand to flip a page or turn a car over.",
+    "created": "2026-02-03T12:33:42.752Z",
+    "tones": [
+      "翻",
+      "烦",
+      "凡",
+      "帆",
+      "范",
+      "贩"
+    ],
+    "examples": [],
+    "similars": [
+      "欠",
+      "欠"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml6kycq2nf0bw59xi",
+    "index": 2690,
+    "symbol": "贩",
+    "isRadical": false,
+    "pinyin": "fàn",
+    "meaning": "to buy and sell, to trade, to sell",
+    "radical": "又 (yòu) - again, right hand",
+    "category": "verb",
+    "strokeCount": 5,
+    "isSimplified": true,
+    "traditionalForm": "販",
+    "notes": "The character '贩' depicts a person (left part, similar to '亻') holding something (right part, '又' meaning 'again' or 'right hand') to sell. Think of a vendor using their hand to offer goods.",
+    "created": "2026-02-03T12:33:51.338Z",
+    "tones": [
+      "饭",
+      "犯"
+    ],
+    "examples": [],
+    "similars": [
+      "反"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml6kyvwqlub7r2jz8",
+    "index": 2691,
+    "symbol": "涡",
+    "isRadical": false,
+    "pinyin": "wō",
+    "meaning": "whirlpool, vortex",
+    "radical": "氵 (water)",
+    "category": "noun",
+    "strokeCount": 11,
+    "isSimplified": true,
+    "traditionalForm": "渦",
+    "notes": "The character '涡' depicts water (氵) forming a whirlpool. Imagine the water swirling around.",
+    "created": "2026-02-03T12:34:16.202Z",
+    "tones": [
+      "窝",
+      "喔",
+      "倭"
+    ],
+    "examples": [],
+    "similars": [
+      "窝"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml6kz5mamntgms2kr",
+    "index": 2692,
+    "symbol": "漸",
+    "isRadical": false,
+    "pinyin": "jiàn",
+    "meaning": "gradually; little by little; to make something happen slowly",
+    "radical": "川 (chuān) - stream, river. This radical often relates to flow or movement.",
+    "category": "adverb, verb",
+    "strokeCount": 13,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '漸' depicts water (氵) flowing down from a mountain (山), suggesting a gradual descent or progression. Think of water slowly making its way down a slope.",
+    "created": "2026-02-03T12:34:28.786Z",
+    "tones": [
+      "見",
+      "建",
+      "件",
+      "荐",
+      "溅"
+    ],
+    "examples": [],
+    "similars": [
+      "漸",
+      "漸"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml6kzgzwebbsxeqa6",
+    "index": 2693,
+    "symbol": "澄",
+    "isRadical": false,
+    "pinyin": "chéng",
+    "meaning": "clear; limpid; settled; calm",
+    "radical": "氵 (water)",
+    "category": "adjective",
+    "strokeCount": 15,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '澄' combines '氵' (water) with '登' (to ascend). Imagine clear water that has settled and become calm, like water that has ascended to a higher, purer state.",
+    "created": "2026-02-03T12:34:43.532Z",
+    "tones": [
+      "成",
+      "城",
+      "程",
+      "诚",
+      "呈"
+    ],
+    "examples": [],
+    "similars": [
+      "腾"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml6kzodbi5xx4fi2y",
+    "index": 2694,
+    "symbol": "腾",
+    "isRadical": false,
+    "pinyin": "téng",
+    "meaning": "to soar; to gallop; to rise; to surge",
+    "radical": "⻎ (yíng) - enclosure, often related to buildings or courtyards",
+    "category": "verb",
+    "strokeCount": 14,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '腾' depicts a horse (马) leaping over a wall (⻎), symbolizing soaring or galloping with great energy.",
+    "created": "2026-02-03T12:34:53.087Z",
+    "tones": [
+      "藤",
+      "誊",
+      "疼"
+    ],
+    "examples": [],
+    "similars": [
+      "腾"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml6kzvo7jtas2sjiq",
+    "index": 2695,
+    "symbol": "藤",
+    "isRadical": false,
+    "pinyin": "téng",
+    "meaning": "vine",
+    "radical": "艸 (grass)",
+    "category": "noun",
+    "strokeCount": 18,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '藤' is composed of the 'grass' radical (艸) on top, signifying its plant-like nature, and the phonetic component '登' (dēng), which sounds similar to 'téng'. Imagine grass climbing up a ladder ('登') to form a vine.",
+    "created": "2026-02-03T12:35:02.551Z",
+    "tones": [
+      "腾",
+      "誊",
+      "藤"
+    ],
+    "examples": [],
+    "similars": [
+      "登"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml6l017xmyvj3h7bz",
+    "index": 2696,
+    "symbol": "誊",
+    "isRadical": false,
+    "pinyin": "téng",
+    "meaning": "to transcribe, to copy out",
+    "radical": "言 (yán) - speech, words",
+    "category": "verb",
+    "strokeCount": 10,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '誊' is composed of '言' (speech) on the left and '滕' (a place name, also sounds like téng) on the right. Imagine copying out words (言) from a document related to the place Teng (滕).",
+    "created": "2026-02-03T12:35:09.741Z",
+    "tones": [
+      "腾",
+      "藤"
+    ],
+    "examples": [],
+    "similars": [
+      "腾",
+      "藤"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml6l0b0mfzf7n1yjl",
+    "index": 2697,
+    "symbol": "澈",
+    "isRadical": false,
+    "pinyin": "chè",
+    "meaning": "clear; limpid; transparent",
+    "radical": "氵 (water)",
+    "category": "adjective",
+    "strokeCount": 14,
+    "isSimplified": true,
+    "traditionalForm": "澈",
+    "notes": "The character '澈' combines the water radical '氵' with the phonetic component '车' (chē, car). Imagine clear water flowing like a car on a road.",
+    "created": "2026-02-03T12:35:22.438Z",
+    "tones": [
+      "车",
+      "撤",
+      "彻"
+    ],
+    "examples": [],
+    "similars": [
+      "彻"
+    ],
+    "edited": true
   }
 ]
