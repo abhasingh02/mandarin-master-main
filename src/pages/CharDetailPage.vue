@@ -218,7 +218,7 @@ function loadCharacter(symbol) {
   const examples = loadWordsCollection()
     .filter((word) => word.symbols?.some((s) => s.char === symbol))
     .map((word) => ({
-      word: word.mandarinWord,
+      word: word.word,
       pinyin: word.pinyin,
       meaning: word.meaning,
     }))

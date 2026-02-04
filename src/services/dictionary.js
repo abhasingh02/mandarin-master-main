@@ -46,6 +46,17 @@ RULES:
   - Identify visually or structurally similar characters only when useful.
   - The number of similar characters MUST depend on availability.
 - Notes: Provide a brief learner-friendly explanation or mnemonic.
+- Sinosphere Equivalents:
+  - Provide equivalents or readings of "${character}" used in other Sinosphere languages when applicable.
+  - Use the following structure exactly:
+    "sinosphereEquivalents": {
+      "japanese": [],
+      "korean": [],
+      "vietnamese": [],
+      "cantonese": []
+    }
+  - Arrays may be empty if no common or standard equivalent exists.
+  - Entries should be concise and learner-friendly (script + reading + meaning where appropriate).
 - Output:
   - Return valid JSON strictly matching the provided schema.
   - Empty arrays are allowed.`
@@ -67,10 +78,24 @@ RULES:
               symbol: { type: 'string' },
               pinyin: { type: 'string' },
               meaning: { type: 'string' },
-              category:{ type: 'string' , description: 'Part of speech, e.g., noun, verb, adjective' },
-              strokeCount: { type: 'number', description: 'The number of strokes in the character' },
-              isSimplified: { type: 'boolean', description: 'Indicates if the character is simplified (true) or traditional (false)' },
-              traditionalForm: { type: ['string', 'null'], description: 'The traditional form of the character if it is simplified; null otherwise' },
+              category: {
+                type: 'string',
+                description: 'Part of speech, e.g., noun, verb, adjective',
+              },
+              strokeCount: {
+                type: 'number',
+                description: 'The number of strokes in the character',
+              },
+              isSimplified: {
+                type: 'boolean',
+                description:
+                  'Indicates if the character is simplified (true) or traditional (false)',
+              },
+              traditionalForm: {
+                type: ['string', 'null'],
+                description:
+                  'The traditional form of the character if it is simplified; null otherwise',
+              },
               radical: {
                 type: 'string',
                 description: 'The radical and its English meaning/significance',

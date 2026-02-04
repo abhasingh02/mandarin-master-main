@@ -25,7 +25,21 @@
     "strokeCount": 1,
     "isSimplified": false,
     "traditionalForm": "一",
-    "category": "Number/Radical"
+    "category": "Number/Radical",
+    "sinosphereEquivalents": {
+      "cantonese": [
+        "yat1"
+      ],
+      "japanese": [
+        "一 (いち, ichi)"
+      ],
+      "korean": [
+        "일 (il)"
+      ],
+      "vietnamese": [
+        "nhất"
+      ]
+    }
   },
   {
     "id": "mk5oy59t86qz2os5n",
@@ -52,7 +66,21 @@
     "strokeCount": 1,
     "isSimplified": false,
     "traditionalForm": "丨",
-    "category": "Radical"
+    "category": "Radical",
+    "sinosphereEquivalents": {
+      "cantonese": [
+        "gun2"
+      ],
+      "japanese": [
+        "丨 (たてぼう, tatebō)"
+      ],
+      "korean": [
+        "장 (jang)"
+      ],
+      "vietnamese": [
+        "cổn"
+      ]
+    }
   },
   {
     "id": "mk5orc9vmnkadgt2i",
@@ -79,7 +107,21 @@
     "strokeCount": 1,
     "isSimplified": false,
     "traditionalForm": "丶",
-    "category": "Radical"
+    "category": "Radical",
+    "sinosphereEquivalents": {
+      "cantonese": [
+        "zhu3"
+      ],
+      "japanese": [
+        "丶 (てん, ten)"
+      ],
+      "korean": [
+        "주 (ju)"
+      ],
+      "vietnamese": [
+        "chủ"
+      ]
+    }
   },
   {
     "id": "mk5oyemy7zvvbhx91",
@@ -107,7 +149,21 @@
     "strokeCount": 1,
     "isSimplified": false,
     "traditionalForm": "丿",
-    "category": "Radical"
+    "category": "Radical",
+    "sinosphereEquivalents": {
+      "cantonese": [
+        "pit3"
+      ],
+      "japanese": [
+        "丿 (の, no)"
+      ],
+      "korean": [
+        "별 (byeol)"
+      ],
+      "vietnamese": [
+        "phiệt"
+      ]
+    }
   },
   {
     "id": "mk5p0471itzpy212o",
@@ -134,7 +190,19 @@
     "strokeCount": 1,
     "isSimplified": false,
     "traditionalForm": "乙",
-    "category": "Radical/Noun"
+    "category": "Radical/Noun",
+    "sinosphereEquivalents": {
+      "cantonese": [],
+      "japanese": [
+        "乙 (おつ, otsu)"
+      ],
+      "korean": [
+        "을 (eul)"
+      ],
+      "vietnamese": [
+        "ất"
+      ]
+    }
   },
   {
     "id": "mk5p9qfmup9gqbjdh",
@@ -162,7 +230,21 @@
       "刂",
       "寸"
     ],
-    "edited": true
+    "edited": true,
+    "sinosphereEquivalents": {
+      "cantonese": [
+        "kyut3"
+      ],
+      "japanese": [
+        "亅 (かぎ, kagi)"
+      ],
+      "korean": [
+        "결 (gyeol)"
+      ],
+      "vietnamese": [
+        "cắt"
+      ]
+    }
   },
   {
     "id": "mkdmfucawxdtna7jo",
@@ -187,7 +269,22 @@
     "strokeCount": 2,
     "isSimplified": false,
     "traditionalForm": "二",
-    "category": "Number/Radical"
+    "category": "Number/Radical",
+    "sinosphereEquivalents": {
+      "cantonese": [
+        "ji6"
+      ],
+      "japanese": [
+        "二 (に, ni)"
+      ],
+      "korean": [
+        "이 (i)"
+      ],
+      "vietnamese": [
+        "nhị",
+        "nhì"
+      ]
+    }
   },
   {
     "id": "mk5po5kn3ebw8auqo",
@@ -215,7 +312,21 @@
     "strokeCount": 2,
     "isSimplified": false,
     "traditionalForm": "亠",
-    "category": "Radical"
+    "category": "Radical",
+    "sinosphereEquivalents": {
+      "cantonese": [
+        "tau4"
+      ],
+      "japanese": [
+        "亠 (なべぶた, nabebuta)"
+      ],
+      "korean": [
+        "두 (du)"
+      ],
+      "vietnamese": [
+        "đầu"
+      ]
+    }
   },
   {
     "id": "ml46kdgwb631j6i9u",
@@ -240,7 +351,21 @@
     "similars": [
       "入"
     ],
-    "edited": true
+    "edited": true,
+    "sinosphereEquivalents": {
+      "cantonese": [
+        "yan4"
+      ],
+      "japanese": [
+        "人 (ひと, hito)"
+      ],
+      "korean": [
+        "인 (in)"
+      ],
+      "vietnamese": [
+        "nhân"
+      ]
+    }
   },
   {
     "id": "mkdmi9esidz5qy6hg",
@@ -264,7 +389,21 @@
     "strokeCount": 2,
     "isSimplified": false,
     "traditionalForm": "儿",
-    "category": "Noun/Radical"
+    "category": "Noun/Radical",
+    "sinosphereEquivalents": {
+      "cantonese": [
+        "yi4"
+      ],
+      "japanese": [
+        "儿 (じん, jin)"
+      ],
+      "korean": [
+        "아 (a)"
+      ],
+      "vietnamese": [
+        "nhi"
+      ]
+    }
   },
   {
     "id": "mk5pl60obrvrej4fi",
@@ -291,7 +430,21 @@
     "strokeCount": 2,
     "isSimplified": false,
     "traditionalForm": "入",
-    "category": "Verb/Radical"
+    "category": "Verb/Radical",
+    "sinosphereEquivalents": {
+      "cantonese": [
+        "jap6"
+      ],
+      "japanese": [
+        "入 (はい, hai)"
+      ],
+      "korean": [
+        "입 (ip)"
+      ],
+      "vietnamese": [
+        "nhập"
+      ]
+    }
   },
   {
     "id": "mkdmgtj8wh2sflpoe",
@@ -316,7 +469,21 @@
     "strokeCount": 2,
     "isSimplified": false,
     "traditionalForm": "八",
-    "category": "Number/Radical"
+    "category": "Number/Radical",
+    "sinosphereEquivalents": {
+      "cantonese": [
+        "baat3"
+      ],
+      "japanese": [
+        "八 (はち, hachi)"
+      ],
+      "korean": [
+        "팔 (pal)"
+      ],
+      "vietnamese": [
+        "bát"
+      ]
+    }
   },
   {
     "id": "mk5pozhrd04jt6f0v",
@@ -343,7 +510,21 @@
     "strokeCount": 2,
     "isSimplified": false,
     "traditionalForm": "冂",
-    "category": "Radical"
+    "category": "Radical",
+    "sinosphereEquivalents": {
+      "cantonese": [
+        "gung1"
+      ],
+      "japanese": [
+        "冂 (けいがまえ, keigamae)"
+      ],
+      "korean": [
+        "경 (gyeong)"
+      ],
+      "vietnamese": [
+        "quynh"
+      ]
+    }
   },
   {
     "id": "mk2pasgutco2pj718",
@@ -370,7 +551,21 @@
     "strokeCount": 2,
     "isSimplified": false,
     "traditionalForm": "冖",
-    "category": "Radical"
+    "category": "Radical",
+    "sinosphereEquivalents": {
+      "cantonese": [
+        "mik6"
+      ],
+      "japanese": [
+        "冖 (わかんむり, wakanmuri)"
+      ],
+      "korean": [
+        "멱 (myeok)"
+      ],
+      "vietnamese": [
+        "mịch"
+      ]
+    }
   },
   {
     "id": "mkdmiwzfd32e54amu",
@@ -396,7 +591,21 @@
     "strokeCount": 2,
     "isSimplified": false,
     "traditionalForm": "冫",
-    "category": "Radical"
+    "category": "Radical",
+    "sinosphereEquivalents": {
+      "cantonese": [
+        "bing1"
+      ],
+      "japanese": [
+        "冫 (にすい, nisui)"
+      ],
+      "korean": [
+        "빙 (bing)"
+      ],
+      "vietnamese": [
+        "băng"
+      ]
+    }
   },
   {
     "id": "mk5pooorx47u0v6h4",
@@ -420,7 +629,21 @@
     "strokeCount": 2,
     "isSimplified": true,
     "traditionalForm": "幾",
-    "category": "Noun/Adjective/Radical"
+    "category": "Noun/Adjective/Radical",
+    "sinosphereEquivalents": {
+      "cantonese": [
+        "gei2"
+      ],
+      "japanese": [
+        "几 (いくつ, ikutsu)"
+      ],
+      "korean": [
+        "기 (gi)"
+      ],
+      "vietnamese": [
+        "kỷ"
+      ]
+    }
   },
   {
     "id": "mkdmjt7p8d0b66bil",
@@ -447,7 +670,21 @@
     "strokeCount": 2,
     "isSimplified": false,
     "traditionalForm": "凵",
-    "category": "Radical"
+    "category": "Radical",
+    "sinosphereEquivalents": {
+      "cantonese": [
+        "haam3"
+      ],
+      "japanese": [
+        "凵 (うけばこ, ukebako)"
+      ],
+      "korean": [
+        "함 (ham)"
+      ],
+      "vietnamese": [
+        "khảm"
+      ]
+    }
   },
   {
     "id": "mkdml50ixmq2gggei",
@@ -478,7 +715,21 @@
     "strokeCount": 2,
     "isSimplified": false,
     "traditionalForm": "刀",
-    "category": "Noun/Radical"
+    "category": "Noun/Radical",
+    "sinosphereEquivalents": {
+      "cantonese": [
+        "dou1"
+      ],
+      "japanese": [
+        "刀 (かたな, katana)"
+      ],
+      "korean": [
+        "도 (do)"
+      ],
+      "vietnamese": [
+        "đao"
+      ]
+    }
   },
   {
     "id": "mk5ox99oj9m2em3zq",
@@ -505,7 +756,21 @@
     "strokeCount": 2,
     "isSimplified": false,
     "traditionalForm": "力",
-    "category": "Noun/Radical"
+    "category": "Noun/Radical",
+    "sinosphereEquivalents": {
+      "cantonese": [
+        "lik6"
+      ],
+      "japanese": [
+        "力 (ちから, chikara)"
+      ],
+      "korean": [
+        "력/역 (ryeok/yeok)"
+      ],
+      "vietnamese": [
+        "lực"
+      ]
+    }
   },
   {
     "id": "mkdmlmqzkfrejbxtr",
@@ -530,7 +795,21 @@
     "strokeCount": 2,
     "isSimplified": false,
     "traditionalForm": "勹",
-    "category": "Radical/Verb"
+    "category": "Radical/Verb",
+    "sinosphereEquivalents": {
+      "cantonese": [
+        "baau1"
+      ],
+      "japanese": [
+        "勹 (つつみがまえ, tsutsumigamae)"
+      ],
+      "korean": [
+        "포 (po)"
+      ],
+      "vietnamese": [
+        "bao"
+      ]
+    }
   },
   {
     "id": "mkdmscpw6a4bzx9m0",
@@ -556,7 +835,21 @@
     "strokeCount": 2,
     "isSimplified": false,
     "traditionalForm": "匕",
-    "category": "Radical/Noun"
+    "category": "Radical/Noun",
+    "sinosphereEquivalents": {
+      "cantonese": [
+        "bei2"
+      ],
+      "japanese": [
+        "匕 (さじ, saji)"
+      ],
+      "korean": [
+        "비 (bi)"
+      ],
+      "vietnamese": [
+        "tỷ"
+      ]
+    }
   },
   {
     "id": "mkdmsoyfssmsvqutu",
@@ -585,7 +878,21 @@
     "strokeCount": 2,
     "isSimplified": false,
     "traditionalForm": "匚",
-    "category": "Radical"
+    "category": "Radical",
+    "sinosphereEquivalents": {
+      "cantonese": [
+        "fong1"
+      ],
+      "japanese": [
+        "匚 (はこがまえ, hakogamae)"
+      ],
+      "korean": [
+        "방 (bang)"
+      ],
+      "vietnamese": [
+        "phương"
+      ]
+    }
   },
   {
     "id": "mkdmw6rshzpc3aujs",
@@ -610,7 +917,21 @@
     "strokeCount": 2,
     "isSimplified": false,
     "traditionalForm": "匸",
-    "category": "Radical"
+    "category": "Radical",
+    "sinosphereEquivalents": {
+      "cantonese": [
+        "hai2"
+      ],
+      "japanese": [
+        "匸 (かくしがまえ, kakushigamae)"
+      ],
+      "korean": [
+        "혜 (hye)"
+      ],
+      "vietnamese": [
+        "hệ"
+      ]
+    }
   },
   {
     "id": "mkdmwfdgr7iqhctph",
@@ -640,7 +961,21 @@
     "strokeCount": 2,
     "isSimplified": false,
     "traditionalForm": "十",
-    "category": "Number/Radical"
+    "category": "Number/Radical",
+    "sinosphereEquivalents": {
+      "cantonese": [
+        "sap6"
+      ],
+      "japanese": [
+        "十 (じゅう, jū)"
+      ],
+      "korean": [
+        "십 (sip)"
+      ],
+      "vietnamese": [
+        "thập"
+      ]
+    }
   },
   {
     "id": "mkdmwna40375f9mw2",
@@ -666,7 +1001,21 @@
     "strokeCount": 2,
     "isSimplified": false,
     "traditionalForm": "卜",
-    "category": "Verb/Radical"
+    "category": "Verb/Radical",
+    "sinosphereEquivalents": {
+      "cantonese": [
+        "buk1"
+      ],
+      "japanese": [
+        "卜 (ぼく, boku)"
+      ],
+      "korean": [
+        "복 (bok)"
+      ],
+      "vietnamese": [
+        "bốc"
+      ]
+    }
   },
   {
     "id": "mkdmwxz5j9s6s1vph",
@@ -693,7 +1042,21 @@
     "strokeCount": 2,
     "isSimplified": false,
     "traditionalForm": "卩",
-    "category": "Radical"
+    "category": "Radical",
+    "sinosphereEquivalents": {
+      "cantonese": [
+        "zit3"
+      ],
+      "japanese": [
+        "卩 (ふしづくり, fushizukuri)"
+      ],
+      "korean": [
+        "절 (jeol)"
+      ],
+      "vietnamese": [
+        "tiết"
+      ]
+    }
   },
   {
     "id": "mkdmz3z46ectuhb8z",
@@ -719,7 +1082,21 @@
     "strokeCount": 2,
     "isSimplified": false,
     "traditionalForm": "厂",
-    "category": "Noun/Radical"
+    "category": "Noun/Radical",
+    "sinosphereEquivalents": {
+      "cantonese": [
+        "cong2"
+      ],
+      "japanese": [
+        "厂 (がんだれ, gandare)"
+      ],
+      "korean": [
+        "창 (chang)"
+      ],
+      "vietnamese": [
+        "xưởng"
+      ]
+    }
   },
   {
     "id": "mkdn1lt0foeokj53h",
@@ -744,7 +1121,21 @@
     "strokeCount": 2,
     "isSimplified": false,
     "traditionalForm": "厶",
-    "category": "Radical"
+    "category": "Radical",
+    "sinosphereEquivalents": {
+      "cantonese": [
+        "si1"
+      ],
+      "japanese": [
+        "厶 (む, mu)"
+      ],
+      "korean": [
+        "사 (sa)"
+      ],
+      "vietnamese": [
+        "tư"
+      ]
+    }
   },
   {
     "id": "mk2o753yyf8ufyej2",
@@ -771,7 +1162,21 @@
     "strokeCount": 2,
     "isSimplified": false,
     "traditionalForm": "又",
-    "category": "Adverb/Radical"
+    "category": "Adverb/Radical",
+    "sinosphereEquivalents": {
+      "cantonese": [
+        "jau6"
+      ],
+      "japanese": [
+        "又 (また, mata)"
+      ],
+      "korean": [
+        "우 (u)"
+      ],
+      "vietnamese": [
+        "hựu"
+      ]
+    }
   },
   {
     "id": "mk5o3ulyi2ilfrfem",
@@ -799,7 +1204,21 @@
     "strokeCount": 3,
     "isSimplified": false,
     "traditionalForm": "口",
-    "category": "Noun/Radical"
+    "category": "Noun/Radical",
+    "sinosphereEquivalents": {
+      "cantonese": [
+        "hau2"
+      ],
+      "japanese": [
+        "口 (くち, kuchi)"
+      ],
+      "korean": [
+        "구 (gu)"
+      ],
+      "vietnamese": [
+        "khẩu"
+      ]
+    }
   },
   {
     "id": "mkdn3kdm9s4epoc35",
@@ -825,7 +1244,21 @@
     "strokeCount": 3,
     "isSimplified": false,
     "traditionalForm": "囗",
-    "category": "Radical"
+    "category": "Radical",
+    "sinosphereEquivalents": {
+      "cantonese": [
+        "wai4"
+      ],
+      "japanese": [
+        "囗 (くにがまえ, kunigamae)"
+      ],
+      "korean": [
+        "위 (wi)"
+      ],
+      "vietnamese": [
+        "vi"
+      ]
+    }
   },
   {
     "id": "mkdn5b2065ofmv18a",
@@ -851,7 +1284,21 @@
     "strokeCount": 3,
     "isSimplified": false,
     "traditionalForm": "土",
-    "category": "Noun/Radical"
+    "category": "Noun/Radical",
+    "sinosphereEquivalents": {
+      "cantonese": [
+        "tou2"
+      ],
+      "japanese": [
+        "土 (つち, tsuchi)"
+      ],
+      "korean": [
+        "토 (to)"
+      ],
+      "vietnamese": [
+        "thổ"
+      ]
+    }
   },
   {
     "id": "mkdn5rdoobh01yy9q",
@@ -880,7 +1327,21 @@
     "strokeCount": 3,
     "isSimplified": false,
     "traditionalForm": "士",
-    "category": "Noun/Radical"
+    "category": "Noun/Radical",
+    "sinosphereEquivalents": {
+      "cantonese": [
+        "si6"
+      ],
+      "japanese": [
+        "士 (さむらい, samurai)"
+      ],
+      "korean": [
+        "사 (sa)"
+      ],
+      "vietnamese": [
+        "sĩ"
+      ]
+    }
   },
   {
     "id": "mkdn686lzwhay6wec",
@@ -915,7 +1376,21 @@
     "strokeCount": 3,
     "isSimplified": false,
     "traditionalForm": "夂",
-    "category": "Radical"
+    "category": "Radical",
+    "sinosphereEquivalents": {
+      "cantonese": [
+        "zi1"
+      ],
+      "japanese": [
+        "夂 (ふゆがしら, fuyugashira)"
+      ],
+      "korean": [
+        "지 (ji)"
+      ],
+      "vietnamese": [
+        "chỉ"
+      ]
+    }
   },
   {
     "id": "mkdni1pizgkc6ze38",
@@ -941,7 +1416,21 @@
     "strokeCount": 3,
     "isSimplified": false,
     "traditionalForm": "夊",
-    "category": "Radical"
+    "category": "Radical",
+    "sinosphereEquivalents": {
+      "cantonese": [
+        "seoi1"
+      ],
+      "japanese": [
+        "夊 (すいにょう, suinyou)"
+      ],
+      "korean": [
+        "수 (su)"
+      ],
+      "vietnamese": [
+        "tuy"
+      ]
+    }
   },
   {
     "id": "mkdnjco7tbph43fmv",
@@ -968,7 +1457,21 @@
     "strokeCount": 3,
     "isSimplified": false,
     "traditionalForm": "夕",
-    "category": "Noun/Radical"
+    "category": "Noun/Radical",
+    "sinosphereEquivalents": {
+      "cantonese": [
+        "zik6"
+      ],
+      "japanese": [
+        "夕 (ゆう, yū)"
+      ],
+      "korean": [
+        "야 (ya)"
+      ],
+      "vietnamese": [
+        "xứ"
+      ]
+    }
   },
   {
     "id": "mk5mob5rtqrzjroix",
@@ -996,7 +1499,21 @@
     "strokeCount": 3,
     "isSimplified": false,
     "traditionalForm": "大",
-    "category": "Adjective/Radical"
+    "category": "Adjective/Radical",
+    "sinosphereEquivalents": {
+      "cantonese": [
+        "daai6"
+      ],
+      "japanese": [
+        "大 (おお, ō)"
+      ],
+      "korean": [
+        "대 (dae)"
+      ],
+      "vietnamese": [
+        "đại"
+      ]
+    }
   },
   {
     "id": "mk5oc2o34d62xvyih",
@@ -1023,7 +1540,21 @@
     "strokeCount": 3,
     "isSimplified": false,
     "traditionalForm": "女",
-    "category": "Noun/Radical"
+    "category": "Noun/Radical",
+    "sinosphereEquivalents": {
+      "cantonese": [
+        "neoi5"
+      ],
+      "japanese": [
+        "女 (おんな, onna)"
+      ],
+      "korean": [
+        "녀/여 (nyeo/yeo)"
+      ],
+      "vietnamese": [
+        "nữ"
+      ]
+    }
   },
   {
     "id": "mkdnkozbjzbo5odle",
@@ -1047,7 +1578,21 @@
     "strokeCount": 3,
     "isSimplified": false,
     "traditionalForm": "子",
-    "category": "Noun/Radical"
+    "category": "Noun/Radical",
+    "sinosphereEquivalents": {
+      "cantonese": [
+        "zi2"
+      ],
+      "japanese": [
+        "子 (こ, ko)"
+      ],
+      "korean": [
+        "자 (ja)"
+      ],
+      "vietnamese": [
+        "tử"
+      ]
+    }
   },
   {
     "id": "mk5ojmetd88iveofh",
@@ -1073,7 +1618,21 @@
     "strokeCount": 3,
     "isSimplified": false,
     "traditionalForm": "宀",
-    "category": "Radical"
+    "category": "Radical",
+    "sinosphereEquivalents": {
+      "cantonese": [
+        "min4"
+      ],
+      "japanese": [
+        "宀 (うかんむり, ukanmuri)"
+      ],
+      "korean": [
+        "면 (myeon)"
+      ],
+      "vietnamese": [
+        "miên"
+      ]
+    }
   },
   {
     "id": "mk5p68wavyfkoythl",
@@ -1101,7 +1660,21 @@
     "strokeCount": 3,
     "isSimplified": false,
     "traditionalForm": "寸",
-    "category": "Noun/Radical"
+    "category": "Noun/Radical",
+    "sinosphereEquivalents": {
+      "cantonese": [
+        "cyun3"
+      ],
+      "japanese": [
+        "寸 (すん, sun)"
+      ],
+      "korean": [
+        "촌 (chon)"
+      ],
+      "vietnamese": [
+        "thốn"
+      ]
+    }
   },
   {
     "id": "mk2pg08qdt3k3c2jq",
@@ -1128,7 +1701,21 @@
     "strokeCount": 3,
     "isSimplified": false,
     "traditionalForm": "小",
-    "category": "Adjective/Radical"
+    "category": "Adjective/Radical",
+    "sinosphereEquivalents": {
+      "cantonese": [
+        "siu2"
+      ],
+      "japanese": [
+        "小 (ちいさい, chiisai)"
+      ],
+      "korean": [
+        "소 (so)"
+      ],
+      "vietnamese": [
+        "tiểu"
+      ]
+    }
   },
   {
     "id": "mkdnlc6va6qp3h7aq",
@@ -1159,7 +1746,21 @@
     "strokeCount": 3,
     "isSimplified": false,
     "traditionalForm": "尢",
-    "category": "Radical"
+    "category": "Radical",
+    "sinosphereEquivalents": {
+      "cantonese": [
+        "jung4"
+      ],
+      "japanese": [
+        "尢 (まげあし, mageashi)"
+      ],
+      "korean": [
+        "우 (u)"
+      ],
+      "vietnamese": [
+        "uông"
+      ]
+    }
   },
   {
     "id": "mkdnn8vz3x5zx4piz",
@@ -1187,7 +1788,21 @@
     "strokeCount": 3,
     "isSimplified": false,
     "traditionalForm": "尸",
-    "category": "Noun/Radical"
+    "category": "Noun/Radical",
+    "sinosphereEquivalents": {
+      "cantonese": [
+        "si1"
+      ],
+      "japanese": [
+        "尸 (しかばね, shikabane)"
+      ],
+      "korean": [
+        "시 (si)"
+      ],
+      "vietnamese": [
+        "thi"
+      ]
+    }
   },
   {
     "id": "mkdnnsz1po2yxpvv5",
@@ -1212,7 +1827,21 @@
     "strokeCount": 3,
     "isSimplified": false,
     "traditionalForm": "屮",
-    "category": "Radical"
+    "category": "Radical",
+    "sinosphereEquivalents": {
+      "cantonese": [
+        "cit3"
+      ],
+      "japanese": [
+        "屮 (てつ, tetsu)"
+      ],
+      "korean": [
+        "철 (cheol)"
+      ],
+      "vietnamese": [
+        "triệt"
+      ]
+    }
   },
   {
     "id": "mk2p5guswwxniwax3",
@@ -1239,7 +1868,21 @@
     "strokeCount": 3,
     "isSimplified": false,
     "traditionalForm": "山",
-    "category": "Noun/Radical"
+    "category": "Noun/Radical",
+    "sinosphereEquivalents": {
+      "cantonese": [
+        "saan1"
+      ],
+      "japanese": [
+        "山 (やま, yama)"
+      ],
+      "korean": [
+        "산 (san)"
+      ],
+      "vietnamese": [
+        "sơn"
+      ]
+    }
   },
   {
     "id": "mkdno81xevrbhjzw6",
@@ -1265,7 +1908,21 @@
     "strokeCount": 3,
     "isSimplified": false,
     "traditionalForm": "巛",
-    "category": "Radical"
+    "category": "Radical",
+    "sinosphereEquivalents": {
+      "cantonese": [
+        "cyun1"
+      ],
+      "japanese": [
+        "巛 (かわ, kawa)"
+      ],
+      "korean": [
+        "천 (cheon)"
+      ],
+      "vietnamese": [
+        "xuyên"
+      ]
+    }
   },
   {
     "id": "mkdnoi87ivkn0rsds",
@@ -1293,7 +1950,21 @@
     "strokeCount": 3,
     "isSimplified": false,
     "traditionalForm": "工",
-    "category": "Noun/Radical"
+    "category": "Noun/Radical",
+    "sinosphereEquivalents": {
+      "cantonese": [
+        "gung1"
+      ],
+      "japanese": [
+        "工 (こう, kō)"
+      ],
+      "korean": [
+        "공 (gong)"
+      ],
+      "vietnamese": [
+        "công"
+      ]
+    }
   },
   {
     "id": "mkdnosmesj4xmh5he",
@@ -1319,7 +1990,21 @@
     "strokeCount": 3,
     "isSimplified": false,
     "traditionalForm": "己",
-    "category": "Pronoun/Radical"
+    "category": "Pronoun/Radical",
+    "sinosphereEquivalents": {
+      "cantonese": [
+        "gei2"
+      ],
+      "japanese": [
+        "己 (おのれ, onore)"
+      ],
+      "korean": [
+        "기 (gi)"
+      ],
+      "vietnamese": [
+        "kỷ"
+      ]
+    }
   },
   {
     "id": "mk2ol6mtdq4x2w512",
@@ -1347,7 +2032,21 @@
     "isSimplified": false,
     "traditionalForm": "巾",
     "category": "Noun/Radical",
-    "isRadical": true
+    "isRadical": true,
+    "sinosphereEquivalents": {
+      "cantonese": [
+        "gan1"
+      ],
+      "japanese": [
+        "巾 (はば, haba)"
+      ],
+      "korean": [
+        "건 (geon)"
+      ],
+      "vietnamese": [
+        "cân"
+      ]
+    }
   },
   {
     "id": "mkdnpro0k2pj5mhda",
@@ -1377,7 +2076,21 @@
     "strokeCount": 3,
     "isSimplified": false,
     "traditionalForm": "干",
-    "category": "Verb/Adjective/Radical"
+    "category": "Verb/Adjective/Radical",
+    "sinosphereEquivalents": {
+      "cantonese": [
+        "gon1"
+      ],
+      "japanese": [
+        "干 (かん, kan)"
+      ],
+      "korean": [
+        "간 (gan)"
+      ],
+      "vietnamese": [
+        "can"
+      ]
+    }
   },
   {
     "id": "mk5npbtfqyvk554kq",
@@ -1404,7 +2117,21 @@
     "strokeCount": 3,
     "isSimplified": false,
     "traditionalForm": "幺",
-    "category": "Radical"
+    "category": "Radical",
+    "sinosphereEquivalents": {
+      "cantonese": [
+        "jiu1"
+      ],
+      "japanese": [
+        "幺 (よう, yō)"
+      ],
+      "korean": [
+        "요 (yo)"
+      ],
+      "vietnamese": [
+        "diêu"
+      ]
+    }
   },
   {
     "id": "mkdnqsoqpcyqmihre",
@@ -1429,7 +2156,21 @@
     "strokeCount": 3,
     "isSimplified": false,
     "traditionalForm": "广",
-    "category": "Noun/Radical"
+    "category": "Noun/Radical",
+    "sinosphereEquivalents": {
+      "cantonese": [
+        "gwong2"
+      ],
+      "japanese": [
+        "广 (まだれ, madare)"
+      ],
+      "korean": [
+        "광 (gwang)"
+      ],
+      "vietnamese": [
+        "quảng"
+      ]
+    }
   },
   {
     "id": "mkdnr6e7ecoo5ihu8",
@@ -1484,7 +2225,21 @@
     "strokeCount": 3,
     "isSimplified": false,
     "traditionalForm": "廾",
-    "category": "Radical"
+    "category": "Radical",
+    "sinosphereEquivalents": {
+      "cantonese": [
+        "gung2"
+      ],
+      "japanese": [
+        "廾 (きょう, kyō)"
+      ],
+      "korean": [
+        "공 (gong)"
+      ],
+      "vietnamese": [
+        "cung"
+      ]
+    }
   },
   {
     "id": "mkdns2fm72mmaf60c",
@@ -45580,7 +46335,21 @@
     "strokeCount": 8,
     "isSimplified": false,
     "traditionalForm": "忌",
-    "category": "verb"
+    "category": "verb",
+    "sinosphereEquivalents": {
+      "japanese": [
+        "忌 (き)"
+      ],
+      "korean": [
+        "기 (忌)"
+      ],
+      "vietnamese": [
+        "Kị (忌)"
+      ],
+      "cantonese": [
+        "gei3 (忌)"
+      ]
+    }
   },
   {
     "id": "mkxwpq63uxqwi9zf9",
@@ -45606,7 +46375,15 @@
     "strokeCount": 8,
     "isSimplified": false,
     "traditionalForm": "忍",
-    "category": "verb"
+    "category": "verb",
+    "sinosphereEquivalents": {
+      "japanese": [],
+      "korean": [],
+      "vietnamese": [],
+      "cantonese": [
+        "jan2"
+      ]
+    }
   },
   {
     "id": "mkxwpxkpc07oq428p",
@@ -45632,7 +46409,15 @@
     "strokeCount": 8,
     "isSimplified": false,
     "traditionalForm": "忙",
-    "category": "verb"
+    "category": "verb",
+    "sinosphereEquivalents": {
+      "japanese": [],
+      "korean": [],
+      "vietnamese": [],
+      "cantonese": [
+        "mong4"
+      ]
+    }
   },
   {
     "id": "mkxwq2vedjznpahow",
@@ -45660,7 +46445,13 @@
     "strokeCount": 8,
     "isSimplified": false,
     "traditionalForm": "忝",
-    "category": "verb"
+    "category": "verb",
+    "sinosphereEquivalents": {
+      "japanese": [],
+      "korean": [],
+      "vietnamese": [],
+      "cantonese": []
+    }
   },
   {
     "id": "mkxwq8pr0ncyy9qsu",
@@ -45685,7 +46476,15 @@
     "strokeCount": 8,
     "isSimplified": false,
     "traditionalForm": "忧",
-    "category": "verb"
+    "category": "verb",
+    "sinosphereEquivalents": {
+      "japanese": [],
+      "korean": [],
+      "vietnamese": [],
+      "cantonese": [
+        "jau1"
+      ]
+    }
   },
   {
     "id": "mkxwqeg2yyj6jrmxt",
@@ -45710,7 +46509,21 @@
     "strokeCount": 8,
     "isSimplified": false,
     "traditionalForm": "忽",
-    "category": "verb"
+    "category": "verb",
+    "sinosphereEquivalents": {
+      "japanese": [
+        "忽 (こつ)"
+      ],
+      "korean": [
+        "홀 (忽)"
+      ],
+      "vietnamese": [
+        "Hốt (忽)"
+      ],
+      "cantonese": [
+        "fat1 (忽)"
+      ]
+    }
   },
   {
     "id": "mkxwqjkww7kbzaoyy",
@@ -45735,7 +46548,21 @@
     "strokeCount": 8,
     "isSimplified": false,
     "traditionalForm": "怀",
-    "category": "verb"
+    "category": "verb",
+    "sinosphereEquivalents": {
+      "japanese": [
+        "懐 (かい)"
+      ],
+      "korean": [
+        "회 (懷)"
+      ],
+      "vietnamese": [
+        "Hoài (懷)"
+      ],
+      "cantonese": [
+        "waai4 (懷)"
+      ]
+    }
   },
   {
     "id": "mkxwqrtl7r1wxw7ky",
@@ -45761,7 +46588,15 @@
     "strokeCount": 8,
     "isSimplified": false,
     "traditionalForm": "怕",
-    "category": "verb"
+    "category": "verb",
+    "sinosphereEquivalents": {
+      "japanese": [],
+      "korean": [],
+      "vietnamese": [],
+      "cantonese": [
+        "pa3"
+      ]
+    }
   },
   {
     "id": "mkxwqxmxsuycrzcu3",
@@ -45787,7 +46622,21 @@
     "strokeCount": 8,
     "isSimplified": false,
     "traditionalForm": "思",
-    "category": "verb"
+    "category": "verb",
+    "sinosphereEquivalents": {
+      "japanese": [
+        "思 (し)"
+      ],
+      "korean": [
+        "사 (思)"
+      ],
+      "vietnamese": [
+        "Tư (思)"
+      ],
+      "cantonese": [
+        "si1 (思)"
+      ]
+    }
   },
   {
     "id": "mkxwr42kklvt6hdoi",
@@ -45813,7 +46662,21 @@
     "strokeCount": 8,
     "isSimplified": false,
     "traditionalForm": "怡",
-    "category": "verb"
+    "category": "verb",
+    "sinosphereEquivalents": {
+      "japanese": [
+        "怡 (い)"
+      ],
+      "korean": [
+        "이 (怡)"
+      ],
+      "vietnamese": [
+        "Nhu (怡)"
+      ],
+      "cantonese": [
+        "yi4 (怡)"
+      ]
+    }
   },
   {
     "id": "mkxwr9kfqpmffrwfo",
@@ -53390,7 +54253,17 @@
       "每",
       "母"
     ],
-    "edited": true
+    "edited": true,
+    "sinosphereEquivalents": {
+      "cantonese": [],
+      "japanese": [
+        "晦(かい)"
+      ],
+      "korean": [
+        "회(晦)"
+      ],
+      "vietnamese": []
+    }
   },
   {
     "id": "ml0rxow4x6vst0lv3",
@@ -53415,7 +54288,17 @@
     "similars": [
       "辰"
     ],
-    "edited": true
+    "edited": true,
+    "sinosphereEquivalents": {
+      "cantonese": [],
+      "japanese": [
+        "晨(しん)"
+      ],
+      "korean": [
+        "신(晨)"
+      ],
+      "vietnamese": []
+    }
   },
   {
     "id": "ml0rxtyz0egvwyh83",
@@ -53440,7 +54323,17 @@
     "similars": [
       "请"
     ],
-    "edited": true
+    "edited": true,
+    "sinosphereEquivalents": {
+      "cantonese": [],
+      "japanese": [
+        "晴(せい)"
+      ],
+      "korean": [
+        "청(晴)"
+      ],
+      "vietnamese": []
+    }
   },
   {
     "id": "ml0rxymmapslgs23m",
@@ -53464,7 +54357,17 @@
     "similars": [
       "斩"
     ],
-    "edited": true
+    "edited": true,
+    "sinosphereEquivalents": {
+      "cantonese": [],
+      "japanese": [
+        "暫(ざん)"
+      ],
+      "korean": [
+        "잠(暫)"
+      ],
+      "vietnamese": []
+    }
   },
   {
     "id": "ml0ry3v7dm4i6omwf",
@@ -69609,7 +70512,14 @@
     "similars": [
       "委"
     ],
-    "edited": true
+    "edited": true,
+    "sinosphereEquivalents": {
+      "Korean": "애 (ae)",
+      "Japanese": "あい (ai)",
+      "Vietnamese": "ái",
+      "Classical Chinese": "矮 (ǎi)",
+      "cantonese": "ai3"
+    }
   },
   {
     "id": "ml6ju9yekjoe860tr",
@@ -74877,5 +75787,1290 @@
       "真"
     ],
     "edited": true
+  },
+  {
+    "id": "ml8296g75m21x9lyo",
+    "index": 2860,
+    "symbol": "燎",
+    "isRadical": false,
+    "pinyin": "liáo",
+    "meaning": "to burn; to set fire to; to ignite",
+    "radical": "火 (huǒ) - fire",
+    "category": "verb",
+    "strokeCount": 10,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts flames (the top part) spreading from a fire (the bottom part). Think of 'flames' spreading 'around' a fire.",
+    "created": "2026-02-04T13:25:56.071Z",
+    "tones": [
+      "撩",
+      "僚",
+      "寥"
+    ],
+    "examples": [],
+    "similars": [
+      "焦"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml829fpfp4fqz2slm",
+    "index": 2861,
+    "symbol": "寥",
+    "isRadical": false,
+    "pinyin": "liáo",
+    "meaning": "few, sparse, lonely",
+    "radical": "阝 (mound, hill)",
+    "category": "adjective",
+    "strokeCount": 14,
+    "isSimplified": true,
+    "traditionalForm": "寥",
+    "notes": "The character '寥' depicts a small enclosure (represented by the '门' radical, though it's part of the '阝' radical here) with few things inside, suggesting 'few' or 'sparse'. The '刀' (knife) radical on top can be seen as cutting down or reducing, further emphasizing scarcity.",
+    "created": "2026-02-04T13:26:08.067Z",
+    "tones": [
+      "聊",
+      "辽",
+      "撩"
+    ],
+    "examples": [],
+    "similars": [
+      "僚"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml829wud7cba5wtj9",
+    "index": 2862,
+    "symbol": "辽",
+    "isRadical": false,
+    "pinyin": "liáo",
+    "meaning": "vast; distant; remote",
+    "radical": "辶 (chuò) - walk, move",
+    "category": "adjective",
+    "strokeCount": 3,
+    "isSimplified": true,
+    "traditionalForm": "遼",
+    "notes": "The character '辽' (liáo) depicts a person walking within a boundary, suggesting a sense of distance or vastness. Think of someone walking a long way to a distant land.",
+    "created": "2026-02-04T13:26:30.277Z",
+    "tones": [
+      "聊",
+      "僚",
+      "燎"
+    ],
+    "examples": [],
+    "similars": [
+      "达"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml82ac97wyb0x8xou",
+    "index": 2863,
+    "symbol": "嵌",
+    "isRadical": false,
+    "pinyin": "qiàn",
+    "meaning": "to embed, to set (a jewel), to insert",
+    "radical": "山 (shān) - mountain",
+    "category": "verb",
+    "strokeCount": 11,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '嵌' depicts a mountain (山) with something hidden or set within it, suggesting the idea of embedding or setting something deep inside.",
+    "created": "2026-02-04T13:26:50.251Z",
+    "tones": [
+      "欠",
+      "浅"
+    ],
+    "examples": [],
+    "similars": [
+      "歉"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml82ap1cgxc0mrimv",
+    "index": 2864,
+    "symbol": "幀",
+    "isRadical": false,
+    "pinyin": "zhēng",
+    "meaning": "frame; scroll; classifier for paintings/pictures",
+    "radical": "巾 (jīn) - cloth, towel",
+    "category": "noun",
+    "strokeCount": 10,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character 幀 depicts cloth (巾) being used to frame something, like a picture or scroll. Think of a 'frame' made of 'cloth'.",
+    "created": "2026-02-04T13:27:06.816Z",
+    "tones": [
+      "蒸",
+      "征",
+      "掙",
+      "箏"
+    ],
+    "examples": [],
+    "similars": [
+      "稱",
+      "責"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml82bdyxbk7qbvudc",
+    "index": 2865,
+    "symbol": "掙",
+    "isRadical": false,
+    "pinyin": "zhēng",
+    "meaning": "to earn, to strive, to struggle",
+    "radical": "扌 (hand)",
+    "category": "verb",
+    "strokeCount": 14,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts a hand (扌) struggling or working hard to earn something. Think of a hand actively 'earning' or 'striving'.",
+    "created": "2026-02-04T13:27:39.129Z",
+    "tones": [
+      "爭",
+      "蒸",
+      "徵"
+    ],
+    "examples": [],
+    "similars": [
+      "爭"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml82bkh4luucuc94c",
+    "index": 2866,
+    "symbol": "蒸",
+    "isRadical": false,
+    "pinyin": "zhēng",
+    "meaning": "to steam; to evaporate",
+    "radical": "⺮ (bamboo), signifying items made of bamboo or related to plants",
+    "category": "verb",
+    "strokeCount": 13,
+    "isSimplified": true,
+    "traditionalForm": "蒸",
+    "notes": "The character '蒸' visually combines '⺮' (bamboo) on top, representing steam rising from something, and '烝' below, which originally depicted steam rising from a fire. Together, they evoke the image of steaming food.",
+    "created": "2026-02-04T13:27:47.560Z",
+    "tones": [
+      "蒸",
+      "挣",
+      "征",
+      "狰"
+    ],
+    "examples": [],
+    "similars": [
+      "春",
+      "泰"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml82brb4xsnwetkhp",
+    "index": 2867,
+    "symbol": "狰",
+    "isRadical": false,
+    "pinyin": "zhēng",
+    "meaning": "fierce; ferocious;狰狞 (zhēngníng) - fierce; ferocious",
+    "radical": "犬 (quǎn) - dog",
+    "category": "adjective",
+    "strokeCount": 12,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character combines 'dog' (犬) with 'green' (青), suggesting a fierce dog that is perhaps 'green' with rage or a dark, menacing color.",
+    "created": "2026-02-04T13:27:56.416Z",
+    "tones": [
+      "争",
+      "蒸",
+      "征",
+      "挣"
+    ],
+    "examples": [],
+    "similars": [
+      "清",
+      "静"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml82bx0kghf14cc7x",
+    "index": 2868,
+    "symbol": "静",
+    "isRadical": false,
+    "pinyin": "jìng",
+    "meaning": "quiet, still, calm",
+    "radical": "青 (qīng) - blue, green, young",
+    "category": "adjective",
+    "strokeCount": 14,
+    "isSimplified": true,
+    "traditionalForm": "靜",
+    "notes": "The character '静' is composed of '氵' (water radical) and '青' (blue/green). Imagine water flowing calmly and quietly, or a serene blue-green landscape.",
+    "created": "2026-02-04T13:28:03.812Z",
+    "tones": [
+      "敬",
+      "境",
+      "镜",
+      "竞",
+      "净"
+    ],
+    "examples": [],
+    "similars": [
+      "请"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml82c3i0lxwjaqa7a",
+    "index": 2869,
+    "symbol": "竞",
+    "isRadical": false,
+    "pinyin": "jìng",
+    "meaning": "compete, contest, race",
+    "radical": "立 (lì) - stand, establish",
+    "category": "verb",
+    "strokeCount": 9,
+    "isSimplified": true,
+    "traditionalForm": "競",
+    "notes": "The character '竞' depicts people standing (立) and striving against each other, symbolizing competition.",
+    "created": "2026-02-04T13:28:12.216Z",
+    "tones": [
+      "竞",
+      "镜",
+      "敬",
+      "静",
+      "境"
+    ],
+    "examples": [],
+    "similars": [
+      "竟"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml82cc8fvie8yztv9",
+    "index": 2870,
+    "symbol": "镜",
+    "isRadical": false,
+    "pinyin": "jìng",
+    "meaning": "mirror; speculum; lens",
+    "radical": "金 (jīn) - gold, metal",
+    "category": "noun",
+    "strokeCount": 15,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '镜' is composed of the 'gold' radical (金) on the left and '竟' (jìng) on the right. The 'gold' radical suggests that mirrors were historically made of polished metal. The right part '竟' phonetically contributes to the sound 'jìng'.",
+    "created": "2026-02-04T13:28:23.535Z",
+    "tones": [
+      "竞",
+      "敬",
+      "境",
+      "净",
+      "晶"
+    ],
+    "examples": [],
+    "similars": [
+      "竟"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml82clsbotx9u10xq",
+    "index": 2871,
+    "symbol": "竟",
+    "isRadical": false,
+    "pinyin": "jìng",
+    "meaning": "to finish, to end, actually, unexpectedly, after all",
+    "radical": "儿 (child)",
+    "category": "adverb",
+    "strokeCount": 11,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '竟' depicts a child (儿) reaching the end of a path or journey, signifying completion or an unexpected outcome. Think of a child finally reaching their destination after a long trip.",
+    "created": "2026-02-04T13:28:35.915Z",
+    "tones": [
+      "竞",
+      "镜",
+      "敬",
+      "净",
+      "径"
+    ],
+    "examples": [],
+    "similars": [
+      "竞"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml82d0s7zkz0m72kf",
+    "index": 2872,
+    "symbol": "徵",
+    "isRadical": false,
+    "pinyin": "zhēng",
+    "meaning": "to recruit, to levy, to ask for, to seek, to徴 (a surname)",
+    "radical": "彳 (chì) - to walk slowly, to stroll",
+    "category": "verb",
+    "strokeCount": 12,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '徵' depicts a person walking (彳) towards a flag or banner (止), symbolizing the act of calling or recruiting. It's often associated with official actions like levying taxes or calling up troops.",
+    "created": "2026-02-04T13:28:55.351Z",
+    "tones": [
+      "征",
+      "挣",
+      "蒸",
+      "争"
+    ],
+    "examples": [],
+    "similars": [
+      "武",
+      "正"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml82d4j3f1j6j0x7i",
+    "index": 2873,
+    "symbol": "燃",
+    "isRadical": false,
+    "pinyin": "rán",
+    "meaning": "to burn; to ignite; combustion",
+    "radical": "火 (huǒ) – fire",
+    "notes": "燃 is a phono-semantic character. The fire radical 火 gives the meaning (burning), while 然 provides the pronunciation. It commonly describes physical burning (fire, fuel) and metaphorical intensity (passion, enthusiasm).",
+    "tones": [
+      "然",
+      "燃",
+      "冉",
+      "让"
+    ],
+    "examples": [],
+    "similars": [
+      "然",
+      "烧"
+    ],
+    "structure": "Left–Right (⿰): 火 (meaning) + 然 (sound)",
+    "strokeCount": 16,
+    "isSimplified": true,
+    "traditionalForm": "燃",
+    "category": "Verb",
+    "particles": "Not a particle",
+    "created": "2026-02-04T00:00:00.000Z",
+    "edited": true,
+    "sinosphereEquivalents": {
+      "korean": [
+        {
+          "word": "연",
+          "hanja": "燃",
+          "romanization": "yeon",
+          "meaning": "to burn; combustion"
+        }
+      ],
+      "japanese": [
+        {
+          "word": "燃える",
+          "kanji": "燃",
+          "kana": "もえる",
+          "romaji": "moeru",
+          "meaning": "to burn; to blaze; to be passionate"
+        }
+      ],
+      "cantonese": [
+        {
+          "word": "燃",
+          "jyutping": "jin4",
+          "meaning": "to burn; combustion"
+        }
+      ],
+      "vietnamese": [
+        {
+          "word": "nhiên",
+          "hanTu": "燃",
+          "meaning": "to burn; combustion (Sino-Vietnamese)"
+        }
+      ]
+    }
+  },
+  {
+    "id": "ml82d8z1f1j6j0x7j",
+    "index": 2874,
+    "symbol": "滕",
+    "isRadical": false,
+    "pinyin": "téng",
+    "meaning": "to rise; to surge; to overflow (archaic); a surname",
+    "radical": "水 (shuǐ) – water",
+    "notes": "滕 is a phono-semantic character. The water radical 水 relates to movement or fluidity, while the upper component 朕 provides pronunciation. Historically, 滕 referred to rising or surging water and later became a well-known Chinese surname, originating from the ancient State of Teng.",
+    "structure": "Left–Right (⿰): 氵 (semantic) + 朕 (phonetic)",
+    "strokeCount": 15,
+    "isSimplified": true,
+    "traditionalForm": "滕",
+    "category": "Verb / Surname",
+    "particles": "Not a particle",
+    "tones": [
+      "灯",
+      "滕",
+      "等",
+      "邓"
+    ],
+    "examples": [],
+    "similars": [
+      "腾",
+      "涨"
+    ],
+    "sinosphereEquivalents": {
+      "korean": [
+        {
+          "word": "등",
+          "hanja": "滕",
+          "romanization": "deung",
+          "meaning": "surname Teng; ancient state name (rare, historical)"
+        }
+      ],
+      "japanese": [
+        {
+          "word": "滕",
+          "kanji": "滕",
+          "kana": "とう",
+          "romaji": "tō",
+          "meaning": "ancient Chinese state; Chinese surname (historical use)"
+        }
+      ],
+      "cantonese": [
+        {
+          "word": "滕",
+          "jyutping": "tang4",
+          "meaning": "surname; ancient place name"
+        }
+      ],
+      "vietnamese": [
+        {
+          "word": "Đằng",
+          "hanTu": "滕",
+          "meaning": "Chinese surname; ancient state name (Sino-Vietnamese)"
+        }
+      ]
+    },
+    "created": "2026-02-04T00:00:00.000Z",
+    "edited": true
+  },
+  {
+    "id": "ml82ddz1f1j6j0x7k",
+    "index": 2875,
+    "symbol": "絢",
+    "isRadical": false,
+    "pinyin": "xuàn",
+    "meaning": "brilliant; colorful; gorgeous",
+    "radical": "糸 (mì) – silk",
+    "notes": "絢 is a phono-semantic character. The silk radical 糸 relates to decorative patterns and textiles, while 旬 provides the pronunciation. The character conveys the idea of richly patterned, dazzling beauty.",
+    "structure": "Left–Right (⿰): 糸 (semantic) + 旬 (phonetic)",
+    "strokeCount": 12,
+    "isSimplified": false,
+    "traditionalForm": "絢",
+    "category": "Adjective",
+    "particles": "Not a particle",
+    "tones": [
+      "宣",
+      "旋",
+      "选",
+      "絢"
+    ],
+    "examples": [],
+    "similars": [
+      "丽",
+      "艳"
+    ],
+    "sinosphereEquivalents": {
+      "korean": [
+        {
+          "word": "현",
+          "hanja": "絢",
+          "romanization": "hyeon",
+          "meaning": "brilliant; colorful (used in literary or academic contexts)"
+        },
+        {
+          "word": "현란",
+          "hanja": "絢爛",
+          "romanization": "hyeollan",
+          "meaning": "splendid; dazzling"
+        }
+      ],
+      "japanese": [
+        {
+          "word": "絢爛",
+          "kanji": "絢爛",
+          "kana": "けんらん",
+          "romaji": "kenran",
+          "meaning": "gorgeous; dazzling"
+        },
+        {
+          "word": "絢",
+          "kanji": "絢",
+          "kana": "あや",
+          "romaji": "aya",
+          "meaning": "decorative pattern; colorful design (name/poetic use)"
+        }
+      ],
+      "cantonese": [
+        {
+          "word": "絢",
+          "jyutping": "hyun3",
+          "meaning": "brilliant; gorgeous"
+        },
+        {
+          "word": "絢爛",
+          "jyutping": "hyun3 laan6",
+          "meaning": "splendid; dazzling"
+        }
+      ],
+      "vietnamese": [
+        {
+          "word": "huyễn",
+          "hanTu": "絢",
+          "meaning": "brilliant; ornate (Sino-Vietnamese, literary)"
+        },
+        {
+          "word": "huyễn lệ",
+          "hanTu": "絢麗",
+          "meaning": "gorgeous; splendid"
+        }
+      ]
+    },
+    "created": "2026-02-04T00:00:00.000Z",
+    "edited": true
+  },
+  {
+    "id": "ml82e1z1f1j6j0x7l",
+    "index": 2876,
+    "symbol": "沈",
+    "isRadical": false,
+    "pinyin": "shěn / chén",
+    "meaning": "to sink; to submerge; deep; heavy; a surname",
+    "radical": "水 (shuǐ) – water",
+    "notes": "沈 is a phono-semantic character. The water radical 氵 indicates meanings related to liquid or sinking. It has two main readings: shěn (modern Mandarin, sink/submerge, surname) and chén (classical/literary, deep or heavy). It is also a major Chinese surname.",
+    "structure": "Left–Right (⿰): 氵 (semantic) + 冘 (phonetic)",
+    "strokeCount": 7,
+    "isSimplified": false,
+    "traditionalForm": "沈",
+    "category": "Verb / Adjective / Surname",
+    "particles": "Not a particle",
+    "tones": [
+      "身",
+      "沉",
+      "沈",
+      "甚"
+    ],
+    "examples": [],
+    "similars": [
+      "沉",
+      "没"
+    ],
+    "sinosphereEquivalents": {
+      "korean": [
+        {
+          "word": "침",
+          "hanja": "沈",
+          "romanization": "chim",
+          "meaning": "to sink; deep; surname (Sino-Korean)"
+        },
+        {
+          "word": "침몰",
+          "hanja": "沈沒",
+          "romanization": "chimmol",
+          "meaning": "sinking; submergence"
+        }
+      ],
+      "japanese": [
+        {
+          "word": "沈む",
+          "kanji": "沈",
+          "kana": "しずむ",
+          "romaji": "shizumu",
+          "meaning": "to sink; to set (sun)"
+        },
+        {
+          "word": "沈没",
+          "kanji": "沈没",
+          "kana": "ちんぼつ",
+          "romaji": "chinbotsu",
+          "meaning": "sinking; submersion"
+        }
+      ],
+      "cantonese": [
+        {
+          "word": "沈",
+          "jyutping": "cam4",
+          "meaning": "to sink; deep; surname"
+        },
+        {
+          "word": "沈沒",
+          "jyutping": "cam4 mut6",
+          "meaning": "to sink; to submerge"
+        }
+      ],
+      "vietnamese": [
+        {
+          "word": "trầm",
+          "hanTu": "沈",
+          "meaning": "deep;沉;沉重 (Sino-Vietnamese, literary)"
+        },
+        {
+          "word": "trầm tư",
+          "hanTu": "沈思",
+          "meaning": "deep in thought"
+        }
+      ]
+    },
+    "created": "2026-02-04T00:00:00.000Z",
+    "edited": true
+  },
+  {
+    "id": "ml82dfz1f1j6j0x7l",
+    "index": 2877,
+    "symbol": "昂",
+    "isRadical": false,
+    "pinyin": "áng",
+    "meaning": "to raise; to lift up; high-spirited;昂扬",
+    "radical": "日 (rì) – sun",
+    "notes": "昂 is a phono-semantic character. The sun radical 日 suggests height and prominence, while 卬 (áng) provides the pronunciation. The core idea is lifting upward, which extends metaphorically to morale, confidence, and spirited emotion.",
+    "structure": "Upper–Lower (⿱): 日 (semantic) + 卬 (phonetic)",
+    "strokeCount": 8,
+    "isSimplified": true,
+    "traditionalForm": "昂",
+    "category": "Verb / Adjective",
+    "particles": "Not a particle",
+    "tones": [
+      "安",
+      "昂",
+      "仰",
+      "盎"
+    ],
+    "examples": [],
+    "similars": [
+      "仰",
+      "高",
+      "亮",
+      "豪",
+      "飙"
+    ],
+    "sinosphereEquivalents": {
+      "contonese": [
+        {
+          "word": "昂",
+          "jyutping": "ong4",
+          "meaning": "to raise; expensive; proud"
+        },
+        {
+          "word": "昂貴",
+          "jyutping": "ong4 gwai3",
+          "meaning": "expensive"
+        }
+      ],
+      "korean": [
+        {
+          "word": "앙",
+          "hanja": "昂",
+          "romanization": "ang",
+          "meaning": "to raise; high; proud (literary Sino-Korean)"
+        },
+        {
+          "word": "앙양",
+          "hanja": "昂揚",
+          "romanization": "angyang",
+          "meaning": "high-spirited; uplifting"
+        }
+      ],
+      "japanese": [
+        {
+          "word": "昂る",
+          "kanji": "昂る",
+          "kana": "たかぶる",
+          "romaji": "takaburu",
+          "meaning": "to rise (emotion); to be excited"
+        },
+        {
+          "word": "昂揚",
+          "kanji": "昂揚",
+          "kana": "こうよう",
+          "romaji": "kōyō",
+          "meaning": "uplifted; inspired"
+        }
+      ],
+      "cantonese": [
+        {
+          "word": "昂",
+          "jyutping": "ngong4",
+          "meaning": "to raise; expensive; proud"
+        },
+        {
+          "word": "昂貴",
+          "jyutping": "ngong4 gwai3",
+          "meaning": "expensive"
+        }
+      ],
+      "vietnamese": [
+        {
+          "word": "ngang",
+          "hanTu": "昂",
+          "meaning": "to raise; proud (Sino-Vietnamese, literary)"
+        },
+        {
+          "word": "ngang dương",
+          "hanTu": "昂揚",
+          "meaning": "uplifting; high-spirited"
+        }
+      ]
+    },
+    "created": "2026-02-04T00:00:00.000Z",
+    "edited": true
+  },
+  {
+    "id": "ml82e2z1f1j6j0x7m",
+    "index": 2878,
+    "symbol": "爵",
+    "isRadical": false,
+    "pinyin": "jué",
+    "meaning": "noble title; rank; ancient wine cup",
+    "radical": "爫 (zhuǎ) – claw (top component)",
+    "notes": "爵 originally referred to a specific bronze wine vessel used in ancient rituals. From this object, the meaning extended to social rank and noble titles (similar to 'peerage'). In modern Chinese, it often appears in formal or literary contexts to describe status or nobility.",
+    "created": "2026-02-04T00:00:00.000Z",
+    "tones": [
+      "撅",
+      "爵",
+      "决",
+      "倔"
+    ],
+    "examples": [],
+    "similars": [
+      "酌",
+      "卿"
+    ],
+    "strokeCount": 17,
+    "isSimplified": false,
+    "traditionalForm": "爵",
+    "category": "Noun / Title",
+    "structure": "Top–bottom composite: 爫 (claw) on top, middle elements indicating hands/actions, and 卩 at the bottom symbolizing authority or rank.",
+    "sinosphereEquivalents": {
+      "japanese": [
+        "爵（しゃく, shaku）"
+      ],
+      "korean": [
+        "작 (jak)"
+      ],
+      "vietnamese": [
+        "tước"
+      ],
+      "cantonese": [
+        "pa3"
+      ]
+    }
+  },
+  {
+    "id": "ml82e6z1f1j6j0x7n",
+    "index": 2879,
+    "symbol": "卿",
+    "isRadical": false,
+    "pinyin": "qīng",
+    "meaning": "high-ranking official; minister; (classical) you / my lord",
+    "radical": "卩 (jié) – seal / kneeling person",
+    "notes": "卿 was a prestigious title in ancient China, referring to senior ministers or nobles serving the ruler. In Classical Chinese, it was also used as a respectful or intimate form of address, similar to 'my lord' or even 'you' between close companions. Today, it survives mostly in historical, literary, or poetic contexts.",
+    "created": "2026-02-04T00:00:00.000Z",
+    "tones": [
+      {
+        "label": "1st Tone (High & Flat)",
+        "word": "卿",
+        "pinyin": "qīng",
+        "meaning": "minister; noble; you (classical)"
+      },
+      {
+        "label": "2nd Tone (Rising)",
+        "word": "情",
+        "pinyin": "qíng",
+        "meaning": "feeling; emotion"
+      },
+      {
+        "label": "3rd Tone (Falling-Rising)",
+        "word": "请",
+        "pinyin": "qǐng",
+        "meaning": "to request; please"
+      },
+      {
+        "label": "4th Tone (Falling)",
+        "word": "庆",
+        "pinyin": "qìng",
+        "meaning": "to celebrate"
+      }
+    ],
+    "examples": [],
+    "similars": [
+      "官",
+      "臣"
+    ],
+    "sinosphereEquivalents": {
+      "japanese": [
+        {
+          "word": "卿",
+          "kanji": "卿",
+          "kana": "けい",
+          "romaji": "kei",
+          "meaning": "noble; lord; minister (historical use)"
+        }
+      ],
+      "korean": [
+        {
+          "word": "경",
+          "hanja": "卿",
+          "romanization": "gyeong",
+          "meaning": "high-ranking official; noble (historical use)"
+        }
+      ],
+      "cantonese": [
+        {
+          "word": "卿",
+          "jyutping": "hing1",
+          "meaning": "minister; noble; you (classical)"
+        }
+      ],
+      "vietnamese": [
+        {
+          "word": "khinh",
+          "hanTu": "卿",
+          "meaning": "high-ranking official; noble (Sino-Vietnamese, historical)"
+        }
+      ]
+    },
+    "strokeCount": 10,
+    "isSimplified": false,
+    "traditionalForm": "卿",
+    "category": "Noun / Title (Classical)",
+    "structure": "Left–right composite: repeated 卩 (kneeling person / seal) elements suggest court attendance and service, reinforcing the idea of an official standing before the ruler."
+  },
+  {
+    "id": "ml82eiz1f1j6j0x7p",
+    "index": 2880,
+    "symbol": "沸",
+    "isRadical": false,
+    "pinyin": "fèi",
+    "meaning": "to boil; to seethe; to be in an uproar",
+    "radical": "氵 (shuǐ) - water",
+    "notes": "沸 originally describes the physical action of water boiling. By extension, it is widely used metaphorically to describe intense noise, excitement, or chaos (crowds, emotions, public opinion). It appears frequently in literary and formal contexts.",
+    "tones": [
+      "飞",
+      "肥",
+      "匪",
+      "沸"
+    ],
+    "examples": [],
+    "similars": [
+      "滚",
+      "腾"
+    ],
+    "sinosphereEquivalents": {
+      "cantonese": [
+        "fai3"
+      ],
+      "japanese": [
+        "沸 (ふつ, futsu / わく, waku)"
+      ],
+      "korean": [
+        "비 (bi)"
+      ],
+      "vietnamese": [
+        "phí"
+      ]
+    },
+    "strokeCount": 8,
+    "isSimplified": true,
+    "traditionalForm": "沸",
+    "category": "Verb / Adjective",
+    "structure": "Left-Right (氵 + 弗)"
+  },
+  {
+    "id": "ml82ejz1f1j6j0x7q",
+    "index": 2881,
+    "symbol": "潔",
+    "isRadical": false,
+    "pinyin": "jié",
+    "meaning": "clean; pure; spotless; morally upright",
+    "radical": "氵 (shuǐ) - water",
+    "notes": "潔 originally referred to washing and cleaning with water. Over time, its meaning extended from physical cleanliness to moral purity and integrity. It is common in both modern formal Chinese and Classical Chinese, often describing character, conduct, or writing style.",
+    "tones": [
+      "街",
+      "潔",
+      "姐",
+      "界"
+    ],
+    "examples": [],
+    "similars": [
+      "净",
+      "清"
+    ],
+    "sinosphereEquivalents": {
+      "cantonese": [
+        "git3"
+      ],
+      "japanese": [
+        "潔 (ケツ, ketsu / いさぎよい, isagiyoi)"
+      ],
+      "korean": [
+        "결 (gyeol)"
+      ],
+      "vietnamese": [
+        "khiết"
+      ]
+    },
+    "strokeCount": 15,
+    "isSimplified": false,
+    "traditionalForm": "潔",
+    "category": "Adjective / Verb",
+    "structure": "Left-Right (氵 + 結 phonetic)"
+  },
+  {
+    "id": "ml8936c6wpen881il",
+    "index": 2882,
+    "symbol": "爷",
+    "isRadical": false,
+    "pinyin": "yé",
+    "meaning": "grandpa; ancestor; master; lord",
+    "radical": "父 (father)",
+    "category": "noun",
+    "strokeCount": 10,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '爷' is composed of '父' (father) and '夕' (evening). It originally referred to an elder or ancestor, hence the connection to 'father'. The '夕' part might be a phonetic component or relate to the passage of time/generations.",
+    "created": "2026-02-04T16:37:13.302Z",
+    "tones": [
+      "爷",
+      "耶"
+    ],
+    "examples": [],
+    "similars": [
+      "父"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml893xitv8720uysq",
+    "index": 2883,
+    "symbol": "爽",
+    "isRadical": false,
+    "pinyin": "shuǎng",
+    "meaning": "cool, refreshing, crisp; to feel well, comfortable; to be pleased, delighted",
+    "radical": "X (Double cross)",
+    "category": "adjective",
+    "strokeCount": 11,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts two 'mouths' (口) under a 'roof' (roof-like structure), suggesting a feeling of openness and relief, like speaking freely or having a clear mind. It evokes a sense of pleasantness and comfort.",
+    "created": "2026-02-04T16:37:48.533Z",
+    "tones": [
+      "双",
+      "霜",
+      "谁",
+      "谁"
+    ],
+    "examples": [],
+    "similars": [
+      "目",
+      "自"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml897qz1f1j6j0x7r",
+    "index": 2884,
+    "symbol": "龟",
+    "isRadical": true,
+    "pinyin": "guī",
+    "meaning": "turtle; tortoise; longevity; divination symbol",
+    "radical": "龟 (guī) - turtle",
+    "notes": "龟 is an ancient pictographic character depicting a turtle seen from above. In early Chinese culture, turtles symbolized longevity, stability, and cosmic order. Turtle shells were historically used in divination (oracle bones). In Simplified Chinese, 龟 replaces the traditional forms 龜 / 鱉 (context-dependent).",
+    "tones": [
+      "龟",
+      "圭",
+      "鬼",
+      "贵"
+    ],
+    "examples": [],
+    "similars": [
+      "鳖",
+      "龙"
+    ],
+    "sinosphereEquivalents": {
+      "cantonese": [
+        "gwai1"
+      ],
+      "japanese": [
+        "亀 (キ, ki / かめ, kame)"
+      ],
+      "korean": [
+        "귀 (gwi)"
+      ],
+      "vietnamese": [
+        "quy"
+      ]
+    },
+    "strokeCount": 7,
+    "isSimplified": true,
+    "traditionalForm": "龜",
+    "category": "Noun / Radical",
+    "structure": "Pictographic (animal form)"
+  },
+  {
+    "id": "ml896xi2ov1l5hk2p",
+    "index": 2885,
+    "symbol": "牆",
+    "isRadical": false,
+    "pinyin": "qiáng",
+    "meaning": "wall",
+    "radical": "石 (shí) - stone, rock",
+    "category": "noun",
+    "strokeCount": 15,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts a wall made of stones. The top part resembles a 'jìng' (竟) which can be a mnemonic for 'complete' or 'end', suggesting a completed wall.",
+    "created": "2026-02-04T16:40:08.474Z",
+    "tones": [
+      "強",
+      "牆",
+      "獎",
+      "講",
+      "牆"
+    ],
+    "examples": [],
+    "similars": [
+      "場"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml895eyfgp050ehye",
+    "index": 2886,
+    "symbol": "特",
+    "isRadical": false,
+    "pinyin": "tè",
+    "meaning": "special; unique; unusual; extraordinary",
+    "radical": "牛 (niú) - ox/cow",
+    "category": "adjective",
+    "strokeCount": 10,
+    "isSimplified": true,
+    "traditionalForm": "特",
+    "notes": "The character '特' is composed of the '牛' (ox) radical and '寺' (temple). Imagine a special ox that is so unique it's kept in a temple.",
+    "created": "2026-02-04T16:38:57.783Z",
+    "tones": [
+      "特",
+      "题",
+      "啼",
+      "提",
+      "替",
+      "惕"
+    ],
+    "examples": [],
+    "similars": [
+      "寺"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml82eaz1f1j6j0x7o",
+    "index": 2887,
+    "symbol": "撅",
+    "isRadical": false,
+    "pinyin": "juē",
+    "meaning": "to stick out; to pout; to bend upward; to jut",
+    "radical": "扌 (shǒu) - hand",
+    "notes": "撅 is a verb commonly used in spoken Chinese. It describes the action of sticking something out or bending it upward. In daily speech, it is often used with 嘴 (mouth) to describe pouting, or with 屁股 (buttocks) to describe sticking out.",
+    "tones": [
+      "撅",
+      "绝",
+      "蹶",
+      "倔"
+    ],
+    "examples": [],
+    "similars": [
+      "翘",
+      "挺"
+    ],
+    "sinosphereEquivalents": {
+      "cantonese": [
+        "jap6"
+      ],
+      "japanese": [
+        "入 (はい, hai)"
+      ],
+      "korean": [
+        "입 (ip)"
+      ],
+      "vietnamese": [
+        "nhập"
+      ]
+    },
+    "strokeCount": 15,
+    "isSimplified": true,
+    "traditionalForm": "撅",
+    "category": "Verb",
+    "structure": "Left-Right (扌 + 厥)"
+  },
+  {
+    "id": "ml82ebz1f1j6j0x7p",
+    "index": 2888,
+    "symbol": "犧",
+    "isRadical": false,
+    "pinyin": "xī",
+    "meaning": "sacrifice; sacrificial animal; to give up",
+    "radical": "牛 (niú) - ox / cow",
+    "notes": "犧 is a classical character referring to animals offered in ritual sacrifice, especially oxen. It later extended metaphorically to mean giving up something valuable for a higher purpose. In modern Simplified Chinese, 犧 is written as 牺 and mainly appears in compounds such as 牺牲.",
+    "tones": [
+      "犧",
+      "习",
+      "喜",
+      "戏"
+    ],
+    "examples": [],
+    "similars": [
+      "献",
+      "祭"
+    ],
+    "sinosphereEquivalents": {
+      "cantonese": [
+        "hei1"
+      ],
+      "japanese": [
+        "犠 (ギ, gi / いけにえ, ikenie)"
+      ],
+      "korean": [
+        "희 (hui)"
+      ],
+      "vietnamese": [
+        "hi"
+      ]
+    },
+    "strokeCount": 20,
+    "isSimplified": false,
+    "traditionalForm": "犧",
+    "simplifiedForm": "牺",
+    "category": "Noun / Verb",
+    "structure": "Left-Right (牛 + 羲 phonetic)"
+  },
+  {
+    "id": "ml82ecz1f1j6j0x7q",
+    "index": 2889,
+    "symbol": "牲",
+    "isRadical": false,
+    "pinyin": "shēng",
+    "meaning": "sacrificial animal; livestock (classical); offering",
+    "radical": "牛 (niú) - ox / cattle",
+    "notes": "牲 originally referred to domesticated animals used in ritual sacrifice, especially cattle, sheep, and pigs. In Classical Chinese, it often appears in ritual contexts. In modern Chinese, 牲 is mostly used in compounds such as 牲畜 (livestock) and 牺牲 (sacrifice).",
+    "tones": [
+      "生",
+      "绳",
+      "省",
+      "剩"
+    ],
+    "examples": [],
+    "similars": [
+      "畜",
+      "犧",
+      "牺"
+    ],
+    "sinosphereEquivalents": {
+      "cantonese": [
+        "saang1"
+      ],
+      "japanese": [
+        "牲 (セイ, sei / いけにえ, ikenie)"
+      ],
+      "korean": [
+        "생 (saeng)"
+      ],
+      "vietnamese": [
+        "sinh"
+      ]
+    },
+    "strokeCount": 9,
+    "isSimplified": true,
+    "traditionalForm": "牲",
+    "category": "Noun",
+    "structure": "Left-Right (牛 + 生 phonetic)"
+  },
+  {
+    "id": "ml82edz1f1j6j0x7r",
+    "index": 2890,
+    "symbol": "牺",
+    "isRadical": false,
+    "pinyin": "xī",
+    "meaning": "to sacrifice; to give up; sacrificial",
+    "radical": "牛 (niú) - ox / cow",
+    "notes": "牺 is the Simplified Chinese form of 犧. It retains the core meaning of ritual sacrifice and metaphorical self-giving. In modern usage, 牺 almost always appears in compounds, especially 牺牲, referring to personal loss for a greater cause.",
+    "tones": [
+      "牺",
+      "犧",
+      "习",
+      "喜",
+      "戏"
+    ],
+    "examples": [],
+    "similars": [
+      "献",
+      "祭"
+    ],
+    "sinosphereEquivalents": {
+      "cantonese": [
+        "hei1"
+      ],
+      "japanese": [
+        "犠 (ギ, gi / いけにえ, ikenie)"
+      ],
+      "korean": [
+        "희 (hui)"
+      ],
+      "vietnamese": [
+        "hi"
+      ]
+    },
+    "strokeCount": 10,
+    "isSimplified": true,
+    "traditionalForm": "犧",
+    "category": "Verb / Noun (bound morpheme)",
+    "structure": "Left-Right (牛 + simplified 羲 phonetic)"
+  },
+  {
+    "id": "ml82efz1f1j6j0x7s",
+    "index": 2891,
+    "symbol": "犀",
+    "isRadical": false,
+    "pinyin": "xī",
+    "meaning": "rhinoceros; sharp; penetrating",
+    "radical": "牛 (niú) - ox / cattle",
+    "notes": "犀 originally refers to the rhinoceros, an animal known in ancient China for its thick hide and sharp horn. By extension, 犀 developed metaphorical meanings such as 'keen', 'sharp', or 'penetrating', especially in literary expressions. It is etymologically unrelated to 犧/牺 despite sharing pronunciation.",
+    "tones": [
+      "犀",
+      "习",
+      "喜",
+      "戏"
+    ],
+    "examples": [],
+    "similars": [
+      "象",
+      "犧",
+      "牺"
+    ],
+    "sinosphereEquivalents": {
+      "cantonese": [
+        "sai1"
+      ],
+      "japanese": [
+        "犀 (サイ, sai)"
+      ],
+      "korean": [
+        "서 (seo)"
+      ],
+      "vietnamese": [
+        "tê"
+      ]
+    },
+    "strokeCount": 12,
+    "isSimplified": true,
+    "traditionalForm": "犀",
+    "category": "Noun / Adjective (literary)",
+    "structure": "Single-body character (animal form)"
   }
 ]

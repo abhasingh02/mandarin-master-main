@@ -87,7 +87,7 @@
           <!-- Mandarin Word (Large) -->
           <div class="text-center q-mb-md">
             <div class="text-h4 text-weight-bold text-primary">
-              {{ word.mandarinWord }}
+              {{ word.word }}
             </div>
             <div class="text-subtitle2 text-grey-7">{{ word.pinyin }}</div>
           </div>
@@ -125,7 +125,7 @@
             label="Pronounce"
             size="sm"
             class="full-width"
-            @click="speakWord(word.mandarinWord)"
+            @click="speakWord(word.word)"
           />
         </q-card-section>
       </q-card>
@@ -165,7 +165,7 @@ const filteredWords = computed(() => {
   const query = searchQuery.value.toLowerCase().trim()
 
   return allWords.value.filter((word) => {
-    const matchWord = word.mandarinWord.includes(searchQuery.value)
+    const matchWord = word.word.includes(searchQuery.value)
     const matchPinyin = word.pinyin.toLowerCase().includes(query)
     const matchMeaning = word.meaning.toLowerCase().includes(query)
 

@@ -691,8 +691,8 @@ function findUnexplainedSymbols(characters, wordsCollection) {
         }
       })
     } else {
-      // fallback to mandarinWord text
-      extractChars(word.mandarinWord)
+      // fallback to word text
+      extractChars(word.word)
     }
   })
 
