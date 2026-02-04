@@ -441,7 +441,7 @@ async function addExamplesToWordsCollection(charData) {
     // Create word entries from examples
     validExamples.forEach((example, idx) => {
       // Check if word already exists
-      const wordExists = existingWords.some((w) => w.mandarinWord === example.word)
+      const wordExists = existingWords.some((w) => w.word === example.word)
 
       if (!wordExists) {
         // Extract individual characters
@@ -454,7 +454,7 @@ async function addExamplesToWordsCollection(charData) {
         // Create new word entry
         const newWord = {
           id: `wc${Date.now()}_${idx}`,
-          mandarinWord: example.word,
+          word: example.word,
           pinyin: example.pinyin,
           meaning: example.meaning,
           category: charData.category || 'Other',

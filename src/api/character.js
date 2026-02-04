@@ -29,19 +29,19 @@ export function normalizeCharacter(char) {
   LOADERS (BASE → LOCAL)
 --------------------------------- */
 export function loadCharacters() {
-  const local = JSON.parse(localStorage.getItem(STORAGE_KEY))
+  const local = baseCharacters || JSON.parse(localStorage.getItem(STORAGE_KEY)) || []
   if (Array.isArray(local)) return local
   return baseCharacters.map(normalizeCharacter)
 }
 
 export function loadWordsCollection() {
-  const local = JSON.parse(localStorage.getItem(WORDS_KEY))
+  const local = baseWords || JSON.parse(localStorage.getItem(WORDS_KEY)) || []
   if (Array.isArray(local)) return local
   return [...baseWords]
 }
 
 export function loadSymbolsIndex() {
-  const local = JSON.parse(localStorage.getItem(SYMBOLS_INDEX_KEY))
+  const local = baseSymbols || JSON.parse(localStorage.getItem(SYMBOLS_INDEX_KEY)) || []
   if (Array.isArray(local)) return local
 
   // fallback to bundled index
