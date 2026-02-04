@@ -157038,5 +157038,7765 @@
         "clickable": true
       }
     ]
+  },
+  {
+    "id": "wc1770197424139_0",
+    "mandarinWord": "灯光",
+    "pinyin": "dēngguāng",
+    "meaning": "light (from a lamp)",
+    "category": "noun",
+    "createdDate": "2026-02-04T09:30:24.139Z",
+    "symbols": [
+      {
+        "char": "灯",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "光",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770197424139_1",
+    "mandarinWord": "路灯",
+    "pinyin": "lùdēng",
+    "meaning": "street lamp",
+    "category": "noun",
+    "createdDate": "2026-02-04T09:30:24.139Z",
+    "symbols": [
+      {
+        "char": "路",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "灯",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770197424140_2",
+    "mandarinWord": "电灯",
+    "pinyin": "diàndēng",
+    "meaning": "electric lamp",
+    "category": "noun",
+    "createdDate": "2026-02-04T09:30:24.140Z",
+    "symbols": [
+      {
+        "char": "电",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "灯",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770197424140_3",
+    "mandarinWord": "灯笼",
+    "pinyin": "dēnglong",
+    "meaning": "lantern",
+    "category": "noun",
+    "createdDate": "2026-02-04T09:30:24.140Z",
+    "symbols": [
+      {
+        "char": "灯",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "笼",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770197430305_0",
+    "mandarinWord": "邓小平",
+    "pinyin": "Dèng Xiǎopíng",
+    "meaning": "Deng Xiaoping (former Chinese leader)",
+    "category": "noun",
+    "createdDate": "2026-02-04T09:30:30.305Z",
+    "symbols": [
+      {
+        "char": "邓",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "小",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "平",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770197430306_1",
+    "mandarinWord": "邓丽君",
+    "pinyin": "Dèng Lìjūn",
+    "meaning": "Teresa Teng (famous singer)",
+    "category": "noun",
+    "createdDate": "2026-02-04T09:30:30.306Z",
+    "symbols": [
+      {
+        "char": "邓",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "丽",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "君",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770197437966_0",
+    "mandarinWord": "郑州",
+    "pinyin": "Zhèngzhōu",
+    "meaning": "Zhengzhou (city in Henan province)",
+    "category": "noun",
+    "createdDate": "2026-02-04T09:30:37.966Z",
+    "symbols": [
+      {
+        "char": "郑",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "州",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770197437967_1",
+    "mandarinWord": "郑重",
+    "pinyin": "zhèngzhòng",
+    "meaning": "solemn, serious",
+    "category": "noun",
+    "createdDate": "2026-02-04T09:30:37.967Z",
+    "symbols": [
+      {
+        "char": "郑",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "重",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770197452087_0",
+    "mandarinWord": "证明",
+    "pinyin": "zhèngmíng",
+    "meaning": "to prove; proof",
+    "category": "verb, noun",
+    "createdDate": "2026-02-04T09:30:52.087Z",
+    "symbols": [
+      {
+        "char": "证",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "明",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770197452088_1",
+    "mandarinWord": "证据",
+    "pinyin": "zhèngjù",
+    "meaning": "evidence; proof",
+    "category": "verb, noun",
+    "createdDate": "2026-02-04T09:30:52.088Z",
+    "symbols": [
+      {
+        "char": "证",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "据",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770197452088_2",
+    "mandarinWord": "证件",
+    "pinyin": "zhèngjiàn",
+    "meaning": "credentials; identification",
+    "category": "verb, noun",
+    "createdDate": "2026-02-04T09:30:52.088Z",
+    "symbols": [
+      {
+        "char": "证",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "件",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770197452089_3",
+    "mandarinWord": "结婚证",
+    "pinyin": "jiéhūnzhèng",
+    "meaning": "marriage certificate",
+    "category": "verb, noun",
+    "createdDate": "2026-02-04T09:30:52.089Z",
+    "symbols": [
+      {
+        "char": "结",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "婚",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "证",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770197452089_4",
+    "mandarinWord": "身份证",
+    "pinyin": "shēnfènzhèng",
+    "meaning": "ID card",
+    "category": "verb, noun",
+    "createdDate": "2026-02-04T09:30:52.089Z",
+    "symbols": [
+      {
+        "char": "身",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "份",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "证",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770197469370_1",
+    "mandarinWord": "烟火",
+    "pinyin": "yānhuǒ",
+    "meaning": "fireworks",
+    "category": "noun",
+    "createdDate": "2026-02-04T09:31:09.370Z",
+    "symbols": [
+      {
+        "char": "烟",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "火",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770197469371_2",
+    "mandarinWord": "火力",
+    "pinyin": "huǒlì",
+    "meaning": "firepower",
+    "category": "noun",
+    "createdDate": "2026-02-04T09:31:09.371Z",
+    "symbols": [
+      {
+        "char": "火",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "力",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770197483420_0",
+    "mandarinWord": "灰色",
+    "pinyin": "huīsè",
+    "meaning": "gray color",
+    "category": "noun",
+    "createdDate": "2026-02-04T09:31:23.420Z",
+    "symbols": [
+      {
+        "char": "灰",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "色",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770197483421_2",
+    "mandarinWord": "炉灰",
+    "pinyin": "lúhuī",
+    "meaning": "furnace ash",
+    "category": "noun",
+    "createdDate": "2026-02-04T09:31:23.421Z",
+    "symbols": [
+      {
+        "char": "炉",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "灰",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770197483421_3",
+    "mandarinWord": "烟灰",
+    "pinyin": "yānhuī",
+    "meaning": "cigarette ash",
+    "category": "noun",
+    "createdDate": "2026-02-04T09:31:23.421Z",
+    "symbols": [
+      {
+        "char": "烟",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "灰",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770197490045_0",
+    "mandarinWord": "光辉",
+    "pinyin": "guānghuī",
+    "meaning": "radiance, brilliant, glorious",
+    "category": "noun",
+    "createdDate": "2026-02-04T09:31:30.045Z",
+    "symbols": [
+      {
+        "char": "光",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "辉",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770197490046_2",
+    "mandarinWord": "发挥",
+    "pinyin": "fāhuī",
+    "meaning": "to bring into play, to give play to, to develop",
+    "category": "noun",
+    "createdDate": "2026-02-04T09:31:30.046Z",
+    "symbols": [
+      {
+        "char": "发",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "挥",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770197513936_1",
+    "mandarinWord": "灵敏",
+    "pinyin": "língmǐn",
+    "meaning": "sensitive, agile",
+    "category": "noun, adjective",
+    "createdDate": "2026-02-04T09:31:53.936Z",
+    "symbols": [
+      {
+        "char": "灵",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "敏",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770197513936_2",
+    "mandarinWord": "灵感",
+    "pinyin": "línggǎn",
+    "meaning": "inspiration",
+    "category": "noun, adjective",
+    "createdDate": "2026-02-04T09:31:53.936Z",
+    "symbols": [
+      {
+        "char": "灵",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "感",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770197513937_3",
+    "mandarinWord": "灵药",
+    "pinyin": "língyào",
+    "meaning": "miracle drug",
+    "category": "noun, adjective",
+    "createdDate": "2026-02-04T09:31:53.937Z",
+    "symbols": [
+      {
+        "char": "灵",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "药",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770197537748_0",
+    "mandarinWord": "门铃",
+    "pinyin": "ménlíng",
+    "meaning": "doorbell",
+    "category": "noun",
+    "createdDate": "2026-02-04T09:32:17.748Z",
+    "symbols": [
+      {
+        "char": "门",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "铃",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770197537748_1",
+    "mandarinWord": "电话铃",
+    "pinyin": "diànhuàlíng",
+    "meaning": "telephone bell",
+    "category": "noun",
+    "createdDate": "2026-02-04T09:32:17.748Z",
+    "symbols": [
+      {
+        "char": "电",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "话",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "铃",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770197537749_2",
+    "mandarinWord": "铃声",
+    "pinyin": "língshēng",
+    "meaning": "ringtone, sound of a bell",
+    "category": "noun",
+    "createdDate": "2026-02-04T09:32:17.749Z",
+    "symbols": [
+      {
+        "char": "铃",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "声",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770197549580_0",
+    "mandarinWord": "零下",
+    "pinyin": "língxià",
+    "meaning": "below zero",
+    "category": "numeral",
+    "createdDate": "2026-02-04T09:32:29.580Z",
+    "symbols": [
+      {
+        "char": "零",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "下",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770197549581_3",
+    "mandarinWord": "归零",
+    "pinyin": "guīlíng",
+    "meaning": "reset to zero",
+    "category": "numeral",
+    "createdDate": "2026-02-04T09:32:29.581Z",
+    "symbols": [
+      {
+        "char": "归",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "零",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770197556731_0",
+    "mandarinWord": "年龄",
+    "pinyin": "niánlíng",
+    "meaning": "age",
+    "category": "noun",
+    "createdDate": "2026-02-04T09:32:36.731Z",
+    "symbols": [
+      {
+        "char": "年",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "龄",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770197556731_1",
+    "mandarinWord": "年长",
+    "pinyin": "niánzhǎng",
+    "meaning": "older",
+    "category": "noun",
+    "createdDate": "2026-02-04T09:32:36.731Z",
+    "symbols": [
+      {
+        "char": "年",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "长",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770197556732_2",
+    "mandarinWord": "寿龄",
+    "pinyin": "shòulíng",
+    "meaning": "age (of a person, esp. in relation to longevity)",
+    "category": "noun",
+    "createdDate": "2026-02-04T09:32:36.732Z",
+    "symbols": [
+      {
+        "char": "寿",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "龄",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770197562316_0",
+    "mandarinWord": "聆听",
+    "pinyin": "língtīng",
+    "meaning": "to listen attentively",
+    "category": "verb",
+    "createdDate": "2026-02-04T09:32:42.316Z",
+    "symbols": [
+      {
+        "char": "聆",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "听",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770197562317_1",
+    "mandarinWord": "聆教",
+    "pinyin": "língjiào",
+    "meaning": "to listen to your instructions/teachings (polite)",
+    "category": "verb",
+    "createdDate": "2026-02-04T09:32:42.317Z",
+    "symbols": [
+      {
+        "char": "聆",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "教",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770197576558_0",
+    "mandarinWord": "寿命",
+    "pinyin": "shòumìng",
+    "meaning": "lifespan",
+    "category": "noun",
+    "createdDate": "2026-02-04T09:32:56.558Z",
+    "symbols": [
+      {
+        "char": "寿",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "命",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770197576558_1",
+    "mandarinWord": "寿星",
+    "pinyin": "shòuxīng",
+    "meaning": "birthday star (person celebrating their birthday, esp. an elder)",
+    "category": "noun",
+    "createdDate": "2026-02-04T09:32:56.558Z",
+    "symbols": [
+      {
+        "char": "寿",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "星",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770197576559_2",
+    "mandarinWord": "祝寿",
+    "pinyin": "zhùshòu",
+    "meaning": "to celebrate someone's birthday (esp. an elder's)",
+    "category": "noun",
+    "createdDate": "2026-02-04T09:32:56.559Z",
+    "symbols": [
+      {
+        "char": "祝",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "寿",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770197588208_0",
+    "mandarinWord": "炉灶",
+    "pinyin": "lúzào",
+    "meaning": "stove; furnace",
+    "category": "noun",
+    "createdDate": "2026-02-04T09:33:08.208Z",
+    "symbols": [
+      {
+        "char": "炉",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "灶",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770197588208_1",
+    "mandarinWord": "灶台",
+    "pinyin": "zàotái",
+    "meaning": "kitchen stove; hearth",
+    "category": "noun",
+    "createdDate": "2026-02-04T09:33:08.208Z",
+    "symbols": [
+      {
+        "char": "灶",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "台",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770197588209_2",
+    "mandarinWord": "灶王爷",
+    "pinyin": "zàowángyé",
+    "meaning": "Kitchen God",
+    "category": "noun",
+    "createdDate": "2026-02-04T09:33:08.209Z",
+    "symbols": [
+      {
+        "char": "灶",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "王",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "爷",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770197595252_0",
+    "mandarinWord": "干燥",
+    "pinyin": "gānzào",
+    "meaning": "dry; arid",
+    "category": "adjective",
+    "createdDate": "2026-02-04T09:33:15.252Z",
+    "symbols": [
+      {
+        "char": "干",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "燥",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770197595253_1",
+    "mandarinWord": "燥热",
+    "pinyin": "zàorè",
+    "meaning": "scorching hot and dry",
+    "category": "adjective",
+    "createdDate": "2026-02-04T09:33:15.253Z",
+    "symbols": [
+      {
+        "char": "燥",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "热",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770197595254_2",
+    "mandarinWord": "内燥",
+    "pinyin": "nèizào",
+    "meaning": "internal dryness (in TCM)",
+    "category": "adjective",
+    "createdDate": "2026-02-04T09:33:15.254Z",
+    "symbols": [
+      {
+        "char": "内",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "燥",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770197601895_0",
+    "mandarinWord": "肥皂",
+    "pinyin": "féizào",
+    "meaning": "soap",
+    "category": "noun",
+    "createdDate": "2026-02-04T09:33:21.895Z",
+    "symbols": [
+      {
+        "char": "肥",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "皂",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770197601895_1",
+    "mandarinWord": "墨皂",
+    "pinyin": "mòzào",
+    "meaning": "black ink",
+    "category": "noun",
+    "createdDate": "2026-02-04T09:33:21.895Z",
+    "symbols": [
+      {
+        "char": "墨",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "皂",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770197608074_0",
+    "mandarinWord": "急躁",
+    "pinyin": "jízào",
+    "meaning": "impetuous, impatient, irritable",
+    "category": "adjective",
+    "createdDate": "2026-02-04T09:33:28.074Z",
+    "symbols": [
+      {
+        "char": "急",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "躁",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770197608075_2",
+    "mandarinWord": "浮躁",
+    "pinyin": "fúzào",
+    "meaning": "flighty, impetuous, rash",
+    "category": "adjective",
+    "createdDate": "2026-02-04T09:33:28.075Z",
+    "symbols": [
+      {
+        "char": "浮",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "躁",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770197624928_1",
+    "mandarinWord": "艾灸",
+    "pinyin": "àijiǔ",
+    "meaning": "moxibustion using mugwort",
+    "category": "noun",
+    "createdDate": "2026-02-04T09:33:44.928Z",
+    "symbols": [
+      {
+        "char": "艾",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "灸",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770197633015_1",
+    "mandarinWord": "白酒",
+    "pinyin": "báijiǔ",
+    "meaning": "white spirit (Chinese liquor)",
+    "category": "noun",
+    "createdDate": "2026-02-04T09:33:53.015Z",
+    "symbols": [
+      {
+        "char": "白",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "酒",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770197633015_2",
+    "mandarinWord": "红酒",
+    "pinyin": "hóngjiǔ",
+    "meaning": "red wine",
+    "category": "noun",
+    "createdDate": "2026-02-04T09:33:53.015Z",
+    "symbols": [
+      {
+        "char": "红",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "酒",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770197633016_4",
+    "mandarinWord": "酒馆",
+    "pinyin": "jiǔguǎn",
+    "meaning": "tavern, pub",
+    "category": "noun",
+    "createdDate": "2026-02-04T09:33:53.016Z",
+    "symbols": [
+      {
+        "char": "酒",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "馆",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770197639943_0",
+    "mandarinWord": "玖月",
+    "pinyin": "jiǔ yuè",
+    "meaning": "September (formal/bank usage)",
+    "category": "numeral",
+    "createdDate": "2026-02-04T09:33:59.943Z",
+    "symbols": [
+      {
+        "char": "玖",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "月",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770197653377_0",
+    "mandarinWord": "火炉",
+    "pinyin": "huǒlú",
+    "meaning": "stove; furnace",
+    "category": "noun",
+    "createdDate": "2026-02-04T09:34:13.377Z",
+    "symbols": [
+      {
+        "char": "火",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "炉",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770197653377_1",
+    "mandarinWord": "熔炉",
+    "pinyin": "rónglú",
+    "meaning": "melting pot; furnace",
+    "category": "noun",
+    "createdDate": "2026-02-04T09:34:13.377Z",
+    "symbols": [
+      {
+        "char": "熔",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "炉",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770197658537_0",
+    "mandarinWord": "芦苇",
+    "pinyin": "lúwěi",
+    "meaning": "reed",
+    "category": "noun",
+    "createdDate": "2026-02-04T09:34:18.537Z",
+    "symbols": [
+      {
+        "char": "芦",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "苇",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770197658537_1",
+    "mandarinWord": "芦笋",
+    "pinyin": "lúsǔn",
+    "meaning": "asparagus",
+    "category": "noun",
+    "createdDate": "2026-02-04T09:34:18.537Z",
+    "symbols": [
+      {
+        "char": "芦",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "笋",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770197664489_0",
+    "mandarinWord": "头颅",
+    "pinyin": "tóu lú",
+    "meaning": "head, skull",
+    "category": "noun",
+    "createdDate": "2026-02-04T09:34:24.489Z",
+    "symbols": [
+      {
+        "char": "头",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "颅",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770197664490_1",
+    "mandarinWord": "颅骨",
+    "pinyin": "lú gǔ",
+    "meaning": "skull (bone)",
+    "category": "noun",
+    "createdDate": "2026-02-04T09:34:24.490Z",
+    "symbols": [
+      {
+        "char": "颅",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "骨",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770197679690_0",
+    "mandarinWord": "炊具",
+    "pinyin": "chuī jù",
+    "meaning": "cookware; kitchen utensils",
+    "category": "verb",
+    "createdDate": "2026-02-04T09:34:39.690Z",
+    "symbols": [
+      {
+        "char": "炊",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "具",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770197679691_1",
+    "mandarinWord": "炊事",
+    "pinyin": "chuī shì",
+    "meaning": "cooking; mess duty",
+    "category": "verb",
+    "createdDate": "2026-02-04T09:34:39.691Z",
+    "symbols": [
+      {
+        "char": "炊",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "事",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770197685870_0",
+    "mandarinWord": "锤子",
+    "pinyin": "chuízi",
+    "meaning": "hammer",
+    "category": "noun",
+    "createdDate": "2026-02-04T09:34:45.870Z",
+    "symbols": [
+      {
+        "char": "锤",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "子",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770197685871_1",
+    "mandarinWord": "铁锤",
+    "pinyin": "tiěchuí",
+    "meaning": "iron hammer",
+    "category": "noun",
+    "createdDate": "2026-02-04T09:34:45.871Z",
+    "symbols": [
+      {
+        "char": "铁",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "锤",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770197685871_2",
+    "mandarinWord": "锤炼",
+    "pinyin": "chuíliàn",
+    "meaning": "to temper, to train",
+    "category": "noun",
+    "createdDate": "2026-02-04T09:34:45.871Z",
+    "symbols": [
+      {
+        "char": "锤",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "炼",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770197692545_0",
+    "mandarinWord": "木槌",
+    "pinyin": "mùchuí",
+    "meaning": "wooden mallet",
+    "category": "noun",
+    "createdDate": "2026-02-04T09:34:52.545Z",
+    "symbols": [
+      {
+        "char": "木",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "槌",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770197692546_1",
+    "mandarinWord": "槌子",
+    "pinyin": "chuízi",
+    "meaning": "mallet, hammer",
+    "category": "noun",
+    "createdDate": "2026-02-04T09:34:52.546Z",
+    "symbols": [
+      {
+        "char": "槌",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "子",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770197692546_2",
+    "mandarinWord": "球槌",
+    "pinyin": "qiúchuí",
+    "meaning": "club (e.g., for croquet)",
+    "category": "noun",
+    "createdDate": "2026-02-04T09:34:52.546Z",
+    "symbols": [
+      {
+        "char": "球",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "槌",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770197708801_0",
+    "mandarinWord": "发炎",
+    "pinyin": "fā yán",
+    "meaning": "to become inflamed, inflammation",
+    "category": "noun",
+    "createdDate": "2026-02-04T09:35:08.801Z",
+    "symbols": [
+      {
+        "char": "发",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "炎",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770197708802_1",
+    "mandarinWord": "炎热",
+    "pinyin": "yán rè",
+    "meaning": "scorching hot, blazing hot",
+    "category": "noun",
+    "createdDate": "2026-02-04T09:35:08.802Z",
+    "symbols": [
+      {
+        "char": "炎",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "热",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770197708802_2",
+    "mandarinWord": "热炎",
+    "pinyin": "rè yán",
+    "meaning": "fever, high temperature",
+    "category": "noun",
+    "createdDate": "2026-02-04T09:35:08.802Z",
+    "symbols": [
+      {
+        "char": "热",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "炎",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770197714063_1",
+    "mandarinWord": "研讨",
+    "pinyin": "yántǎo",
+    "meaning": "to discuss and study, seminar",
+    "category": "verb",
+    "createdDate": "2026-02-04T09:35:14.063Z",
+    "symbols": [
+      {
+        "char": "研",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "讨",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770197714063_2",
+    "mandarinWord": "科研",
+    "pinyin": "kēyán",
+    "meaning": "scientific research",
+    "category": "verb",
+    "createdDate": "2026-02-04T09:35:14.063Z",
+    "symbols": [
+      {
+        "char": "科",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "研",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770197714064_3",
+    "mandarinWord": "研磨",
+    "pinyin": "yánmó",
+    "meaning": "to grind, to polish",
+    "category": "verb",
+    "createdDate": "2026-02-04T09:35:14.064Z",
+    "symbols": [
+      {
+        "char": "研",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "磨",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770197721103_0",
+    "mandarinWord": "阎王",
+    "pinyin": "yánwáng",
+    "meaning": "King of Hell",
+    "category": "noun",
+    "createdDate": "2026-02-04T09:35:21.103Z",
+    "symbols": [
+      {
+        "char": "阎",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "王",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770197721104_1",
+    "mandarinWord": "阎罗",
+    "pinyin": "yánluó",
+    "meaning": "Yama, King of Hell",
+    "category": "noun",
+    "createdDate": "2026-02-04T09:35:21.104Z",
+    "symbols": [
+      {
+        "char": "阎",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "罗",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770197743836_0",
+    "mandarinWord": "蜒蜒",
+    "pinyin": "yányán",
+    "meaning": "crawlingly, wrigglingly",
+    "category": "verb",
+    "createdDate": "2026-02-04T09:35:43.836Z",
+    "symbols": [
+      {
+        "char": "蜒",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "蜒",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770197751824_0",
+    "mandarinWord": "苍蝇",
+    "pinyin": "cāngying",
+    "meaning": "housefly",
+    "category": "noun",
+    "createdDate": "2026-02-04T09:35:51.824Z",
+    "symbols": [
+      {
+        "char": "苍",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "蝇",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770197751824_1",
+    "mandarinWord": "蝇头小利",
+    "pinyin": "yíngtóuxiǎolì",
+    "meaning": "petty profits; insignificant gains",
+    "category": "noun",
+    "createdDate": "2026-02-04T09:35:51.824Z",
+    "symbols": [
+      {
+        "char": "蝇",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "头",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "小",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "利",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770197757979_0",
+    "mandarinWord": "营房",
+    "pinyin": "yíngfáng",
+    "meaning": "barracks; camp buildings",
+    "category": "noun, verb",
+    "createdDate": "2026-02-04T09:35:57.979Z",
+    "symbols": [
+      {
+        "char": "营",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "房",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770197757980_2",
+    "mandarinWord": "军营",
+    "pinyin": "jūnyíng",
+    "meaning": "barracks; army camp",
+    "category": "noun, verb",
+    "createdDate": "2026-02-04T09:35:57.980Z",
+    "symbols": [
+      {
+        "char": "军",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "营",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770197764366_0",
+    "mandarinWord": "荧光",
+    "pinyin": "yíngguāng",
+    "meaning": "fluorescence",
+    "category": "noun",
+    "createdDate": "2026-02-04T09:36:04.366Z",
+    "symbols": [
+      {
+        "char": "荧",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "光",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770197764367_1",
+    "mandarinWord": "荧屏",
+    "pinyin": "yíngpíng",
+    "meaning": "screen (of TV, computer, etc.)",
+    "category": "noun",
+    "createdDate": "2026-02-04T09:36:04.367Z",
+    "symbols": [
+      {
+        "char": "荧",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "屏",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770197772066_0",
+    "mandarinWord": "欢迎",
+    "pinyin": "huānyíng",
+    "meaning": "welcome",
+    "category": "verb",
+    "createdDate": "2026-02-04T09:36:12.066Z",
+    "symbols": [
+      {
+        "char": "欢",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "迎",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770197772067_1",
+    "mandarinWord": "迎接",
+    "pinyin": "yíngjiē",
+    "meaning": "to meet; to greet",
+    "category": "verb",
+    "createdDate": "2026-02-04T09:36:12.067Z",
+    "symbols": [
+      {
+        "char": "迎",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "接",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770197772067_2",
+    "mandarinWord": "迎面",
+    "pinyin": "yíngmiàn",
+    "meaning": "face to face; directly towards one",
+    "category": "verb",
+    "createdDate": "2026-02-04T09:36:12.067Z",
+    "symbols": [
+      {
+        "char": "迎",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "面",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770197798985_0",
+    "mandarinWord": "盈利",
+    "pinyin": "yínglì",
+    "meaning": "profit, to be profitable",
+    "category": "adjective",
+    "createdDate": "2026-02-04T09:36:38.985Z",
+    "symbols": [
+      {
+        "char": "盈",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "利",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770197798985_2",
+    "mandarinWord": "充盈",
+    "pinyin": "chōngyíng",
+    "meaning": "to be full, to fill up",
+    "category": "adjective",
+    "createdDate": "2026-02-04T09:36:38.985Z",
+    "symbols": [
+      {
+        "char": "充",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "盈",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770197806344_0",
+    "mandarinWord": "夤缘",
+    "pinyin": "yínyuán",
+    "meaning": "to seek favor through connections",
+    "category": "adjective, verb",
+    "createdDate": "2026-02-04T09:36:46.344Z",
+    "symbols": [
+      {
+        "char": "夤",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "缘",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770197806345_1",
+    "mandarinWord": "夤奉",
+    "pinyin": "yīnfèng",
+    "meaning": "to flatter and serve",
+    "category": "adjective, verb",
+    "createdDate": "2026-02-04T09:36:46.345Z",
+    "symbols": [
+      {
+        "char": "夤",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "奉",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770201616750_0",
+    "mandarinWord": "炕桌",
+    "pinyin": "kàngzhuō",
+    "meaning": "low table placed on a kang",
+    "category": "noun",
+    "createdDate": "2026-02-04T10:40:16.750Z",
+    "symbols": [
+      {
+        "char": "炕",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "桌",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770201616751_1",
+    "mandarinWord": "土炕",
+    "pinyin": "tǔkàng",
+    "meaning": "earthen kang",
+    "category": "noun",
+    "createdDate": "2026-02-04T10:40:16.751Z",
+    "symbols": [
+      {
+        "char": "土",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "炕",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770201643202_0",
+    "mandarinWord": "炖牛肉",
+    "pinyin": "dùn niúròu",
+    "meaning": "stewed beef",
+    "category": "verb",
+    "createdDate": "2026-02-04T10:40:43.202Z",
+    "symbols": [
+      {
+        "char": "炖",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "牛",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "肉",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770201643203_1",
+    "mandarinWord": "炖鸡",
+    "pinyin": "dùn jī",
+    "meaning": "stewed chicken",
+    "category": "verb",
+    "createdDate": "2026-02-04T10:40:43.203Z",
+    "symbols": [
+      {
+        "char": "炖",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "鸡",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770201643203_2",
+    "mandarinWord": "慢炖",
+    "pinyin": "màn dùn",
+    "meaning": "slow stew",
+    "category": "verb",
+    "createdDate": "2026-02-04T10:40:43.203Z",
+    "symbols": [
+      {
+        "char": "慢",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "炖",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770201650431_0",
+    "mandarinWord": "停顿",
+    "pinyin": "tíng dùn",
+    "meaning": "pause; to pause",
+    "category": "verb",
+    "createdDate": "2026-02-04T10:40:50.431Z",
+    "symbols": [
+      {
+        "char": "停",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "顿",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770201650432_1",
+    "mandarinWord": "顿号",
+    "pinyin": "dùn hào",
+    "meaning": "pause mark (、)",
+    "category": "verb",
+    "createdDate": "2026-02-04T10:40:50.432Z",
+    "symbols": [
+      {
+        "char": "顿",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "号",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770201650433_2",
+    "mandarinWord": "顿饭",
+    "pinyin": "dùn fàn",
+    "meaning": "a meal",
+    "category": "verb",
+    "createdDate": "2026-02-04T10:40:50.433Z",
+    "symbols": [
+      {
+        "char": "顿",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "饭",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770201650434_3",
+    "mandarinWord": "顿挫",
+    "pinyin": "dùn cuò",
+    "meaning": "cadence; pause; break",
+    "category": "verb",
+    "createdDate": "2026-02-04T10:40:50.434Z",
+    "symbols": [
+      {
+        "char": "顿",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "挫",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770201657076_0",
+    "mandarinWord": "盾牌",
+    "pinyin": "dùnpái",
+    "meaning": "shield",
+    "category": "noun",
+    "createdDate": "2026-02-04T10:40:57.076Z",
+    "symbols": [
+      {
+        "char": "盾",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "牌",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770201657077_1",
+    "mandarinWord": "尖锐的矛盾",
+    "pinyin": "jiānruì de máodùn",
+    "meaning": "sharp contradiction",
+    "category": "noun",
+    "createdDate": "2026-02-04T10:40:57.077Z",
+    "symbols": [
+      {
+        "char": "尖",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "锐",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "的",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "矛",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "盾",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770201679105_0",
+    "mandarinWord": "炯炯有神",
+    "pinyin": "jiǒng jiǒng yǒu shén",
+    "meaning": "brilliant and full of vigor (describing eyes)",
+    "category": "adjective",
+    "createdDate": "2026-02-04T10:41:19.105Z",
+    "symbols": [
+      {
+        "char": "炯",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "炯",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "有",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "神",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770201685591_0",
+    "mandarinWord": "窘迫",
+    "pinyin": "jiǒngpò",
+    "meaning": "distressed; embarrassed; in a predicament",
+    "category": "adjective",
+    "createdDate": "2026-02-04T10:41:25.591Z",
+    "symbols": [
+      {
+        "char": "窘",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "迫",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770201685592_1",
+    "mandarinWord": "窘境",
+    "pinyin": "jiǒngjìng",
+    "meaning": "awkward situation; predicament",
+    "category": "adjective",
+    "createdDate": "2026-02-04T10:41:25.592Z",
+    "symbols": [
+      {
+        "char": "窘",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "境",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770201685593_2",
+    "mandarinWord": "窘态",
+    "pinyin": "jiǒngtài",
+    "meaning": "embarrassed look or manner",
+    "category": "adjective",
+    "createdDate": "2026-02-04T10:41:25.593Z",
+    "symbols": [
+      {
+        "char": "窘",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "态",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770201685594_3",
+    "mandarinWord": "窘日",
+    "pinyin": "jiǒngrì",
+    "meaning": "difficult times",
+    "category": "adjective",
+    "createdDate": "2026-02-04T10:41:25.594Z",
+    "symbols": [
+      {
+        "char": "窘",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "日",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770201699446_0",
+    "mandarinWord": "挫折",
+    "pinyin": "cuòzhé",
+    "meaning": "setback, frustration",
+    "category": "verb",
+    "createdDate": "2026-02-04T10:41:39.446Z",
+    "symbols": [
+      {
+        "char": "挫",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "折",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770201699447_2",
+    "mandarinWord": "受挫",
+    "pinyin": "shòucuò",
+    "meaning": "to suffer a setback",
+    "category": "verb",
+    "createdDate": "2026-02-04T10:41:39.447Z",
+    "symbols": [
+      {
+        "char": "受",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "挫",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770201713620_0",
+    "mandarinWord": "辍学",
+    "pinyin": "chuòxué",
+    "meaning": "to drop out of school",
+    "category": "verb",
+    "createdDate": "2026-02-04T10:41:53.620Z",
+    "symbols": [
+      {
+        "char": "辍",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "学",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770201713621_1",
+    "mandarinWord": "辍笔",
+    "pinyin": "chuòbǐ",
+    "meaning": "to stop writing",
+    "category": "verb",
+    "createdDate": "2026-02-04T10:41:53.621Z",
+    "symbols": [
+      {
+        "char": "辍",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "笔",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770201713621_2",
+    "mandarinWord": "辍业",
+    "pinyin": "chuòyè",
+    "meaning": "to cease business",
+    "category": "verb",
+    "createdDate": "2026-02-04T10:41:53.621Z",
+    "symbols": [
+      {
+        "char": "辍",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "业",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770201732950_0",
+    "mandarinWord": "木炭",
+    "pinyin": "mùtàn",
+    "meaning": "charcoal",
+    "category": "noun",
+    "createdDate": "2026-02-04T10:42:12.950Z",
+    "symbols": [
+      {
+        "char": "木",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "炭",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770201732951_2",
+    "mandarinWord": "炭火",
+    "pinyin": "tànhuǒ",
+    "meaning": "charcoal fire",
+    "category": "noun",
+    "createdDate": "2026-02-04T10:42:12.951Z",
+    "symbols": [
+      {
+        "char": "炭",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "火",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770201732951_3",
+    "mandarinWord": "炭笔",
+    "pinyin": "tànbǐ",
+    "meaning": "charcoal pencil",
+    "category": "noun",
+    "createdDate": "2026-02-04T10:42:12.951Z",
+    "symbols": [
+      {
+        "char": "炭",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "笔",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770201741739_0",
+    "mandarinWord": "水潭",
+    "pinyin": "shuǐtán",
+    "meaning": "pool of water",
+    "category": "noun",
+    "createdDate": "2026-02-04T10:42:21.739Z",
+    "symbols": [
+      {
+        "char": "水",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "潭",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770201741740_1",
+    "mandarinWord": "湖潭",
+    "pinyin": "hútán",
+    "meaning": "lake and pond",
+    "category": "noun",
+    "createdDate": "2026-02-04T10:42:21.740Z",
+    "symbols": [
+      {
+        "char": "湖",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "潭",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770201741740_2",
+    "mandarinWord": "深潭",
+    "pinyin": "shēntán",
+    "meaning": "deep pool",
+    "category": "noun",
+    "createdDate": "2026-02-04T10:42:21.740Z",
+    "symbols": [
+      {
+        "char": "深",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "潭",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770201755411_0",
+    "mandarinWord": "炳然",
+    "pinyin": "bǐng rán",
+    "meaning": "luminous, bright",
+    "category": "adjective, verb",
+    "createdDate": "2026-02-04T10:42:35.411Z",
+    "symbols": [
+      {
+        "char": "炳",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "然",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770201755412_1",
+    "mandarinWord": "炳烛",
+    "pinyin": "bǐng zhú",
+    "meaning": "to light a candle",
+    "category": "adjective, verb",
+    "createdDate": "2026-02-04T10:42:35.412Z",
+    "symbols": [
+      {
+        "char": "炳",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "烛",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770201763315_0",
+    "mandarinWord": "秉持",
+    "pinyin": "bǐng chí",
+    "meaning": "to uphold; to hold fast to (a principle)",
+    "category": "verb",
+    "createdDate": "2026-02-04T10:42:43.315Z",
+    "symbols": [
+      {
+        "char": "秉",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "持",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770201763316_1",
+    "mandarinWord": "秉公",
+    "pinyin": "bǐng gōng",
+    "meaning": "impartially; in the public interest",
+    "category": "verb",
+    "createdDate": "2026-02-04T10:42:43.316Z",
+    "symbols": [
+      {
+        "char": "秉",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "公",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770201763317_2",
+    "mandarinWord": "秉性",
+    "pinyin": "bǐng xìng",
+    "meaning": "natural disposition; innate character",
+    "category": "verb",
+    "createdDate": "2026-02-04T10:42:43.317Z",
+    "symbols": [
+      {
+        "char": "秉",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "性",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770201770575_0",
+    "mandarinWord": "月饼",
+    "pinyin": "yuèbǐng",
+    "meaning": "mooncake",
+    "category": "noun",
+    "createdDate": "2026-02-04T10:42:50.575Z",
+    "symbols": [
+      {
+        "char": "月",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "饼",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770201770576_2",
+    "mandarinWord": "饼干",
+    "pinyin": "bǐnggān",
+    "meaning": "cookie, cracker",
+    "category": "noun",
+    "createdDate": "2026-02-04T10:42:50.576Z",
+    "symbols": [
+      {
+        "char": "饼",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "干",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770201770577_3",
+    "mandarinWord": "披萨饼",
+    "pinyin": "pīsàbǐng",
+    "meaning": "pizza",
+    "category": "noun",
+    "createdDate": "2026-02-04T10:42:50.577Z",
+    "symbols": [
+      {
+        "char": "披",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "萨",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "饼",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770201788150_0",
+    "mandarinWord": "炽热",
+    "pinyin": "chìrè",
+    "meaning": "blazing hot",
+    "category": "adjective",
+    "createdDate": "2026-02-04T10:43:08.150Z",
+    "symbols": [
+      {
+        "char": "炽",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "热",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770201788150_1",
+    "mandarinWord": "炽盛",
+    "pinyin": "chìshèng",
+    "meaning": "blazing; flourishing",
+    "category": "adjective",
+    "createdDate": "2026-02-04T10:43:08.150Z",
+    "symbols": [
+      {
+        "char": "炽",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "盛",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770201796303_0",
+    "mandarinWord": "焦急",
+    "pinyin": "jiāo jí",
+    "meaning": "anxious; worried",
+    "category": "verb, adjective",
+    "createdDate": "2026-02-04T10:43:16.303Z",
+    "symbols": [
+      {
+        "char": "焦",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "急",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770201796304_1",
+    "mandarinWord": "焦炭",
+    "pinyin": "jiāo tàn",
+    "meaning": "coke (fuel)",
+    "category": "verb, adjective",
+    "createdDate": "2026-02-04T10:43:16.304Z",
+    "symbols": [
+      {
+        "char": "焦",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "炭",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770201796305_2",
+    "mandarinWord": "烤焦",
+    "pinyin": "kǎo jiāo",
+    "meaning": "to burn; to scorch",
+    "category": "verb, adjective",
+    "createdDate": "2026-02-04T10:43:16.305Z",
+    "symbols": [
+      {
+        "char": "烤",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "焦",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770201796305_3",
+    "mandarinWord": "心急如焚",
+    "pinyin": "xīn jí rú fén",
+    "meaning": "extremely anxious (idiom, lit. heart burning like fire)",
+    "category": "verb, adjective",
+    "createdDate": "2026-02-04T10:43:16.305Z",
+    "symbols": [
+      {
+        "char": "心",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "急",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "如",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "焚",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770201804094_0",
+    "mandarinWord": "暗礁",
+    "pinyin": "ànjiāo",
+    "meaning": "hidden reef; submerged reef",
+    "category": "noun",
+    "createdDate": "2026-02-04T10:43:24.094Z",
+    "symbols": [
+      {
+        "char": "暗",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "礁",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770201804094_1",
+    "mandarinWord": "珊瑚礁",
+    "pinyin": "shānhújiāo",
+    "meaning": "coral reef",
+    "category": "noun",
+    "createdDate": "2026-02-04T10:43:24.094Z",
+    "symbols": [
+      {
+        "char": "珊",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "瑚",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "礁",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770201804095_2",
+    "mandarinWord": "礁石",
+    "pinyin": "jiāoshí",
+    "meaning": "reef; reef rock",
+    "category": "noun",
+    "createdDate": "2026-02-04T10:43:24.095Z",
+    "symbols": [
+      {
+        "char": "礁",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "石",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770201811565_1",
+    "mandarinWord": "骄横",
+    "pinyin": "jiāohèng",
+    "meaning": "arrogant and insolent",
+    "category": "adjective",
+    "createdDate": "2026-02-04T10:43:31.565Z",
+    "symbols": [
+      {
+        "char": "骄",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "横",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770201811565_2",
+    "mandarinWord": "骄阳",
+    "pinyin": "jiāoyáng",
+    "meaning": "scorching sun",
+    "category": "adjective",
+    "createdDate": "2026-02-04T10:43:31.565Z",
+    "symbols": [
+      {
+        "char": "骄",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "阳",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770201826199_0",
+    "mandarinWord": "炸弹",
+    "pinyin": "zhàdàn",
+    "meaning": "bomb",
+    "category": "verb",
+    "createdDate": "2026-02-04T10:43:46.199Z",
+    "symbols": [
+      {
+        "char": "炸",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "弹",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770201826199_1",
+    "mandarinWord": "油炸",
+    "pinyin": "yóuzhá",
+    "meaning": "deep-fried",
+    "category": "verb",
+    "createdDate": "2026-02-04T10:43:46.199Z",
+    "symbols": [
+      {
+        "char": "油",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "炸",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770201845916_0",
+    "mandarinWord": "炼油",
+    "pinyin": "liàn yóu",
+    "meaning": "to refine oil",
+    "category": "verb",
+    "createdDate": "2026-02-04T10:44:05.916Z",
+    "symbols": [
+      {
+        "char": "炼",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "油",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770201845917_1",
+    "mandarinWord": "冶炼",
+    "pinyin": "yě liàn",
+    "meaning": "to smelt; to refine (metals)",
+    "category": "verb",
+    "createdDate": "2026-02-04T10:44:05.917Z",
+    "symbols": [
+      {
+        "char": "冶",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "炼",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770201845918_2",
+    "mandarinWord": "炼金术",
+    "pinyin": "liàn jīn shù",
+    "meaning": "alchemy",
+    "category": "verb",
+    "createdDate": "2026-02-04T10:44:05.918Z",
+    "symbols": [
+      {
+        "char": "炼",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "金",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "术",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770201845918_3",
+    "mandarinWord": "炼狱",
+    "pinyin": "liàn yù",
+    "meaning": "purgatory",
+    "category": "verb",
+    "createdDate": "2026-02-04T10:44:05.918Z",
+    "symbols": [
+      {
+        "char": "炼",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "狱",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770201852261_0",
+    "mandarinWord": "链条",
+    "pinyin": "liàntiáo",
+    "meaning": "chain (mechanical)",
+    "category": "noun",
+    "createdDate": "2026-02-04T10:44:12.261Z",
+    "symbols": [
+      {
+        "char": "链",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "条",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770201852262_1",
+    "mandarinWord": "锁链",
+    "pinyin": "suǒliàn",
+    "meaning": "chain and padlock, chains",
+    "category": "noun",
+    "createdDate": "2026-02-04T10:44:12.262Z",
+    "symbols": [
+      {
+        "char": "锁",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "链",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770201852262_2",
+    "mandarinWord": "脚链",
+    "pinyin": "jiǎoliàn",
+    "meaning": "anklet",
+    "category": "noun",
+    "createdDate": "2026-02-04T10:44:12.262Z",
+    "symbols": [
+      {
+        "char": "脚",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "链",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770201858486_2",
+    "mandarinWord": "演练",
+    "pinyin": "yǎnliàn",
+    "meaning": "to rehearse, to drill",
+    "category": "verb",
+    "createdDate": "2026-02-04T10:44:18.486Z",
+    "symbols": [
+      {
+        "char": "演",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "练",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770201858487_3",
+    "mandarinWord": "操练",
+    "pinyin": "cāoliàn",
+    "meaning": "to drill, to train",
+    "category": "verb",
+    "createdDate": "2026-02-04T10:44:18.487Z",
+    "symbols": [
+      {
+        "char": "操",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "练",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770201875129_1",
+    "mandarinWord": "冶金",
+    "pinyin": "yějīn",
+    "meaning": "metallurgy",
+    "category": "verb",
+    "createdDate": "2026-02-04T10:44:35.129Z",
+    "symbols": [
+      {
+        "char": "冶",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "金",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770201890776_0",
+    "mandarinWord": "烏鴉",
+    "pinyin": "wūyā",
+    "meaning": "crow",
+    "category": "noun",
+    "createdDate": "2026-02-04T10:44:50.776Z",
+    "symbols": [
+      {
+        "char": "烏",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "鴉",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770201890777_1",
+    "mandarinWord": "烏龜",
+    "pinyin": "wūguī",
+    "meaning": "turtle",
+    "category": "noun",
+    "createdDate": "2026-02-04T10:44:50.777Z",
+    "symbols": [
+      {
+        "char": "烏",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "龜",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770201890777_2",
+    "mandarinWord": "烏黑",
+    "pinyin": "wūhēi",
+    "meaning": "jet-black",
+    "category": "noun",
+    "createdDate": "2026-02-04T10:44:50.777Z",
+    "symbols": [
+      {
+        "char": "烏",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "黑",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770201898508_0",
+    "mandarinWord": "嗚咽",
+    "pinyin": "wū yè",
+    "meaning": "to sob; to whimper",
+    "category": "onomatopoeia",
+    "createdDate": "2026-02-04T10:44:58.508Z",
+    "symbols": [
+      {
+        "char": "嗚",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "咽",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770201898508_1",
+    "mandarinWord": "嗚呼",
+    "pinyin": "wū hū",
+    "meaning": "alas!; oh!",
+    "category": "onomatopoeia",
+    "createdDate": "2026-02-04T10:44:58.508Z",
+    "symbols": [
+      {
+        "char": "嗚",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "呼",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770201913333_0",
+    "mandarinWord": "烂掉",
+    "pinyin": "làn diào",
+    "meaning": "to rot, to spoil",
+    "category": "adjective",
+    "createdDate": "2026-02-04T10:45:13.333Z",
+    "symbols": [
+      {
+        "char": "烂",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "掉",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770201913334_2",
+    "mandarinWord": "烂熟",
+    "pinyin": "làn shú",
+    "meaning": "very ripe, overripe",
+    "category": "adjective",
+    "createdDate": "2026-02-04T10:45:13.334Z",
+    "symbols": [
+      {
+        "char": "烂",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "熟",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770201913335_3",
+    "mandarinWord": "烂醉",
+    "pinyin": "làn zuì",
+    "meaning": "dead drunk",
+    "category": "adjective",
+    "createdDate": "2026-02-04T10:45:13.335Z",
+    "symbols": [
+      {
+        "char": "烂",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "醉",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770201913335_4",
+    "mandarinWord": "烂牙",
+    "pinyin": "làn yá",
+    "meaning": "rotten tooth",
+    "category": "adjective",
+    "createdDate": "2026-02-04T10:45:13.335Z",
+    "symbols": [
+      {
+        "char": "烂",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "牙",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770201925356_0",
+    "mandarinWord": "爛掉",
+    "pinyin": "làn diào",
+    "meaning": "to rot, to spoil",
+    "category": "adjective",
+    "createdDate": "2026-02-04T10:45:25.356Z",
+    "symbols": [
+      {
+        "char": "爛",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "掉",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770201925357_1",
+    "mandarinWord": "腐爛",
+    "pinyin": "fǔ làn",
+    "meaning": "to rot, to decay",
+    "category": "adjective",
+    "createdDate": "2026-02-04T10:45:25.357Z",
+    "symbols": [
+      {
+        "char": "腐",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "爛",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770201925357_2",
+    "mandarinWord": "爛人",
+    "pinyin": "làn rén",
+    "meaning": "a bad person, a scoundrel",
+    "category": "adjective",
+    "createdDate": "2026-02-04T10:45:25.357Z",
+    "symbols": [
+      {
+        "char": "爛",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "人",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770201925358_3",
+    "mandarinWord": "爛攤子",
+    "pinyin": "làn tān zi",
+    "meaning": "a mess, a difficult situation to clean up",
+    "category": "adjective",
+    "createdDate": "2026-02-04T10:45:25.358Z",
+    "symbols": [
+      {
+        "char": "爛",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "攤",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "子",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770201933076_3",
+    "mandarinWord": "乱说",
+    "pinyin": "luànshuō",
+    "meaning": "to talk nonsense",
+    "category": "adjective, verb, adverb",
+    "createdDate": "2026-02-04T10:45:33.076Z",
+    "symbols": [
+      {
+        "char": "乱",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "说",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770201945878_0",
+    "mandarinWord": "烙印",
+    "pinyin": "làoyìn",
+    "meaning": "brand (noun); to brand (verb)",
+    "category": "verb",
+    "createdDate": "2026-02-04T10:45:45.878Z",
+    "symbols": [
+      {
+        "char": "烙",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "印",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770201945879_1",
+    "mandarinWord": "烙饼",
+    "pinyin": "làobǐng",
+    "meaning": "to bake flatbread",
+    "category": "verb",
+    "createdDate": "2026-02-04T10:45:45.879Z",
+    "symbols": [
+      {
+        "char": "烙",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "饼",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770201954113_1",
+    "mandarinWord": "牢狱",
+    "pinyin": "láoyù",
+    "meaning": "prison",
+    "category": "noun, adjective",
+    "createdDate": "2026-02-04T10:45:54.113Z",
+    "symbols": [
+      {
+        "char": "牢",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "狱",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770201954114_2",
+    "mandarinWord": "牢骚",
+    "pinyin": "láosāo",
+    "meaning": "complaint, grievance",
+    "category": "noun, adjective",
+    "createdDate": "2026-02-04T10:45:54.114Z",
+    "symbols": [
+      {
+        "char": "牢",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "骚",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770201967831_0",
+    "mandarinWord": "热烈",
+    "pinyin": "rèliè",
+    "meaning": "enthusiastic; ardent",
+    "category": "adjective",
+    "createdDate": "2026-02-04T10:46:07.831Z",
+    "symbols": [
+      {
+        "char": "热",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "烈",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770201967831_1",
+    "mandarinWord": "强烈",
+    "pinyin": "qiángliè",
+    "meaning": "strong; intense",
+    "category": "adjective",
+    "createdDate": "2026-02-04T10:46:07.831Z",
+    "symbols": [
+      {
+        "char": "强",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "烈",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770201967832_2",
+    "mandarinWord": "壮烈",
+    "pinyin": "zhuàngliè",
+    "meaning": "heroic; tragic",
+    "category": "adjective",
+    "createdDate": "2026-02-04T10:46:07.832Z",
+    "symbols": [
+      {
+        "char": "壮",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "烈",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770201980004_0",
+    "mandarinWord": "擺攤",
+    "pinyin": "bǎi tān",
+    "meaning": "to set up a stall",
+    "category": "verb",
+    "createdDate": "2026-02-04T10:46:20.004Z",
+    "symbols": [
+      {
+        "char": "擺",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "攤",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770201980004_1",
+    "mandarinWord": "攤開",
+    "pinyin": "tān kāi",
+    "meaning": "to spread open, to unfold",
+    "category": "verb",
+    "createdDate": "2026-02-04T10:46:20.004Z",
+    "symbols": [
+      {
+        "char": "攤",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "開",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770201980005_2",
+    "mandarinWord": "夜市攤位",
+    "pinyin": "yè shì tān wèi",
+    "meaning": "night market stall",
+    "category": "verb",
+    "createdDate": "2026-02-04T10:46:20.005Z",
+    "symbols": [
+      {
+        "char": "夜",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "市",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "攤",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "位",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770201989213_0",
+    "mandarinWord": "貪心",
+    "pinyin": "tānxīn",
+    "meaning": "greedy",
+    "category": "adjective",
+    "createdDate": "2026-02-04T10:46:29.213Z",
+    "symbols": [
+      {
+        "char": "貪",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "心",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770201989214_1",
+    "mandarinWord": "貪婪",
+    "pinyin": "tānlán",
+    "meaning": "greedy, avaricious",
+    "category": "adjective",
+    "createdDate": "2026-02-04T10:46:29.214Z",
+    "symbols": [
+      {
+        "char": "貪",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "婪",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770201989215_2",
+    "mandarinWord": "貪吃",
+    "pinyin": "tānchī",
+    "meaning": "gluttonous",
+    "category": "adjective",
+    "createdDate": "2026-02-04T10:46:29.215Z",
+    "symbols": [
+      {
+        "char": "貪",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "吃",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770201989215_3",
+    "mandarinWord": "貪污",
+    "pinyin": "tānwū",
+    "meaning": "corruption, embezzle",
+    "category": "adjective",
+    "createdDate": "2026-02-04T10:46:29.215Z",
+    "symbols": [
+      {
+        "char": "貪",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "污",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770202000307_0",
+    "mandarinWord": "海灘",
+    "pinyin": "hǎitān",
+    "meaning": "beach",
+    "category": "noun",
+    "createdDate": "2026-02-04T10:46:40.307Z",
+    "symbols": [
+      {
+        "char": "海",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "灘",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770202000307_1",
+    "mandarinWord": "沙灘",
+    "pinyin": "shātān",
+    "meaning": "sandy beach",
+    "category": "noun",
+    "createdDate": "2026-02-04T10:46:40.307Z",
+    "symbols": [
+      {
+        "char": "沙",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "灘",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770202000308_2",
+    "mandarinWord": "灘頭",
+    "pinyin": "tāntóu",
+    "meaning": "landing, shore",
+    "category": "noun",
+    "createdDate": "2026-02-04T10:46:40.308Z",
+    "symbols": [
+      {
+        "char": "灘",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "頭",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770202006546_0",
+    "mandarinWord": "癱瘓",
+    "pinyin": "tānhuàn",
+    "meaning": "paralysis",
+    "category": "verb",
+    "createdDate": "2026-02-04T10:46:46.546Z",
+    "symbols": [
+      {
+        "char": "癱",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "瘓",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770202006547_1",
+    "mandarinWord": "中風癱瘓",
+    "pinyin": "zhòngfēng tānhuàn",
+    "meaning": "stroke paralysis",
+    "category": "verb",
+    "createdDate": "2026-02-04T10:46:46.547Z",
+    "symbols": [
+      {
+        "char": "中",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "風",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "癱",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "瘓",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770202043583_0",
+    "mandarinWord": "呼喚",
+    "pinyin": "hūhuàn",
+    "meaning": "to call out; to call",
+    "category": "verb",
+    "createdDate": "2026-02-04T10:47:23.583Z",
+    "symbols": [
+      {
+        "char": "呼",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "喚",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770202043584_1",
+    "mandarinWord": "喚醒",
+    "pinyin": "huànxǐng",
+    "meaning": "to awaken; to arouse",
+    "category": "verb",
+    "createdDate": "2026-02-04T10:47:23.584Z",
+    "symbols": [
+      {
+        "char": "喚",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "醒",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770202043584_2",
+    "mandarinWord": "喚回",
+    "pinyin": "huànhuí",
+    "meaning": "to call back; to recall",
+    "category": "verb",
+    "createdDate": "2026-02-04T10:47:23.584Z",
+    "symbols": [
+      {
+        "char": "喚",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "回",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770202081751_0",
+    "mandarinWord": "換衣服",
+    "pinyin": "huàn yīfu",
+    "meaning": "to change clothes",
+    "category": "verb",
+    "createdDate": "2026-02-04T10:48:01.751Z",
+    "symbols": [
+      {
+        "char": "換",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "衣",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "服",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770202081752_1",
+    "mandarinWord": "交換",
+    "pinyin": "jiāohuàn",
+    "meaning": "to exchange",
+    "category": "verb",
+    "createdDate": "2026-02-04T10:48:01.752Z",
+    "symbols": [
+      {
+        "char": "交",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "換",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770202081752_2",
+    "mandarinWord": "換錢",
+    "pinyin": "huàn qián",
+    "meaning": "to exchange money",
+    "category": "verb",
+    "createdDate": "2026-02-04T10:48:01.752Z",
+    "symbols": [
+      {
+        "char": "換",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "錢",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770202081753_3",
+    "mandarinWord": "換班",
+    "pinyin": "huàn bān",
+    "meaning": "to change shifts",
+    "category": "verb",
+    "createdDate": "2026-02-04T10:48:01.753Z",
+    "symbols": [
+      {
+        "char": "換",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "班",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770202095305_0",
+    "mandarinWord": "蜡烛",
+    "pinyin": "làzhú",
+    "meaning": "candle",
+    "category": "noun",
+    "createdDate": "2026-02-04T10:48:15.305Z",
+    "symbols": [
+      {
+        "char": "蜡",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "烛",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770202095306_1",
+    "mandarinWord": "烛光",
+    "pinyin": "zhúguāng",
+    "meaning": "candlelight",
+    "category": "noun",
+    "createdDate": "2026-02-04T10:48:15.306Z",
+    "symbols": [
+      {
+        "char": "烛",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "光",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770202095306_2",
+    "mandarinWord": "红烛",
+    "pinyin": "hóngzhú",
+    "meaning": "red candle",
+    "category": "noun",
+    "createdDate": "2026-02-04T10:48:15.306Z",
+    "symbols": [
+      {
+        "char": "红",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "烛",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770202107401_0",
+    "mandarinWord": "烤肉",
+    "pinyin": "kǎoròu",
+    "meaning": "roast meat, barbecue",
+    "category": "verb",
+    "createdDate": "2026-02-04T10:48:27.401Z",
+    "symbols": [
+      {
+        "char": "烤",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "肉",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770202107402_1",
+    "mandarinWord": "烤箱",
+    "pinyin": "kǎoxiāng",
+    "meaning": "oven",
+    "category": "verb",
+    "createdDate": "2026-02-04T10:48:27.402Z",
+    "symbols": [
+      {
+        "char": "烤",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "箱",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770202107402_2",
+    "mandarinWord": "烤面包",
+    "pinyin": "kǎomiànbāo",
+    "meaning": "toast (bread)",
+    "category": "verb",
+    "createdDate": "2026-02-04T10:48:27.402Z",
+    "symbols": [
+      {
+        "char": "烤",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "面",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "包",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770202107403_3",
+    "mandarinWord": "烧烤",
+    "pinyin": "shāokǎo",
+    "meaning": "barbecue, grill",
+    "category": "verb",
+    "createdDate": "2026-02-04T10:48:27.403Z",
+    "symbols": [
+      {
+        "char": "烧",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "烤",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770202113672_1",
+    "mandarinWord": "考查",
+    "pinyin": "kǎochá",
+    "meaning": "to inspect; to investigate",
+    "category": "verb",
+    "createdDate": "2026-02-04T10:48:33.672Z",
+    "symbols": [
+      {
+        "char": "考",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "查",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770202113674_3",
+    "mandarinWord": "高考",
+    "pinyin": "gāokǎo",
+    "meaning": "National College Entrance Examination",
+    "category": "verb",
+    "createdDate": "2026-02-04T10:48:33.674Z",
+    "symbols": [
+      {
+        "char": "高",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "考",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770202162866_0",
+    "mandarinWord": "烩饭",
+    "pinyin": "huì fàn",
+    "meaning": "fried rice (often with other ingredients mixed in)",
+    "category": "verb",
+    "createdDate": "2026-02-04T10:49:22.866Z",
+    "symbols": [
+      {
+        "char": "烩",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "饭",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770202162867_1",
+    "mandarinWord": "烩面",
+    "pinyin": "huì miàn",
+    "meaning": "braised noodles",
+    "category": "verb",
+    "createdDate": "2026-02-04T10:49:22.867Z",
+    "symbols": [
+      {
+        "char": "烩",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "面",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770202162868_2",
+    "mandarinWord": "清炖",
+    "pinyin": "qīng dùn",
+    "meaning": "clear stewing (a cooking method)",
+    "category": "verb",
+    "createdDate": "2026-02-04T10:49:22.868Z",
+    "symbols": [
+      {
+        "char": "清",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "炖",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770202174772_0",
+    "mandarinWord": "焊接",
+    "pinyin": "hànjiē",
+    "meaning": "to weld",
+    "category": "verb",
+    "createdDate": "2026-02-04T10:49:34.772Z",
+    "symbols": [
+      {
+        "char": "焊",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "接",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770202174773_1",
+    "mandarinWord": "电焊",
+    "pinyin": "diànhàn",
+    "meaning": "electric welding",
+    "category": "verb",
+    "createdDate": "2026-02-04T10:49:34.773Z",
+    "symbols": [
+      {
+        "char": "电",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "焊",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770202174773_2",
+    "mandarinWord": "焊工",
+    "pinyin": "hàngōng",
+    "meaning": "welder",
+    "category": "verb",
+    "createdDate": "2026-02-04T10:49:34.773Z",
+    "symbols": [
+      {
+        "char": "焊",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "工",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770202184073_0",
+    "mandarinWord": "香烟",
+    "pinyin": "xiāngyān",
+    "meaning": "cigarette",
+    "category": "noun",
+    "createdDate": "2026-02-04T10:49:44.073Z",
+    "symbols": [
+      {
+        "char": "香",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "烟",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770202184074_2",
+    "mandarinWord": "烟雾",
+    "pinyin": "yānwù",
+    "meaning": "smoke and fog; haze",
+    "category": "noun",
+    "createdDate": "2026-02-04T10:49:44.074Z",
+    "symbols": [
+      {
+        "char": "烟",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "雾",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770202199775_1",
+    "mandarinWord": "燃烧",
+    "pinyin": "ránshāo",
+    "meaning": "to burn; to combust",
+    "category": "verb",
+    "createdDate": "2026-02-04T10:49:59.775Z",
+    "symbols": [
+      {
+        "char": "燃",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "烧",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770202199776_3",
+    "mandarinWord": "烧水",
+    "pinyin": "shāoshuǐ",
+    "meaning": "to boil water",
+    "category": "verb",
+    "createdDate": "2026-02-04T10:49:59.776Z",
+    "symbols": [
+      {
+        "char": "烧",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "水",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770202205595_0",
+    "mandarinWord": "捎带",
+    "pinyin": "shāidài",
+    "meaning": "to bring along; to take along",
+    "category": "verb",
+    "createdDate": "2026-02-04T10:50:05.595Z",
+    "symbols": [
+      {
+        "char": "捎",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "带",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770202205597_1",
+    "mandarinWord": "捎信",
+    "pinyin": "shāoxìn",
+    "meaning": "to carry a letter; to send a message",
+    "category": "verb",
+    "createdDate": "2026-02-04T10:50:05.597Z",
+    "symbols": [
+      {
+        "char": "捎",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "信",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770202339650_0",
+    "mandarinWord": "擺設",
+    "pinyin": "bǎishè",
+    "meaning": "to arrange; to set up (decorations)",
+    "category": "verb",
+    "createdDate": "2026-02-04T10:52:19.650Z",
+    "symbols": [
+      {
+        "char": "擺",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "設",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770202339651_1",
+    "mandarinWord": "擺動",
+    "pinyin": "bǎidòng",
+    "meaning": "to swing; to sway",
+    "category": "verb",
+    "createdDate": "2026-02-04T10:52:19.651Z",
+    "symbols": [
+      {
+        "char": "擺",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "動",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770202339652_2",
+    "mandarinWord": "擺脫",
+    "pinyin": "bǎituō",
+    "meaning": "to break free from; to cast off",
+    "category": "verb",
+    "createdDate": "2026-02-04T10:52:19.652Z",
+    "symbols": [
+      {
+        "char": "擺",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "脫",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770202339652_3",
+    "mandarinWord": "陳設",
+    "pinyin": "chénshè",
+    "meaning": "to display; to exhibit",
+    "category": "verb",
+    "createdDate": "2026-02-04T10:52:19.652Z",
+    "symbols": [
+      {
+        "char": "陳",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "設",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770202351332_0",
+    "mandarinWord": "罷免",
+    "pinyin": "bàmiǎn",
+    "meaning": "to dismiss from office",
+    "category": "verb",
+    "createdDate": "2026-02-04T10:52:31.332Z",
+    "symbols": [
+      {
+        "char": "罷",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "免",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770202351333_1",
+    "mandarinWord": "罷工",
+    "pinyin": "bàgōng",
+    "meaning": "strike (work stoppage)",
+    "category": "verb",
+    "createdDate": "2026-02-04T10:52:31.333Z",
+    "symbols": [
+      {
+        "char": "罷",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "工",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770202351334_2",
+    "mandarinWord": "罷休",
+    "pinyin": "bàxiū",
+    "meaning": "to stop; to cease",
+    "category": "verb",
+    "createdDate": "2026-02-04T10:52:31.334Z",
+    "symbols": [
+      {
+        "char": "罷",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "休",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770202351334_3",
+    "mandarinWord": "罷了",
+    "pinyin": "bàle",
+    "meaning": "that's all; nothing more",
+    "category": "verb",
+    "createdDate": "2026-02-04T10:52:31.334Z",
+    "symbols": [
+      {
+        "char": "罷",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "了",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770202365310_0",
+    "mandarinWord": "買東西",
+    "pinyin": "mǎi dōngxi",
+    "meaning": "to buy things",
+    "category": "verb",
+    "createdDate": "2026-02-04T10:52:45.310Z",
+    "symbols": [
+      {
+        "char": "買",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "東",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "西",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770202365311_1",
+    "mandarinWord": "購買",
+    "pinyin": "gòumǎi",
+    "meaning": "to purchase",
+    "category": "verb",
+    "createdDate": "2026-02-04T10:52:45.311Z",
+    "symbols": [
+      {
+        "char": "購",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "買",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770202365311_2",
+    "mandarinWord": "買賣",
+    "pinyin": "mǎimài",
+    "meaning": "business, trade",
+    "category": "verb",
+    "createdDate": "2026-02-04T10:52:45.311Z",
+    "symbols": [
+      {
+        "char": "買",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "賣",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770202371946_2",
+    "mandarinWord": "卖力",
+    "pinyin": "mài lì",
+    "meaning": "to exert oneself, to try one's best",
+    "category": "verb",
+    "createdDate": "2026-02-04T10:52:51.946Z",
+    "symbols": [
+      {
+        "char": "卖",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "力",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770202378886_0",
+    "mandarinWord": "迈步",
+    "pinyin": "mài bù",
+    "meaning": "to stride; to take a step",
+    "category": "verb",
+    "createdDate": "2026-02-04T10:52:58.886Z",
+    "symbols": [
+      {
+        "char": "迈",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "步",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770202378887_2",
+    "mandarinWord": "跨越",
+    "pinyin": "kuà yuè",
+    "meaning": "to stride across; to leap over",
+    "category": "verb",
+    "createdDate": "2026-02-04T10:52:58.887Z",
+    "symbols": [
+      {
+        "char": "跨",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "越",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770202385941_0",
+    "mandarinWord": "小麦",
+    "pinyin": "xiǎo mài",
+    "meaning": "wheat",
+    "category": "noun",
+    "createdDate": "2026-02-04T10:53:05.941Z",
+    "symbols": [
+      {
+        "char": "小",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "麦",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770202385942_1",
+    "mandarinWord": "麦片",
+    "pinyin": "mài piàn",
+    "meaning": "oatmeal, rolled oats",
+    "category": "noun",
+    "createdDate": "2026-02-04T10:53:05.942Z",
+    "symbols": [
+      {
+        "char": "麦",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "片",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770202385942_2",
+    "mandarinWord": "麦子",
+    "pinyin": "mài zi",
+    "meaning": "wheat",
+    "category": "noun",
+    "createdDate": "2026-02-04T10:53:05.942Z",
+    "symbols": [
+      {
+        "char": "麦",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "子",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770202385943_3",
+    "mandarinWord": "麦当劳",
+    "pinyin": "Mài dāng láo",
+    "meaning": "McDonald's",
+    "category": "noun",
+    "createdDate": "2026-02-04T10:53:05.943Z",
+    "symbols": [
+      {
+        "char": "麦",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "当",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "劳",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770202400200_0",
+    "mandarinWord": "烯烃",
+    "pinyin": "xītíng",
+    "meaning": "alkene (chemistry)",
+    "category": "noun",
+    "createdDate": "2026-02-04T10:53:20.200Z",
+    "symbols": [
+      {
+        "char": "烯",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "烃",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770202408508_0",
+    "mandarinWord": "羲皇",
+    "pinyin": "xī huáng",
+    "meaning": "Fuxi (a legendary Chinese ruler)",
+    "category": "noun",
+    "createdDate": "2026-02-04T10:53:28.508Z",
+    "symbols": [
+      {
+        "char": "羲",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "皇",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770202417294_4",
+    "mandarinWord": "情义",
+    "pinyin": "qíngyì",
+    "meaning": "friendship, loyalty",
+    "category": "noun",
+    "createdDate": "2026-02-04T10:53:37.294Z",
+    "symbols": [
+      {
+        "char": "情",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "义",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770202432595_0",
+    "mandarinWord": "甲烷",
+    "pinyin": "jiǎwán",
+    "meaning": "methane",
+    "category": "noun",
+    "createdDate": "2026-02-04T10:53:52.595Z",
+    "symbols": [
+      {
+        "char": "甲",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "烷",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770202432596_1",
+    "mandarinWord": "乙烯",
+    "pinyin": "yǐxī",
+    "meaning": "ethylene",
+    "category": "noun",
+    "createdDate": "2026-02-04T10:53:52.596Z",
+    "symbols": [
+      {
+        "char": "乙",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "烯",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770202432596_2",
+    "mandarinWord": "丙烷",
+    "pinyin": "bǐngwán",
+    "meaning": "propane",
+    "category": "noun",
+    "createdDate": "2026-02-04T10:53:52.596Z",
+    "symbols": [
+      {
+        "char": "丙",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "烷",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770202447001_0",
+    "mandarinWord": "烷烃",
+    "pinyin": "wántīng",
+    "meaning": "alkane",
+    "category": "noun",
+    "createdDate": "2026-02-04T10:54:07.001Z",
+    "symbols": [
+      {
+        "char": "烷",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "烃",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770202447002_1",
+    "mandarinWord": "燃料",
+    "pinyin": "ránliào",
+    "meaning": "fuel",
+    "category": "noun",
+    "createdDate": "2026-02-04T10:54:07.002Z",
+    "symbols": [
+      {
+        "char": "燃",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "料",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770202472066_0",
+    "mandarinWord": "鹏程",
+    "pinyin": "péng chéng",
+    "meaning": "a splendid future; a great journey",
+    "category": "noun",
+    "createdDate": "2026-02-04T10:54:32.066Z",
+    "symbols": [
+      {
+        "char": "鹏",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "程",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770202472067_1",
+    "mandarinWord": "大鹏",
+    "pinyin": "dà péng",
+    "meaning": "roc (mythical bird); a great hero",
+    "category": "noun",
+    "createdDate": "2026-02-04T10:54:32.067Z",
+    "symbols": [
+      {
+        "char": "大",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "鹏",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770202478777_0",
+    "mandarinWord": "蓬勃",
+    "pinyin": "péng bó",
+    "meaning": "vigorous; flourishing",
+    "category": "adjective, noun, surname",
+    "createdDate": "2026-02-04T10:54:38.777Z",
+    "symbols": [
+      {
+        "char": "蓬",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "勃",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770202478778_1",
+    "mandarinWord": "蓬乱",
+    "pinyin": "péng luàn",
+    "meaning": "disheveled; messy",
+    "category": "adjective, noun, surname",
+    "createdDate": "2026-02-04T10:54:38.778Z",
+    "symbols": [
+      {
+        "char": "蓬",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "乱",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770202478778_2",
+    "mandarinWord": "蓬荜",
+    "pinyin": "péng bì",
+    "meaning": "humble dwelling",
+    "category": "adjective, noun, surname",
+    "createdDate": "2026-02-04T10:54:38.778Z",
+    "symbols": [
+      {
+        "char": "蓬",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "荜",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770202496000_0",
+    "mandarinWord": "亨通",
+    "pinyin": "hēngtōng",
+    "meaning": "smooth and unimpeded; successful",
+    "category": "adjective",
+    "createdDate": "2026-02-04T10:54:56.000Z",
+    "symbols": [
+      {
+        "char": "亨",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "通",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770202496001_1",
+    "mandarinWord": "利亨",
+    "pinyin": "lìhēng",
+    "meaning": "beneficial and prosperous",
+    "category": "adjective",
+    "createdDate": "2026-02-04T10:54:56.001Z",
+    "symbols": [
+      {
+        "char": "利",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "亨",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770202509911_0",
+    "mandarinWord": "哼唱",
+    "pinyin": "hēngchàng",
+    "meaning": "to hum (a tune)",
+    "category": "verb",
+    "createdDate": "2026-02-04T10:55:09.911Z",
+    "symbols": [
+      {
+        "char": "哼",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "唱",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770202509912_1",
+    "mandarinWord": "哼哧",
+    "pinyin": "hēngchi",
+    "meaning": "to grunt; to pant",
+    "category": "verb",
+    "createdDate": "2026-02-04T10:55:09.912Z",
+    "symbols": [
+      {
+        "char": "哼",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "哧",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770202530208_0",
+    "mandarinWord": "焉知",
+    "pinyin": "yān zhī",
+    "meaning": "how to know",
+    "category": "adverb",
+    "createdDate": "2026-02-04T10:55:30.208Z",
+    "symbols": [
+      {
+        "char": "焉",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "知",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770202530208_1",
+    "mandarinWord": "不亦说乎",
+    "pinyin": "bù yì yuè hū",
+    "meaning": "Is it not a joy?",
+    "category": "adverb",
+    "createdDate": "2026-02-04T10:55:30.208Z",
+    "symbols": [
+      {
+        "char": "不",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "亦",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "说",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "乎",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770202530209_2",
+    "mandarinWord": "安之若命",
+    "pinyin": "ān zhī ruò mìng",
+    "meaning": "to accept fate calmly",
+    "category": "adverb",
+    "createdDate": "2026-02-04T10:55:30.209Z",
+    "symbols": [
+      {
+        "char": "安",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "之",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "若",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "命",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770202537279_0",
+    "mandarinWord": "胭脂",
+    "pinyin": "yān zhi",
+    "meaning": "rouge, lipstick",
+    "category": "noun",
+    "createdDate": "2026-02-04T10:55:37.279Z",
+    "symbols": [
+      {
+        "char": "胭",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "脂",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770202537280_1",
+    "mandarinWord": "胭红",
+    "pinyin": "yān hóng",
+    "meaning": "blush red, carmine",
+    "category": "noun",
+    "createdDate": "2026-02-04T10:55:37.280Z",
+    "symbols": [
+      {
+        "char": "胭",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "红",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770202549662_0",
+    "mandarinWord": "焕发",
+    "pinyin": "huànfā",
+    "meaning": "to radiate; to glow; to show vigor",
+    "category": "verb",
+    "createdDate": "2026-02-04T10:55:49.662Z",
+    "symbols": [
+      {
+        "char": "焕",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "发",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770202569652_0",
+    "mandarinWord": "痴迷",
+    "pinyin": "chīmí",
+    "meaning": "infatuated, obsessed",
+    "category": "adjective",
+    "createdDate": "2026-02-04T10:56:09.652Z",
+    "symbols": [
+      {
+        "char": "痴",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "迷",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770202569653_1",
+    "mandarinWord": "痴情",
+    "pinyin": "chīqíng",
+    "meaning": "deeply in love, infatuated",
+    "category": "adjective",
+    "createdDate": "2026-02-04T10:56:09.653Z",
+    "symbols": [
+      {
+        "char": "痴",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "情",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770202569654_2",
+    "mandarinWord": "白痴",
+    "pinyin": "báichī",
+    "meaning": "idiot, moron",
+    "category": "adjective",
+    "createdDate": "2026-02-04T10:56:09.654Z",
+    "symbols": [
+      {
+        "char": "白",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "痴",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770202583002_0",
+    "mandarinWord": "驰名",
+    "pinyin": "chí míng",
+    "meaning": "famous; renowned",
+    "category": "verb",
+    "createdDate": "2026-02-04T10:56:23.002Z",
+    "symbols": [
+      {
+        "char": "驰",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "名",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770202583002_1",
+    "mandarinWord": "飞驰",
+    "pinyin": "fēi chí",
+    "meaning": "to speed; to gallop",
+    "category": "verb",
+    "createdDate": "2026-02-04T10:56:23.002Z",
+    "symbols": [
+      {
+        "char": "飞",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "驰",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770202583003_2",
+    "mandarinWord": "驰骋",
+    "pinyin": "chíchěng",
+    "meaning": "to gallop; to career; to range freely",
+    "category": "verb",
+    "createdDate": "2026-02-04T10:56:23.003Z",
+    "symbols": [
+      {
+        "char": "驰",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "骋",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770202597200_0",
+    "mandarinWord": "焚烧",
+    "pinyin": "fénshāo",
+    "meaning": "to burn; to incinerate",
+    "category": "verb",
+    "createdDate": "2026-02-04T10:56:37.200Z",
+    "symbols": [
+      {
+        "char": "焚",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "烧",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770202597201_1",
+    "mandarinWord": "焚毁",
+    "pinyin": "fénhuǐ",
+    "meaning": "to burn down; to destroy by fire",
+    "category": "verb",
+    "createdDate": "2026-02-04T10:56:37.201Z",
+    "symbols": [
+      {
+        "char": "焚",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "毁",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770202597201_2",
+    "mandarinWord": "焚化",
+    "pinyin": "fénhuà",
+    "meaning": "to cremate; to incinerate",
+    "category": "verb",
+    "createdDate": "2026-02-04T10:56:37.201Z",
+    "symbols": [
+      {
+        "char": "焚",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "化",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770202604491_0",
+    "mandarinWord": "坟墓",
+    "pinyin": "fénmù",
+    "meaning": "grave, tomb",
+    "category": "noun",
+    "createdDate": "2026-02-04T10:56:44.491Z",
+    "symbols": [
+      {
+        "char": "坟",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "墓",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770202618156_0",
+    "mandarinWord": "沒有",
+    "pinyin": "méiyǒu",
+    "meaning": "not have, there isn't",
+    "category": "adverb",
+    "createdDate": "2026-02-04T10:56:58.156Z",
+    "symbols": [
+      {
+        "char": "沒",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "有",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770202618156_1",
+    "mandarinWord": "無論",
+    "pinyin": "wúlùn",
+    "meaning": "no matter, regardless of",
+    "category": "adverb",
+    "createdDate": "2026-02-04T10:56:58.156Z",
+    "symbols": [
+      {
+        "char": "無",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "論",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770202618157_2",
+    "mandarinWord": "無聊",
+    "pinyin": "wúliáo",
+    "meaning": "bored, boring",
+    "category": "adverb",
+    "createdDate": "2026-02-04T10:56:58.157Z",
+    "symbols": [
+      {
+        "char": "無",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "聊",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770202618158_3",
+    "mandarinWord": "無理",
+    "pinyin": "wúlǐ",
+    "meaning": "unreasonable",
+    "category": "adverb",
+    "createdDate": "2026-02-04T10:56:58.158Z",
+    "symbols": [
+      {
+        "char": "無",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "理",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770202631292_1",
+    "mandarinWord": "沒關係",
+    "pinyin": "méiguānxi",
+    "meaning": "it doesn't matter; it's okay",
+    "category": "adverb",
+    "createdDate": "2026-02-04T10:57:11.292Z",
+    "symbols": [
+      {
+        "char": "沒",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "關",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "係",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770202631293_2",
+    "mandarinWord": "沒事",
+    "pinyin": "méishì",
+    "meaning": "nothing; to be fine",
+    "category": "adverb",
+    "createdDate": "2026-02-04T10:57:11.293Z",
+    "symbols": [
+      {
+        "char": "沒",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "事",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770202639494_0",
+    "mandarinWord": "媒人",
+    "pinyin": "méirén",
+    "meaning": "matchmaker",
+    "category": "noun, verb",
+    "createdDate": "2026-02-04T10:57:19.494Z",
+    "symbols": [
+      {
+        "char": "媒",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "人",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770202639495_1",
+    "mandarinWord": "宣传媒介",
+    "pinyin": "xuānchuán méijiè",
+    "meaning": "propaganda medium",
+    "category": "noun, verb",
+    "createdDate": "2026-02-04T10:57:19.495Z",
+    "symbols": [
+      {
+        "char": "宣",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "传",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "媒",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "介",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770202639495_2",
+    "mandarinWord": "媒体",
+    "pinyin": "méitǐ",
+    "meaning": "media",
+    "category": "noun, verb",
+    "createdDate": "2026-02-04T10:57:19.495Z",
+    "symbols": [
+      {
+        "char": "媒",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "体",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770202711107_1",
+    "mandarinWord": "煌明",
+    "pinyin": "huángmíng",
+    "meaning": "bright, radiant",
+    "category": "adjective",
+    "createdDate": "2026-02-04T10:58:31.107Z",
+    "symbols": [
+      {
+        "char": "煌",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "明",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770202723066_0",
+    "mandarinWord": "熊猫",
+    "pinyin": "xióngmāo",
+    "meaning": "panda",
+    "category": "noun",
+    "createdDate": "2026-02-04T10:58:43.066Z",
+    "symbols": [
+      {
+        "char": "熊",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "猫",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770202723068_1",
+    "mandarinWord": "北极熊",
+    "pinyin": "běijíxióng",
+    "meaning": "polar bear",
+    "category": "noun",
+    "createdDate": "2026-02-04T10:58:43.068Z",
+    "symbols": [
+      {
+        "char": "北",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "极",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "熊",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770202723068_2",
+    "mandarinWord": "熊掌",
+    "pinyin": "xióngzhǎng",
+    "meaning": "bear paw",
+    "category": "noun",
+    "createdDate": "2026-02-04T10:58:43.068Z",
+    "symbols": [
+      {
+        "char": "熊",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "掌",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770202729937_1",
+    "mandarinWord": "英雄",
+    "pinyin": "yīngxióng",
+    "meaning": "hero",
+    "category": "adjective",
+    "createdDate": "2026-02-04T10:58:49.937Z",
+    "symbols": [
+      {
+        "char": "英",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "雄",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770202729938_2",
+    "mandarinWord": "雄心",
+    "pinyin": "xióngxīn",
+    "meaning": "ambition",
+    "category": "adjective",
+    "createdDate": "2026-02-04T10:58:49.938Z",
+    "symbols": [
+      {
+        "char": "雄",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "心",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770202745764_2",
+    "mandarinWord": "系好",
+    "pinyin": "xìhǎo",
+    "meaning": "to tie well",
+    "category": "verb",
+    "createdDate": "2026-02-04T10:59:05.764Z",
+    "symbols": [
+      {
+        "char": "系",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "好",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770202757832_1",
+    "mandarinWord": "熄灯",
+    "pinyin": "xīdēng",
+    "meaning": "to turn off the lights",
+    "category": "verb",
+    "createdDate": "2026-02-04T10:59:17.832Z",
+    "symbols": [
+      {
+        "char": "熄",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "灯",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770202770258_0",
+    "mandarinWord": "熙熙攘攘",
+    "pinyin": "xī xī rǎng rǎng",
+    "meaning": "bustling with activity, noisy and crowded",
+    "category": "adjective",
+    "createdDate": "2026-02-04T10:59:30.258Z",
+    "symbols": [
+      {
+        "char": "熙",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "熙",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "攘",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "攘",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770202770259_1",
+    "mandarinWord": "兴国安民",
+    "pinyin": "xīng guó ān mín",
+    "meaning": "to make the country prosperous and the people secure",
+    "category": "adjective",
+    "createdDate": "2026-02-04T10:59:30.259Z",
+    "symbols": [
+      {
+        "char": "兴",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "国",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "安",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "民",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770202783616_0",
+    "mandarinWord": "麻煩",
+    "pinyin": "má fan",
+    "meaning": "trouble; to trouble someone; to bother",
+    "category": "verb",
+    "createdDate": "2026-02-04T10:59:43.616Z",
+    "symbols": [
+      {
+        "char": "麻",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "煩",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770202783617_1",
+    "mandarinWord": "煩惱",
+    "pinyin": "fán nǎo",
+    "meaning": "to worry; to be annoyed; vexed; worries",
+    "category": "verb",
+    "createdDate": "2026-02-04T10:59:43.617Z",
+    "symbols": [
+      {
+        "char": "煩",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "惱",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770202783617_2",
+    "mandarinWord": "煩躁",
+    "pinyin": "fán zào",
+    "meaning": "to be agitated; to be irritable",
+    "category": "verb",
+    "createdDate": "2026-02-04T10:59:43.617Z",
+    "symbols": [
+      {
+        "char": "煩",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "躁",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770202791553_2",
+    "mandarinWord": "繁忙",
+    "pinyin": "fánmáng",
+    "meaning": "busy, bustling",
+    "category": "adjective",
+    "createdDate": "2026-02-04T10:59:51.553Z",
+    "symbols": [
+      {
+        "char": "繁",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "忙",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770202791554_3",
+    "mandarinWord": "繁体字",
+    "pinyin": "fántǐzì",
+    "meaning": "traditional Chinese characters",
+    "category": "adjective",
+    "createdDate": "2026-02-04T10:59:51.554Z",
+    "symbols": [
+      {
+        "char": "繁",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "体",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "字",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770202805434_0",
+    "mandarinWord": "成熟",
+    "pinyin": "chéngshú",
+    "meaning": "mature, ripe",
+    "category": "adjective, verb",
+    "createdDate": "2026-02-04T11:00:05.434Z",
+    "symbols": [
+      {
+        "char": "成",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "熟",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770202805435_1",
+    "mandarinWord": "熟人",
+    "pinyin": "shúrén",
+    "meaning": "acquaintance, familiar person",
+    "category": "adjective, verb",
+    "createdDate": "2026-02-04T11:00:05.435Z",
+    "symbols": [
+      {
+        "char": "熟",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "人",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770202805436_3",
+    "mandarinWord": "熟练",
+    "pinyin": "shúliàn",
+    "meaning": "skilled, proficient",
+    "category": "adjective, verb",
+    "createdDate": "2026-02-04T11:00:05.436Z",
+    "symbols": [
+      {
+        "char": "熟",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "练",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770202805437_4",
+    "mandarinWord": "熟食",
+    "pinyin": "shúshí",
+    "meaning": "cooked food, deli",
+    "category": "adjective, verb",
+    "createdDate": "2026-02-04T11:00:05.437Z",
+    "symbols": [
+      {
+        "char": "熟",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "食",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770202818589_0",
+    "mandarinWord": "孰是孰非",
+    "pinyin": "shú shì shú fēi",
+    "meaning": "who is right and who is wrong",
+    "category": "pronoun",
+    "createdDate": "2026-02-04T11:00:18.589Z",
+    "symbols": [
+      {
+        "char": "孰",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "是",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "孰",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "非",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770202818590_1",
+    "mandarinWord": "孰轻孰重",
+    "pinyin": "shú qīng shú zhòng",
+    "meaning": "which is more important (light or heavy)",
+    "category": "pronoun",
+    "createdDate": "2026-02-04T11:00:18.590Z",
+    "symbols": [
+      {
+        "char": "孰",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "轻",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "孰",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "重",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770202833210_1",
+    "mandarinWord": "熔岩",
+    "pinyin": "róngyán",
+    "meaning": "lava",
+    "category": "verb",
+    "createdDate": "2026-02-04T11:00:33.210Z",
+    "symbols": [
+      {
+        "char": "熔",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "岩",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770202833211_2",
+    "mandarinWord": "冶熔",
+    "pinyin": "yěróng",
+    "meaning": "to smelt; to refine (metals)",
+    "category": "verb",
+    "createdDate": "2026-02-04T11:00:33.211Z",
+    "symbols": [
+      {
+        "char": "冶",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "熔",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770202833211_3",
+    "mandarinWord": "熔点",
+    "pinyin": "róngdiǎn",
+    "meaning": "melting point",
+    "category": "verb",
+    "createdDate": "2026-02-04T11:00:33.211Z",
+    "symbols": [
+      {
+        "char": "熔",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "点",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770202849039_0",
+    "mandarinWord": "熬夜",
+    "pinyin": "áoyè",
+    "meaning": "to stay up late; to burn the midnight oil",
+    "category": "verb",
+    "createdDate": "2026-02-04T11:00:49.039Z",
+    "symbols": [
+      {
+        "char": "熬",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "夜",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770202849040_1",
+    "mandarinWord": "熬汤",
+    "pinyin": "áotāng",
+    "meaning": "to stew soup",
+    "category": "verb",
+    "createdDate": "2026-02-04T11:00:49.040Z",
+    "symbols": [
+      {
+        "char": "熬",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "汤",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770202849040_2",
+    "mandarinWord": "熬不住",
+    "pinyin": "áobuzhù",
+    "meaning": "cannot endure; cannot hold out",
+    "category": "verb",
+    "createdDate": "2026-02-04T11:00:49.040Z",
+    "symbols": [
+      {
+        "char": "熬",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "不",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "住",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770202849041_3",
+    "mandarinWord": "熬煎",
+    "pinyin": "áojiān",
+    "meaning": "to torment; to torture",
+    "category": "verb",
+    "createdDate": "2026-02-04T11:00:49.041Z",
+    "symbols": [
+      {
+        "char": "熬",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "煎",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770202858238_1",
+    "mandarinWord": "谙练",
+    "pinyin": "ānlian",
+    "meaning": "skilled; practiced",
+    "category": "verb",
+    "createdDate": "2026-02-04T11:00:58.238Z",
+    "symbols": [
+      {
+        "char": "谙",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "练",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770202858238_2",
+    "mandarinWord": "谙熟",
+    "pinyin": "ānshú",
+    "meaning": "well-acquainted; familiar with",
+    "category": "verb",
+    "createdDate": "2026-02-04T11:00:58.238Z",
+    "symbols": [
+      {
+        "char": "谙",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "熟",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770202865439_0",
+    "mandarinWord": "氨基酸",
+    "pinyin": "ānjīsuān",
+    "meaning": "amino acid",
+    "category": "noun",
+    "createdDate": "2026-02-04T11:01:05.439Z",
+    "symbols": [
+      {
+        "char": "氨",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "基",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "酸",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770202865439_1",
+    "mandarinWord": "液氨",
+    "pinyin": "yè'ān",
+    "meaning": "liquid ammonia",
+    "category": "noun",
+    "createdDate": "2026-02-04T11:01:05.439Z",
+    "symbols": [
+      {
+        "char": "液",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "氨",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770202880099_1",
+    "mandarinWord": "熱門",
+    "pinyin": "rèmén",
+    "meaning": "popular, hot (topic)",
+    "category": "adjective, noun",
+    "createdDate": "2026-02-04T11:01:20.099Z",
+    "symbols": [
+      {
+        "char": "熱",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "門",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770202880100_2",
+    "mandarinWord": "發熱",
+    "pinyin": "fārè",
+    "meaning": "to have a fever",
+    "category": "adjective, noun",
+    "createdDate": "2026-02-04T11:01:20.100Z",
+    "symbols": [
+      {
+        "char": "發",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "熱",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770202880100_3",
+    "mandarinWord": "熱水",
+    "pinyin": "rèshuǐ",
+    "meaning": "hot water",
+    "category": "adjective, noun",
+    "createdDate": "2026-02-04T11:01:20.100Z",
+    "symbols": [
+      {
+        "char": "熱",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "水",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770202893653_0",
+    "mandarinWord": "惱人",
+    "pinyin": "nǎorén",
+    "meaning": "annoying person",
+    "category": "verb",
+    "createdDate": "2026-02-04T11:01:33.653Z",
+    "symbols": [
+      {
+        "char": "惱",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "人",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770202893654_1",
+    "mandarinWord": "惱火",
+    "pinyin": "nǎohuǒ",
+    "meaning": "to be angry, to be annoyed",
+    "category": "verb",
+    "createdDate": "2026-02-04T11:01:33.654Z",
+    "symbols": [
+      {
+        "char": "惱",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "火",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770202900416_0",
+    "mandarinWord": "頭腦",
+    "pinyin": "tóunǎo",
+    "meaning": "brain; intellect",
+    "category": "noun",
+    "createdDate": "2026-02-04T11:01:40.416Z",
+    "symbols": [
+      {
+        "char": "頭",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "腦",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770202900416_1",
+    "mandarinWord": "腦袋",
+    "pinyin": "nǎodai",
+    "meaning": "head; brain",
+    "category": "noun",
+    "createdDate": "2026-02-04T11:01:40.416Z",
+    "symbols": [
+      {
+        "char": "腦",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "袋",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770202900417_2",
+    "mandarinWord": "電腦",
+    "pinyin": "diànnǎo",
+    "meaning": "computer",
+    "category": "noun",
+    "createdDate": "2026-02-04T11:01:40.417Z",
+    "symbols": [
+      {
+        "char": "電",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "腦",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770202900417_3",
+    "mandarinWord": "腦子",
+    "pinyin": "nǎozi",
+    "meaning": "brain",
+    "category": "noun",
+    "createdDate": "2026-02-04T11:01:40.417Z",
+    "symbols": [
+      {
+        "char": "腦",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "子",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770202900418_4",
+    "mandarinWord": "腦出血",
+    "pinyin": "nǎochūxuè",
+    "meaning": "cerebral hemorrhage",
+    "category": "noun",
+    "createdDate": "2026-02-04T11:01:40.418Z",
+    "symbols": [
+      {
+        "char": "腦",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "出",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "血",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770202907291_0",
+    "mandarinWord": "打擾",
+    "pinyin": "dǎrǎo",
+    "meaning": "to disturb; to bother",
+    "category": "verb",
+    "createdDate": "2026-02-04T11:01:47.291Z",
+    "symbols": [
+      {
+        "char": "打",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "擾",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770202907292_1",
+    "mandarinWord": "干擾",
+    "pinyin": "gānrǎo",
+    "meaning": "to interfere; to disturb",
+    "category": "verb",
+    "createdDate": "2026-02-04T11:01:47.292Z",
+    "symbols": [
+      {
+        "char": "干",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "擾",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770202907292_2",
+    "mandarinWord": "騷擾",
+    "pinyin": "sāorǎo",
+    "meaning": "to harass; to molest",
+    "category": "verb",
+    "createdDate": "2026-02-04T11:01:47.292Z",
+    "symbols": [
+      {
+        "char": "騷",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "擾",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770202913548_1",
+    "mandarinWord": "迂迴",
+    "pinyin": "yūhuí",
+    "meaning": "to wind, to detour",
+    "category": "verb",
+    "createdDate": "2026-02-04T11:01:53.548Z",
+    "symbols": [
+      {
+        "char": "迂",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "迴",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770202913549_2",
+    "mandarinWord": "纏繞",
+    "pinyin": "chánrào",
+    "meaning": "to twine, to wind around",
+    "category": "verb",
+    "createdDate": "2026-02-04T11:01:53.549Z",
+    "symbols": [
+      {
+        "char": "纏",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "繞",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770202921409_0",
+    "mandarinWord": "請讓一下",
+    "pinyin": "qǐng ràng yī xià",
+    "meaning": "Excuse me, please let me pass.",
+    "category": "verb",
+    "createdDate": "2026-02-04T11:02:01.409Z",
+    "symbols": [
+      {
+        "char": "請",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "讓",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "一",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "下",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770202921410_1",
+    "mandarinWord": "讓步",
+    "pinyin": "ràng bù",
+    "meaning": "to compromise; to yield",
+    "category": "verb",
+    "createdDate": "2026-02-04T11:02:01.410Z",
+    "symbols": [
+      {
+        "char": "讓",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "步",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770202921411_2",
+    "mandarinWord": "讓座",
+    "pinyin": "ràng zuò",
+    "meaning": "to offer a seat",
+    "category": "verb",
+    "createdDate": "2026-02-04T11:02:01.411Z",
+    "symbols": [
+      {
+        "char": "讓",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "座",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770202921412_3",
+    "mandarinWord": "讓開",
+    "pinyin": "ràng kāi",
+    "meaning": "to move aside; to let (someone) pass",
+    "category": "verb",
+    "createdDate": "2026-02-04T11:02:01.412Z",
+    "symbols": [
+      {
+        "char": "讓",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "開",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770202921412_4",
+    "mandarinWord": "讓別人",
+    "pinyin": "ràng bié rén",
+    "meaning": "to let others",
+    "category": "verb",
+    "createdDate": "2026-02-04T11:02:01.412Z",
+    "symbols": [
+      {
+        "char": "讓",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "別",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "人",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770202928478_0",
+    "mandarinWord": "兩個",
+    "pinyin": "liǎng ge",
+    "meaning": "two (general measure word)",
+    "category": "numeral",
+    "createdDate": "2026-02-04T11:02:08.478Z",
+    "symbols": [
+      {
+        "char": "兩",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "個",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770202928479_1",
+    "mandarinWord": "兩個人",
+    "pinyin": "liǎng ge rén",
+    "meaning": "two people",
+    "category": "numeral",
+    "createdDate": "2026-02-04T11:02:08.479Z",
+    "symbols": [
+      {
+        "char": "兩",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "個",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "人",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770202928479_2",
+    "mandarinWord": "兩天",
+    "pinyin": "liǎng tiān",
+    "meaning": "two days",
+    "category": "numeral",
+    "createdDate": "2026-02-04T11:02:08.479Z",
+    "symbols": [
+      {
+        "char": "兩",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "天",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770202928480_3",
+    "mandarinWord": "兩岸",
+    "pinyin": "liǎng àn",
+    "meaning": "both sides of the Taiwan Strait",
+    "category": "numeral",
+    "createdDate": "2026-02-04T11:02:08.480Z",
+    "symbols": [
+      {
+        "char": "兩",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "岸",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770202945445_1",
+    "mandarinWord": "特别",
+    "pinyin": "tèbié",
+    "meaning": "special",
+    "category": "adverb, verb",
+    "createdDate": "2026-02-04T11:02:25.445Z",
+    "symbols": [
+      {
+        "char": "特",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "别",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770202945446_3",
+    "mandarinWord": "别走",
+    "pinyin": "bié zǒu",
+    "meaning": "don't go",
+    "category": "adverb, verb",
+    "createdDate": "2026-02-04T11:02:25.446Z",
+    "symbols": [
+      {
+        "char": "别",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "走",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770202979076_0",
+    "mandarinWord": "攘外必先安内",
+    "pinyin": "rǎng wài bì xiān ān nèi",
+    "meaning": "To repel foreign invaders, one must first pacify the internal situation.",
+    "category": "verb",
+    "createdDate": "2026-02-04T11:02:59.076Z",
+    "symbols": [
+      {
+        "char": "攘",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "外",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "必",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "先",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "安",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "内",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770202991101_0",
+    "mandarinWord": "请让一下",
+    "pinyin": "qǐng ràng yī xià",
+    "meaning": "Excuse me, please let me pass.",
+    "category": "verb",
+    "createdDate": "2026-02-04T11:03:11.101Z",
+    "symbols": [
+      {
+        "char": "请",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "让",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "一",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "下",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770202991101_1",
+    "mandarinWord": "让开",
+    "pinyin": "ràng kāi",
+    "meaning": "to move aside, to let go",
+    "category": "verb",
+    "createdDate": "2026-02-04T11:03:11.101Z",
+    "symbols": [
+      {
+        "char": "让",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "开",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770202991102_2",
+    "mandarinWord": "让座",
+    "pinyin": "ràng zuò",
+    "meaning": "to offer a seat",
+    "category": "verb",
+    "createdDate": "2026-02-04T11:03:11.102Z",
+    "symbols": [
+      {
+        "char": "让",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "座",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770202991102_3",
+    "mandarinWord": "让步",
+    "pinyin": "ràng bù",
+    "meaning": "to compromise, to concede",
+    "category": "verb",
+    "createdDate": "2026-02-04T11:03:11.102Z",
+    "symbols": [
+      {
+        "char": "让",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "步",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770202991103_4",
+    "mandarinWord": "让我想想",
+    "pinyin": "ràng wǒ xiǎng xiǎng",
+    "meaning": "Let me think.",
+    "category": "verb",
+    "createdDate": "2026-02-04T11:03:11.103Z",
+    "symbols": [
+      {
+        "char": "让",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "我",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "想",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "想",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770203005261_0",
+    "mandarinWord": "训诂",
+    "pinyin": "xùn gǔ",
+    "meaning": "exegesis; interpretation of texts",
+    "category": "verb",
+    "createdDate": "2026-02-04T11:03:25.261Z",
+    "symbols": [
+      {
+        "char": "训",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "诂",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770203012674_2",
+    "mandarinWord": "留意",
+    "pinyin": "liúyì",
+    "meaning": "to pay attention to",
+    "category": "verb",
+    "createdDate": "2026-02-04T11:03:32.674Z",
+    "symbols": [
+      {
+        "char": "留",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "意",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770203019687_1",
+    "mandarinWord": "雇主",
+    "pinyin": "gùzhǔ",
+    "meaning": "employer",
+    "category": "verb",
+    "createdDate": "2026-02-04T11:03:39.687Z",
+    "symbols": [
+      {
+        "char": "雇",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "主",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770203019688_2",
+    "mandarinWord": "雇员",
+    "pinyin": "gùyuán",
+    "meaning": "employee",
+    "category": "verb",
+    "createdDate": "2026-02-04T11:03:39.688Z",
+    "symbols": [
+      {
+        "char": "雇",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "员",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770203034991_0",
+    "mandarinWord": "嚷嚷",
+    "pinyin": "rāngrāng",
+    "meaning": "to make noise; to clamor",
+    "category": "verb",
+    "createdDate": "2026-02-04T11:03:54.991Z",
+    "symbols": [
+      {
+        "char": "嚷",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "嚷",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770203034991_1",
+    "mandarinWord": "大呼小嚷",
+    "pinyin": "dà hū xiǎo rǎng",
+    "meaning": "to shout and yell; to make a big fuss",
+    "category": "verb",
+    "createdDate": "2026-02-04T11:03:54.992Z",
+    "symbols": [
+      {
+        "char": "大",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "呼",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "小",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "嚷",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770203045084_0",
+    "mandarinWord": "土壤",
+    "pinyin": "tǔrǎng",
+    "meaning": "soil",
+    "category": "noun, verb",
+    "createdDate": "2026-02-04T11:04:05.084Z",
+    "symbols": [
+      {
+        "char": "土",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "壤",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770203045085_1",
+    "mandarinWord": "泥壤",
+    "pinyin": "nírǎng",
+    "meaning": "loam, muddy soil",
+    "category": "noun, verb",
+    "createdDate": "2026-02-04T11:04:05.085Z",
+    "symbols": [
+      {
+        "char": "泥",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "壤",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770203045085_2",
+    "mandarinWord": "崩壤",
+    "pinyin": "bēngrǎng",
+    "meaning": "to crumble, to collapse (of earth)",
+    "category": "noun, verb",
+    "createdDate": "2026-02-04T11:04:05.085Z",
+    "symbols": [
+      {
+        "char": "崩",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "壤",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770203051972_0",
+    "mandarinWord": "襄助",
+    "pinyin": "xiāng zhù",
+    "meaning": "to assist; to help",
+    "category": "verb",
+    "createdDate": "2026-02-04T11:04:11.972Z",
+    "symbols": [
+      {
+        "char": "襄",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "助",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770203051973_1",
+    "mandarinWord": "襄理",
+    "pinyin": "xiāng lǐ",
+    "meaning": "to assist in managing; deputy manager",
+    "category": "verb",
+    "createdDate": "2026-02-04T11:04:11.973Z",
+    "symbols": [
+      {
+        "char": "襄",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "理",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770203051973_2",
+    "mandarinWord": "襄事",
+    "pinyin": "xiāng shì",
+    "meaning": "to help with affairs; to assist",
+    "category": "verb",
+    "createdDate": "2026-02-04T11:04:11.973Z",
+    "symbols": [
+      {
+        "char": "襄",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "事",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770203059007_0",
+    "mandarinWord": "镶嵌",
+    "pinyin": "xiāngqiàn",
+    "meaning": "to inlay, to embed",
+    "category": "verb",
+    "createdDate": "2026-02-04T11:04:19.007Z",
+    "symbols": [
+      {
+        "char": "镶",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "嵌",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770203059008_1",
+    "mandarinWord": "镶牙",
+    "pinyin": "xiāngyá",
+    "meaning": "to have a tooth filled or crowned",
+    "category": "verb",
+    "createdDate": "2026-02-04T11:04:19.008Z",
+    "symbols": [
+      {
+        "char": "镶",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "牙",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770203059008_2",
+    "mandarinWord": "金镶玉",
+    "pinyin": "jīn xiāng yù",
+    "meaning": "gold inlaid with jade",
+    "category": "verb",
+    "createdDate": "2026-02-04T11:04:19.008Z",
+    "symbols": [
+      {
+        "char": "金",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "镶",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "玉",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770203066966_0",
+    "mandarinWord": "安装",
+    "pinyin": "ānzhuāng",
+    "meaning": "to install",
+    "category": "verb",
+    "createdDate": "2026-02-04T11:04:26.966Z",
+    "symbols": [
+      {
+        "char": "安",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "装",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770203066967_2",
+    "mandarinWord": "装备",
+    "pinyin": "zhuāngbèi",
+    "meaning": "equipment, to equip",
+    "category": "verb",
+    "createdDate": "2026-02-04T11:04:26.967Z",
+    "symbols": [
+      {
+        "char": "装",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "备",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770203066967_3",
+    "mandarinWord": "装扮",
+    "pinyin": "zhuāngbàn",
+    "meaning": "to dress up, to attire",
+    "category": "verb",
+    "createdDate": "2026-02-04T11:04:26.967Z",
+    "symbols": [
+      {
+        "char": "装",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "扮",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770203074992_0",
+    "mandarinWord": "状况",
+    "pinyin": "zhuàngkuàng",
+    "meaning": "condition, state, situation",
+    "category": "noun",
+    "createdDate": "2026-02-04T11:04:34.992Z",
+    "symbols": [
+      {
+        "char": "状",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "况",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770203074993_3",
+    "mandarinWord": "病状",
+    "pinyin": "bìngzhuàng",
+    "meaning": "symptoms of an illness",
+    "category": "noun",
+    "createdDate": "2026-02-04T11:04:34.993Z",
+    "symbols": [
+      {
+        "char": "病",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "状",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770203074994_4",
+    "mandarinWord": "奖状",
+    "pinyin": "jiǎngzhuàng",
+    "meaning": "certificate of commendation",
+    "category": "noun",
+    "createdDate": "2026-02-04T11:04:34.994Z",
+    "symbols": [
+      {
+        "char": "奖",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "状",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770203090553_0",
+    "mandarinWord": "崩溃",
+    "pinyin": "bēng kuì",
+    "meaning": "to collapse (e.g., a system, morale)",
+    "category": "verb",
+    "createdDate": "2026-02-04T11:04:50.553Z",
+    "symbols": [
+      {
+        "char": "崩",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "溃",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770203090554_1",
+    "mandarinWord": "山崩",
+    "pinyin": "shān bēng",
+    "meaning": "landslide, avalanche",
+    "category": "verb",
+    "createdDate": "2026-02-04T11:04:50.554Z",
+    "symbols": [
+      {
+        "char": "山",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "崩",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770203090555_2",
+    "mandarinWord": "崩塌",
+    "pinyin": "bēng tā",
+    "meaning": "to collapse, to fall down (buildings, structures)",
+    "category": "verb",
+    "createdDate": "2026-02-04T11:04:50.555Z",
+    "symbols": [
+      {
+        "char": "崩",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "塌",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770203097502_0",
+    "mandarinWord": "苯胺",
+    "pinyin": "bēn'àn",
+    "meaning": "aniline",
+    "category": "noun",
+    "createdDate": "2026-02-04T11:04:57.502Z",
+    "symbols": [
+      {
+        "char": "苯",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "胺",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770203097502_1",
+    "mandarinWord": "苯酚",
+    "pinyin": "bēnfēn",
+    "meaning": "phenol",
+    "category": "noun",
+    "createdDate": "2026-02-04T11:04:57.502Z",
+    "symbols": [
+      {
+        "char": "苯",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "酚",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770203097503_2",
+    "mandarinWord": "苯乙醇",
+    "pinyin": "běnyǐchún",
+    "meaning": "phenethyl alcohol",
+    "category": "noun",
+    "createdDate": "2026-02-04T11:04:57.503Z",
+    "symbols": [
+      {
+        "char": "苯",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "乙",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "醇",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770203118062_0",
+    "mandarinWord": "笨蛋",
+    "pinyin": "bèndàn",
+    "meaning": "idiot, fool",
+    "category": "adjective",
+    "createdDate": "2026-02-04T11:05:18.062Z",
+    "symbols": [
+      {
+        "char": "笨",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "蛋",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770203118064_2",
+    "mandarinWord": "愚笨",
+    "pinyin": "yúbèn",
+    "meaning": "stupid, foolish",
+    "category": "adjective",
+    "createdDate": "2026-02-04T11:05:18.064Z",
+    "symbols": [
+      {
+        "char": "愚",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "笨",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770203193134_0",
+    "mandarinWord": "競爭",
+    "pinyin": "jìngzhēng",
+    "meaning": "competition",
+    "category": "verb",
+    "createdDate": "2026-02-04T11:06:33.134Z",
+    "symbols": [
+      {
+        "char": "競",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "爭",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770203193135_1",
+    "mandarinWord": "爭取",
+    "pinyin": "zhēngqǔ",
+    "meaning": "to fight for, to strive for",
+    "category": "verb",
+    "createdDate": "2026-02-04T11:06:33.135Z",
+    "symbols": [
+      {
+        "char": "爭",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "取",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770203193136_2",
+    "mandarinWord": "爭論",
+    "pinyin": "zhēnglùn",
+    "meaning": "to argue, to dispute",
+    "category": "verb",
+    "createdDate": "2026-02-04T11:06:33.136Z",
+    "symbols": [
+      {
+        "char": "爭",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "論",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770203193137_3",
+    "mandarinWord": "爭議",
+    "pinyin": "zhēngyì",
+    "meaning": "controversy",
+    "category": "verb",
+    "createdDate": "2026-02-04T11:06:33.137Z",
+    "symbols": [
+      {
+        "char": "爭",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "議",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770203200535_0",
+    "mandarinWord": "貞操",
+    "pinyin": "zhēncāo",
+    "meaning": "chastity",
+    "category": "adjective",
+    "createdDate": "2026-02-04T11:06:40.535Z",
+    "symbols": [
+      {
+        "char": "貞",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "操",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770203200536_1",
+    "mandarinWord": "貞潔",
+    "pinyin": "zhēnjié",
+    "meaning": "chastity, purity",
+    "category": "adjective",
+    "createdDate": "2026-02-04T11:06:40.536Z",
+    "symbols": [
+      {
+        "char": "貞",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "潔",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770203200536_2",
+    "mandarinWord": "忠貞",
+    "pinyin": "zhōngzhēn",
+    "meaning": "loyal and true",
+    "category": "adjective",
+    "createdDate": "2026-02-04T11:06:40.536Z",
+    "symbols": [
+      {
+        "char": "忠",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "貞",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770203206735_0",
+    "mandarinWord": "針線",
+    "pinyin": "zhēnxiàn",
+    "meaning": "needle and thread",
+    "category": "noun",
+    "createdDate": "2026-02-04T11:06:46.735Z",
+    "symbols": [
+      {
+        "char": "針",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "線",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770203206736_1",
+    "mandarinWord": "縫針",
+    "pinyin": "féngzhēn",
+    "meaning": "sewing needle",
+    "category": "noun",
+    "createdDate": "2026-02-04T11:06:46.736Z",
+    "symbols": [
+      {
+        "char": "縫",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "針",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770203206736_2",
+    "mandarinWord": "打針",
+    "pinyin": "dǎzhēn",
+    "meaning": "to give or receive an injection",
+    "category": "noun",
+    "createdDate": "2026-02-04T11:06:46.736Z",
+    "symbols": [
+      {
+        "char": "打",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "針",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770203206737_3",
+    "mandarinWord": "針灸",
+    "pinyin": "zhēnjiǔ",
+    "meaning": "acupuncture",
+    "category": "noun",
+    "createdDate": "2026-02-04T11:06:46.737Z",
+    "symbols": [
+      {
+        "char": "針",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "灸",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770203219729_0",
+    "mandarinWord": "箴言",
+    "pinyin": "zhēnyán",
+    "meaning": "admonition; piece of advice",
+    "category": "verb",
+    "createdDate": "2026-02-04T11:06:59.729Z",
+    "symbols": [
+      {
+        "char": "箴",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "言",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770203219729_1",
+    "mandarinWord": "箴规",
+    "pinyin": "zhēnguī",
+    "meaning": "admonition and rule",
+    "category": "verb",
+    "createdDate": "2026-02-04T11:06:59.729Z",
+    "symbols": [
+      {
+        "char": "箴",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "规",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
   }
 ]
