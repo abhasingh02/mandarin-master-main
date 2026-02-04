@@ -76338,6 +76338,8 @@
     "edited": true
   },
   {
+    "id": "ml82e1z1f1j6j0x7l",
+    "index": 2876,
     "symbol": "沈",
     "isRadical": false,
     "pinyin": "shěn / chén",
@@ -76422,7 +76424,7 @@
   },
   {
     "id": "ml82dfz1f1j6j0x7l",
-    "index": 2876,
+    "index": 2877,
     "symbol": "昂",
     "isRadical": false,
     "pinyin": "áng",
@@ -76522,7 +76524,7 @@
   },
   {
     "id": "ml82e2z1f1j6j0x7m",
-    "index": 2877,
+    "index": 2878,
     "symbol": "爵",
     "isRadical": false,
     "pinyin": "jué",
@@ -76563,7 +76565,7 @@
   },
   {
     "id": "ml82e6z1f1j6j0x7n",
-    "index": 2878,
+    "index": 2879,
     "symbol": "卿",
     "isRadical": false,
     "pinyin": "qīng",
@@ -76642,46 +76644,6 @@
     "structure": "Left–right composite: repeated 卩 (kneeling person / seal) elements suggest court attendance and service, reinforcing the idea of an official standing before the ruler."
   },
   {
-    "id": "ml82eaz1f1j6j0x7o",
-    "index": 2879,
-    "symbol": "撅",
-    "isRadical": false,
-    "pinyin": "juē",
-    "meaning": "to stick out; to pout; to bend upward; to jut",
-    "radical": "扌 (shǒu) - hand",
-    "notes": "撅 is a verb commonly used in spoken Chinese. It describes the action of sticking something out or bending it upward. In daily speech, it is often used with 嘴 (mouth) to describe pouting, or with 屁股 (buttocks) to describe sticking out.",
-    "tones": [
-      "撅",
-      "绝",
-      "蹶",
-      "倔"
-    ],
-    "examples": [],
-    "similars": [
-      "翘",
-      "挺"
-    ],
-    "sinosphereEquivalents": {
-      "cantonese": [
-        "jap6"
-      ],
-      "japanese": [
-        "入 (はい, hai)"
-      ],
-      "korean": [
-        "입 (ip)"
-      ],
-      "vietnamese": [
-        "nhập"
-      ]
-    },
-    "strokeCount": 15,
-    "isSimplified": true,
-    "traditionalForm": "撅",
-    "category": "Verb",
-    "structure": "Left-Right (扌 + 厥)"
-  },
-  {
     "id": "ml82eiz1f1j6j0x7p",
     "index": 2880,
     "symbol": "沸",
@@ -76720,5 +76682,395 @@
     "traditionalForm": "沸",
     "category": "Verb / Adjective",
     "structure": "Left-Right (氵 + 弗)"
+  },
+  {
+    "id": "ml82ejz1f1j6j0x7q",
+    "index": 2881,
+    "symbol": "潔",
+    "isRadical": false,
+    "pinyin": "jié",
+    "meaning": "clean; pure; spotless; morally upright",
+    "radical": "氵 (shuǐ) - water",
+    "notes": "潔 originally referred to washing and cleaning with water. Over time, its meaning extended from physical cleanliness to moral purity and integrity. It is common in both modern formal Chinese and Classical Chinese, often describing character, conduct, or writing style.",
+    "tones": [
+      "街",
+      "潔",
+      "姐",
+      "界"
+    ],
+    "examples": [],
+    "similars": [
+      "净",
+      "清"
+    ],
+    "sinosphereEquivalents": {
+      "cantonese": [
+        "git3"
+      ],
+      "japanese": [
+        "潔 (ケツ, ketsu / いさぎよい, isagiyoi)"
+      ],
+      "korean": [
+        "결 (gyeol)"
+      ],
+      "vietnamese": [
+        "khiết"
+      ]
+    },
+    "strokeCount": 15,
+    "isSimplified": false,
+    "traditionalForm": "潔",
+    "category": "Adjective / Verb",
+    "structure": "Left-Right (氵 + 結 phonetic)"
+  },
+  {
+    "id": "ml8936c6wpen881il",
+    "index": 2882,
+    "symbol": "爷",
+    "isRadical": false,
+    "pinyin": "yé",
+    "meaning": "grandpa; ancestor; master; lord",
+    "radical": "父 (father)",
+    "category": "noun",
+    "strokeCount": 10,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '爷' is composed of '父' (father) and '夕' (evening). It originally referred to an elder or ancestor, hence the connection to 'father'. The '夕' part might be a phonetic component or relate to the passage of time/generations.",
+    "created": "2026-02-04T16:37:13.302Z",
+    "tones": [
+      "爷",
+      "耶"
+    ],
+    "examples": [],
+    "similars": [
+      "父"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml893xitv8720uysq",
+    "index": 2883,
+    "symbol": "爽",
+    "isRadical": false,
+    "pinyin": "shuǎng",
+    "meaning": "cool, refreshing, crisp; to feel well, comfortable; to be pleased, delighted",
+    "radical": "X (Double cross)",
+    "category": "adjective",
+    "strokeCount": 11,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts two 'mouths' (口) under a 'roof' (roof-like structure), suggesting a feeling of openness and relief, like speaking freely or having a clear mind. It evokes a sense of pleasantness and comfort.",
+    "created": "2026-02-04T16:37:48.533Z",
+    "tones": [
+      "双",
+      "霜",
+      "谁",
+      "谁"
+    ],
+    "examples": [],
+    "similars": [
+      "目",
+      "自"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml897qz1f1j6j0x7r",
+    "index": 2884,
+    "symbol": "龟",
+    "isRadical": true,
+    "pinyin": "guī",
+    "meaning": "turtle; tortoise; longevity; divination symbol",
+    "radical": "龟 (guī) - turtle",
+    "notes": "龟 is an ancient pictographic character depicting a turtle seen from above. In early Chinese culture, turtles symbolized longevity, stability, and cosmic order. Turtle shells were historically used in divination (oracle bones). In Simplified Chinese, 龟 replaces the traditional forms 龜 / 鱉 (context-dependent).",
+    "tones": [
+      "龟",
+      "圭",
+      "鬼",
+      "贵"
+    ],
+    "examples": [],
+    "similars": [
+      "鳖",
+      "龙"
+    ],
+    "sinosphereEquivalents": {
+      "cantonese": [
+        "gwai1"
+      ],
+      "japanese": [
+        "亀 (キ, ki / かめ, kame)"
+      ],
+      "korean": [
+        "귀 (gwi)"
+      ],
+      "vietnamese": [
+        "quy"
+      ]
+    },
+    "strokeCount": 7,
+    "isSimplified": true,
+    "traditionalForm": "龜",
+    "category": "Noun / Radical",
+    "structure": "Pictographic (animal form)"
+  },
+  {
+    "id": "ml896xi2ov1l5hk2p",
+    "index": 2885,
+    "symbol": "牆",
+    "isRadical": false,
+    "pinyin": "qiáng",
+    "meaning": "wall",
+    "radical": "石 (shí) - stone, rock",
+    "category": "noun",
+    "strokeCount": 15,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts a wall made of stones. The top part resembles a 'jìng' (竟) which can be a mnemonic for 'complete' or 'end', suggesting a completed wall.",
+    "created": "2026-02-04T16:40:08.474Z",
+    "tones": [
+      "強",
+      "牆",
+      "獎",
+      "講",
+      "牆"
+    ],
+    "examples": [],
+    "similars": [
+      "場"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml895eyfgp050ehye",
+    "index": 2886,
+    "symbol": "特",
+    "isRadical": false,
+    "pinyin": "tè",
+    "meaning": "special; unique; unusual; extraordinary",
+    "radical": "牛 (niú) - ox/cow",
+    "category": "adjective",
+    "strokeCount": 10,
+    "isSimplified": true,
+    "traditionalForm": "特",
+    "notes": "The character '特' is composed of the '牛' (ox) radical and '寺' (temple). Imagine a special ox that is so unique it's kept in a temple.",
+    "created": "2026-02-04T16:38:57.783Z",
+    "tones": [
+      "特",
+      "题",
+      "啼",
+      "提",
+      "替",
+      "惕"
+    ],
+    "examples": [],
+    "similars": [
+      "寺"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml82eaz1f1j6j0x7o",
+    "index": 2887,
+    "symbol": "撅",
+    "isRadical": false,
+    "pinyin": "juē",
+    "meaning": "to stick out; to pout; to bend upward; to jut",
+    "radical": "扌 (shǒu) - hand",
+    "notes": "撅 is a verb commonly used in spoken Chinese. It describes the action of sticking something out or bending it upward. In daily speech, it is often used with 嘴 (mouth) to describe pouting, or with 屁股 (buttocks) to describe sticking out.",
+    "tones": [
+      "撅",
+      "绝",
+      "蹶",
+      "倔"
+    ],
+    "examples": [],
+    "similars": [
+      "翘",
+      "挺"
+    ],
+    "sinosphereEquivalents": {
+      "cantonese": [
+        "jap6"
+      ],
+      "japanese": [
+        "入 (はい, hai)"
+      ],
+      "korean": [
+        "입 (ip)"
+      ],
+      "vietnamese": [
+        "nhập"
+      ]
+    },
+    "strokeCount": 15,
+    "isSimplified": true,
+    "traditionalForm": "撅",
+    "category": "Verb",
+    "structure": "Left-Right (扌 + 厥)"
+  },
+  {
+    "id": "ml82ebz1f1j6j0x7p",
+    "index": 2888,
+    "symbol": "犧",
+    "isRadical": false,
+    "pinyin": "xī",
+    "meaning": "sacrifice; sacrificial animal; to give up",
+    "radical": "牛 (niú) - ox / cow",
+    "notes": "犧 is a classical character referring to animals offered in ritual sacrifice, especially oxen. It later extended metaphorically to mean giving up something valuable for a higher purpose. In modern Simplified Chinese, 犧 is written as 牺 and mainly appears in compounds such as 牺牲.",
+    "tones": [
+      "犧",
+      "习",
+      "喜",
+      "戏"
+    ],
+    "examples": [],
+    "similars": [
+      "献",
+      "祭"
+    ],
+    "sinosphereEquivalents": {
+      "cantonese": [
+        "hei1"
+      ],
+      "japanese": [
+        "犠 (ギ, gi / いけにえ, ikenie)"
+      ],
+      "korean": [
+        "희 (hui)"
+      ],
+      "vietnamese": [
+        "hi"
+      ]
+    },
+    "strokeCount": 20,
+    "isSimplified": false,
+    "traditionalForm": "犧",
+    "simplifiedForm": "牺",
+    "category": "Noun / Verb",
+    "structure": "Left-Right (牛 + 羲 phonetic)"
+  },
+  {
+    "id": "ml82ecz1f1j6j0x7q",
+    "index": 2889,
+    "symbol": "牲",
+    "isRadical": false,
+    "pinyin": "shēng",
+    "meaning": "sacrificial animal; livestock (classical); offering",
+    "radical": "牛 (niú) - ox / cattle",
+    "notes": "牲 originally referred to domesticated animals used in ritual sacrifice, especially cattle, sheep, and pigs. In Classical Chinese, it often appears in ritual contexts. In modern Chinese, 牲 is mostly used in compounds such as 牲畜 (livestock) and 牺牲 (sacrifice).",
+    "tones": [
+      "生",
+      "绳",
+      "省",
+      "剩"
+    ],
+    "examples": [],
+    "similars": [
+      "畜",
+      "犧",
+      "牺"
+    ],
+    "sinosphereEquivalents": {
+      "cantonese": [
+        "saang1"
+      ],
+      "japanese": [
+        "牲 (セイ, sei / いけにえ, ikenie)"
+      ],
+      "korean": [
+        "생 (saeng)"
+      ],
+      "vietnamese": [
+        "sinh"
+      ]
+    },
+    "strokeCount": 9,
+    "isSimplified": true,
+    "traditionalForm": "牲",
+    "category": "Noun",
+    "structure": "Left-Right (牛 + 生 phonetic)"
+  },
+  {
+    "id": "ml82edz1f1j6j0x7r",
+    "index": 2890,
+    "symbol": "牺",
+    "isRadical": false,
+    "pinyin": "xī",
+    "meaning": "to sacrifice; to give up; sacrificial",
+    "radical": "牛 (niú) - ox / cow",
+    "notes": "牺 is the Simplified Chinese form of 犧. It retains the core meaning of ritual sacrifice and metaphorical self-giving. In modern usage, 牺 almost always appears in compounds, especially 牺牲, referring to personal loss for a greater cause.",
+    "tones": [
+      "牺",
+      "犧",
+      "习",
+      "喜",
+      "戏"
+    ],
+    "examples": [],
+    "similars": [
+      "献",
+      "祭"
+    ],
+    "sinosphereEquivalents": {
+      "cantonese": [
+        "hei1"
+      ],
+      "japanese": [
+        "犠 (ギ, gi / いけにえ, ikenie)"
+      ],
+      "korean": [
+        "희 (hui)"
+      ],
+      "vietnamese": [
+        "hi"
+      ]
+    },
+    "strokeCount": 10,
+    "isSimplified": true,
+    "traditionalForm": "犧",
+    "category": "Verb / Noun (bound morpheme)",
+    "structure": "Left-Right (牛 + simplified 羲 phonetic)"
+  },
+  {
+    "id": "ml82efz1f1j6j0x7s",
+    "index": 2891,
+    "symbol": "犀",
+    "isRadical": false,
+    "pinyin": "xī",
+    "meaning": "rhinoceros; sharp; penetrating",
+    "radical": "牛 (niú) - ox / cattle",
+    "notes": "犀 originally refers to the rhinoceros, an animal known in ancient China for its thick hide and sharp horn. By extension, 犀 developed metaphorical meanings such as 'keen', 'sharp', or 'penetrating', especially in literary expressions. It is etymologically unrelated to 犧/牺 despite sharing pronunciation.",
+    "tones": [
+      "犀",
+      "习",
+      "喜",
+      "戏"
+    ],
+    "examples": [],
+    "similars": [
+      "象",
+      "犧",
+      "牺"
+    ],
+    "sinosphereEquivalents": {
+      "cantonese": [
+        "sai1"
+      ],
+      "japanese": [
+        "犀 (サイ, sai)"
+      ],
+      "korean": [
+        "서 (seo)"
+      ],
+      "vietnamese": [
+        "tê"
+      ]
+    },
+    "strokeCount": 12,
+    "isSimplified": true,
+    "traditionalForm": "犀",
+    "category": "Noun / Adjective (literary)",
+    "structure": "Single-body character (animal form)"
   }
 ]

@@ -165862,5 +165862,495 @@
         "clickable": true
       }
     ]
+  },
+  {
+    "id": "wc1770211765123_10",
+    "word": "清潔",
+    "pinyin": "qīng jié",
+    "meaning": "clean; cleanliness",
+    "category": "adjective",
+    "createdDate": "2026-02-04T13:30:00.000Z",
+    "symbols": [
+      {
+        "char": "清",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "潔",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770211765123_11",
+    "word": "廉潔",
+    "pinyin": "lián jié",
+    "meaning": "honest and incorruptible",
+    "category": "adjective",
+    "createdDate": "2026-02-04T13:30:00.000Z",
+    "symbols": [
+      {
+        "char": "廉",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "潔",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770223035610_0",
+    "word": "爷爷",
+    "pinyin": "yéye",
+    "meaning": "grandpa",
+    "category": "noun",
+    "createdDate": "2026-02-04T16:37:15.610Z",
+    "symbols": [
+      {
+        "char": "爷",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "爷",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770223035611_1",
+    "word": "爷们儿",
+    "pinyin": "yérnér",
+    "meaning": "guys; men (colloquial, often used in Northern China)",
+    "category": "noun",
+    "createdDate": "2026-02-04T16:37:15.611Z",
+    "symbols": [
+      {
+        "char": "爷",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "们",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "儿",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770223035613_2",
+    "word": "大爷",
+    "pinyin": "dàyé",
+    "meaning": "uncle (polite term for older man); landlord; master; term of address for a man of roughly father's age",
+    "category": "noun",
+    "createdDate": "2026-02-04T16:37:15.613Z",
+    "symbols": [
+      {
+        "char": "大",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "爷",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770223070032_0",
+    "word": "凉爽",
+    "pinyin": "liángshuǎng",
+    "meaning": "cool and pleasant (weather)",
+    "category": "adjective",
+    "createdDate": "2026-02-04T16:37:50.032Z",
+    "symbols": [
+      {
+        "char": "凉",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "爽",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770223070033_1",
+    "word": "神清气爽",
+    "pinyin": "shénqīngqìshuǎng",
+    "meaning": "refreshed and invigorated; in high spirits",
+    "category": "adjective",
+    "createdDate": "2026-02-04T16:37:50.033Z",
+    "symbols": [
+      {
+        "char": "神",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "清",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "气",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "爽",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770223070033_2",
+    "word": "爽快",
+    "pinyin": "shuǎngkuài",
+    "meaning": "refreshed; invigorated; cheerful",
+    "category": "adjective",
+    "createdDate": "2026-02-04T16:37:50.033Z",
+    "symbols": [
+      {
+        "char": "爽",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "快",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770223172563_1",
+    "word": "特长",
+    "pinyin": "tècháng",
+    "meaning": "specialty; strong point",
+    "category": "adjective",
+    "createdDate": "2026-02-04T16:39:32.563Z",
+    "symbols": [
+      {
+        "char": "特",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "长",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770223172563_2",
+    "word": "特价",
+    "pinyin": "tèjià",
+    "meaning": "special price",
+    "category": "adjective",
+    "createdDate": "2026-02-04T16:39:32.563Z",
+    "symbols": [
+      {
+        "char": "特",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "价",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770223172564_3",
+    "word": "特快",
+    "pinyin": "tèkuài",
+    "meaning": "express (train, mail)",
+    "category": "adjective",
+    "createdDate": "2026-02-04T16:39:32.564Z",
+    "symbols": [
+      {
+        "char": "特",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "快",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770223211552_0",
+    "word": "城牆",
+    "pinyin": "chéngqiáng",
+    "meaning": "city wall",
+    "category": "noun",
+    "createdDate": "2026-02-04T16:40:11.552Z",
+    "symbols": [
+      {
+        "char": "城",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "牆",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770223211553_1",
+    "word": "牆壁",
+    "pinyin": "qiángbì",
+    "meaning": "wall (interior or exterior)",
+    "category": "noun",
+    "createdDate": "2026-02-04T16:40:11.553Z",
+    "symbols": [
+      {
+        "char": "牆",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "壁",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770223211554_3",
+    "word": "牆角",
+    "pinyin": "qiángjiǎo",
+    "meaning": "corner of a wall",
+    "category": "noun",
+    "createdDate": "2026-02-04T16:40:11.554Z",
+    "symbols": [
+      {
+        "char": "牆",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "角",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770223223456_0",
+    "word": "龟壳",
+    "pinyin": "guī ké",
+    "meaning": "turtle shell",
+    "category": "noun",
+    "createdDate": "2026-02-04T16:40:23.456Z",
+    "symbols": [
+      {
+        "char": "龟",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "壳",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770223223457_1",
+    "word": "犧牲 / 牺牲",
+    "pinyin": "xī shēng",
+    "meaning": "to sacrifice; sacrifice",
+    "category": "verb, noun",
+    "createdDate": "2026-02-04T16:40:23.457Z",
+    "symbols": [
+      {
+        "char": "犧",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "牲",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "牺",
+        "pinyin": "",
+        "clickable": false
+      }
+    ]
+  },
+  {
+    "id": "wc1770223223457_2",
+    "word": "祭犧",
+    "pinyin": "jì xī",
+    "meaning": "sacrificial offering",
+    "category": "noun",
+    "createdDate": "2026-02-04T16:40:23.457Z",
+    "symbols": [
+      {
+        "char": "祭",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "犧",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770223223458_0",
+    "word": "牲畜",
+    "pinyin": "shēng chù",
+    "meaning": "livestock",
+    "category": "noun",
+    "createdDate": "2026-02-04T16:40:23.458Z",
+    "symbols": [
+      {
+        "char": "牲",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "畜",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770223223458_1",
+    "word": "牺牲",
+    "pinyin": "xī shēng",
+    "meaning": "to sacrifice",
+    "category": "verb",
+    "createdDate": "2026-02-04T16:40:23.459Z",
+    "symbols": [
+      {
+        "char": "牺",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "牲",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770223223458_2",
+    "word": "牺牲",
+    "pinyin": "xī shēng",
+    "meaning": "to sacrifice; sacrifice",
+    "category": "verb, noun",
+    "createdDate": "2026-02-04T16:40:23.459Z",
+    "symbols": [
+      {
+        "char": "牺",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "牲",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770223223459_0",
+    "word": "牺牲精神",
+    "pinyin": "xī shēng jīng shén",
+    "meaning": "spirit of self-sacrifice",
+    "category": "noun",
+    "createdDate": "2026-02-04T16:40:23.459Z",
+    "symbols": [
+      {
+        "char": "牺",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "牲",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "精",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "神",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770223223459_1",
+    "word": "犀牛",
+    "pinyin": "xī niú",
+    "meaning": "rhinoceros",
+    "category": "noun",
+    "createdDate": "2026-02-04T16:40:23.459Z",
+    "symbols": [
+      {
+        "char": "犀",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "牛",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770223223459_2",
+    "word": "犀利",
+    "pinyin": "xī lì",
+    "meaning": "sharp; incisive",
+    "category": "adjective",
+    "createdDate": "2026-02-04T16:40:23.459Z",
+    "symbols": [
+      {
+        "char": "犀",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "利",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
   }
 ]
