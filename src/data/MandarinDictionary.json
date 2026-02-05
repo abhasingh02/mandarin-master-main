@@ -77072,5 +77072,4028 @@
     "traditionalForm": "犀",
     "category": "Noun / Adjective (literary)",
     "structure": "Single-body character (animal form)"
+  },
+  {
+    "id": "ml995trozsmw842be",
+    "index": 2891,
+    "symbol": "犒",
+    "isRadical": false,
+    "pinyin": "kào",
+    "meaning": "to reward, to feast",
+    "radical": "肉 (ròu) - flesh, meat",
+    "category": "verb",
+    "strokeCount": 11,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts meat (月) being offered or presented (叚), suggesting a reward or feast involving food.",
+    "created": "2026-02-05T09:27:03.156Z",
+    "tones": [
+      "靠",
+      "靠",
+      "靠",
+      "靠",
+      "靠",
+      "靠"
+    ],
+    "examples": [],
+    "similars": [
+      "假"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml996alfqgibqktwz",
+    "index": 2892,
+    "symbol": "犮",
+    "isRadical": false,
+    "pinyin": "bá",
+    "meaning": "dog running",
+    "radical": "犬 (quǎn) - dog",
+    "category": "verb",
+    "strokeCount": 6,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts a dog in motion, emphasizing its running or chasing action.",
+    "created": "2026-02-05T09:27:24.963Z",
+    "tones": [
+      "拔",
+      "扒",
+      "吧"
+    ],
+    "examples": [],
+    "similars": [
+      "犬",
+      "伏"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml996lpkh29b7n7kk",
+    "index": 2892,
+    "symbol": "狂",
+    "isRadical": false,
+    "pinyin": "kuáng",
+    "meaning": "mad, crazy, wild, unrestrained",
+    "radical": "犬 (dog)",
+    "category": "adjective",
+    "strokeCount": 7,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character combines 'dog' (犬) with 'wang' (王), suggesting a dog that is out of control or 'king' of its own wild domain. Think of a wild dog running freely.",
+    "created": "2026-02-05T09:27:39.368Z",
+    "tones": [
+      "狂",
+      "筐",
+      "况",
+      "旷"
+    ],
+    "examples": [],
+    "similars": [
+      "王"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml996wcn2tnct2r0m",
+    "index": 2893,
+    "symbol": "妄",
+    "isRadical": false,
+    "pinyin": "wàng",
+    "meaning": "absurd, foolish, extravagant, to cherish a vain hope",
+    "radical": "女 (woman)",
+    "category": "adjective, verb",
+    "strokeCount": 10,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '妄' combines 'woman' (女) with 'thing' (亡). Imagine a woman who has lost something important (亡), leading to foolish or absurd behavior or thoughts.",
+    "created": "2026-02-05T09:27:53.159Z",
+    "tones": [
+      "望",
+      "忘",
+      "网"
+    ],
+    "examples": [],
+    "similars": [
+      "亡"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml9976qlr80bbtwwu",
+    "index": 2893,
+    "symbol": "狐",
+    "isRadical": false,
+    "pinyin": "hú",
+    "meaning": "fox",
+    "radical": "犬 (dog)",
+    "category": "noun",
+    "strokeCount": 4,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts a dog-like animal, representing a fox. Think of a 'foxy' dog.",
+    "created": "2026-02-05T09:28:06.621Z",
+    "tones": [
+      "胡",
+      "壶",
+      "糊"
+    ],
+    "examples": [],
+    "similars": [
+      "犬"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml997gyr9nsg1xmeb",
+    "index": 2894,
+    "symbol": "狙",
+    "isRadical": false,
+    "pinyin": "jū",
+    "meaning": "to aim at; to target; monkey",
+    "radical": "犬 (dog)",
+    "category": "verb, noun",
+    "strokeCount": 7,
+    "isSimplified": true,
+    "traditionalForm": "狙",
+    "notes": "The character '狙' combines '犬' (dog) and '且' (a phonetic component). Imagine a dog being trained to 'target' or 'aim' at something, perhaps for hunting.",
+    "created": "2026-02-05T09:28:19.875Z",
+    "tones": [
+      "居",
+      "驹",
+      "拘",
+      "鞠",
+      "狙"
+    ],
+    "examples": [],
+    "similars": [
+      "如",
+      "却"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml997rbq0af5ahz4z",
+    "index": 2894,
+    "symbol": "狞",
+    "isRadical": false,
+    "pinyin": "níng",
+    "meaning": "fierce; cruel; savage",
+    "radical": "心 (xīn) - heart",
+    "category": "adjective",
+    "strokeCount": 10,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The 'heart' radical (心) combined with the phonetic component '宁' (níng, meaning peaceful) creates a contrast, suggesting a heart that is not peaceful but rather fierce or cruel.",
+    "created": "2026-02-05T09:28:33.302Z",
+    "tones": [
+      "宁",
+      "拧",
+      "泞"
+    ],
+    "examples": [],
+    "similars": [
+      "宁"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml99816khmwstqbvx",
+    "index": 2895,
+    "symbol": "煞",
+    "isRadical": false,
+    "pinyin": "shà",
+    "meaning": "to kill; to die; to bring disaster; to stop; to curb",
+    "radical": "犬 (dog)",
+    "category": "verb",
+    "strokeCount": 11,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts a dog (犬) attacking or bringing something to an end, often associated with stopping or killing. Think of a dog 'stopping' a threat.",
+    "created": "2026-02-05T09:28:46.076Z",
+    "tones": [
+      "杀",
+      "刹",
+      "刹"
+    ],
+    "examples": [],
+    "similars": [
+      "杀",
+      "刹"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml998ayxvq3orenjw",
+    "index": 2895,
+    "symbol": "狡",
+    "isRadical": false,
+    "pinyin": "jiǎo",
+    "meaning": "cunning, crafty, sly",
+    "radical": "犬 (dog)",
+    "category": "adjective",
+    "strokeCount": 7,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character combines 'dog' (犬) with 'turn' (交), suggesting a dog that turns or behaves slyly.",
+    "created": "2026-02-05T09:28:58.761Z",
+    "tones": [
+      "叫",
+      "饺"
+    ],
+    "examples": [],
+    "similars": [
+      "郊"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml998qudh1w4cr4p9",
+    "index": 2896,
+    "symbol": "狭",
+    "isRadical": false,
+    "pinyin": "xiá",
+    "meaning": "narrow; cramped; tight",
+    "radical": " ⻊ (bà)",
+    "category": "adjective",
+    "strokeCount": 11,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '狭' depicts a person (the radical '⻊' is a variant of '人' meaning person) standing in a narrow space, emphasizing the meaning of 'narrow' or 'cramped'.",
+    "created": "2026-02-05T09:29:19.333Z",
+    "tones": [
+      "侠",
+      "霞",
+      "暇"
+    ],
+    "examples": [],
+    "similars": [
+      "狭"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml9991cr9rklsw2el",
+    "index": 2896,
+    "symbol": "暇",
+    "isRadical": false,
+    "pinyin": "xiá",
+    "meaning": "leisure, free time, unoccupied",
+    "radical": "日 (rì) - sun",
+    "category": "noun",
+    "strokeCount": 11,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character combines 'sun' (日) and 'white' (白), suggesting that when the sun is bright and white (i.e., during the day), one might have free time.",
+    "created": "2026-02-05T09:29:32.955Z",
+    "tones": [
+      "侠",
+      "狭"
+    ],
+    "examples": [],
+    "similars": [
+      "假"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml999bi83a9ylic6z",
+    "index": 2897,
+    "symbol": "狱",
+    "isRadical": false,
+    "pinyin": "yù",
+    "meaning": "prison, jail, gaol",
+    "radical": "犬 (dog)",
+    "category": "noun",
+    "strokeCount": 10,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts a dog guarding a building, symbolizing confinement or a place where one is kept like an animal.",
+    "created": "2026-02-05T09:29:46.112Z",
+    "tones": [
+      "玉",
+      "遇",
+      "裕",
+      "誉"
+    ],
+    "examples": [],
+    "similars": [
+      "犬"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml999oyc4z20psx8l",
+    "index": 2897,
+    "symbol": "狸",
+    "isRadical": false,
+    "pinyin": "lí",
+    "meaning": "wild cat, fox",
+    "radical": "犭 (dog radical)",
+    "category": "noun",
+    "strokeCount": 8,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The 'dog' radical (犭) on the left hints that this animal is related to dogs or canine-like creatures. The right part (里) sounds like 'li' and refers to 'inside' or 'village', perhaps suggesting a wild animal found near human settlements.",
+    "created": "2026-02-05T09:30:03.540Z",
+    "tones": [
+      "离",
+      "梨",
+      "鹂"
+    ],
+    "examples": [],
+    "similars": [
+      "里"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml99a069s4r4mslus",
+    "index": 2898,
+    "symbol": "狼",
+    "isRadical": false,
+    "pinyin": "láng",
+    "meaning": "wolf",
+    "radical": "犬 (dog)",
+    "category": "noun",
+    "strokeCount": 11,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts a dog-like animal, emphasizing its canine nature. The top part resembles a mouth or a roof, suggesting a predator.",
+    "created": "2026-02-05T09:30:18.081Z",
+    "tones": [
+      "浪",
+      "郎",
+      "琅"
+    ],
+    "examples": [],
+    "similars": [
+      "犬",
+      "状"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml99aal8hfx4n3qz9",
+    "index": 2898,
+    "symbol": "狈",
+    "isRadical": false,
+    "pinyin": "bèi",
+    "meaning": "a mythical wolf that walks on its hind legs; a wicked or cunning person",
+    "radical": "犬 (dog)",
+    "category": "noun",
+    "strokeCount": 7,
+    "isSimplified": true,
+    "traditionalForm": "狽",
+    "notes": "The character depicts a dog (犬) standing on its hind legs, suggesting something unnatural or cunning. It's often used metaphorically for wicked or treacherous individuals.",
+    "created": "2026-02-05T09:30:31.580Z",
+    "tones": [
+      "贝",
+      "惫",
+      "悖"
+    ],
+    "examples": [],
+    "similars": [
+      "贝"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml99aj2xh1pkip1tq",
+    "index": 2899,
+    "symbol": "猎",
+    "isRadical": false,
+    "pinyin": "liè",
+    "meaning": "to hunt; to chase",
+    "radical": "犭 (quǎn) - dog/beast",
+    "category": "verb",
+    "strokeCount": 11,
+    "isSimplified": true,
+    "traditionalForm": "獵",
+    "notes": "The character depicts a dog (犭) chasing an animal (representing prey). Think of a hunting dog on the prowl.",
+    "created": "2026-02-05T09:30:42.585Z",
+    "tones": [
+      "列",
+      "烈",
+      "劣"
+    ],
+    "examples": [],
+    "similars": [
+      "狭",
+      "狭"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml99atha2dpti5rxn",
+    "index": 2899,
+    "symbol": "狩",
+    "isRadical": false,
+    "pinyin": "shòu",
+    "meaning": "to hunt",
+    "radical": "犬 (dog)",
+    "category": "verb",
+    "strokeCount": 10,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts a dog (犬) chasing something, symbolizing the act of hunting.",
+    "created": "2026-02-05T09:30:56.062Z",
+    "tones": [
+      "授",
+      "受",
+      "售",
+      "瘦"
+    ],
+    "examples": [],
+    "similars": [
+      "守"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml99b46abwxi2mkfj",
+    "index": 2900,
+    "symbol": "猛",
+    "isRadical": false,
+    "pinyin": "měng",
+    "meaning": "fierce, violent, brave",
+    "radical": "犬 (dog)",
+    "category": "adjective",
+    "strokeCount": 11,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '猛' depicts a dog (犬) with a '王' (king) on its head, suggesting a fierce or powerful dog. This can help remember its meaning of 'fierce' or 'violent'.",
+    "created": "2026-02-05T09:31:09.922Z",
+    "tones": [
+      "梦",
+      "懵",
+      "盟",
+      "朋",
+      "棚",
+      "捧",
+      "碰",
+      "缝"
+    ],
+    "examples": [],
+    "similars": [
+      "每"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml99bf4fbymkbkg2u",
+    "index": 2900,
+    "symbol": "猥",
+    "isRadical": false,
+    "pinyin": "wěi",
+    "meaning": "obscene, lewd, indecent, vulgar",
+    "radical": "足 (zú) - foot",
+    "category": "adjective",
+    "strokeCount": 12,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '猥' combines the 'foot' radical (足) with the phonetic component '胃' (wèi). Imagine a 'stomach' (胃) that is so full it's 'obscene' or 'indecent' because it can't move properly, like a clumsy foot (足).",
+    "created": "2026-02-05T09:31:24.111Z",
+    "tones": [
+      "喂",
+      "未",
+      "伪"
+    ],
+    "examples": [],
+    "similars": [
+      "伪"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml99bp0de7p1p2zr1",
+    "index": 2901,
+    "symbol": "亵",
+    "isRadical": false,
+    "pinyin": "xiè",
+    "meaning": "to profane, to desecrate, to insult, to disrespect",
+    "radical": "衣 (yī) - clothes",
+    "category": "verb",
+    "strokeCount": 11,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '亵' is composed of the '衣' (clothes) radical and '既' (jì). The '既' part can be thought of as 'already' or 'finished', suggesting that by wearing or using something (clothes), one has 'already' or 'finished' disrespecting it, leading to the meaning of profaning or desecrating.",
+    "created": "2026-02-05T09:31:36.925Z",
+    "tones": [
+      "谢",
+      "泄"
+    ],
+    "examples": [],
+    "similars": [
+      "既"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml99bz4ft0rdv7nc9",
+    "index": 2901,
+    "symbol": "渎",
+    "isRadical": false,
+    "pinyin": "dú",
+    "meaning": "stream; ditch; to disrespect; to violate",
+    "radical": "氵 (water)",
+    "category": "noun, verb",
+    "strokeCount": 13,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '渎' depicts water (氵) flowing into a ditch or stream. It can refer to a small body of water or, metaphorically, to disrespect or violation, as if 'polluting' something sacred with disregard.",
+    "created": "2026-02-05T09:31:50.031Z",
+    "tones": [
+      "独",
+      "读",
+      "毒"
+    ],
+    "examples": [],
+    "similars": [
+      "逐",
+      "透"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml99dyki06bpw1v9x",
+    "index": 2902,
+    "symbol": "沟",
+    "isRadical": false,
+    "pinyin": "gōu",
+    "meaning": "ditch, groove, drain",
+    "radical": "巛 (chuān - stream, river)",
+    "category": "noun",
+    "strokeCount": 7,
+    "isSimplified": true,
+    "traditionalForm": "溝",
+    "notes": "The character '沟' visually resembles a winding ditch or stream, with the radical '巛' representing water flow. Think of a 'gouge' in the earth for water.",
+    "created": "2026-02-05T09:33:22.626Z",
+    "tones": [
+      "勾",
+      "佝",
+      "篝"
+    ],
+    "examples": [],
+    "similars": [
+      "狗",
+      "购"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml99e8h8ce85bn1if",
+    "index": 2902,
+    "symbol": "猪",
+    "isRadical": false,
+    "pinyin": "zhū",
+    "meaning": "pig",
+    "radical": "豕 (shǐ) - pig",
+    "category": "noun",
+    "strokeCount": 11,
+    "isSimplified": true,
+    "traditionalForm": "豬",
+    "notes": "The character depicts a pig. The top part resembles a snout and ears, and the bottom part represents the body and legs.",
+    "created": "2026-02-05T09:33:35.468Z",
+    "tones": [
+      "朱",
+      "蛛",
+      "株",
+      "诸"
+    ],
+    "examples": [],
+    "similars": [
+      "家"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml99ek1kzomeiyjrx",
+    "index": 2903,
+    "symbol": "朱",
+    "isRadical": false,
+    "pinyin": "zhū",
+    "meaning": "vermilion; red; cinnabar",
+    "radical": "木 (mù) - tree, wood",
+    "category": "noun",
+    "strokeCount": 6,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '朱' depicts a tree with a red hue, often associated with cinnabar or vermilion. Think of a 'zhu' (jewel) that is red.",
+    "created": "2026-02-05T09:33:50.456Z",
+    "tones": [
+      "朱",
+      "蛛",
+      "株",
+      "猪",
+      "竹",
+      "逐",
+      "烛",
+      "嘱",
+      "主",
+      "煮"
+    ],
+    "examples": [],
+    "similars": [
+      "木",
+      "未"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml99eump63f89v0ig",
+    "index": 2903,
+    "symbol": "株",
+    "isRadical": false,
+    "pinyin": "zhū",
+    "meaning": "stock (of a company); classifier for plants or trees",
+    "radical": "木 (mù) - tree, wood",
+    "category": "noun",
+    "strokeCount": 10,
+    "isSimplified": true,
+    "traditionalForm": "株",
+    "notes": "The character '株' depicts a tree (木) with a root or base, signifying a tree trunk or a stock. Think of a tree trunk as the 'stock' of a plant.",
+    "created": "2026-02-05T09:34:04.177Z",
+    "tones": [
+      "猪",
+      "蛛",
+      "珠"
+    ],
+    "examples": [],
+    "similars": [
+      "木"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml99f3wg69xiytv4e",
+    "index": 2904,
+    "symbol": "猬",
+    "isRadical": false,
+    "pinyin": "wèi",
+    "meaning": "hedgehog",
+    "radical": "犭 (quǎn) - dog/beast",
+    "category": "noun",
+    "strokeCount": 12,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts a dog-like creature (犭) with many small parts (非), suggesting a small, spiky animal like a hedgehog.",
+    "created": "2026-02-05T09:34:16.192Z",
+    "tones": [
+      "未",
+      "喂",
+      "谓"
+    ],
+    "examples": [],
+    "similars": [
+      "非"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml99fdvsopakajl0o",
+    "index": 2904,
+    "symbol": "猴",
+    "isRadical": false,
+    "pinyin": "hóu",
+    "meaning": "monkey",
+    "radical": "犭 (quǎn) - dog/beast radical",
+    "category": "noun",
+    "strokeCount": 10,
+    "isSimplified": true,
+    "traditionalForm": "猴",
+    "notes": "The 'dog/beast' radical (犭) on the left suggests it's an animal. The right side (侯 hóu) is a phonetic component, also meaning 'marquis' or 'nobleman', which can be a mnemonic: a noble monkey.",
+    "created": "2026-02-05T09:34:29.128Z",
+    "tones": [
+      "侯",
+      "喉",
+      "吼",
+      "厚"
+    ],
+    "examples": [],
+    "similars": [
+      "侯"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml99foeil0e5lmtyl",
+    "index": 2905,
+    "symbol": "炮",
+    "isRadical": false,
+    "pinyin": "pào",
+    "meaning": "cannon; artillery; firecracker",
+    "radical": "石 (shí) - stone",
+    "category": "noun",
+    "strokeCount": 8,
+    "isSimplified": true,
+    "traditionalForm": "砲",
+    "notes": "The character '炮' depicts a stone (石) being used to attack or defend, relating to its meaning of 'cannon' or 'artillery'. The '勹' component suggests enclosing or wrapping, perhaps hinting at the explosive nature of gunpowder.",
+    "created": "2026-02-05T09:34:42.762Z",
+    "tones": [
+      "跑",
+      "抱",
+      "报",
+      "豹",
+      "宝"
+    ],
+    "examples": [],
+    "similars": [
+      "包"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml99fycbkzdk1i62z",
+    "index": 2905,
+    "symbol": "猾",
+    "isRadical": false,
+    "pinyin": "huá",
+    "meaning": "sly, cunning, crafty, astute",
+    "radical": "犬 (dog)",
+    "category": "adjective",
+    "strokeCount": 12,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The 'dog' radical (犬) hints at the cunning or sly nature often associated with dogs in folklore. The right side (尢) relates to movement or walking, suggesting a sly character that moves stealthily.",
+    "created": "2026-02-05T09:34:55.643Z",
+    "tones": [
+      "花",
+      "华",
+      "哗",
+      "滑"
+    ],
+    "examples": [],
+    "similars": [
+      "滑"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml99gcrgjywgcl3wu",
+    "index": 2906,
+    "symbol": "獄",
+    "isRadical": false,
+    "pinyin": "yù",
+    "meaning": "prison, jail, gaol",
+    "radical": "犬 (dog)",
+    "category": "noun",
+    "strokeCount": 11,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '獄' depicts a dog (犬) guarding a building (廩), symbolizing a place of confinement or punishment. It's a traditional character, so you won't see a simplified form.",
+    "created": "2026-02-05T09:35:14.332Z",
+    "tones": [
+      "玉",
+      "裕",
+      "遇",
+      "域",
+      "育"
+    ],
+    "examples": [],
+    "similars": [
+      "廩"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml99gpf3hm0dn7elm",
+    "index": 2906,
+    "symbol": "玛",
+    "isRadical": false,
+    "pinyin": "mǎ",
+    "meaning": "horse (used in transliterations)",
+    "radical": "女 (nǚ) - woman",
+    "category": "noun",
+    "strokeCount": 7,
+    "isSimplified": true,
+    "traditionalForm": "瑪",
+    "notes": "The character '玛' itself doesn't have a strong independent meaning in modern Mandarin, primarily appearing in transliterations. Its traditional form '瑪' has a more direct meaning related to a type of jade, but this is less common now. Focus on its use in words like '玛丽' (Mary).",
+    "created": "2026-02-05T09:35:30.735Z",
+    "tones": [
+      "马",
+      "码",
+      "妈",
+      "吗"
+    ],
+    "examples": [],
+    "similars": [
+      "马"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml99h586y8u7x8p4l",
+    "index": 2907,
+    "symbol": "环",
+    "isRadical": false,
+    "pinyin": "huán",
+    "meaning": "ring, loop, circle, surround",
+    "radical": "纟 (sī) - silk, thread",
+    "category": "noun, verb",
+    "strokeCount": 8,
+    "isSimplified": true,
+    "traditionalForm": "環",
+    "notes": "The character '环' depicts a ring or loop, often associated with silk or thread (the radical '纟'). Think of a silken ring.",
+    "created": "2026-02-05T09:35:51.222Z",
+    "tones": [
+      "还",
+      "缓",
+      "唤"
+    ],
+    "examples": [],
+    "similars": [
+      "王",
+      "工"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml99hidn7noswml7q",
+    "index": 2907,
+    "symbol": "玲",
+    "isRadical": false,
+    "pinyin": "líng",
+    "meaning": "tinkling of jade; sound of gems; clever; witty",
+    "radical": "王 (wáng) - King, jade",
+    "category": "adjective",
+    "strokeCount": 9,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '玲' is composed of '王' (king/jade) and '令' (order/command). It evokes the clear, pleasant sound of jade ornaments tinkling, often associated with beauty and cleverness.",
+    "created": "2026-02-05T09:36:08.267Z",
+    "tones": [
+      "铃",
+      "灵",
+      "零",
+      "龄"
+    ],
+    "examples": [],
+    "similars": [
+      "伶"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml99hs3anhd0v84wd",
+    "index": 2908,
+    "symbol": "珊",
+    "isRadical": false,
+    "pinyin": "shān",
+    "meaning": "coral",
+    "radical": "珪 (guī) - jade cup, precious stone",
+    "category": "noun",
+    "strokeCount": 10,
+    "isSimplified": true,
+    "traditionalForm": "珊",
+    "notes": "The character '珊' is composed of the '珪' radical (related to jade or precious stones) and the phonetic component '山' (shān - mountain). It evokes the image of precious coral, often found in the sea and valued like jade.",
+    "created": "2026-02-05T09:36:20.854Z",
+    "tones": [
+      "山",
+      "闪",
+      "陕",
+      "煽",
+      "苫"
+    ],
+    "examples": [],
+    "similars": [
+      "灿"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml99i2pqjv5wdi7li",
+    "index": 2908,
+    "symbol": "珑",
+    "isRadical": false,
+    "pinyin": "lóng",
+    "meaning": "jade pendant; tinkling of jade",
+    "radical": "玉 (yù) - jade",
+    "category": "noun",
+    "strokeCount": 10,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '珑' depicts a jade pendant. The '龙' (dragon) component hints at its preciousness and perhaps a dragon-shaped pendant. It's often associated with the sound of jade tinkling.",
+    "created": "2026-02-05T09:36:34.622Z",
+    "tones": [
+      "龙",
+      "咙",
+      "窿"
+    ],
+    "examples": [],
+    "similars": [
+      "龙"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml99iez2grfbhuxc1",
+    "index": 2909,
+    "symbol": "珠",
+    "isRadical": false,
+    "pinyin": "zhū",
+    "meaning": "pearl, bead, gem",
+    "radical": "王 (wáng) - king, jade. This radical often relates to jade, precious stones, or royalty.",
+    "category": "noun",
+    "strokeCount": 10,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '珠' depicts a pearl. Imagine a king (王) holding a precious gem (the character itself).",
+    "created": "2026-02-05T09:36:50.510Z",
+    "tones": [
+      "朱",
+      "蛛",
+      "猪"
+    ],
+    "examples": [],
+    "similars": [
+      "朱"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml99iphsm4enyryzn",
+    "index": 2909,
+    "symbol": "班",
+    "isRadical": false,
+    "pinyin": "bān",
+    "meaning": "class, group, team, shift",
+    "radical": "王 (wáng) - king, jade. In this context, it refers to a division or a group, perhaps implying a structured or organized unit.",
+    "category": "noun",
+    "strokeCount": 10,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '班' is composed of '王' (king) and '一' (one). Imagine a king leading a group ('一' representing a unit or a line). This can help remember it as a class or a team.",
+    "created": "2026-02-05T09:37:04.144Z",
+    "tones": [
+      "般",
+      "扳"
+    ],
+    "examples": [],
+    "similars": [
+      "斑"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml99izi1t78poymmz",
+    "index": 2910,
+    "symbol": "扳",
+    "isRadical": false,
+    "pinyin": "bān",
+    "meaning": "to pull, to drag, to haul",
+    "radical": "手 (shǒu) - hand",
+    "category": "verb",
+    "strokeCount": 8,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts a hand (手) pulling something. Imagine a hand reaching out to pull or drag an object.",
+    "created": "2026-02-05T09:37:17.113Z",
+    "tones": [
+      "班",
+      "搬",
+      "颁"
+    ],
+    "examples": [],
+    "similars": [
+      "搬"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml99j9pycb92a95a9",
+    "index": 2910,
+    "symbol": "搬",
+    "isRadical": false,
+    "pinyin": "bān",
+    "meaning": "to move (house, furniture, etc.); to transport",
+    "radical": "扌 (hand)",
+    "category": "verb",
+    "strokeCount": 14,
+    "isSimplified": true,
+    "traditionalForm": "搬",
+    "notes": "The character depicts a hand (扌) moving something. Imagine a hand carrying a box to represent 'to move'.",
+    "created": "2026-02-05T09:37:30.358Z",
+    "tones": [
+      "班",
+      "扳"
+    ],
+    "examples": [],
+    "similars": [
+      "拌",
+      "盼"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml99jkwwb2r1t69w6",
+    "index": 2911,
+    "symbol": "斑",
+    "isRadical": false,
+    "pinyin": "bān",
+    "meaning": "spot, speckle, stripe",
+    "radical": "文 (wén) - culture, writing, text",
+    "category": "noun",
+    "strokeCount": 10,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '斑' is composed of '文' (wén), representing writing or pattern, and '半' (bàn), meaning half. Imagine a pattern that is only half complete or a spot that covers half of something.",
+    "created": "2026-02-05T09:37:44.864Z",
+    "tones": [
+      "扳",
+      "班",
+      "颁",
+      "扳"
+    ],
+    "examples": [],
+    "similars": [
+      "班"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml99ju9zhevdhcxao",
+    "index": 2911,
+    "symbol": "現",
+    "isRadical": false,
+    "pinyin": "xiàn",
+    "meaning": "to appear, to present, now, current",
+    "radical": "王 (wáng) - King",
+    "category": "verb, adjective",
+    "strokeCount": 11,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts a 'woman' (女) standing under a 'roof' (宀), suggesting someone appearing or being present in a dwelling. The 'king' radical (王) is often added to characters related to seeing or appearing.",
+    "created": "2026-02-05T09:37:56.999Z",
+    "tones": [
+      "線",
+      "陷",
+      "憲",
+      "縣",
+      "羨"
+    ],
+    "examples": [],
+    "similars": [
+      "見"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml99k45qhendigz3z",
+    "index": 2912,
+    "symbol": "憲",
+    "isRadical": false,
+    "pinyin": "xiàn",
+    "meaning": "constitution, system, law, to establish",
+    "radical": "宀 (mián) - roof",
+    "category": "noun",
+    "strokeCount": 15,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '憲' depicts a roof (宀) over a 'common' (commonality) element, suggesting a system or law that covers everyone under its roof. It's often associated with the fundamental laws of a state.",
+    "created": "2026-02-05T09:38:09.806Z",
+    "tones": [
+      "現",
+      "線",
+      "陷",
+      "獻"
+    ],
+    "examples": [],
+    "similars": [
+      "害"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml99kgz786dgg7u5c",
+    "index": 2912,
+    "symbol": "獻",
+    "isRadical": false,
+    "pinyin": "xiàn",
+    "meaning": "to offer; to present; to dedicate; to show",
+    "radical": "犬 (dog)",
+    "category": "verb",
+    "strokeCount": 17,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts a dog (犬) presenting something (a sacrifice or gift). Think of offering a prized dog as a gift.",
+    "created": "2026-02-05T09:38:26.419Z",
+    "tones": [
+      "現",
+      "陷",
+      "線",
+      "憲",
+      "縣"
+    ],
+    "examples": [],
+    "similars": [
+      "減"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml99krnsbs7uu8jec",
+    "index": 2913,
+    "symbol": "琅",
+    "isRadical": false,
+    "pinyin": "láng",
+    "meaning": "fine jade; melodious sound",
+    "radical": "玉 (yù) - jade",
+    "category": "noun",
+    "strokeCount": 11,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character combines '玉' (jade) and '浪' (wave). Imagine waves of fine jade, suggesting both preciousness and a beautiful sound.",
+    "created": "2026-02-05T09:38:40.264Z",
+    "tones": [
+      "浪",
+      "朗",
+      "螂"
+    ],
+    "examples": [],
+    "similars": [
+      "浪",
+      "郎"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml99l12svrtztqv5x",
+    "index": 2913,
+    "symbol": "琐",
+    "isRadical": false,
+    "pinyin": "suǒ",
+    "meaning": "trivial; insignificant; petty",
+    "radical": "钅 (jīn) - Gold/Metal",
+    "category": "adjective",
+    "strokeCount": 10,
+    "isSimplified": true,
+    "traditionalForm": "瑣",
+    "notes": "The character '琐' is composed of the 'gold' radical (钅) and the phonetic component '累' (lěi). The 'gold' radical suggests a connection to valuable items, but in this case, it's used to describe things that are so small or insignificant they are like tiny fragments of metal, not worth much. Think of '琐碎' (suǒsuì) meaning 'trivial' or 'petty'.",
+    "created": "2026-02-05T09:38:52.468Z",
+    "tones": [
+      "所",
+      "锁",
+      "缩"
+    ],
+    "examples": [],
+    "similars": [
+      "累"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml99laplipbydknng",
+    "index": 2914,
+    "symbol": "琥",
+    "isRadical": false,
+    "pinyin": "hǔ",
+    "meaning": "amber",
+    "radical": "玉 (yù) - jade, precious stone",
+    "category": "noun",
+    "strokeCount": 12,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '琥' depicts a jade vessel, often used to store incense. Think of 'amber' as a precious, ancient substance, like jade.",
+    "created": "2026-02-05T09:39:04.953Z",
+    "tones": [
+      "虎",
+      "唬"
+    ],
+    "examples": [],
+    "similars": [
+      "虎"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml99ljdlf4lgtsduy",
+    "index": 2914,
+    "symbol": "珀",
+    "isRadical": false,
+    "pinyin": "pò",
+    "meaning": "amber",
+    "radical": "王 (wáng) - king, jade",
+    "category": "noun",
+    "strokeCount": 9,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '珀' is composed of the radical '王' (king/jade) and the phonetic component '白' (white). It refers to amber, a fossilized tree resin, often yellowish-brown and translucent, prized as a gemstone.",
+    "created": "2026-02-05T09:39:16.185Z",
+    "tones": [
+      "破",
+      "泼",
+      "坡"
+    ],
+    "examples": [],
+    "similars": [
+      "白"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml99ls5peyotcqb98",
+    "index": 2915,
+    "symbol": "琨",
+    "isRadical": false,
+    "pinyin": "kūn",
+    "meaning": "fine jade; gem",
+    "radical": "王 (wáng) - King, jade",
+    "category": "noun",
+    "strokeCount": 12,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character 琨 depicts a jade stone, indicated by the '王' radical (king/jade). It refers to a type of precious jade.",
+    "created": "2026-02-05T09:39:27.565Z",
+    "tones": [
+      "坤",
+      "昆"
+    ],
+    "examples": [],
+    "similars": [
+      "琪",
+      "瑜"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml99m5y3ddm2ft8a5",
+    "index": 2915,
+    "symbol": "琪",
+    "isRadical": false,
+    "pinyin": "qí",
+    "meaning": "fine jade; excellent",
+    "radical": "玉 (yù) - jade",
+    "category": "noun",
+    "strokeCount": 12,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The radical '玉' (jade) hints at the preciousness of the character. Think of '琪' as a special kind of jade.",
+    "created": "2026-02-05T09:39:45.435Z",
+    "tones": [
+      "奇",
+      "棋",
+      "骑"
+    ],
+    "examples": [],
+    "similars": [
+      "球",
+      "琛"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml99mfc297tsazxmo",
+    "index": 2916,
+    "symbol": "琛",
+    "isRadical": false,
+    "pinyin": "chēn",
+    "meaning": "treasure, valuable article",
+    "radical": "王 (wáng) - king, jade",
+    "category": "noun",
+    "strokeCount": 11,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '琛' is composed of '王' (king/jade) and '早' (early). It signifies preciousness, like jade or royal treasures.",
+    "created": "2026-02-05T09:39:57.602Z",
+    "tones": [
+      "嗔",
+      "諪"
+    ],
+    "examples": [],
+    "similars": [
+      "早"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml99mpo9mhi6twecc",
+    "index": 2916,
+    "symbol": "嗔",
+    "isRadical": false,
+    "pinyin": "chēn",
+    "meaning": "anger, to be angry",
+    "radical": "口 (mouth)",
+    "category": "verb",
+    "strokeCount": 12,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '嗔' depicts a mouth (口) with a '真' (zhēn - true, real) component, suggesting a 'true' or 'real' anger expressed through the mouth.",
+    "created": "2026-02-05T09:40:11.001Z",
+    "tones": [
+      "嗔",
+      "斟",
+      "斟酌"
+    ],
+    "examples": [],
+    "similars": [
+      "真",
+      "慎"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml99mzs848uodg42h",
+    "index": 2917,
+    "symbol": "琴",
+    "isRadical": false,
+    "pinyin": "qín",
+    "meaning": "musical instrument, zither",
+    "radical": "二 (èr) - two, earth",
+    "category": "noun",
+    "strokeCount": 12,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts a stringed instrument. The top part resembles '二' (two), and the bottom part represents the body of the instrument. Think of 'two' strings on a 'zither'.",
+    "created": "2026-02-05T09:40:24.104Z",
+    "tones": [
+      "勤",
+      "秦",
+      "禽"
+    ],
+    "examples": [],
+    "similars": [
+      "瑟"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml99n9clui68sf6ux",
+    "index": 2917,
+    "symbol": "瑕",
+    "isRadical": false,
+    "pinyin": "xiá",
+    "meaning": "flaw, defect, blemish",
+    "radical": "玉 (yù) - jade",
+    "category": "noun",
+    "strokeCount": 12,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts a jade (玉) with a flaw (貝, which can represent shells or money, implying something valuable is damaged). Think of a beautiful jade with a small imperfection.",
+    "created": "2026-02-05T09:40:36.501Z",
+    "tones": [
+      "侠",
+      "狭",
+      "霞"
+    ],
+    "examples": [],
+    "similars": [
+      "坝"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml99njnue1d2ddb7l",
+    "index": 2918,
+    "symbol": "瑙",
+    "isRadical": false,
+    "pinyin": "nǎo",
+    "meaning": "agate; cornelian",
+    "radical": "王 (wáng) - king, jade",
+    "category": "noun",
+    "strokeCount": 12,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The radical 'king' (王) suggests preciousness, often related to jade or gemstones. '瑙' specifically refers to agate, a type of chalcedony.",
+    "created": "2026-02-05T09:40:49.866Z",
+    "tones": [
+      "脑",
+      "恼"
+    ],
+    "examples": [],
+    "similars": [
+      "宝",
+      "王"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml99nuhvu5vlld09l",
+    "index": 2918,
+    "symbol": "瑜",
+    "isRadical": false,
+    "pinyin": "yú",
+    "meaning": "fine jade; excellent",
+    "radical": "王 (wáng) - King; jade",
+    "category": "noun",
+    "strokeCount": 12,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '瑜' is composed of the radical '王' (king/jade) and '俞' (yú). Think of it as a precious jade that is 'excellent' or 'fine'.",
+    "created": "2026-02-05T09:41:03.907Z",
+    "tones": [
+      "余",
+      "娱",
+      "虞"
+    ],
+    "examples": [],
+    "similars": [
+      "瑜"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml99o4wh48ov4bla0",
+    "index": 2919,
+    "symbol": "伽",
+    "isRadical": false,
+    "pinyin": "jiā",
+    "meaning": "attendant; nurse; to add; to include",
+    "radical": "人 (rén) - person",
+    "category": "noun, verb",
+    "strokeCount": 7,
+    "isSimplified": true,
+    "traditionalForm": "伽",
+    "notes": "The character '伽' is composed of the 'person' radical (亻) on the left and '加' (jiā - to add) on the right. Think of a person adding something, like a nurse adding care.",
+    "created": "2026-02-05T09:41:17.393Z",
+    "tones": [
+      "家",
+      "加",
+      "嘉",
+      "假",
+      "假"
+    ],
+    "examples": [],
+    "similars": [
+      "加"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml99ohzclo1zreo91",
+    "index": 2919,
+    "symbol": "瑞",
+    "isRadical": false,
+    "pinyin": "ruì",
+    "meaning": "auspicious, lucky, propitious",
+    "radical": "王 (wáng) - King, jade",
+    "category": "adjective",
+    "strokeCount": 14,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '瑞' combines '王' (king/jade) and '者' (person/one who). It evokes the idea of a king or a person of high status, bringing good fortune, like a precious jade.",
+    "created": "2026-02-05T09:41:34.344Z",
+    "tones": [
+      "蕊",
+      "锐",
+      "蕊"
+    ],
+    "examples": [],
+    "similars": [
+      "要",
+      "玉"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml99ouqoxdxywne2t",
+    "index": 2920,
+    "symbol": "瑟",
+    "isRadical": false,
+    "pinyin": "sè",
+    "meaning": "vibrant; colorful; rustling sound; sound of stringed instruments; a type of zither",
+    "radical": "气 (qì) - vapor, air, spirit",
+    "category": "adjective, noun, verb",
+    "strokeCount": 13,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '瑟' depicts a musical instrument, specifically a zither. The '气' radical suggests the sound it produces, like a vibrant or rustling air. It can describe something colorful or the sound of music.",
+    "created": "2026-02-05T09:41:50.880Z",
+    "tones": [
+      "色",
+      "涩"
+    ],
+    "examples": [],
+    "similars": [
+      "货",
+      "贷"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml99rrx3c8aips6lx",
+    "index": 2920,
+    "symbol": "涩",
+    "isRadical": false,
+    "pinyin": "sè",
+    "meaning": "astringent; tart; rough; harsh; difficult; unpleasant",
+    "radical": "木 (mù) - tree, wood",
+    "category": "adjective",
+    "strokeCount": 11,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '涩' combines the radical '木' (wood) with the phonetic component '束' (shù - to tie, bind). Imagine rough, untamed wood that is difficult to bind or work with, leading to the meaning of 'rough' or 'unpleasant'.",
+    "created": "2026-02-05T09:44:07.191Z",
+    "tones": [
+      "色",
+      "测",
+      "册",
+      "侧"
+    ],
+    "examples": [],
+    "similars": [
+      "束"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml99s0qmirjgcqqs0",
+    "index": 2921,
+    "symbol": "璃",
+    "isRadical": false,
+    "pinyin": "lí",
+    "meaning": "glass; porcelain",
+    "radical": "玉 (yù) - jade",
+    "category": "noun",
+    "strokeCount": 14,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '璃' is composed of the 'jade' radical (玉) and the phonetic component '里' (lǐ). It refers to a type of glazed pottery or glass, often associated with preciousness like jade.",
+    "created": "2026-02-05T09:44:18.622Z",
+    "tones": [
+      "离",
+      "狸",
+      "篱",
+      "梨"
+    ],
+    "examples": [],
+    "similars": [
+      "理",
+      "里"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml99sbgxft7299u34",
+    "index": 2921,
+    "symbol": "琉",
+    "isRadical": false,
+    "pinyin": "liú",
+    "meaning": "glaze; precious stone",
+    "radical": "王 (wáng) - king, jade",
+    "category": "noun",
+    "strokeCount": 11,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '琉' is composed of the radical '王' (king/jade) and '留' (liú - to stay). Imagine precious jade that makes you want to 'stay' and admire it.",
+    "created": "2026-02-05T09:44:32.529Z",
+    "tones": [
+      "留",
+      "流",
+      "刘",
+      "硫"
+    ],
+    "examples": [],
+    "similars": [
+      "留",
+      "流"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml99skq5rnmkhjdon",
+    "index": 2922,
+    "symbol": "瓈",
+    "isRadical": false,
+    "pinyin": "lí",
+    "meaning": "a type of jade; bright; clear",
+    "radical": "玉 (yù) - jade",
+    "category": "noun",
+    "strokeCount": 16,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '瓈' is composed of the 'jade' radical (玉) and the phonetic component '离' (lí). It signifies a type of jade, emphasizing its brightness and clarity.",
+    "created": "2026-02-05T09:44:44.525Z",
+    "tones": [
+      "离",
+      "梨",
+      "狸"
+    ],
+    "examples": [],
+    "similars": [
+      "璃"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml99st8tfh3buuyps",
+    "index": 2922,
+    "symbol": "瓣",
+    "isRadical": false,
+    "pinyin": "bàn",
+    "meaning": "petal; slice; flake",
+    "radical": "瓜 (guā) - melon",
+    "category": "noun",
+    "strokeCount": 15,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts a melon (瓜) being split open, revealing its segments or petals. Think of a melon being 'banned' open to show its parts.",
+    "created": "2026-02-05T09:44:55.565Z",
+    "tones": [
+      "办",
+      "伴",
+      "半",
+      "扮"
+    ],
+    "examples": [],
+    "similars": [
+      "瓣"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml99t1y5gms6oz1lv",
+    "index": 2923,
+    "symbol": "甥",
+    "isRadical": false,
+    "pinyin": "shēng",
+    "meaning": "nephew (sister's son)",
+    "radical": "男 (man)",
+    "category": "noun",
+    "strokeCount": 13,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character combines 'man' (男) and 'life' (生), suggesting a male descendant born into the family, specifically through the sister's line.",
+    "created": "2026-02-05T09:45:06.845Z",
+    "tones": [
+      "生",
+      "声",
+      "升",
+      "甥"
+    ],
+    "examples": [],
+    "similars": [
+      "甥",
+      "姓"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml99tbddfrggd3893",
+    "index": 2923,
+    "symbol": "甩",
+    "isRadical": false,
+    "pinyin": "shuǎi",
+    "meaning": "to throw, to swing, to cast off",
+    "radical": "手 (shǒu) - hand",
+    "category": "verb",
+    "strokeCount": 5,
+    "isSimplified": true,
+    "traditionalForm": "",
+    "notes": "The character '甩' visually resembles a hand (手) throwing something away. The top part can be seen as a hand, and the bottom part suggests movement or release.",
+    "created": "2026-02-05T09:45:19.057Z",
+    "tones": [
+      "摔",
+      "率"
+    ],
+    "examples": [],
+    "similars": [
+      "甩"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml99tlikvfrq0i1rc",
+    "index": 2924,
+    "symbol": "甬",
+    "isRadical": false,
+    "pinyin": "yǒng",
+    "meaning": "Ningbo (city name); to lead; to guide; to run (a river)",
+    "radical": "人用 (rén yòng - person, use)",
+    "category": "proper noun, verb",
+    "strokeCount": 5,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '甬' visually resembles a person (人) standing firmly, perhaps suggesting leadership or guidance. It's famously associated with the city of Ningbo (宁波).",
+    "created": "2026-02-05T09:45:32.204Z",
+    "tones": [
+      "永",
+      "勇",
+      "拥"
+    ],
+    "examples": [],
+    "similars": [
+      "用",
+      "申"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml99tvtue7j4yokf5",
+    "index": 2924,
+    "symbol": "界",
+    "isRadical": false,
+    "pinyin": "jiè",
+    "meaning": "boundary, scope, territory, world",
+    "radical": "田 (tián) - field",
+    "category": "noun",
+    "strokeCount": 9,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '界' combines '田' (field) and '川' (river). Imagine a field divided by a river, creating a boundary or scope.",
+    "created": "2026-02-05T09:45:45.570Z",
+    "tones": [
+      "介",
+      "借",
+      "诫",
+      "械"
+    ],
+    "examples": [],
+    "similars": [
+      "田"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml99ubssqacf6eihj",
+    "index": 2925,
+    "symbol": "甾",
+    "isRadical": false,
+    "pinyin": "zāi",
+    "meaning": "a type of stove or furnace (archaic)",
+    "radical": "田 (tián) - field",
+    "category": "noun",
+    "strokeCount": 10,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts a stove with a fire inside. Think of a field (田) where you cook your food.",
+    "created": "2026-02-05T09:46:06.268Z",
+    "tones": [
+      "栽",
+      "灾",
+      "在"
+    ],
+    "examples": [],
+    "similars": [
+      "田"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml99ujtd8i4m33q8o",
+    "index": 2925,
+    "symbol": "畏",
+    "isRadical": false,
+    "pinyin": "wèi",
+    "meaning": "to fear; to be afraid of; to revere",
+    "radical": "田 (tián) - field",
+    "category": "verb",
+    "strokeCount": 9,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '畏' combines '田' (field) and '心' (heart). Imagine your heart being in a field, feeling exposed and vulnerable, leading to a sense of fear or apprehension.",
+    "created": "2026-02-05T09:46:16.657Z",
+    "tones": [
+      "喂",
+      "未"
+    ],
+    "examples": [],
+    "similars": [
+      "夫",
+      "失"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml99ut8gdxwbyqlup",
+    "index": 2926,
+    "symbol": "畜",
+    "isRadical": false,
+    "pinyin": "chù",
+    "meaning": "livestock; domestic animals; to store up; to raise",
+    "radical": "玄 (xuán) - profound, mysterious",
+    "category": "noun, verb",
+    "strokeCount": 7,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts a house (宀) over a field (田), suggesting animals being kept or stored. Think of 'storing' animals in a 'house'.",
+    "created": "2026-02-05T09:46:28.864Z",
+    "tones": [
+      "触",
+      "矗",
+      "躇"
+    ],
+    "examples": [],
+    "similars": [
+      "玄"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml99v2xoqo8u8jwk9",
+    "index": 2926,
+    "symbol": "略",
+    "isRadical": false,
+    "pinyin": "lüè",
+    "meaning": "to omit; to skip; to abbreviate; brief; to scheme; strategy",
+    "radical": "田 (field)",
+    "category": "verb/adjective/noun",
+    "strokeCount": 11,
+    "isSimplified": true,
+    "traditionalForm": "約",
+    "notes": "The character '略' combines '田' (field) and '口' (mouth). Imagine a field where you only speak a few words (mouth) to get the point across quickly, hence 'abbreviated' or 'brief'. It can also imply a strategic overview of a field.",
+    "created": "2026-02-05T09:46:41.436Z",
+    "tones": [
+      "列",
+      "烈",
+      "劣"
+    ],
+    "examples": [],
+    "similars": [
+      "约"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml99vc7ib02trdvo1",
+    "index": 2927,
+    "symbol": "畫",
+    "isRadical": false,
+    "pinyin": "huà",
+    "meaning": "to draw, to paint, a picture, a drawing",
+    "radical": "田 (tián) - field",
+    "category": "verb, noun",
+    "strokeCount": 12,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts a field (田) with something being drawn or marked within it, representing the act of drawing or a picture.",
+    "created": "2026-02-05T09:46:53.454Z",
+    "tones": [
+      "畫",
+      "話",
+      "壞"
+    ],
+    "examples": [],
+    "similars": [
+      "書",
+      "畫"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml99vl2bmq3rhzia6",
+    "index": 2927,
+    "symbol": "書",
+    "isRadical": false,
+    "pinyin": "shū",
+    "meaning": "book; letter; to write",
+    "radical": "曰 (speak, say)",
+    "category": "noun, verb",
+    "strokeCount": 10,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts a scroll or bundle of bamboo slips, representing written documents or books. Think of a scroll ('shu') being unrolled to reveal writing.",
+    "created": "2026-02-05T09:47:04.931Z",
+    "tones": [
+      "輸",
+      "舒",
+      "叔",
+      "梳"
+    ],
+    "examples": [],
+    "similars": [
+      "畫",
+      "畫"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml99w6g3q1fau6q5a",
+    "index": 2928,
+    "symbol": "寫",
+    "isRadical": false,
+    "pinyin": "xiě",
+    "meaning": "to write",
+    "radical": " ⺼ (meat radical) - often related to flesh or body parts, but here it's part of a phonetic component.",
+    "category": "verb",
+    "strokeCount": 13,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '寫' is composed of '宀' (roof) on top and '舄' below. Think of writing under a roof, or perhaps writing on a 'shoe' (舄 sounds a bit like 'shie' which sounds like 'shoe').",
+    "created": "2026-02-05T09:47:32.643Z",
+    "tones": [
+      "寫",
+      "謝",
+      "械",
+      "洩"
+    ],
+    "examples": [],
+    "similars": [
+      "舄"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml99whjl26l012r7i",
+    "index": 2928,
+    "symbol": "洩",
+    "isRadical": false,
+    "pinyin": "xiè",
+    "meaning": "to leak; to drain; to divulge; to let out",
+    "radical": "水 (water)",
+    "category": "verb",
+    "strokeCount": 11,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts water (水) flowing out, symbolizing leakage or draining. Think of water escaping a container.",
+    "created": "2026-02-05T09:47:47.025Z",
+    "tones": [
+      "謝",
+      "械",
+      "瀉"
+    ],
+    "examples": [],
+    "similars": [
+      "泄"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml99wx3c2n2t3yebt",
+    "index": 2929,
+    "symbol": "瀉",
+    "isRadical": false,
+    "pinyin": "xiè",
+    "meaning": "diarrhea, purge, flow out",
+    "radical": "水 (water)",
+    "category": "verb",
+    "strokeCount": 14,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts water (水) flowing rapidly downwards, suggesting a forceful outflow or purging action. Think of water 'rushing' out.",
+    "created": "2026-02-05T09:48:07.176Z",
+    "tones": [
+      "謝",
+      "洩",
+      "械"
+    ],
+    "examples": [],
+    "similars": [
+      "瀉"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml99xoynu2x6u9uh4",
+    "index": 2929,
+    "symbol": "畬",
+    "isRadical": false,
+    "pinyin": "shè",
+    "meaning": "to cultivate land; to till",
+    "radical": "田 (tián) - field",
+    "category": "verb",
+    "strokeCount": 10,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts a field (田) with something being done in it, representing cultivation or tilling.",
+    "created": "2026-02-05T09:48:43.295Z",
+    "tones": [
+      "社",
+      "射",
+      "设",
+      "慑"
+    ],
+    "examples": [],
+    "similars": [
+      "田"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml99y8k05tmb8yzde",
+    "index": 2930,
+    "symbol": "疆",
+    "isRadical": false,
+    "pinyin": "jiāng",
+    "meaning": "border, territory, area",
+    "radical": "弓 (gōng) - bow",
+    "category": "noun",
+    "strokeCount": 15,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts a bow (弓) and a person (人) on a boundary, suggesting the defense of territory. Think of a bow being used to guard a border.",
+    "created": "2026-02-05T09:49:08.688Z",
+    "tones": [
+      "将",
+      "江",
+      "姜"
+    ],
+    "examples": [],
+    "similars": [
+      "弪"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml99yikyirxkp3o60",
+    "index": 2930,
+    "symbol": "弪",
+    "isRadical": false,
+    "pinyin": "jīng",
+    "meaning": "variant of 經|经, to pass through, to penetrate, scripture, longitude",
+    "radical": "弓 (gōng) - bow",
+    "category": "verb",
+    "strokeCount": 8,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character 弪 visually combines 'bow' (弓) with 'knife' (刂), suggesting the action of cutting or passing through with a bowstring, relating to the meaning of 'to pass through' or 'to penetrate'.",
+    "created": "2026-02-05T09:49:21.682Z",
+    "tones": [
+      "經",
+      "精",
+      "睛",
+      "荊",
+      "驚",
+      "京"
+    ],
+    "examples": [],
+    "similars": [
+      "弓",
+      "弖"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml99yrxrhhvsuqtdc",
+    "index": 2931,
+    "symbol": "弖",
+    "isRadical": false,
+    "pinyin": "jiè",
+    "meaning": "to tie; to bind; to connect",
+    "radical": "戈 (gē) - dagger-axe",
+    "category": "verb",
+    "strokeCount": 8,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts a hand holding a dagger-axe, symbolizing control or binding. Think of the 'gē' radical as a tool used to 'tie up' or 'connect' things.",
+    "created": "2026-02-05T09:49:33.807Z",
+    "tones": [
+      "界",
+      "借",
+      "戒",
+      "械"
+    ],
+    "examples": [],
+    "similars": [
+      "伐",
+      "式"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml99z3a8rivcx5i2f",
+    "index": 2931,
+    "symbol": "疊",
+    "isRadical": false,
+    "pinyin": "dié",
+    "meaning": "to fold; to stack; to pile up; to repeat; to layer",
+    "radical": "革 (gé - leather, skin)",
+    "category": "verb",
+    "strokeCount": 15,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '疊' visually suggests layers or stacking. Imagine the '革' radical (leather) being folded or stacked multiple times.",
+    "created": "2026-02-05T09:49:48.512Z",
+    "tones": [
+      "蝶",
+      "諜"
+    ],
+    "examples": [],
+    "similars": [
+      "集"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml99zkh97glbrdk29",
+    "index": 2932,
+    "symbol": "疗",
+    "isRadical": false,
+    "pinyin": "liáo",
+    "meaning": "to cure, to heal",
+    "radical": "缶 (fǒu) - jar, can",
+    "category": "verb",
+    "strokeCount": 10,
+    "isSimplified": true,
+    "traditionalForm": "療",
+    "notes": "The character combines '缶' (jar/can) and '票' (ticket/vote). Imagine a doctor giving you a 'ticket' or 'prescription' from a 'jar' to heal you.",
+    "created": "2026-02-05T09:50:10.797Z",
+    "tones": [
+      "聊",
+      "燎",
+      "寥"
+    ],
+    "examples": [],
+    "similars": [
+      "票"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml99zy56fotpi511a",
+    "index": 2932,
+    "symbol": "疚",
+    "isRadical": false,
+    "pinyin": "jiu",
+    "meaning": "to feel guilty; to have a guilty conscience; illness; disease",
+    "radical": "疒 (illness)",
+    "category": "verb",
+    "strokeCount": 8,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character 疚 depicts illness (疒) and a feeling of unease or guilt (九, which sounds like 'jiu' and can also mean nine, but here contributes to the sound and a sense of being troubled). It suggests a sickness of the mind or conscience.",
+    "created": "2026-02-05T09:50:28.506Z",
+    "tones": [
+      "九",
+      "久",
+      "救",
+      "旧",
+      "就"
+    ],
+    "examples": [],
+    "similars": [
+      "九",
+      "丸"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml9a07isce2x84p4k",
+    "index": 2933,
+    "symbol": "疡",
+    "isRadical": false,
+    "pinyin": "yáng",
+    "meaning": "sore, ulcer, wound",
+    "radical": "月 (moon, flesh)",
+    "category": "noun",
+    "strokeCount": 10,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts a wound or sore, often associated with the body (flesh radical). Think of a 'yang' sore that is painful.",
+    "created": "2026-02-05T09:50:40.660Z",
+    "tones": [
+      "羊",
+      "扬",
+      "阳",
+      "洋"
+    ],
+    "examples": [],
+    "similars": [
+      "汤",
+      "伤"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml9a0h1iuqdct4qmk",
+    "index": 2933,
+    "symbol": "疤",
+    "isRadical": false,
+    "pinyin": "bā",
+    "meaning": "scar",
+    "radical": "石 (shí) - stone, rock",
+    "category": "noun",
+    "strokeCount": 10,
+    "isSimplified": true,
+    "traditionalForm": "疤",
+    "notes": "The character '石' (stone) suggests that scars are like permanent marks left on the body, similar to how stones endure. The '巴' component might relate to 'to cling to' or 'to be numerous', perhaps implying a scar that 'clings' to the skin or that one might have many.",
+    "created": "2026-02-05T09:50:52.998Z",
+    "tones": [
+      "八",
+      "吧"
+    ],
+    "examples": [],
+    "similars": [
+      "巴"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml9a0r0z10ho8nup4",
+    "index": 2934,
+    "symbol": "疥",
+    "isRadical": false,
+    "pinyin": "jiè",
+    "meaning": "itch; scab",
+    "radical": "疒 (illness)",
+    "category": "verb",
+    "strokeCount": 10,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '疥' is composed of the 'illness' radical (疒) and the phonetic component '介' (jiè). It relates to skin conditions and discomfort.",
+    "created": "2026-02-05T09:51:05.939Z",
+    "tones": [
+      "介",
+      "借",
+      "界",
+      "诫",
+      "械"
+    ],
+    "examples": [],
+    "similars": [
+      "疒"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml9a12cd6jcg7k02p",
+    "index": 2934,
+    "symbol": "疫",
+    "isRadical": false,
+    "pinyin": "yì",
+    "meaning": "epidemic, plague, disease",
+    "radical": "疒 (illness)",
+    "category": "noun",
+    "strokeCount": 10,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts sickness (疒) and a ritual vessel (殳), suggesting a ritual to ward off disease.",
+    "created": "2026-02-05T09:51:20.605Z",
+    "tones": [
+      "义",
+      "艺",
+      "易",
+      "意"
+    ],
+    "examples": [],
+    "similars": [
+      "疲",
+      "病"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml9a1h11tu3awf8l0",
+    "index": 2935,
+    "symbol": "疮",
+    "isRadical": false,
+    "pinyin": "chuāng",
+    "meaning": "sore, wound, ulcer",
+    "radical": "疒 (illness)",
+    "category": "noun",
+    "strokeCount": 10,
+    "isSimplified": true,
+    "traditionalForm": "瘡",
+    "notes": "The 'illness' radical (疒) on the left hints that this character relates to sickness or injury. The right side, '仓' (cāng), sounds similar and can act as a phonetic component, though its original meaning is 'granary'. Together, they form a character for a painful sore or wound.",
+    "created": "2026-02-05T09:51:39.637Z",
+    "tones": [
+      "窗",
+      "幢",
+      "床"
+    ],
+    "examples": [],
+    "similars": [
+      "窗",
+      "仓"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml9a1t547e7lzl5q1",
+    "index": 2935,
+    "symbol": "疯",
+    "isRadical": false,
+    "pinyin": "fēng",
+    "meaning": "mad; crazy; insane",
+    "radical": "疒 (illness)",
+    "category": "adjective",
+    "strokeCount": 11,
+    "isSimplified": true,
+    "traditionalForm": "瘋",
+    "notes": "The radical '疒' (illness) suggests that being '疯' (crazy) is like being sick. Imagine someone so sick they are acting erratically.",
+    "created": "2026-02-05T09:51:55.336Z",
+    "tones": [
+      "风",
+      "丰",
+      "峰",
+      "逢"
+    ],
+    "examples": [],
+    "similars": [
+      "既"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml9a2f6ksbome4mav",
+    "index": 2936,
+    "symbol": "疲",
+    "isRadical": false,
+    "pinyin": "pí",
+    "meaning": "tired, weary",
+    "radical": "疒 (disease)",
+    "category": "adjective",
+    "strokeCount": 12,
+    "isSimplified": true,
+    "traditionalForm": "疲",
+    "notes": "The 'disease' radical (疒) suggests that tiredness is a state of being unwell or lacking energy, like an illness.",
+    "created": "2026-02-05T09:52:23.900Z",
+    "tones": [
+      "皮",
+      "啤",
+      "痞"
+    ],
+    "examples": [],
+    "similars": [
+      "彼",
+      "皮"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml9a2tbgxf81tlkso",
+    "index": 2936,
+    "symbol": "疼",
+    "isRadical": false,
+    "pinyin": "téng",
+    "meaning": "ache, pain, sore",
+    "radical": "疒 (illness)",
+    "category": "verb",
+    "strokeCount": 12,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The 'illness' radical (疒) on the left indicates sickness or health issues. The right side (冬) sounds like 'winter', suggesting a cold or painful feeling like in winter.",
+    "created": "2026-02-05T09:52:42.220Z",
+    "tones": [
+      "藤",
+      "腾"
+    ],
+    "examples": [],
+    "similars": [
+      "病",
+      "痒"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml9a346tg434qdyma",
+    "index": 2937,
+    "symbol": "症",
+    "isRadical": false,
+    "pinyin": "zhèng",
+    "meaning": "symptom, illness, disease",
+    "radical": "疾 (jí - illness)",
+    "category": "noun",
+    "strokeCount": 10,
+    "isSimplified": true,
+    "traditionalForm": "證",
+    "notes": "The character '症' is composed of the '疾' radical (illness) and the phonetic component '正' (zhèng - correct, upright). It signifies an illness or symptom that is 'correctly' or 'clearly' manifesting.",
+    "created": "2026-02-05T09:52:56.309Z",
+    "tones": [
+      "证",
+      "证",
+      "正",
+      "正",
+      "政",
+      "郑"
+    ],
+    "examples": [],
+    "similars": [
+      "证"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml9a3f7xqw3fxnwx1",
+    "index": 2937,
+    "symbol": "痒",
+    "isRadical": false,
+    "pinyin": "yǎng",
+    "meaning": "itch",
+    "radical": "疒 (illness)",
+    "category": "verb",
+    "strokeCount": 11,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts a person (人) lying in a sickbed (疒), indicating discomfort or illness, which often leads to itching.",
+    "created": "2026-02-05T09:53:10.605Z",
+    "tones": [
+      "养",
+      "样",
+      "氧"
+    ],
+    "examples": [],
+    "similars": [
+      "养"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml9a3qdafg3l5298t",
+    "index": 2938,
+    "symbol": "痧",
+    "isRadical": false,
+    "pinyin": "shā",
+    "meaning": "a type of rash or eruption, often associated with traditional Chinese medicine concepts of 'sha'",
+    "radical": "疒 (illness)",
+    "category": "noun",
+    "strokeCount": 10,
+    "isSimplified": true,
+    "traditionalForm": "痧",
+    "notes": "The radical '疒' (nè) signifies sickness or illness. The character '痧' refers to a rash or eruption, often seen as a manifestation of internal imbalance in TCM.",
+    "created": "2026-02-05T09:53:25.054Z",
+    "tones": [
+      "沙",
+      "刹",
+      "纱"
+    ],
+    "examples": [],
+    "similars": [
+      "疒"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml9a3z6y1nv3gk6wq",
+    "index": 2938,
+    "symbol": "痨",
+    "isRadical": false,
+    "pinyin": "láo",
+    "meaning": "to be consumptive; to suffer from tuberculosis; to waste away",
+    "radical": "疒 (illness)",
+    "category": "verb",
+    "strokeCount": 13,
+    "isSimplified": true,
+    "traditionalForm": "勞",
+    "notes": "The radical '疒' (illness) immediately signals that this character relates to sickness. The character depicts a person (大) lying down (一) under a roof (宀), emphasizing weakness and illness.",
+    "created": "2026-02-05T09:53:36.490Z",
+    "tones": [
+      "劳",
+      "捞",
+      "崂",
+      "唠"
+    ],
+    "examples": [],
+    "similars": [
+      "劳"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml9a4bdj776oj2uqt",
+    "index": 2939,
+    "symbol": "痪",
+    "isRadical": false,
+    "pinyin": "huàn",
+    "meaning": "paralysis",
+    "radical": "疒 (illness)",
+    "category": "noun",
+    "strokeCount": 11,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The 'illness' radical (疒) on the left clearly indicates that this character relates to sickness or health problems. The right side, '奂', contributes to the sound and visually suggests a spreading or widespread condition, fitting for paralysis.",
+    "created": "2026-02-05T09:53:52.279Z",
+    "tones": [
+      "唤",
+      "换",
+      "幻"
+    ],
+    "examples": [],
+    "similars": [
+      "痪"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml9a4kqcp4962o9yh",
+    "index": 2939,
+    "symbol": "痰",
+    "isRadical": false,
+    "pinyin": "tán",
+    "meaning": "phlegm",
+    "radical": "疒 (illness)",
+    "category": "noun",
+    "strokeCount": 12,
+    "isSimplified": true,
+    "traditionalForm": "痰",
+    "notes": "The '疒' radical indicates sickness, and the '覃' phonetic component hints at 'long' or 'extensive', suggesting a prolonged illness leading to phlegm.",
+    "created": "2026-02-05T09:54:04.404Z",
+    "tones": [
+      "谈",
+      " 탄",
+      "坛",
+      "弹"
+    ],
+    "examples": [],
+    "similars": [
+      "瘫"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml9a4w86d4ayr6ile",
+    "index": 2940,
+    "symbol": "瘟",
+    "isRadical": false,
+    "pinyin": "wēn",
+    "meaning": "plague, epidemic",
+    "radical": "疒 (illness)",
+    "category": "noun",
+    "strokeCount": 13,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character combines 'illness' (疒) with 'warm' (温), suggesting a disease that spreads in warm weather or a feverish illness.",
+    "created": "2026-02-05T09:54:19.302Z",
+    "tones": [
+      "温",
+      "闻",
+      "文",
+      "问"
+    ],
+    "examples": [],
+    "similars": [
+      "温"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml9a59dpgp50oqs4o",
+    "index": 2940,
+    "symbol": "瘡",
+    "isRadical": false,
+    "pinyin": "chuāng",
+    "meaning": "sore, wound, ulcer",
+    "radical": "疒 (illness)",
+    "category": "noun",
+    "strokeCount": 14,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The radical '疒' (illness) clearly indicates that this character relates to sickness or bodily harm. The right side suggests a process or action related to the illness.",
+    "created": "2026-02-05T09:54:36.349Z",
+    "tones": [
+      "窗",
+      "幢",
+      "床",
+      "膪"
+    ],
+    "examples": [],
+    "similars": [
+      "疒"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml9a5iqsuamilen1w",
+    "index": 2941,
+    "symbol": "瘦",
+    "isRadical": false,
+    "pinyin": "shòu",
+    "meaning": "thin, skinny, lean",
+    "radical": "月 (yuè) - moon, flesh",
+    "category": "adjective",
+    "strokeCount": 10,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character combines 'flesh' (月) and 'half' (半), suggesting 'half-flesh' or less flesh, hence 'thin'.",
+    "created": "2026-02-05T09:54:48.484Z",
+    "tones": [
+      "受",
+      "授",
+      "兽"
+    ],
+    "examples": [],
+    "similars": [
+      "半"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml9a6on68jokia07l",
+    "index": 2941,
+    "symbol": "瘫",
+    "isRadical": false,
+    "pinyin": "tān",
+    "meaning": "paralysis, be paralyzed",
+    "radical": "疒 (illness)",
+    "category": "verb",
+    "strokeCount": 19,
+    "isSimplified": true,
+    "traditionalForm": "癱",
+    "notes": "The 'illness' radical (疒) on the left suggests sickness, and the 'body' component (身) on the right hints at the physical aspect of paralysis.",
+    "created": "2026-02-05T09:55:42.786Z",
+    "tones": [
+      "滩",
+      "摊",
+      "贪"
+    ],
+    "examples": [],
+    "similars": [
+      "瘫"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml9a701n1ca21jqbv",
+    "index": 2942,
+    "symbol": "癣",
+    "isRadical": false,
+    "pinyin": "xuǎn",
+    "meaning": "ringworm; tinea; skin disease",
+    "radical": "疒 (illness)",
+    "category": "noun",
+    "strokeCount": 17,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The radical '疒' (illness) hints at the meaning related to a skin disease. The right side '县' (county) might be a phonetic component, though its connection to 'ringworm' is not direct. Think of it as an illness that spreads across a 'county' or area of skin.",
+    "created": "2026-02-05T09:55:57.563Z",
+    "tones": [
+      "选",
+      "癣"
+    ],
+    "examples": [],
+    "similars": [
+      "县"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml9a7aa5slznr40ye",
+    "index": 2942,
+    "symbol": "癸",
+    "isRadical": false,
+    "pinyin": "guǐ",
+    "meaning": "tenth Heavenly Stem; a surname",
+    "radical": "禾 (hé) - grain, rice plant",
+    "category": "noun",
+    "strokeCount": 12,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '癸' represents the tenth of the ten Heavenly Stems, historically used in calendrical systems. It's often associated with the direction North and the element Water. A mnemonic could be to imagine a 'gui' (ghost) guarding a field of grain (禾), representing the end of a cycle.",
+    "created": "2026-02-05T09:56:10.830Z",
+    "tones": [
+      "鬼",
+      "轨",
+      "诡"
+    ],
+    "examples": [],
+    "similars": [
+      "吕"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml9a7kg5u0qcj6q3w",
+    "index": 2943,
+    "symbol": "發",
+    "isRadical": false,
+    "pinyin": "fā",
+    "meaning": "to issue, to send out, to develop, to become, to emit, to shoot, to set out, to appear, to bloom",
+    "radical": "又 (yòu) - again, right hand",
+    "category": "verb",
+    "strokeCount": 12,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '發' depicts an arrow being shot from a bow, symbolizing sending something out or developing. Think of an arrow 'fā'stly flying out.",
+    "created": "2026-02-05T09:56:24.005Z",
+    "tones": [
+      "發",
+      "法",
+      "乏",
+      "筏"
+    ],
+    "examples": [],
+    "similars": [
+      "反",
+      "父"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml9a8jijdm9u61fbj",
+    "index": 2943,
+    "symbol": "燒",
+    "isRadical": false,
+    "pinyin": "shāo",
+    "meaning": "to burn; to scorch; to roast; to cook; to feel feverish",
+    "radical": "火 (huǒ) - fire",
+    "category": "verb",
+    "strokeCount": 13,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts fire (火) on top of a cooking vessel (?), suggesting the act of burning or cooking.",
+    "created": "2026-02-05T09:57:09.451Z",
+    "tones": [
+      "燒",
+      "勺",
+      "芍",
+      "梢"
+    ],
+    "examples": [],
+    "similars": [
+      "焦"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml9a8t92jk0ar84rb",
+    "index": 2944,
+    "symbol": "皆",
+    "isRadical": false,
+    "pinyin": "jiē",
+    "meaning": "all, both, entirely",
+    "radical": "白 (bái) - white, pure",
+    "category": "adverb",
+    "strokeCount": 9,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '皆' depicts a person (人) standing with arms outstretched, signifying 'all' or 'everyone'. The '白' radical here might relate to purity or completeness.",
+    "created": "2026-02-05T09:57:22.070Z",
+    "tones": [
+      "阶",
+      "揭",
+      "接",
+      "街",
+      "解",
+      "姐"
+    ],
+    "examples": [],
+    "similars": [
+      "倍"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml9a97qvtcas9zzeb",
+    "index": 2944,
+    "symbol": "皱",
+    "isRadical": false,
+    "pinyin": "zhòu",
+    "meaning": "wrinkle; crease",
+    "radical": "皮 (pí) - skin",
+    "category": "verb",
+    "strokeCount": 7,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '皱' depicts skin (皮) being gathered or creased, forming wrinkles.",
+    "created": "2026-02-05T09:57:40.855Z",
+    "tones": [
+      "昼",
+      "咒",
+      "酎"
+    ],
+    "examples": [],
+    "similars": [
+      "皮"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml9aal8zf30jp0lgr",
+    "index": 2945,
+    "symbol": "盂",
+    "isRadical": false,
+    "pinyin": "yú",
+    "meaning": "basin, pot, vessel",
+    "radical": "一 (yī) - one",
+    "category": "noun",
+    "strokeCount": 10,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '盂' depicts a vessel or pot. Imagine a pot (盂) with a lid on top, representing its contained nature.",
+    "created": "2026-02-05T09:58:45.011Z",
+    "tones": [
+      "余",
+      "愉",
+      "虞",
+      "愚"
+    ],
+    "examples": [],
+    "similars": [
+      "甫",
+      "由"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml9aawdvwvzmqdvod",
+    "index": 2945,
+    "symbol": "盎",
+    "isRadical": false,
+    "pinyin": "àng",
+    "meaning": "abundant; plentiful; full; overflowing",
+    "radical": "皿 (mǐn) - plate, dish",
+    "category": "adjective",
+    "strokeCount": 10,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts a full vessel, suggesting abundance. The top part resembles a lid or cover, and the bottom part represents a container.",
+    "created": "2026-02-05T09:58:59.443Z",
+    "tones": [
+      "岸",
+      "暗",
+      "胺",
+      "爱",
+      "艾",
+      "俺",
+      "按"
+    ],
+    "examples": [],
+    "similars": [
+      "奣"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml9abmeyhifhi9bet",
+    "index": 2946,
+    "symbol": "盐",
+    "isRadical": false,
+    "pinyin": "yán",
+    "meaning": "salt",
+    "radical": "Left-side radical: 卤 (lǔ) - meaning 'salt marsh' or 'dried salt'.",
+    "category": "noun",
+    "strokeCount": 11,
+    "isSimplified": true,
+    "traditionalForm": "鹽",
+    "notes": "The character '盐' is composed of the '卤' radical on the left, signifying its connection to salt, and '占' on the right, which phonetically suggests the 'yan' sound. Think of 'salt' (卤) taking up (占) space.",
+    "created": "2026-02-05T09:59:33.178Z",
+    "tones": [
+      "言",
+      "严",
+      "研",
+      "岩",
+      "阎"
+    ],
+    "examples": [],
+    "similars": [
+      "占"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml9acf1etws1rfzz7",
+    "index": 2946,
+    "symbol": "盒",
+    "isRadical": false,
+    "pinyin": "hé",
+    "meaning": "box, case, chest",
+    "radical": "竹 (bamboo)",
+    "category": "noun",
+    "strokeCount": 11,
+    "isSimplified": true,
+    "traditionalForm": "闔",
+    "notes": "The bamboo radical (竹) at the top suggests the original boxes were made of bamboo. The '合' part sounds like 'hé' and means 'to close' or 'to fit', hinting at a container that closes.",
+    "created": "2026-02-05T10:00:10.274Z",
+    "tones": [
+      "合",
+      "荷",
+      "核",
+      "褐",
+      "赫"
+    ],
+    "examples": [],
+    "similars": [
+      "合"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml9aeylmxan57fd54",
+    "index": 2947,
+    "symbol": "盔",
+    "isRadical": false,
+    "pinyin": "kuī",
+    "meaning": "helmet",
+    "radical": "米 (mǐ) - rice; grain",
+    "category": "noun",
+    "strokeCount": 12,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '盔' depicts a helmet. The '米' radical, while meaning 'rice', here contributes to the phonetic component and visual structure, perhaps evoking the rounded shape of a helmet or a protective covering.",
+    "created": "2026-02-05T10:02:08.938Z",
+    "tones": [
+      "亏",
+      "窥"
+    ],
+    "examples": [],
+    "similars": [
+      "晦"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml9af8z4xb2jl60kn",
+    "index": 2947,
+    "symbol": "盗",
+    "isRadical": false,
+    "pinyin": "dào",
+    "meaning": "to steal; thief",
+    "radical": "皿 (mǐn) - dish, vessel",
+    "category": "verb, noun",
+    "strokeCount": 12,
+    "isSimplified": true,
+    "traditionalForm": "盜",
+    "notes": "The character depicts a person (儿) with a vessel (皿) on their head, suggesting carrying away something illicitly. Think of a thief carrying a stolen dish.",
+    "created": "2026-02-05T10:02:22.384Z",
+    "tones": [
+      "道",
+      "到",
+      "悼",
+      "蹈"
+    ],
+    "examples": [],
+    "similars": [
+      "受"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml9afhref0z53mtyu",
+    "index": 2948,
+    "symbol": "盛",
+    "isRadical": false,
+    "pinyin": "shèng",
+    "meaning": "flourish, abundant, grand, plentiful",
+    "radical": "艸 (grass)",
+    "category": "adjective, verb, noun",
+    "strokeCount": 12,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts grass (艸) growing abundantly, symbolizing flourishing and prosperity. Think of 'lush' grass.",
+    "created": "2026-02-05T10:02:33.770Z",
+    "tones": [
+      "剩",
+      "圣",
+      "胜"
+    ],
+    "examples": [],
+    "similars": [
+      "卤"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml9afr2369i2754hm",
+    "index": 2948,
+    "symbol": "盟",
+    "isRadical": false,
+    "pinyin": "méng",
+    "meaning": "alliance, coalition, league",
+    "radical": "皿 (mǐn) - dish, vessel",
+    "category": "noun",
+    "strokeCount": 10,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts a ritualistic gathering, often involving a sacrifice (represented by the dish radical), to form an alliance. Think of a solemn agreement sealed over a shared vessel.",
+    "created": "2026-02-05T10:02:45.819Z",
+    "tones": [
+      "蒙",
+      "朦",
+      "懵"
+    ],
+    "examples": [],
+    "similars": [
+      "朦"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml9ag9cnpwbxdnwuq",
+    "index": 2949,
+    "symbol": "盡",
+    "isRadical": false,
+    "pinyin": "jìn",
+    "meaning": "to exhaust; to use up; to finish; to end; to be completely",
+    "radical": "皿 (mǐn) - plate, vessel",
+    "category": "verb",
+    "strokeCount": 14,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts a vessel (皿) overflowing, symbolizing exhaustion or completion.",
+    "created": "2026-02-05T10:03:09.527Z",
+    "tones": [
+      "近",
+      "進",
+      "勁",
+      "燼"
+    ],
+    "examples": [],
+    "similars": [
+      "未"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml9agjxs13bmg92yz",
+    "index": 2949,
+    "symbol": "勁",
+    "isRadical": false,
+    "pinyin": "jìng",
+    "meaning": "strength, power, energy",
+    "radical": "弓 (gōng) - bow",
+    "category": "noun",
+    "strokeCount": 14,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts a bow (弓) with a force (力) applied to it, symbolizing strength and power.",
+    "created": "2026-02-05T10:03:23.248Z",
+    "tones": [
+      "競",
+      "鏡",
+      "敬",
+      "境",
+      "勁"
+    ],
+    "examples": [],
+    "similars": [
+      "勇",
+      "力"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml9agvjw7hhxb9rxc",
+    "index": 2950,
+    "symbol": "幹",
+    "isRadical": false,
+    "pinyin": "gàn",
+    "meaning": "to do; to work; to manage; trunk (of a tree); stem; capable",
+    "radical": "干 (gān - shield, dry)",
+    "category": "verb, noun",
+    "strokeCount": 13,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '幹' depicts a tree with branches (represented by the top part) and roots (represented by the bottom part), signifying the trunk or main part of something. It's often used to mean 'to do' or 'to work'.",
+    "created": "2026-02-05T10:03:38.300Z",
+    "tones": [
+      "干",
+      "干",
+      "干",
+      "干",
+      "干",
+      "干",
+      "干"
+    ],
+    "examples": [],
+    "similars": [
+      "千",
+      "午"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml9ah76ycvc7omsre",
+    "index": 2950,
+    "symbol": "樹",
+    "isRadical": false,
+    "pinyin": "shù",
+    "meaning": "tree",
+    "radical": "木 (mù) - wood, tree",
+    "category": "noun",
+    "strokeCount": 16,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character visually resembles a tree with branches and roots. The top part represents branches, and the bottom part represents roots.",
+    "created": "2026-02-05T10:03:53.386Z",
+    "tones": [
+      "束",
+      "述",
+      "恕",
+      "署"
+    ],
+    "examples": [],
+    "similars": [
+      "木",
+      "林"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml9ahijzvv2053b1h",
+    "index": 2951,
+    "symbol": "燼",
+    "isRadical": false,
+    "pinyin": "jìn",
+    "meaning": "embers, ashes",
+    "radical": "火 (huǒ) - fire",
+    "category": "noun",
+    "strokeCount": 17,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts fire (火) burning down to ashes (皿, a vessel). Think of fire consuming everything until only remnants are left.",
+    "created": "2026-02-05T10:04:08.111Z",
+    "tones": [
+      "近",
+      "进",
+      "尽"
+    ],
+    "examples": [],
+    "similars": [
+      "盡"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml9aht0dov7vlfhok",
+    "index": 2951,
+    "symbol": "盯",
+    "isRadical": false,
+    "pinyin": "dīng",
+    "meaning": "to stare; to gaze at",
+    "radical": "目 (mù) - eye",
+    "category": "verb",
+    "strokeCount": 7,
+    "isSimplified": true,
+    "traditionalForm": "盯",
+    "notes": "The character '盯' visually combines '目' (eye) on the left and '丁' (a nail or a sound) on the right. Imagine using your eye to focus intently, like a nail piercing something, to convey the meaning of staring.",
+    "created": "2026-02-05T10:04:21.661Z",
+    "tones": [
+      "钉",
+      "丁"
+    ],
+    "examples": [],
+    "similars": [
+      "睛",
+      "盯"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml9ai7huxqeypti9x",
+    "index": 2952,
+    "symbol": "盲",
+    "isRadical": false,
+    "pinyin": "máng",
+    "meaning": "blind",
+    "radical": "目 (mù) - eye",
+    "category": "adjective",
+    "strokeCount": 8,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts an eye (目) with a horizontal line through it, symbolizing blindness or lack of sight.",
+    "created": "2026-02-05T10:04:40.434Z",
+    "tones": [
+      "忙",
+      "茫"
+    ],
+    "examples": [],
+    "similars": [
+      "亡"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml9aihzucuua1l0qi",
+    "index": 2952,
+    "symbol": "盹",
+    "isRadical": false,
+    "pinyin": "dǔn",
+    "meaning": "to doze, to doze off",
+    "radical": "日 (sun)",
+    "category": "verb",
+    "strokeCount": 9,
+    "isSimplified": true,
+    "traditionalForm": "盹",
+    "notes": "The character combines '日' (sun) and '屯' (to store, to gather, or a village). Imagine the sun setting ('日') and you're 'storing' energy for sleep, or you're in a village ('屯') and feeling sleepy.",
+    "created": "2026-02-05T10:04:54.042Z",
+    "tones": [
+      "盹",
+      "炖",
+      "顿",
+      "盾"
+    ],
+    "examples": [],
+    "similars": [
+      "吨"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml9aj1nqp6ysmtovk",
+    "index": 2953,
+    "symbol": "省",
+    "isRadical": false,
+    "pinyin": "shěng",
+    "meaning": "province; to save; to economize; to omit",
+    "radical": "自 (self)",
+    "category": "noun, verb",
+    "strokeCount": 9,
+    "isSimplified": true,
+    "traditionalForm": "省",
+    "notes": "The character '省' visually combines '自' (self) and '少' (few/less), suggesting the idea of 'saving oneself' or 'reducing'. It can also be thought of as 'self-reflection' leading to economizing.",
+    "created": "2026-02-05T10:05:19.526Z",
+    "tones": [
+      "省",
+      "影",
+      "请",
+      "醒"
+    ],
+    "examples": [],
+    "similars": [
+      "受"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml9ajbxrvagewzvkw",
+    "index": 2953,
+    "symbol": "眷",
+    "isRadical": false,
+    "pinyin": "juàn",
+    "meaning": "depend on, look after, family members, lovers",
+    "radical": "目 (mù) - eye",
+    "category": "verb, noun",
+    "strokeCount": 11,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '眷' depicts eyes (目) looking towards a family (天). It evokes a sense of care, dependence, and belonging within a close circle.",
+    "created": "2026-02-05T10:05:32.847Z",
+    "tones": [
+      "卷",
+      "倦",
+      "劝"
+    ],
+    "examples": [],
+    "similars": [
+      "省"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml9ajlxbvnliyfp7e",
+    "index": 2954,
+    "symbol": "眺",
+    "isRadical": false,
+    "pinyin": "tiào",
+    "meaning": "to look afar; to gaze into the distance",
+    "radical": "目 (mù) - eye",
+    "category": "verb",
+    "strokeCount": 12,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character combines 'eye' (目) looking towards the 'mountain' (山), suggesting the act of looking far away, like gazing at a mountain.",
+    "created": "2026-02-05T10:05:45.791Z",
+    "tones": [
+      "条",
+      "调",
+      "跳",
+      "铁"
+    ],
+    "examples": [],
+    "similars": [
+      "票",
+      "焦"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml9ajvtut1g3lybzj",
+    "index": 2954,
+    "symbol": "着",
+    "isRadical": false,
+    "pinyin": "zháo",
+    "meaning": "to feel (cold, hot, etc.); to get (a disease); to take (a medicine); to be affected by; to catch (fire); to notice; to be aware of; to touch; to come into contact with",
+    "radical": "羊 (yáng) - sheep; goat",
+    "category": "verb",
+    "strokeCount": 10,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '着' is often used to indicate the result of an action or a state. Think of it as 'getting' or 'catching' something, like a cold or fire. The radical '羊' (sheep) might be a mnemonic for 'catching' a sheep.",
+    "created": "2026-02-05T10:05:58.626Z",
+    "tones": [
+      "着",
+      "着",
+      "着",
+      "着"
+    ],
+    "examples": [],
+    "similars": [
+      "者",
+      "票"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml9ak6s06q1skor4z",
+    "index": 2955,
+    "symbol": "睁",
+    "isRadical": false,
+    "pinyin": "zhēng",
+    "meaning": "to open (one's eyes)",
+    "radical": "目 (mù) - eye",
+    "category": "verb",
+    "strokeCount": 5,
+    "isSimplified": true,
+    "traditionalForm": "睜",
+    "notes": "The character '睁' combines '目' (eye) and '争' (to fight/strive). Imagine your eyes striving to open, perhaps in the morning or when surprised.",
+    "created": "2026-02-05T10:06:12.816Z",
+    "tones": [
+      "蒸",
+      "挣",
+      "征"
+    ],
+    "examples": [],
+    "similars": [
+      "争"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml9akgss0aekeevpx",
+    "index": 2955,
+    "symbol": "督",
+    "isRadical": false,
+    "pinyin": "dū",
+    "meaning": "to supervise, to inspect, to urge on",
+    "radical": "目 (mù) - eye",
+    "category": "verb",
+    "strokeCount": 12,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '督' combines '目' (eye) and '者' (person, often used phonetically here). Imagine a person with an eye watching over something, hence 'to supervise'.",
+    "created": "2026-02-05T10:06:25.804Z",
+    "tones": [
+      "都",
+      "嘟"
+    ],
+    "examples": [],
+    "similars": [
+      "者"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml9akqcao7eeuemle",
+    "index": 2956,
+    "symbol": "嘟",
+    "isRadical": false,
+    "pinyin": "dū",
+    "meaning": "sound of a horn; to beep",
+    "radical": "口 (mouth)",
+    "category": "onomatopoeia",
+    "strokeCount": 14,
+    "isSimplified": true,
+    "traditionalForm": "嘟",
+    "notes": "The character '嘟' is an onomatopoeia, representing the sound of a horn or a beep. The '口' radical signifies its connection to sound or speech.",
+    "created": "2026-02-05T10:06:38.170Z",
+    "tones": [
+      "都",
+      "读",
+      "堵",
+      "睹"
+    ],
+    "examples": [],
+    "similars": [
+      "吧",
+      "吧"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml9al0bhllmptkfu6",
+    "index": 2956,
+    "symbol": "睦",
+    "isRadical": false,
+    "pinyin": "mù",
+    "meaning": "harmony; concord; friendly; genial",
+    "radical": "目 (mù) - eye",
+    "category": "adjective",
+    "strokeCount": 13,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character combines 'sun' (日) and 'mouth' (口), suggesting that a harmonious relationship comes from seeing eye-to-eye and speaking kindly.",
+    "created": "2026-02-05T10:06:51.101Z",
+    "tones": [
+      "木",
+      "目",
+      "牧",
+      "慕"
+    ],
+    "examples": [],
+    "similars": [
+      "感"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml9aldyy7if7i3c9e",
+    "index": 2957,
+    "symbol": "睹",
+    "isRadical": false,
+    "pinyin": "dǔ",
+    "meaning": "to see; to look at; to witness",
+    "radical": "目 (mù) - eye",
+    "category": "verb",
+    "strokeCount": 14,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '睹' visually combines '目' (eye) on the left with '者' (person) on the right, suggesting a person using their eyes to see something.",
+    "created": "2026-02-05T10:07:08.794Z",
+    "tones": [
+      "堵",
+      "杜",
+      "度"
+    ],
+    "examples": [],
+    "similars": [
+      "者"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml9alojxhpmm5qz88",
+    "index": 2957,
+    "symbol": "瞅",
+    "isRadical": false,
+    "pinyin": "chǒu",
+    "meaning": "to look at; to see",
+    "radical": "目 (mù) - eye",
+    "category": "verb",
+    "strokeCount": 11,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '瞅' visually resembles an eye (目) looking at something. The top part can be thought of as eyebrows or a head, and the bottom part as the eye itself, emphasizing the act of seeing.",
+    "created": "2026-02-05T10:07:22.509Z",
+    "tones": [
+      "丑",
+      "稠",
+      "畴",
+      "酬",
+      "愁",
+      "畴",
+      "帱",
+      "廋"
+    ],
+    "examples": [],
+    "similars": [
+      "视",
+      "看"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml9alya59dadsou68",
+    "index": 2958,
+    "symbol": "瞎",
+    "isRadical": false,
+    "pinyin": "xiā",
+    "meaning": "blind; groundless; foolish",
+    "radical": "目 (mù) - eye",
+    "category": "adjective",
+    "strokeCount": 14,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '瞎' is composed of the 'eye' radical (目) on the left and '家' (jiā - home) on the right. Imagine someone with eyes closed at home, unable to see.",
+    "created": "2026-02-05T10:07:35.117Z",
+    "tones": [
+      "虾",
+      "匣",
+      "狭",
+      "偕"
+    ],
+    "examples": [],
+    "similars": [
+      "家"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml9am7cgpgea1uag7",
+    "index": 2958,
+    "symbol": "偕",
+    "isRadical": false,
+    "pinyin": "xié",
+    "meaning": "together; with",
+    "radical": "人 (rén) - person",
+    "category": "adverb",
+    "strokeCount": 10,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts two people (人) standing side-by-side, suggesting togetherness. The top part resembles a person's head and shoulders, and the bottom part reinforces the idea of people together.",
+    "created": "2026-02-05T10:07:46.864Z",
+    "tones": [
+      "协",
+      "携",
+      "鞋"
+    ],
+    "examples": [],
+    "similars": [
+      "协"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml9amh8obzeahu6y9",
+    "index": 2959,
+    "symbol": "瞠",
+    "isRadical": false,
+    "pinyin": "chēng",
+    "meaning": "to stare; to gaze",
+    "radical": "目 (mù) - eye",
+    "category": "verb",
+    "strokeCount": 11,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '瞠' visually depicts an eye (目) looking intently, suggesting the meaning of staring or gazing.",
+    "created": "2026-02-05T10:07:59.688Z",
+    "tones": [
+      "称",
+      "城",
+      "呈",
+      "乘",
+      "诚",
+      "承",
+      "澄",
+      "惩",
+      "瞠"
+    ],
+    "examples": [],
+    "similars": [
+      "睁",
+      "盯"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml9amrobxbb8s1ryx",
+    "index": 2959,
+    "symbol": "匣",
+    "isRadical": false,
+    "pinyin": "xiá",
+    "meaning": "box, case, chest",
+    "radical": "瓦 (wǎ) - tile, roof",
+    "category": "noun",
+    "strokeCount": 11,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts a container with a lid, resembling a box or chest. The top part can be seen as a lid, and the bottom as the container itself.",
+    "created": "2026-02-05T10:08:13.211Z",
+    "tones": [
+      "侠",
+      "狭",
+      "霞"
+    ],
+    "examples": [],
+    "similars": [
+      "医"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml9an1nep51t2zq1c",
+    "index": 2960,
+    "symbol": "瞥",
+    "isRadical": false,
+    "pinyin": "piē",
+    "meaning": "to glance; to catch a glimpse of",
+    "radical": "目 (mù) - eye",
+    "category": "verb",
+    "strokeCount": 14,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The 'eye' radical (目) on the left suggests looking, and the right side (actual character 节 jié) can be remembered as a 'section' or 'moment' of time, implying a quick look.",
+    "created": "2026-02-05T10:08:26.138Z",
+    "tones": [
+      "撇",
+      "瞥",
+      "节",
+      "洁",
+      "揭"
+    ],
+    "examples": [],
+    "similars": [
+      "眇",
+      "眇"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml9ancgrrm7xjo7od",
+    "index": 2960,
+    "symbol": "眇",
+    "isRadical": false,
+    "pinyin": "miǎo",
+    "meaning": "to squint; to glance at",
+    "radical": "目 (mù) - eye",
+    "category": "verb",
+    "strokeCount": 8,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts an eye (目) looking sideways, suggesting the action of squinting or glancing.",
+    "created": "2026-02-05T10:08:40.155Z",
+    "tones": [
+      "秒",
+      "渺"
+    ],
+    "examples": [],
+    "similars": [
+      "眇",
+      "眇"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml9anpzuklzsurary",
+    "index": 2961,
+    "symbol": "瞧",
+    "isRadical": false,
+    "pinyin": "qiáo",
+    "meaning": "to look; to see; to glance",
+    "radical": "目 (mù) - eye",
+    "category": "verb",
+    "strokeCount": 13,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '瞧' visually combines '石' (stone) and '口' (mouth) with '目' (eye) on top. Imagine looking at a stone with your mouth open in surprise, all under the watchful eye.",
+    "created": "2026-02-05T10:08:57.690Z",
+    "tones": [
+      "桥",
+      "乔",
+      "敲",
+      "悄"
+    ],
+    "examples": [],
+    "similars": [
+      "着"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml9any8j38qc65ww1",
+    "index": 2961,
+    "symbol": "瞩",
+    "isRadical": false,
+    "pinyin": "zhǔ",
+    "meaning": "to look at; to see; to pay attention to",
+    "radical": "目 (mù) - eye",
+    "category": "verb",
+    "strokeCount": 17,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '瞩' combines '目' (eye) and '朱' (vermilion, or a phonetic component). Imagine using your 'eye' to look at something 'vermilion' or important.",
+    "created": "2026-02-05T10:09:08.371Z",
+    "tones": [
+      "主",
+      "柱",
+      "煮",
+      "嘱"
+    ],
+    "examples": [],
+    "similars": [
+      "属"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml9ao8gfv7ymhsnoc",
+    "index": 2962,
+    "symbol": "瞰",
+    "isRadical": false,
+    "pinyin": "kàn",
+    "meaning": "to look down from a height; to overlook",
+    "radical": "目 (mù) - eye",
+    "category": "verb",
+    "strokeCount": 17,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts an eye (目) looking down from a height, suggesting the meaning of overlooking or surveying.",
+    "created": "2026-02-05T10:09:21.615Z",
+    "tones": [
+      "看",
+      "刊",
+      "坎",
+      "款"
+    ],
+    "examples": [],
+    "similars": [
+      "感"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml9aogy8ff1799hjl",
+    "index": 2962,
+    "symbol": "瞬",
+    "isRadical": false,
+    "pinyin": "shùn",
+    "meaning": "blink, wink, instant",
+    "radical": "目 (mù) - eye",
+    "category": "verb",
+    "strokeCount": 12,
+    "isSimplified": true,
+    "traditionalForm": "瞬",
+    "notes": "The character combines 'eye' (目) with 'general' (屯), suggesting the quick movement of an eye, like a general's swift command.",
+    "created": "2026-02-05T10:09:32.624Z",
+    "tones": [
+      "顺",
+      "吮"
+    ],
+    "examples": [],
+    "similars": [
+      "睡"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml9aov840hyb61kvx",
+    "index": 2963,
+    "symbol": "坎",
+    "isRadical": false,
+    "pinyin": "kǎn",
+    "meaning": "pit, hole, to miss, to skip",
+    "radical": "土 (tǔ) - earth, soil",
+    "category": "noun, verb",
+    "strokeCount": 4,
+    "isSimplified": true,
+    "traditionalForm": "坎",
+    "notes": "The character '坎' depicts a pit or hole, often formed in the earth. Think of the '土' (earth) radical with a line cutting through it, creating a 'gap' or 'pit'.",
+    "created": "2026-02-05T10:09:51.124Z",
+    "tones": [
+      "看",
+      "刊",
+      "堪",
+      "刊",
+      "侃",
+      "勘"
+    ],
+    "examples": [],
+    "similars": [
+      "坏",
+      "厌"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml9ap4lqkp3l4aums",
+    "index": 2963,
+    "symbol": "坷",
+    "isRadical": false,
+    "pinyin": "kē",
+    "meaning": "uneven, bumpy, rough",
+    "radical": "土 (tǔ) - Earth, soil",
+    "category": "adjective",
+    "strokeCount": 7,
+    "isSimplified": true,
+    "traditionalForm": "坷",
+    "notes": "The character '坷' is composed of the 'earth' radical (土) and the phonetic component '可' (kě). Imagine the earth being rough and uneven, like a bumpy road.",
+    "created": "2026-02-05T10:10:03.278Z",
+    "tones": [
+      "科",
+      "咳",
+      "刻"
+    ],
+    "examples": [],
+    "similars": [
+      "何",
+      "可"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml9aredgm0iei4m45",
+    "index": 2964,
+    "symbol": "矍",
+    "isRadical": false,
+    "pinyin": "jué",
+    "meaning": "vigilant; alert; startled",
+    "radical": "夊 (walk)",
+    "category": "adjective",
+    "strokeCount": 8,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts a person looking back with alarm, hence its meaning of being startled or vigilant.",
+    "created": "2026-02-05T10:11:49.252Z",
+    "tones": [
+      "绝",
+      "掘",
+      "珏"
+    ],
+    "examples": [],
+    "similars": [
+      "受",
+      "既"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml9arw1rq51ek142h",
+    "index": 2964,
+    "symbol": "堪",
+    "isRadical": false,
+    "pinyin": "kān",
+    "meaning": "to bear, to stand, to endure, to be able to withstand",
+    "radical": "土 (tǔ) - Earth/Soil. This radical often relates to the ground, stability, or foundations.",
+    "category": "verb",
+    "strokeCount": 12,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "Think of '堪' as being able to 'stand' on solid 'earth' (土). It implies enduring or withstanding something difficult, like standing firm on the ground.",
+    "created": "2026-02-05T10:12:12.159Z",
+    "tones": [
+      "刊",
+      "看",
+      "刊"
+    ],
+    "examples": [],
+    "similars": [
+      "垫",
+      "填"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml9as48wd8chxv95d",
+    "index": 2965,
+    "symbol": "矗",
+    "isRadical": false,
+    "pinyin": "chù",
+    "meaning": "to stand tall; to erect; upright",
+    "radical": "立 (lì) - to stand, to set up",
+    "category": "verb",
+    "strokeCount": 13,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts a tall structure, emphasizing its upright and erect nature. Think of a tall building standing firmly.",
+    "created": "2026-02-05T10:12:22.784Z",
+    "tones": [
+      "触",
+      "处",
+      "躇"
+    ],
+    "examples": [],
+    "similars": [
+      "帝",
+      "章"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml9asdt70lgzrej6b",
+    "index": 2965,
+    "symbol": "矣",
+    "isRadical": false,
+    "pinyin": "yǐ",
+    "meaning": "a final particle indicating a completed action or change of state",
+    "radical": "大 (dà) - big, great",
+    "category": "particle",
+    "strokeCount": 6,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '矣' often appears at the end of a sentence to indicate that something has already happened or a situation has changed. Think of it as a marker for completion, like saying 'already' or 'now'.",
+    "created": "2026-02-05T10:12:35.179Z",
+    "tones": [
+      "已",
+      "倚",
+      "椅"
+    ],
+    "examples": [],
+    "similars": [
+      "大"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml9aso9peucuifjfe",
+    "index": 2966,
+    "symbol": "短",
+    "isRadical": false,
+    "pinyin": "duǎn",
+    "meaning": "short, brief",
+    "radical": "矢 (arrow, dart)",
+    "category": "adjective",
+    "strokeCount": 12,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts an arrow (矢) that has fallen short of its target, hence 'short'.",
+    "created": "2026-02-05T10:12:48.733Z",
+    "tones": [
+      "段",
+      "缎",
+      "断"
+    ],
+    "examples": [],
+    "similars": [
+      "豆"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml9asynht86jh10v2",
+    "index": 2966,
+    "symbol": "矽",
+    "isRadical": false,
+    "pinyin": "xī",
+    "meaning": "silicon",
+    "radical": "石 (shí) - stone, rock",
+    "category": "noun",
+    "strokeCount": 5,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '矽' is composed of '石' (stone) and '几' (a small table or stand). It's a bit abstract, but think of silicon as a 'stone-like' element found in sand and rocks, essential for modern technology.",
+    "created": "2026-02-05T10:13:02.189Z",
+    "tones": [
+      "西",
+      "析",
+      "昔",
+      "稀",
+      "息"
+    ],
+    "examples": [],
+    "similars": [
+      "石",
+      "右"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml9at9sfx59hx7uqm",
+    "index": 2967,
+    "symbol": "矿",
+    "isRadical": false,
+    "pinyin": "kuàng",
+    "meaning": "ore, mine",
+    "radical": "石 (shí) - stone, rock",
+    "category": "noun",
+    "strokeCount": 7,
+    "isSimplified": true,
+    "traditionalForm": "礦",
+    "notes": "The character combines 'stone' (石) with 'wang' (广), suggesting a place where stones (minerals) are found, like a mine.",
+    "created": "2026-02-05T10:13:16.623Z",
+    "tones": [
+      "况",
+      "筐",
+      "旷",
+      "况"
+    ],
+    "examples": [],
+    "similars": [
+      "广"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml9atlgbz0rkrwfyk",
+    "index": 2967,
+    "symbol": "码",
+    "isRadical": false,
+    "pinyin": "mǎ",
+    "meaning": "code; number; yard; classifier for large objects",
+    "radical": "石 (shí) - stone",
+    "category": "noun",
+    "strokeCount": 10,
+    "isSimplified": true,
+    "traditionalForm": "碼",
+    "notes": "The character '码' is often associated with 'stone' (石) because ancient counting or measuring tools were sometimes made of stone. Think of a stone marker for a yard.",
+    "created": "2026-02-05T10:13:31.739Z",
+    "tones": [
+      "马",
+      "玛"
+    ],
+    "examples": [],
+    "similars": [
+      "马"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml9atusq4cackd3rq",
+    "index": 2968,
+    "symbol": "砍",
+    "isRadical": false,
+    "pinyin": "kǎn",
+    "meaning": "to chop; to cut down; to hack",
+    "radical": "石 (shí) - stone; rock",
+    "category": "verb",
+    "strokeCount": 10,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts a hand (又) holding an axe (欠) to strike a stone (石). Imagine hacking at a rock!",
+    "created": "2026-02-05T10:13:43.850Z",
+    "tones": [
+      "看",
+      "刊",
+      "勘",
+      "侃",
+      "坎"
+    ],
+    "examples": [],
+    "similars": [
+      "欠"
+    ],
+    "edited": true
+  },
+  {
+    "id": "ml9au3m62m2efyxlj",
+    "index": 2968,
+    "symbol": "砖",
+    "isRadical": false,
+    "pinyin": "zhuān",
+    "meaning": "brick",
+    "radical": "石 (stone)",
+    "category": "noun",
+    "strokeCount": 5,
+    "isSimplified": true,
+    "traditionalForm": "磚",
+    "notes": "The character looks like a stone (石) on top of a base (一), representing a brick.",
+    "created": "2026-02-05T10:13:55.278Z",
+    "tones": [
+      "专",
+      "传",
+      "转"
+    ],
+    "examples": [],
+    "similars": [
+      "石"
+    ],
+    "edited": true
   }
 ]
