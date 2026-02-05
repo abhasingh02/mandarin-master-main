@@ -173862,5 +173862,620 @@
         "clickable": true
       }
     ]
+  },
+  {
+    "id": "wc1770293507604_0",
+    "mandarinWord": "砸碎",
+    "pinyin": "zá suì",
+    "meaning": "to smash to pieces",
+    "category": "verb",
+    "createdDate": "2026-02-05T12:11:47.604Z",
+    "symbols": [
+      {
+        "char": "砸",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "碎",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770293507605_1",
+    "mandarinWord": "砸坏",
+    "pinyin": "zá huài",
+    "meaning": "to smash and break",
+    "category": "verb",
+    "createdDate": "2026-02-05T12:11:47.605Z",
+    "symbols": [
+      {
+        "char": "砸",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "坏",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770293507606_2",
+    "mandarinWord": "砸死",
+    "pinyin": "zá sǐ",
+    "meaning": "to kill by smashing",
+    "category": "verb",
+    "createdDate": "2026-02-05T12:11:47.606Z",
+    "symbols": [
+      {
+        "char": "砸",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "死",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770293507606_3",
+    "mandarinWord": "砸钱",
+    "pinyin": "zá qián",
+    "meaning": "to spend a lot of money (slang)",
+    "category": "verb",
+    "createdDate": "2026-02-05T12:11:47.606Z",
+    "symbols": [
+      {
+        "char": "砸",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "钱",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770293520917_0",
+    "mandarinWord": "磨砺",
+    "pinyin": "mó lì",
+    "meaning": "to temper; to train; to hone (skills)",
+    "category": "verb",
+    "createdDate": "2026-02-05T12:12:00.917Z",
+    "symbols": [
+      {
+        "char": "磨",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "砺",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770293520918_1",
+    "mandarinWord": "砺志",
+    "pinyin": "lì zhì",
+    "meaning": "to strengthen one's resolve; to inspire oneself",
+    "category": "verb",
+    "createdDate": "2026-02-05T12:12:00.918Z",
+    "symbols": [
+      {
+        "char": "砺",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "志",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770293533808_0",
+    "mandarinWord": "硅谷",
+    "pinyin": "guī gǔ",
+    "meaning": "Silicon Valley",
+    "category": "noun",
+    "createdDate": "2026-02-05T12:12:13.808Z",
+    "symbols": [
+      {
+        "char": "硅",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "谷",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770293533809_1",
+    "mandarinWord": "硅胶",
+    "pinyin": "guī jiāo",
+    "meaning": "silicone gel",
+    "category": "noun",
+    "createdDate": "2026-02-05T12:12:13.809Z",
+    "symbols": [
+      {
+        "char": "硅",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "胶",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770293533809_2",
+    "mandarinWord": "硅酸",
+    "pinyin": "guī suān",
+    "meaning": "silicic acid",
+    "category": "noun",
+    "createdDate": "2026-02-05T12:12:13.809Z",
+    "symbols": [
+      {
+        "char": "硅",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "酸",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770293545246_0",
+    "mandarinWord": "瑰宝",
+    "pinyin": "guībǎo",
+    "meaning": "treasure; gem",
+    "category": "noun",
+    "createdDate": "2026-02-05T12:12:25.246Z",
+    "symbols": [
+      {
+        "char": "瑰",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "宝",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770293545247_1",
+    "mandarinWord": "瑰丽",
+    "pinyin": "guīlì",
+    "meaning": "magnificent; gorgeous",
+    "category": "noun",
+    "createdDate": "2026-02-05T12:12:25.247Z",
+    "symbols": [
+      {
+        "char": "瑰",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "丽",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770293553653_0",
+    "mandarinWord": "硬币",
+    "pinyin": "yìngbì",
+    "meaning": "coin",
+    "category": "adjective",
+    "createdDate": "2026-02-05T12:12:33.653Z",
+    "symbols": [
+      {
+        "char": "硬",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "币",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770293553654_1",
+    "mandarinWord": "硬度",
+    "pinyin": "yìngdù",
+    "meaning": "hardness",
+    "category": "adjective",
+    "createdDate": "2026-02-05T12:12:33.654Z",
+    "symbols": [
+      {
+        "char": "硬",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "度",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770293553655_2",
+    "mandarinWord": "强硬",
+    "pinyin": "qiángyìng",
+    "meaning": "tough, firm, unyielding",
+    "category": "adjective",
+    "createdDate": "2026-02-05T12:12:33.655Z",
+    "symbols": [
+      {
+        "char": "强",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "硬",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770293553655_3",
+    "mandarinWord": "坚硬",
+    "pinyin": "jiānyìng",
+    "meaning": "hard, firm, solid",
+    "category": "adjective",
+    "createdDate": "2026-02-05T12:12:33.655Z",
+    "symbols": [
+      {
+        "char": "坚",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "硬",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770293553656_4",
+    "mandarinWord": "硬着头皮",
+    "pinyin": "yìng zhe tóupí",
+    "meaning": "to brace oneself, to do something against one's will",
+    "category": "adjective",
+    "createdDate": "2026-02-05T12:12:33.656Z",
+    "symbols": [
+      {
+        "char": "硬",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "着",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "头",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "皮",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770293571833_0",
+    "mandarinWord": "确定",
+    "pinyin": "quèdìng",
+    "meaning": "to confirm; to ascertain; to determine",
+    "category": "adjective",
+    "createdDate": "2026-02-05T12:12:51.833Z",
+    "symbols": [
+      {
+        "char": "确",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "定",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770293571833_1",
+    "mandarinWord": "确实",
+    "pinyin": "quèshí",
+    "meaning": "indeed; really; truly",
+    "category": "adjective",
+    "createdDate": "2026-02-05T12:12:51.833Z",
+    "symbols": [
+      {
+        "char": "确",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "实",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770293571834_2",
+    "mandarinWord": "确信",
+    "pinyin": "quèxìn",
+    "meaning": "to be convinced; to firmly believe",
+    "category": "adjective",
+    "createdDate": "2026-02-05T12:12:51.834Z",
+    "symbols": [
+      {
+        "char": "确",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "信",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770293571835_3",
+    "mandarinWord": "明确",
+    "pinyin": "míngquè",
+    "meaning": "clear; explicit; definite",
+    "category": "adjective",
+    "createdDate": "2026-02-05T12:12:51.835Z",
+    "symbols": [
+      {
+        "char": "明",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "确",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770293584929_0",
+    "mandarinWord": "忙碌",
+    "pinyin": "máng lù",
+    "meaning": "busy",
+    "category": "adjective, verb",
+    "createdDate": "2026-02-05T12:13:04.929Z",
+    "symbols": [
+      {
+        "char": "忙",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "碌",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770293584930_1",
+    "mandarinWord": "碌碌",
+    "pinyin": "lù lù",
+    "meaning": "ordinary; mediocre",
+    "category": "adjective, verb",
+    "createdDate": "2026-02-05T12:13:04.930Z",
+    "symbols": [
+      {
+        "char": "碌",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "碌",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770293595264_0",
+    "mandarinWord": "粉碎",
+    "pinyin": "fěnsuì",
+    "meaning": "to crush; to smash",
+    "category": "verb",
+    "createdDate": "2026-02-05T12:13:15.264Z",
+    "symbols": [
+      {
+        "char": "粉",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "碎",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770293595265_1",
+    "mandarinWord": "破碎",
+    "pinyin": "pòsuì",
+    "meaning": "broken; shattered",
+    "category": "verb",
+    "createdDate": "2026-02-05T12:13:15.265Z",
+    "symbols": [
+      {
+        "char": "破",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "碎",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770293595265_2",
+    "mandarinWord": "瓦碎",
+    "pinyin": "wǎsuì",
+    "meaning": "broken tiles",
+    "category": "verb",
+    "createdDate": "2026-02-05T12:13:15.265Z",
+    "symbols": [
+      {
+        "char": "瓦",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "碎",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770293595266_3",
+    "mandarinWord": "心碎",
+    "pinyin": "xīnsuì",
+    "meaning": "heartbroken",
+    "category": "verb",
+    "createdDate": "2026-02-05T12:13:15.266Z",
+    "symbols": [
+      {
+        "char": "心",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "碎",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770293605740_0",
+    "mandarinWord": "石碑",
+    "pinyin": "shí bēi",
+    "meaning": "stone tablet",
+    "category": "noun",
+    "createdDate": "2026-02-05T12:13:25.740Z",
+    "symbols": [
+      {
+        "char": "石",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "碑",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770293605741_1",
+    "mandarinWord": "墓碑",
+    "pinyin": "mù bēi",
+    "meaning": "tombstone",
+    "category": "noun",
+    "createdDate": "2026-02-05T12:13:25.741Z",
+    "symbols": [
+      {
+        "char": "墓",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "碑",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770293605742_2",
+    "mandarinWord": "纪念碑",
+    "pinyin": "jì niàn bēi",
+    "meaning": "monument, memorial碑",
+    "category": "noun",
+    "createdDate": "2026-02-05T12:13:25.742Z",
+    "symbols": [
+      {
+        "char": "纪",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "念",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "碑",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770293605742_3",
+    "mandarinWord": "碑文",
+    "pinyin": "bēi wén",
+    "meaning": "inscription on a monument",
+    "category": "noun",
+    "createdDate": "2026-02-05T12:13:25.742Z",
+    "symbols": [
+      {
+        "char": "碑",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "文",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
   }
 ]
