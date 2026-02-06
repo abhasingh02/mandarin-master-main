@@ -3,7 +3,7 @@
     <div class="row items-center justify-between q-mb-md">
       <q-btn icon="delete" flat color="negative" size="md" @click="deleteSymbol()"> </q-btn>
       <q-btn flat icon="arrow_back" label="Back" @click="goBack()" class="q-mb-md" />
-
+      <q-btn icon="home" flat color="primary" size="md" @click="$router.push('/home')"> </q-btn>
       <q-btn icon="edit" flat color="primary" size="md" @click="confirmEdit = true"> </q-btn>
     </div>
 
@@ -84,7 +84,7 @@
           <div v-if="details.examples?.length">
             <div v-for="(ex, i) in details.examples" :key="i" class="q-my-xs">
               <!-- clickable only for individual symbols -->
-              <span v-for="(char, j) in ex.word.split('')" :key="j">
+              <span v-for="(char, j) in ex.word?.split('') || []" :key="j">
                 <q-btn flat dense color="primary" class="q-mx-xs" @click="openChar(char)">
                   {{ char }}
                 </q-btn>

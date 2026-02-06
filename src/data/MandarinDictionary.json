@@ -81095,5 +81095,4070 @@
       "石"
     ],
     "edited": true
+  },
+  {
+    "id": "mlarghrtyk2n1xoze",
+    "index": 2969,
+    "symbol": "砸",
+    "isRadical": false,
+    "pinyin": "zá",
+    "meaning": "to smash; to break; to shatter",
+    "radical": "石 (shí) - stone",
+    "category": "verb",
+    "strokeCount": 10,
+    "isSimplified": true,
+    "traditionalForm": "砸",
+    "notes": "The character '砸' visually combines '石' (stone) and '才' (cái - only/talent). Imagine using a stone to smash something, and only then does it break.",
+    "created": "2026-02-06T10:47:00.089Z",
+    "tones": [
+      "杂",
+      "咱",
+      "攒"
+    ],
+    "examples": [],
+    "similars": [
+      "码"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlarh6bceb6b6m575",
+    "index": 2969,
+    "symbol": "砺",
+    "isRadical": false,
+    "pinyin": "lì",
+    "meaning": "to whet; to sharpen; to temper; to encourage",
+    "radical": "石 (shí) - stone, rock",
+    "category": "verb",
+    "strokeCount": 12,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '砺' combines '石' (stone) and '利' (sharp, benefit). Imagine sharpening a tool on a stone to make it sharp and beneficial.",
+    "created": "2026-02-06T10:47:31.896Z",
+    "tones": [
+      "利",
+      "力",
+      "历",
+      "立",
+      "丽"
+    ],
+    "examples": [],
+    "similars": [
+      "历"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlarhhffh2xx9u5va",
+    "index": 2970,
+    "symbol": "瑰",
+    "isRadical": false,
+    "pinyin": "guī",
+    "meaning": "gem; precious; magnificent",
+    "radical": "瓦 (wǎ) - tile",
+    "category": "noun",
+    "strokeCount": 10,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '瑰' is composed of '王' (king/jade) and '圭' (a jade tablet). It signifies something precious and beautiful, like a gem.",
+    "created": "2026-02-06T10:47:46.300Z",
+    "tones": [
+      "规",
+      "龟",
+      "闺"
+    ],
+    "examples": [],
+    "similars": [
+      "圭"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlarhr9r2rjua6mmb",
+    "index": 2970,
+    "symbol": "硅",
+    "isRadical": false,
+    "pinyin": "guī",
+    "meaning": "silicon",
+    "radical": "石 (shí) - stone, rock",
+    "category": "noun",
+    "strokeCount": 13,
+    "isSimplified": true,
+    "traditionalForm": "矽",
+    "notes": "The character '硅' is composed of '石' (stone) and '圭' (guī), which originally referred to a jade tablet. The '圭' part also sounds like 'guī', hinting at the pronunciation. It's a modern chemical element name.",
+    "created": "2026-02-06T10:47:59.055Z",
+    "tones": [
+      "规",
+      "龟",
+      "闺",
+      "皈"
+    ],
+    "examples": [],
+    "similars": [
+      "圭"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlari3okpcd0bpijh",
+    "index": 2971,
+    "symbol": "皈",
+    "isRadical": false,
+    "pinyin": "guī",
+    "meaning": "to return (to the Buddhist fold); to convert",
+    "radical": "人 (rén) - person",
+    "category": "verb",
+    "strokeCount": 7,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts a person (人) returning or bowing. It's often used in the context of religious conversion, particularly to Buddhism.",
+    "created": "2026-02-06T10:48:15.140Z",
+    "tones": [
+      "归",
+      "规",
+      "龟"
+    ],
+    "examples": [],
+    "similars": [
+      "归"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlaridihj5ctivct1",
+    "index": 2971,
+    "symbol": "碎",
+    "isRadical": false,
+    "pinyin": "suì",
+    "meaning": "to break; to smash; to shatter; broken; fragmented",
+    "radical": "石 (shí) - stone",
+    "category": "verb, adjective",
+    "strokeCount": 12,
+    "isSimplified": true,
+    "traditionalForm": "碎",
+    "notes": "The character '碎' depicts a stone (石) being broken into small pieces. Imagine a stone shattering into many fragments.",
+    "created": "2026-02-06T10:48:27.881Z",
+    "tones": [
+      "岁",
+      "祟",
+      "邃"
+    ],
+    "examples": [],
+    "similars": [
+      "醉"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlarinj8a5t0caiqq",
+    "index": 2972,
+    "symbol": "碟",
+    "isRadical": false,
+    "pinyin": "dié",
+    "meaning": "dish, plate, small plate, saucer",
+    "radical": "石 (shí) - stone, rock",
+    "category": "noun",
+    "strokeCount": 13,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '碟' is composed of the radical '石' (stone) and the phonetic component '弟' (dì). Imagine a stone plate or a small stone dish.",
+    "created": "2026-02-06T10:48:40.868Z",
+    "tones": [
+      "蝶",
+      "叠",
+      "谍"
+    ],
+    "examples": [],
+    "similars": [
+      "蝶",
+      "叠"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlariwn9k5qy2rarh",
+    "index": 2972,
+    "symbol": "确",
+    "isRadical": false,
+    "pinyin": "què",
+    "meaning": "certain; sure; definite; true; real",
+    "radical": "石 (shí) - stone",
+    "category": "adjective",
+    "strokeCount": 15,
+    "isSimplified": true,
+    "traditionalForm": "確",
+    "notes": "The character '确' combines '石' (stone) and '矍' (jué - to look around suddenly). The 'stone' radical suggests something solid and firm, leading to the meaning of certainty or truth. The '矍' component might imply a sudden realization or confirmation.",
+    "created": "2026-02-06T10:48:52.677Z",
+    "tones": [
+      "却",
+      "雀",
+      "榷"
+    ],
+    "examples": [],
+    "similars": [
+      "矍"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlarj6zrk52xbjjpp",
+    "index": 2973,
+    "symbol": "碌",
+    "isRadical": false,
+    "pinyin": "lù",
+    "meaning": "busy; to roll; to record",
+    "radical": "石 (shí) - stone",
+    "category": "adjective, verb",
+    "strokeCount": 13,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts a stone (石) rolling (碌), suggesting a busy or continuous action. Think of a rolling stone gathering no moss, implying constant activity.",
+    "created": "2026-02-06T10:49:06.087Z",
+    "tones": [
+      "路",
+      "录",
+      "陆",
+      "露",
+      "鹿"
+    ],
+    "examples": [],
+    "similars": [
+      "复",
+      "复"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlarjjt28ovrt2cca",
+    "index": 2973,
+    "symbol": "硬",
+    "isRadical": false,
+    "pinyin": "yìng",
+    "meaning": "hard, firm, strong, tough, stiff",
+    "radical": "石 (shí) - stone",
+    "category": "adjective",
+    "strokeCount": 10,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '硬' is composed of '石' (stone) and '更' (gēng - more, further). Imagine a stone that has become even harder, representing the meaning of 'hard' or 'firm'.",
+    "created": "2026-02-06T10:49:22.694Z",
+    "tones": [
+      "应",
+      "鹰",
+      "英",
+      "婴",
+      "嘤",
+      "硬",
+      "映",
+      "咏",
+      "勇",
+      "永",
+      "拥"
+    ],
+    "examples": [],
+    "similars": [
+      "更"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlark7zo3kq93qqb5",
+    "index": 2974,
+    "symbol": "嘤",
+    "isRadical": false,
+    "pinyin": "yīng",
+    "meaning": "chirp; cry of a bird; sound of insects",
+    "radical": "口 (mouth)",
+    "category": "onomatopoeia",
+    "strokeCount": 11,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '嘤' visually combines '口' (mouth) with '因' (because/reason). Imagine a bird 'because' it has a mouth, it can chirp!",
+    "created": "2026-02-06T10:49:54.036Z",
+    "tones": [
+      "鹰",
+      "英",
+      "应",
+      "膺"
+    ],
+    "examples": [],
+    "similars": [
+      "因"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlarkjy2t6ip3uiti",
+    "index": 2974,
+    "symbol": "碑",
+    "isRadical": false,
+    "pinyin": "bēi",
+    "meaning": "monument, stele, stone tablet",
+    "radical": "石 (shí) - stone",
+    "category": "noun",
+    "strokeCount": 12,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '碑' depicts a stone (石) with a base (基). Imagine a stone monument standing on a base.",
+    "created": "2026-02-06T10:50:09.530Z",
+    "tones": [
+      "悲",
+      "杯",
+      "背"
+    ],
+    "examples": [],
+    "similars": [
+      "基"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlarkwsungwintp9x",
+    "index": 2975,
+    "symbol": "碗",
+    "isRadical": false,
+    "pinyin": "wǎn",
+    "meaning": "bowl",
+    "radical": "石 (shí) - stone, rock",
+    "category": "noun",
+    "strokeCount": 11,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character looks like a bowl (the top part) sitting on a base (the bottom part). The radical 'stone' suggests bowls were originally made of stone.",
+    "created": "2026-02-06T10:50:26.190Z",
+    "tones": [
+      "晚",
+      "玩",
+      "万",
+      "弯"
+    ],
+    "examples": [],
+    "similars": [
+      "免"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlarl6m7n85d2kcmg",
+    "index": 2975,
+    "symbol": "碰",
+    "isRadical": false,
+    "pinyin": "pèng",
+    "meaning": "to bump, to collide, to meet by chance",
+    "radical": "石 (stone)",
+    "category": "verb",
+    "strokeCount": 12,
+    "isSimplified": true,
+    "traditionalForm": "觸",
+    "notes": "The character combines 'stone' (石) on the left with 'length' (工) on the right. Imagine stones colliding or bumping into each other.",
+    "created": "2026-02-06T10:50:38.911Z",
+    "tones": [
+      "捧",
+      "棚"
+    ],
+    "examples": [],
+    "similars": [
+      "封",
+      "工"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlaroa9zrbz6k6nfa",
+    "index": 2976,
+    "symbol": "撞",
+    "isRadical": false,
+    "pinyin": "zhuàng",
+    "meaning": "to hit, to collide, to bump into",
+    "radical": "Hand (手)",
+    "category": "verb",
+    "strokeCount": 11,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts a hand (手) striking something, visually representing a collision or impact.",
+    "created": "2026-02-06T10:53:03.623Z",
+    "tones": [
+      "壮",
+      "状",
+      "幢"
+    ],
+    "examples": [],
+    "similars": [
+      "特"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlarolsmwayh9t6lg",
+    "index": 2976,
+    "symbol": "磅",
+    "isRadical": false,
+    "pinyin": "bàng",
+    "meaning": "pound (unit of weight); to weigh",
+    "radical": "石 (stone)",
+    "category": "noun, verb",
+    "strokeCount": 12,
+    "isSimplified": true,
+    "traditionalForm": "磅",
+    "notes": "The character '磅' is composed of '石' (stone) and '旁' (side). Imagine a stone being weighed on a scale, with the scale's pointer on the side.",
+    "created": "2026-02-06T10:53:18.550Z",
+    "tones": [
+      "棒",
+      "帮",
+      "邦",
+      "膀"
+    ],
+    "examples": [],
+    "similars": [
+      "旁"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlaroyrm36xxft4g6",
+    "index": 2977,
+    "symbol": "磕",
+    "isRadical": false,
+    "pinyin": "kē",
+    "meaning": "to knock; to bump; to collide",
+    "radical": "石 (shí) - stone",
+    "category": "verb",
+    "strokeCount": 14,
+    "isSimplified": true,
+    "traditionalForm": "磕",
+    "notes": "The character '磕' depicts a stone (石) hitting something, suggesting the action of knocking or bumping.",
+    "created": "2026-02-06T10:53:35.362Z",
+    "tones": [
+      "咳",
+      "棵",
+      "科",
+      "蝌"
+    ],
+    "examples": [],
+    "similars": [
+      "感",
+      "感"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlarp886yfh518fk8",
+    "index": 2977,
+    "symbol": "磨",
+    "isRadical": false,
+    "pinyin": "mó",
+    "meaning": "to grind; to polish; to rub; to wear down",
+    "radical": "石 (shí) - stone",
+    "category": "verb",
+    "strokeCount": 15,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '磨' depicts a stone (石) being used to grind or polish something. Imagine a stone mill for grinding grain.",
+    "created": "2026-02-06T10:53:47.622Z",
+    "tones": [
+      "模",
+      "摩",
+      "魔"
+    ],
+    "examples": [],
+    "similars": [
+      "摩"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlarppcwsjnixi9t3",
+    "index": 2978,
+    "symbol": "磯",
+    "isRadical": false,
+    "pinyin": "jī",
+    "meaning": "rock; reef; shoal",
+    "radical": "石 (shí) - stone, rock",
+    "category": "noun",
+    "strokeCount": 17,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts a stone (石) on the shore (疒, representing a shelter or dwelling, here implying proximity to water). It signifies a rocky area near water.",
+    "created": "2026-02-06T10:54:09.824Z",
+    "tones": [
+      "基",
+      "机",
+      "积",
+      "饥",
+      "鸡",
+      "挤",
+      "己",
+      "几"
+    ],
+    "examples": [],
+    "similars": [
+      "嘉",
+      "嫁"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlarr0dvg97iny6ja",
+    "index": 2978,
+    "symbol": "磺",
+    "isRadical": false,
+    "pinyin": "huáng",
+    "meaning": "sulfur",
+    "radical": "石 (shí) - stone, rock",
+    "category": "noun",
+    "strokeCount": 12,
+    "isSimplified": true,
+    "traditionalForm": "磺",
+    "notes": "The character '磺' is composed of the '石' radical (stone) and '皇' (huáng). Think of sulfur as a yellow, rock-like substance.",
+    "created": "2026-02-06T10:55:10.771Z",
+    "tones": [
+      "皇",
+      "惶",
+      "惶",
+      "煌",
+      "蝗",
+      "黄"
+    ],
+    "examples": [],
+    "similars": [
+      "皇"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlarrb5q25mr41kij",
+    "index": 2979,
+    "symbol": "祁",
+    "isRadical": false,
+    "pinyin": "qí",
+    "meaning": "great; grand; imposing; surname",
+    "radical": "礻 (shì) - altar; spirit",
+    "category": "adjective",
+    "strokeCount": 6,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '祁' depicts an altar (礻) with a mountain (original form of 几) on top, suggesting something grand or imposing, often associated with blessings or offerings.",
+    "created": "2026-02-06T10:55:24.734Z",
+    "tones": [
+      "齐",
+      "棋",
+      "祈",
+      "骑"
+    ],
+    "examples": [],
+    "similars": [
+      "祈"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlarrkooyz08np4fd",
+    "index": 2979,
+    "symbol": "祜",
+    "isRadical": false,
+    "pinyin": "hù",
+    "meaning": "blessing; good fortune",
+    "radical": "礻(shì) - altar; spirit",
+    "category": "noun",
+    "strokeCount": 7,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character 祜 combines the 'altar' radical (礻) with the phonetic component 甫 (fǔ). It evokes the idea of blessings or good fortune received through spiritual means or offerings.",
+    "created": "2026-02-06T10:55:37.080Z",
+    "tones": [
+      "互",
+      "护",
+      "户"
+    ],
+    "examples": [],
+    "similars": [
+      "福"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlarrxim4g8r79jsf",
+    "index": 2980,
+    "symbol": "祟",
+    "isRadical": false,
+    "pinyin": "suì",
+    "meaning": "evil spirit, to haunt, to bring bad luck",
+    "radical": "示 (shì) - to show, reveal, indicate",
+    "category": "noun, verb",
+    "strokeCount": 10,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character combines '示' (to show/reveal) with '卒' (soldier/die). It suggests an evil spirit or influence that 'shows' itself and brings about misfortune or death.",
+    "created": "2026-02-06T10:55:53.710Z",
+    "tones": [
+      "岁",
+      "虽",
+      "隧"
+    ],
+    "examples": [],
+    "similars": [
+      "祭",
+      "祥"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlars9wp67fonu5ql",
+    "index": 2980,
+    "symbol": "祭",
+    "isRadical": false,
+    "pinyin": "jì",
+    "meaning": "sacrifice; offer rites; worship",
+    "radical": "示 (shì) - to show, reveal, indicate",
+    "category": "verb, noun",
+    "strokeCount": 7,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts an altar (二) with offerings (又) on top, representing a ritual sacrifice to the gods or ancestors.",
+    "created": "2026-02-06T10:56:09.769Z",
+    "tones": [
+      "计",
+      "季",
+      "济",
+      "妓",
+      "忌"
+    ],
+    "examples": [],
+    "similars": [
+      "祭"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlarsj74h8fzm492d",
+    "index": 2981,
+    "symbol": "祀",
+    "isRadical": false,
+    "pinyin": "sì",
+    "meaning": "to offer sacrifice, to worship",
+    "radical": "示 (shì) - to show, reveal, indicate; altar",
+    "category": "verb",
+    "strokeCount": 8,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts an altar (示) with offerings, symbolizing worship and sacrifice.",
+    "created": "2026-02-06T10:56:21.808Z",
+    "tones": [
+      "寺",
+      "肆",
+      "赐"
+    ],
+    "examples": [],
+    "similars": [
+      "市",
+      "帝"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlart6jde4vacd1y4",
+    "index": 2981,
+    "symbol": "禁",
+    "isRadical": false,
+    "pinyin": "jìn",
+    "meaning": "to prohibit, to forbid, to ban",
+    "radical": "示 (shì) - to show, to reveal",
+    "category": "verb",
+    "strokeCount": 13,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts a hand (小) pointing to a sign (示), indicating a prohibition or a warning.",
+    "created": "2026-02-06T10:56:52.057Z",
+    "tones": [
+      "近",
+      "尽",
+      "晋",
+      "浸"
+    ],
+    "examples": [],
+    "similars": [
+      "林"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlarth70lhf73fxxb",
+    "index": 2982,
+    "symbol": "晋",
+    "isRadical": false,
+    "pinyin": "jìn",
+    "meaning": "advance, promote, progress",
+    "radical": "日 (sun)",
+    "category": "verb",
+    "strokeCount": 10,
+    "isSimplified": true,
+    "traditionalForm": "晉",
+    "notes": "The character '晋' is composed of '日' (sun) and '八' (eight). Imagine the sun rising eight times, signifying progress and advancement.",
+    "created": "2026-02-06T10:57:05.868Z",
+    "tones": [
+      "近",
+      "尽",
+      "浸",
+      "靳"
+    ],
+    "examples": [],
+    "similars": [
+      "日"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlartsa1n2u0mgiem",
+    "index": 2982,
+    "symbol": "禀",
+    "isRadical": false,
+    "pinyin": "bǐng",
+    "meaning": "to receive (from heaven), natural endowment, disposition",
+    "radical": "示 (shì) - to show, to reveal, altar",
+    "category": "verb, noun",
+    "strokeCount": 13,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts a person (儿) receiving something (a bowl or vessel) from above (a roof-like structure), symbolizing receiving a mandate or endowment from heaven.",
+    "created": "2026-02-06T10:57:20.233Z",
+    "tones": [
+      "病",
+      "饼",
+      "丙",
+      "秉"
+    ],
+    "examples": [],
+    "similars": [
+      "禀"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlaru2hc8etlpzqpu",
+    "index": 2983,
+    "symbol": "禅",
+    "isRadical": false,
+    "pinyin": "chán",
+    "meaning": "Zen Buddhism; meditation",
+    "radical": "示 (shì) - to show, reveal, indicate",
+    "category": "noun",
+    "strokeCount": 11,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character combines '示' (to show/reveal) and '单' (single/simple), suggesting a focus on inner revelation through simple, single-minded practice.",
+    "created": "2026-02-06T10:57:33.456Z",
+    "tones": [
+      "蝉",
+      "缠"
+    ],
+    "examples": [],
+    "similars": [
+      "单"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlarueuz1pk9ua7ca",
+    "index": 2983,
+    "symbol": "禄",
+    "isRadical": false,
+    "pinyin": "lù",
+    "meaning": "prosperity; good fortune; emolument; salary",
+    "radical": "示 (shì) - to show, reveal, indicate",
+    "category": "noun",
+    "strokeCount": 12,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character 禄 combines 示 (shì), meaning 'to show' or 'reveal', with 彔 (lù), which can relate to carving or recording. Together, it suggests a bestowed fortune or a recorded salary/benefit, often associated with official positions and good luck.",
+    "created": "2026-02-06T10:57:49.499Z",
+    "tones": [
+      "路",
+      "陆",
+      "露",
+      "录"
+    ],
+    "examples": [],
+    "similars": [
+      "福"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlarupatgqcvybtjt",
+    "index": 2984,
+    "symbol": "禮",
+    "isRadical": false,
+    "pinyin": "lǐ",
+    "meaning": "ritual, ceremony, courtesy, politeness, gift",
+    "radical": "示 (shì) - to show, reveal, indicate",
+    "category": "noun",
+    "strokeCount": 15,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts a ritual vessel (豊) on an altar (示), signifying sacred rites and proper conduct.",
+    "created": "2026-02-06T10:58:03.029Z",
+    "tones": [
+      "里",
+      "理",
+      "李",
+      "哩"
+    ],
+    "examples": [],
+    "similars": [
+      "豊"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlaruzlb5g7jug01t",
+    "index": 2984,
+    "symbol": "儀",
+    "isRadical": false,
+    "pinyin": "yí",
+    "meaning": "ceremony, rite, ritual; appearance, bearing, manner; gift, present",
+    "radical": "人 (rén) - person",
+    "category": "noun",
+    "strokeCount": 15,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '儀' depicts a person (人) standing next to a ritual vessel (詒, which itself is composed of 言 'speech' and 吾 'I/me', suggesting speaking about oneself or one's intentions in a formal setting). It evokes the idea of proper conduct and ceremony.",
+    "created": "2026-02-06T10:58:16.367Z",
+    "tones": [
+      "疑",
+      "怡",
+      "姨",
+      "遺"
+    ],
+    "examples": [],
+    "similars": [
+      "詒"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlarvae4tmd97a95e",
+    "index": 2985,
+    "symbol": "哩",
+    "isRadical": false,
+    "pinyin": "lī",
+    "meaning": "a particle, often used at the end of a sentence to express surprise or emphasis",
+    "radical": "口 (mouth)",
+    "category": "particle",
+    "strokeCount": 10,
+    "isSimplified": true,
+    "traditionalForm": "哩",
+    "notes": "The 'mouth' radical suggests this character is often related to speech or sounds. It's commonly used as a final particle to add a specific tone or emotion to a sentence.",
+    "created": "2026-02-06T10:58:30.364Z",
+    "tones": [
+      "里",
+      "李",
+      "理",
+      "礼",
+      "力",
+      "利"
+    ],
+    "examples": [],
+    "similars": [
+      "里"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlarvmscauvuj55sm",
+    "index": 2985,
+    "symbol": "秦",
+    "isRadical": false,
+    "pinyin": "qín",
+    "meaning": "Qin (state/dynasty)",
+    "radical": "Tear (chui)",
+    "category": "proper noun",
+    "strokeCount": 10,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts a 'tear' or 'drop' falling from a 'rice' plant, symbolizing the hardship and eventual prosperity of the Qin state.",
+    "created": "2026-02-06T10:58:46.428Z",
+    "tones": [
+      "勤",
+      "琴",
+      "擒"
+    ],
+    "examples": [],
+    "similars": [
+      "禾"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlarvwkewzx1l5r4o",
+    "index": 2986,
+    "symbol": "禹",
+    "isRadical": false,
+    "pinyin": "yǔ",
+    "meaning": "great, vast; name of a legendary ruler",
+    "radical": "工 (gōng) - work, labor, construction",
+    "category": "noun",
+    "strokeCount": 9,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts a person (the 'ten' radical) working with tools (the '工' radical), symbolizing great effort or a great ruler who worked hard to control floods.",
+    "created": "2026-02-06T10:58:59.102Z",
+    "tones": [
+      "语",
+      "羽",
+      "予"
+    ],
+    "examples": [],
+    "similars": [
+      "我"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlarw59hftfhvm8ec",
+    "index": 2986,
+    "symbol": "禱",
+    "isRadical": false,
+    "pinyin": "dǎo",
+    "meaning": "to pray; to request earnestly",
+    "radical": "示 (shì) - to show, reveal, indicate; altar",
+    "category": "verb",
+    "strokeCount": 16,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character combines '示' (to show/reveal, often related to spirits or altars) and '酉' (yǒu, a traditional time period, but here likely phonetic and related to wine/offerings). It visually suggests making a request or showing devotion at an altar.",
+    "created": "2026-02-06T10:59:10.373Z",
+    "tones": [
+      "岛",
+      "导",
+      "倒",
+      "捣"
+    ],
+    "examples": [],
+    "similars": [
+      "福",
+      "祝"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlarwe6o781j6d8a1",
+    "index": 2987,
+    "symbol": "禽",
+    "isRadical": false,
+    "pinyin": "qín",
+    "meaning": "bird; fowl; poultry; beast",
+    "radical": "犬 (dog)",
+    "category": "noun",
+    "strokeCount": 10,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '禽' depicts a bird or animal, often associated with the radical '犬' (dog), suggesting a connection to domesticated animals or creatures.",
+    "created": "2026-02-06T10:59:21.937Z",
+    "tones": [
+      "勤",
+      "琴",
+      "秦"
+    ],
+    "examples": [],
+    "similars": [
+      "島"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlarwusizst5bfflw",
+    "index": 2987,
+    "symbol": "秀",
+    "isRadical": false,
+    "pinyin": "xiù",
+    "meaning": "elegant, graceful, beautiful, excellent, outstanding",
+    "radical": "禾 (hé) - grain, rice plant",
+    "category": "adjective",
+    "strokeCount": 7,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '秀' depicts a plant (禾) with flowers or grains at the top, symbolizing beauty and excellence. Think of a beautiful, blooming plant representing something outstanding.",
+    "created": "2026-02-06T10:59:43.458Z",
+    "tones": [
+      "休",
+      "修",
+      "羞",
+      "须",
+      "嘘",
+      "旭",
+      "续",
+      "畜",
+      "叙"
+    ],
+    "examples": [],
+    "similars": [
+      "美",
+      "佳"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlarx6qs9lw7sf74k",
+    "index": 2988,
+    "symbol": "秋",
+    "isRadical": false,
+    "pinyin": "qiū",
+    "meaning": "autumn, fall",
+    "radical": "禾 (hé) - grain, rice",
+    "category": "noun",
+    "strokeCount": 9,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts grain (禾) ripening in the autumn sun. Think of the sun (日) shining on the grain.",
+    "created": "2026-02-06T10:59:58.948Z",
+    "tones": [
+      "秋",
+      "丘",
+      "求",
+      "囚"
+    ],
+    "examples": [],
+    "similars": [
+      "禾"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlarz131cednce2nc",
+    "index": 2988,
+    "symbol": "种",
+    "isRadical": false,
+    "pinyin": "zhǒng",
+    "meaning": "seed; type, kind; race; breed; to plant",
+    "radical": "禾 (hé - grain)",
+    "category": "noun, verb",
+    "strokeCount": 10,
+    "isSimplified": true,
+    "traditionalForm": "種",
+    "notes": "The character '种' depicts grain (禾) growing from the ground, symbolizing planting and the origin of things, hence 'seed' or 'type'.",
+    "created": "2026-02-06T11:01:24.925Z",
+    "tones": [
+      "种",
+      "众",
+      "重"
+    ],
+    "examples": [],
+    "similars": [
+      "重",
+      "众"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlas168ueqecrj9qy",
+    "index": 2989,
+    "symbol": "秕",
+    "isRadical": false,
+    "pinyin": "bǐ",
+    "meaning": "empty (of grain); worthless",
+    "radical": "禾 (hé) - grain, rice plant",
+    "category": "adjective",
+    "strokeCount": 10,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts grain (禾) that is not fully developed or is empty, hence signifying worthlessness or emptiness.",
+    "created": "2026-02-06T11:03:04.926Z",
+    "tones": [
+      "比",
+      "鄙",
+      "彼",
+      "笔"
+    ],
+    "examples": [],
+    "similars": [
+      "委",
+      "委"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlas2p4rbys3r552v",
+    "index": 2989,
+    "symbol": "租",
+    "isRadical": false,
+    "pinyin": "zū",
+    "meaning": "to rent; to hire; to lease",
+    "radical": "禾 (hé) - grain, rice",
+    "category": "verb",
+    "strokeCount": 10,
+    "isSimplified": true,
+    "traditionalForm": "租",
+    "notes": "The character '租' combines '禾' (grain) and '且' (a phonetic component, here suggesting 'to offer' or 'to provide'). Historically, it related to grain paid as rent or tax. Think of paying rent with grain.",
+    "created": "2026-02-06T11:04:16.059Z",
+    "tones": [
+      "租",
+      "组",
+      "足"
+    ],
+    "examples": [],
+    "similars": [
+      "粗"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlas2yv9xns4rn5ll",
+    "index": 2990,
+    "symbol": "秤",
+    "isRadical": false,
+    "pinyin": "chèng",
+    "meaning": "scale (for weighing)",
+    "radical": "禾 (hé) - grain, rice",
+    "category": "noun",
+    "strokeCount": 5,
+    "isSimplified": true,
+    "traditionalForm": "秤",
+    "notes": "The character '秤' is composed of '禾' (grain) and '平' (flat/level). Imagine a scale that needs to be level to accurately weigh grain.",
+    "created": "2026-02-06T11:04:28.677Z",
+    "tones": [
+      "称",
+      "成",
+      "呈",
+      "程",
+      "诚"
+    ],
+    "examples": [],
+    "similars": [
+      "平"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlas5bq9iebv55t88",
+    "index": 2990,
+    "symbol": "砣",
+    "isRadical": false,
+    "pinyin": "tuó",
+    "meaning": "to roll; to move (heavy object); to push",
+    "radical": "石 (shí) - stone, rock",
+    "category": "verb",
+    "strokeCount": 11,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '砣' depicts a stone (石) being rolled (石). Imagine a large stone being pushed along, hence the meaning 'to roll' or 'to move a heavy object'.",
+    "created": "2026-02-06T11:06:18.657Z",
+    "tones": [
+      "陀",
+      "椭"
+    ],
+    "examples": [],
+    "similars": [
+      "陀"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlas6v2ogl1yk5j1t",
+    "index": 2991,
+    "symbol": "秩",
+    "isRadical": false,
+    "pinyin": "zhì",
+    "meaning": "order; rank; dignity; to arrange; to regulate",
+    "radical": "禾 (hé) - grain, rice plant",
+    "category": "noun, verb",
+    "strokeCount": 9,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '秩' combines the 'grain' radical (禾) with the phonetic component '失' (shī - to lose). Imagine that orderly rows of grain (禾) are essential for a well-regulated harvest, preventing 'loss' (失) of order.",
+    "created": "2026-02-06T11:07:30.384Z",
+    "tones": [
+      "治",
+      "制",
+      "智",
+      "至",
+      "志",
+      "窒",
+      "值"
+    ],
+    "examples": [],
+    "similars": [
+      "失"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlas77idq32j8fzgn",
+    "index": 2991,
+    "symbol": "称",
+    "isRadical": false,
+    "pinyin": "chēng",
+    "meaning": "to call, to name, to weigh",
+    "radical": "禾 (hé) - grain, rice plant. Signifies harvest, agriculture, or things related to grain.",
+    "category": "verb",
+    "strokeCount": 11,
+    "isSimplified": true,
+    "traditionalForm": "稱",
+    "notes": "The character '称' combines '禾' (grain) and 'another element' (originally a scale or balance). Imagine weighing grain – this helps remember its meaning of 'to weigh' and by extension, 'to name' or 'to call'.",
+    "created": "2026-02-06T11:07:46.501Z",
+    "tones": [
+      "称",
+      "称"
+    ],
+    "examples": [],
+    "similars": [
+      "未",
+      "末"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlas8ha1lpswaufw3",
+    "index": 2992,
+    "symbol": "移",
+    "isRadical": false,
+    "pinyin": "yí",
+    "meaning": "to move, to shift, to change",
+    "radical": "禾 (hé) - grain, rice plant",
+    "category": "verb",
+    "strokeCount": 11,
+    "isSimplified": true,
+    "traditionalForm": "移",
+    "notes": "The character '移' combines '禾' (grain) and '多' (many). Imagine moving many bundles of grain from one place to another.",
+    "created": "2026-02-06T11:08:45.817Z",
+    "tones": [
+      "疑",
+      "姨",
+      "怡",
+      "仪"
+    ],
+    "examples": [],
+    "similars": [
+      "多"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlas8r092cana38z4",
+    "index": 2992,
+    "symbol": "秽",
+    "isRadical": false,
+    "pinyin": "huì",
+    "meaning": "filthy; obscene; dirty; foul",
+    "radical": "禾 (hé) - grain; seedling",
+    "category": "adjective",
+    "strokeCount": 11,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '秽' combines the 'grain' radical (禾) with '每' (měi - each, every). Imagine every single grain becoming dirty or rotten, leading to a sense of filthiness.",
+    "created": "2026-02-06T11:08:58.425Z",
+    "tones": [
+      "晦",
+      "汇",
+      "惠",
+      "贿",
+      "慧",
+      "讳"
+    ],
+    "examples": [],
+    "similars": [
+      "晦",
+      "每"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlas9ctnaz790svpd",
+    "index": 2993,
+    "symbol": "稂",
+    "isRadical": false,
+    "pinyin": "lang",
+    "meaning": "a type of grain; to harvest",
+    "radical": "禾 (hé) - grain, seedling",
+    "category": "noun, verb",
+    "strokeCount": 11,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The radical '禾' (hé) signifies grain or a seedling, hinting at the character's meaning related to crops. The right side '良' (liáng) means good, suggesting a good harvest.",
+    "created": "2026-02-06T11:09:26.699Z",
+    "tones": [
+      "浪",
+      "朗",
+      "俩"
+    ],
+    "examples": [],
+    "similars": [
+      "良"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlasa3e9dh02t8xid",
+    "index": 2993,
+    "symbol": "稅",
+    "isRadical": false,
+    "pinyin": "shuì",
+    "meaning": "tax",
+    "radical": "禾 (hé) - grain, rice; often relates to agriculture or food",
+    "category": "noun",
+    "strokeCount": 12,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '稅' depicts grain (禾) being collected, symbolizing taxes paid in agricultural produce. Think of 'grain' (禾) being 'swept' (sounds like 'shuì') away as tax.",
+    "created": "2026-02-06T11:10:01.137Z",
+    "tones": [
+      "睡",
+      "睡"
+    ],
+    "examples": [],
+    "similars": [
+      "禾"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlasb3ab6sv7z5dnt",
+    "index": 2994,
+    "symbol": "務",
+    "isRadical": false,
+    "pinyin": "wù",
+    "meaning": "affair; business; task; duty; to serve; to engage in",
+    "radical": "心 (xīn) - heart",
+    "category": "verb, noun",
+    "strokeCount": 13,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '務' depicts a heart (心) within a field (卬), suggesting the 'heart' or 'mind' is engaged in 'work' or 'affairs'. It emphasizes the mental effort and focus required for a task.",
+    "created": "2026-02-06T11:10:47.651Z",
+    "tones": [
+      "物",
+      "雾",
+      "悟",
+      "勿"
+    ],
+    "examples": [],
+    "similars": [
+      "務"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlasbuzh6buqomsf2",
+    "index": 2994,
+    "symbol": "稍",
+    "isRadical": false,
+    "pinyin": "shāo",
+    "meaning": "slightly; a little; somewhat",
+    "radical": "禾 (hé) - grain, rice plant",
+    "category": "adverb",
+    "strokeCount": 11,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '稍' combines '禾' (grain) and '少' (few). Imagine having 'a little bit' of grain, or 'slightly' fewer grains than expected.",
+    "created": "2026-02-06T11:11:23.549Z",
+    "tones": [
+      "梢",
+      "烧",
+      "宵",
+      "消",
+      "哨"
+    ],
+    "examples": [],
+    "similars": [
+      "少"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlasc8thqnqwrnsan",
+    "index": 2995,
+    "symbol": "稠",
+    "isRadical": false,
+    "pinyin": "chóu",
+    "meaning": "dense; thick; crowded",
+    "radical": "禾 (hé) - grain, rice",
+    "category": "adjective",
+    "strokeCount": 13,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '稠' combines '禾' (grain) and '酉' (wine vessel). Imagine a dense field of grain or thick wine, both suggesting a concentrated or crowded state.",
+    "created": "2026-02-06T11:11:41.477Z",
+    "tones": [
+      "稠",
+      "酬",
+      "愁",
+      "畴",
+      "踌"
+    ],
+    "examples": [],
+    "similars": [
+      "酒"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlasdd3t0chu2lxpo",
+    "index": 2995,
+    "symbol": "稱",
+    "isRadical": false,
+    "pinyin": "chēng",
+    "meaning": "to call, to be called, to weigh, to estimate",
+    "radical": "禾 (hé) - grain, rice plant",
+    "category": "verb",
+    "strokeCount": 12,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts grain (禾) on a scale (又, representing a hand holding something). It signifies weighing or calling out a name.",
+    "created": "2026-02-06T11:12:33.689Z",
+    "tones": [
+      "稱",
+      "成",
+      "城",
+      "诚",
+      "程",
+      "呈",
+      "惩",
+      "澄",
+      "承",
+      "层",
+      "蹭"
+    ],
+    "examples": [],
+    "similars": [
+      "占",
+      "车"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlashtlfxfkxjo87g",
+    "index": 2996,
+    "symbol": "稷",
+    "isRadical": false,
+    "pinyin": "jì",
+    "meaning": "grain, especially millet; surname",
+    "radical": "禾 (hé) - grain, cereal",
+    "category": "noun",
+    "strokeCount": 13,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts a stalk of grain. It's often associated with agriculture and sustenance.",
+    "created": "2026-02-06T11:16:01.683Z",
+    "tones": [
+      "济",
+      "计",
+      "记",
+      "季",
+      "妓",
+      "祭",
+      "籍"
+    ],
+    "examples": [],
+    "similars": [
+      "禾",
+      "秀"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlasi3s2w5fr7orck",
+    "index": 2996,
+    "symbol": "稿",
+    "isRadical": false,
+    "pinyin": "gǎo",
+    "meaning": "draft, manuscript",
+    "radical": "禾 (hé) - grain, rice plant",
+    "category": "noun",
+    "strokeCount": 11,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '稿' combines '禾' (grain/rice plant) and '匊' (a hand holding grain). Imagine a farmer preparing a draft of their harvest report, using grain as a metaphor for the content.",
+    "created": "2026-02-06T11:16:14.882Z",
+    "tones": [
+      "搞",
+      "杲",
+      "缟"
+    ],
+    "examples": [],
+    "similars": [
+      "岛"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlasidofp78zc6vh8",
+    "index": 2997,
+    "symbol": "杲",
+    "isRadical": false,
+    "pinyin": "gǎo",
+    "meaning": "bright; daylight",
+    "radical": "日 (sun)",
+    "category": "adjective",
+    "strokeCount": 8,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts the sun (日) rising above the horizon, symbolizing brightness or daylight.",
+    "created": "2026-02-06T11:16:27.711Z",
+    "tones": [
+      "搞",
+      "告",
+      "稿"
+    ],
+    "examples": [],
+    "similars": [
+      "日",
+      "早"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlasipgkb8b1dcjfm",
+    "index": 2997,
+    "symbol": "稻",
+    "isRadical": false,
+    "pinyin": "dào",
+    "meaning": "rice (especially paddy rice)",
+    "radical": "禾 (hé) - grain, cereal",
+    "category": "noun",
+    "strokeCount": 16,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts a stalk of grain. The top part resembles the grain head, and the bottom part represents the stalk. Think of 'dào' sounding like 'down' on the stalk.",
+    "created": "2026-02-06T11:16:42.980Z",
+    "tones": [
+      "道",
+      "导",
+      "岛",
+      "悼",
+      "到"
+    ],
+    "examples": [],
+    "similars": [
+      "希",
+      "秀"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlaslc6qwfdgejq19",
+    "index": 2998,
+    "symbol": "穆",
+    "isRadical": false,
+    "pinyin": "mù",
+    "meaning": "solemn; respectful; grand; respectful",
+    "radical": "糸 (mì - silk)",
+    "category": "adjective",
+    "strokeCount": 16,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '穆' is composed of '糸' (silk) and '美' (beautiful). Imagine beautiful silk being used in a solemn or grand ceremony, evoking a sense of respect and solemnity.",
+    "created": "2026-02-06T11:18:45.746Z",
+    "tones": [
+      "暮",
+      "睦",
+      "牧",
+      "墓",
+      "慕",
+      "募",
+      "幕"
+    ],
+    "examples": [],
+    "similars": [
+      "美"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlaslqjevp4e5iw0u",
+    "index": 2998,
+    "symbol": "募",
+    "isRadical": false,
+    "pinyin": "mù",
+    "meaning": "to recruit, to enroll, to collect (money)",
+    "radical": "艸 (grass)",
+    "category": "verb",
+    "strokeCount": 11,
+    "isSimplified": true,
+    "traditionalForm": "募",
+    "notes": "The character '募' combines the grass radical (艸) with the phonetic component '莫'. Think of collecting grass or donations, like gathering things together.",
+    "created": "2026-02-06T11:19:04.346Z",
+    "tones": [
+      "慕",
+      "睦",
+      "穆"
+    ],
+    "examples": [],
+    "similars": [
+      "莫"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlasn1tonezre9bc7",
+    "index": 2999,
+    "symbol": "穌",
+    "isRadical": false,
+    "pinyin": "sū",
+    "meaning": "to revive; to restore; Jesus",
+    "radical": "禾 (hé) - grain, rice",
+    "category": "noun",
+    "strokeCount": 10,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character 穌 is composed of the 'grain' radical (禾) and the phonetic component  সংশ্লিষ্ট. It's primarily known for its use in the transliteration of 'Jesus' (耶穌 Yēsū). The 'grain' radical hints at sustenance or life, connecting to the idea of revival.",
+    "created": "2026-02-06T11:20:05.628Z",
+    "tones": [
+      "苏",
+      "旾"
+    ],
+    "examples": [],
+    "similars": [
+      "苏"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlasnccgplaqvvpkb",
+    "index": 2999,
+    "symbol": "旾",
+    "isRadical": false,
+    "pinyin": "chūn",
+    "meaning": "spring",
+    "radical": "日 (sun)",
+    "category": "noun",
+    "strokeCount": 9,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character combines '日' (sun) and '公' (public/fair). Imagine the sun shining brightly and fairly on everything in spring.",
+    "created": "2026-02-06T11:20:19.264Z",
+    "tones": [
+      "春",
+      "椿",
+      "膧"
+    ],
+    "examples": [],
+    "similars": [
+      "昏",
+      "公"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlasqp7ya8bcleue7",
+    "index": 3000,
+    "symbol": "稣",
+    "isRadical": false,
+    "pinyin": "sū",
+    "meaning": "to revive; to restore; to bake (bread)",
+    "radical": "䒑 (grass sprout) - signifies growth or new beginnings",
+    "category": "verb",
+    "strokeCount": 10,
+    "isSimplified": true,
+    "traditionalForm": "蘇",
+    "notes": "The character '稣' (sū) is a simplified form of '蘇'. The top part resembles grass (䒑), suggesting revival or new life, while the bottom part relates to baking or restoring.",
+    "created": "2026-02-06T11:22:55.918Z",
+    "tones": [
+      "苏",
+      "莦",
+      "洬"
+    ],
+    "examples": [],
+    "similars": [
+      "蘇"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlassbcp96fj9w9oo",
+    "index": 3000,
+    "symbol": "洬",
+    "isRadical": false,
+    "pinyin": "zhuó",
+    "meaning": "to flow; to pour; to drip",
+    "radical": "氵 (water)",
+    "category": "verb",
+    "strokeCount": 10,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The water radical (氵) on the left indicates the meaning related to water. The right part, 卓 (zhuó), provides the phonetic component and also means 'outstanding' or 'eminent', which can be a mnemonic for water flowing outstandingly.",
+    "created": "2026-02-06T11:24:11.257Z",
+    "tones": [
+      "浊",
+      "灼",
+      "捉",
+      "桌"
+    ],
+    "examples": [],
+    "similars": [
+      "浊",
+      "泳"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlassn5qic4hjonuh",
+    "index": 3001,
+    "symbol": "穑",
+    "isRadical": false,
+    "pinyin": "sè",
+    "meaning": "to harvest grain",
+    "radical": "禾 (hé) - grain, rice",
+    "category": "verb",
+    "strokeCount": 15,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts grain (禾) being harvested (se). Think of 'harvest' sounding like 'sè'.",
+    "created": "2026-02-06T11:24:26.559Z",
+    "tones": [
+      "色",
+      "涩"
+    ],
+    "examples": [],
+    "similars": [
+      "稼"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlast6q0opqnn9jxy",
+    "index": 3001,
+    "symbol": "穗",
+    "isRadical": false,
+    "pinyin": "suì",
+    "meaning": "ear of grain; tassel; classifier for grain or flowers",
+    "radical": "禾 (hé) - grain, cereal",
+    "category": "noun",
+    "strokeCount": 12,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '穗' depicts an ear of grain. The '禾' radical on the left signifies grain, and the '每' on the right visually suggests many grains or seeds, forming a mnemonic for 'ear of grain'.",
+    "created": "2026-02-06T11:24:51.912Z",
+    "tones": [
+      "岁",
+      "祟"
+    ],
+    "examples": [],
+    "similars": [
+      "每"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlastp8wouyc212vw",
+    "index": 3002,
+    "symbol": "穩",
+    "isRadical": false,
+    "pinyin": "wěn",
+    "meaning": "stable, steady, firm",
+    "radical": "石 (shí) - stone, rock",
+    "category": "adjective",
+    "strokeCount": 15,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character combines 'stone' (石) on the left, suggesting firmness and stability, with 'every' or 'many' (每) on the right. Think of many stones forming a stable foundation.",
+    "created": "2026-02-06T11:25:15.920Z",
+    "tones": [
+      "穩",
+      "吻",
+      "搵"
+    ],
+    "examples": [],
+    "similars": [
+      "每"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlasuiw7k2apwehaz",
+    "index": 3002,
+    "symbol": "搵",
+    "isRadical": false,
+    "pinyin": "wěn",
+    "meaning": "to find; to seek",
+    "radical": "手 (shǒu) - hand",
+    "category": "verb",
+    "strokeCount": 10,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '搵' visually combines '手' (hand) and '昆' (kūn - elder brother, insect). Imagine using your hand to 'find' or 'seek' something, perhaps like a brother or a bug.",
+    "created": "2026-02-06T11:25:54.343Z",
+    "tones": [
+      "稳",
+      "吻",
+      "紊"
+    ],
+    "examples": [],
+    "similars": [
+      "稳",
+      "吻"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlasw4797h6f92hb3",
+    "index": 3003,
+    "symbol": "當",
+    "isRadical": false,
+    "pinyin": "dāng",
+    "meaning": "to be, to act as, to serve as, to assume, to take on, to be responsible for, should, ought to, must, to face, to confront, when, as, just as",
+    "radical": "田 (field)",
+    "category": "verb/preposition/conjunction",
+    "strokeCount": 11,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '當' is composed of '尚' (shàng - still, yet) and '品' (pǐn - product, grade, rank, but here it's a phonetic component). The '田' radical signifies 'field', suggesting a responsibility or duty related to land or a designated area. Think of it as 'standing in the field' of responsibility.",
+    "created": "2026-02-06T11:27:08.613Z",
+    "tones": [
+      "當",
+      "當",
+      "唐",
+      "糖",
+      "湯",
+      "長",
+      "長",
+      "常"
+    ],
+    "examples": [],
+    "similars": [
+      "尚",
+      "唱"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlaswkklufhssen0m",
+    "index": 3003,
+    "symbol": "應",
+    "isRadical": false,
+    "pinyin": "yìng",
+    "meaning": "to answer, to respond, to comply, to agree, should, ought to",
+    "radical": "广 (guǎng) - shelter, wide",
+    "category": "verb",
+    "strokeCount": 17,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '應' depicts a roof (广) over a mouth (口) and a hand (又), suggesting a response or agreement being given under shelter.",
+    "created": "2026-02-06T11:27:29.829Z",
+    "tones": [
+      "應",
+      "映",
+      "硬",
+      "印"
+    ],
+    "examples": [],
+    "similars": [
+      "康",
+      "廣"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlasx3r6nfbrowqsr",
+    "index": 3004,
+    "symbol": "對",
+    "isRadical": false,
+    "pinyin": "duì",
+    "meaning": "correct, right; towards; pair; versus",
+    "radical": "寸 (cùn) - inch, short, hand",
+    "category": "adjective, verb, preposition, noun",
+    "strokeCount": 14,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '對' is composed of '又' (again, hand) and '丨' (vertical line), suggesting a hand repeatedly doing something or a hand pointing. The modern meaning relates to correctness or facing something.",
+    "created": "2026-02-06T11:27:54.690Z",
+    "tones": [
+      "对",
+      "兑",
+      "堆",
+      "怼"
+    ],
+    "examples": [],
+    "similars": [
+      "寺",
+      "封"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlasxvb0207ne10iw",
+    "index": 3004,
+    "symbol": "怼",
+    "isRadical": false,
+    "pinyin": "duì",
+    "meaning": "to retort; to reply; to oppose",
+    "radical": "心 (xīn) - heart",
+    "category": "verb",
+    "strokeCount": 8,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '怼' depicts a heart (心) with a mouth (口) above it, suggesting speaking out from the heart or a heartfelt retort.",
+    "created": "2026-02-06T11:28:30.396Z",
+    "tones": [
+      "对",
+      "兑",
+      "堆"
+    ],
+    "examples": [],
+    "similars": [
+      "对"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlasy8fprylnmws3o",
+    "index": 3005,
+    "symbol": "時",
+    "isRadical": false,
+    "pinyin": "shí",
+    "meaning": "time, hour, o'clock, season, moment",
+    "radical": "日 (rì) - sun, day",
+    "category": "noun",
+    "strokeCount": 10,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '時' combines '日' (sun) and '寺' (temple). Imagine the sun moving across the sky, marking the passage of time, perhaps as observed from a temple.",
+    "created": "2026-02-06T11:28:47.413Z",
+    "tones": [
+      "石",
+      "食",
+      "十",
+      "识",
+      "实"
+    ],
+    "examples": [],
+    "similars": [
+      "寺"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlasynioaz0olfufl",
+    "index": 3005,
+    "symbol": "湯",
+    "isRadical": false,
+    "pinyin": "tāng",
+    "meaning": "hot water, soup",
+    "radical": "氵 (water)",
+    "category": "noun",
+    "strokeCount": 12,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts water (氵) being heated by fire (火) above it, suggesting hot water or soup.",
+    "created": "2026-02-06T11:29:06.960Z",
+    "tones": [
+      "他",
+      "她",
+      "塌",
+      "胎",
+      "糖",
+      "堂",
+      "唐",
+      "躺",
+      "烫"
+    ],
+    "examples": [],
+    "similars": [
+      "淌"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlasyxdv1upg0fii9",
+    "index": 3006,
+    "symbol": "突",
+    "isRadical": false,
+    "pinyin": "tū",
+    "meaning": "to rush, to break through, to protrude, sudden",
+    "radical": "穴 (xuè) - cave, hole",
+    "category": "verb",
+    "strokeCount": 9,
+    "isSimplified": true,
+    "traditionalForm": "突",
+    "notes": "The character '突' visually represents something (like a person or an animal) suddenly emerging from a cave (穴). Imagine a creature bursting out!",
+    "created": "2026-02-06T11:29:19.747Z",
+    "tones": [
+      "突",
+      "秃",
+      "涂"
+    ],
+    "examples": [],
+    "similars": [
+      "穴"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlaszem2y4lzztb8v",
+    "index": 3006,
+    "symbol": "窃",
+    "isRadical": false,
+    "pinyin": "qiè",
+    "meaning": "to steal; to pilfer; secretly; stealthily",
+    "radical": "八 (bā) - eight; split",
+    "category": "verb",
+    "strokeCount": 10,
+    "isSimplified": true,
+    "traditionalForm": "竊",
+    "notes": "The character depicts a person (人) peeking over a fence (八), suggesting a secretive or stealthy action like stealing.",
+    "created": "2026-02-06T11:29:42.074Z",
+    "tones": [
+      "切",
+      "怯",
+      "契"
+    ],
+    "examples": [],
+    "similars": [
+      "窃"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlat0p67ji6emldsl",
+    "index": 3007,
+    "symbol": "怯",
+    "isRadical": false,
+    "pinyin": "qiè",
+    "meaning": "timid, cowardly, afraid",
+    "radical": "力 (lì) - strength, power",
+    "category": "adjective",
+    "strokeCount": 6,
+    "isSimplified": true,
+    "traditionalForm": "怯",
+    "notes": "The character combines 'invitation' (廴) and 'strength' (力). Imagine someone being invited to show strength but feeling too timid to do so.",
+    "created": "2026-02-06T11:30:42.415Z",
+    "tones": [
+      "切",
+      "契"
+    ],
+    "examples": [],
+    "similars": [
+      "力"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlat0xkk39q06rrp8",
+    "index": 3007,
+    "symbol": "懦",
+    "isRadical": false,
+    "pinyin": "nuò",
+    "meaning": "cowardly, timid, weak",
+    "radical": "革 (gé) - leather, skin, to renovate",
+    "category": "adjective",
+    "strokeCount": 15,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '懦' combines '革' (leather) and '需' (need). Imagine needing leather to make armor, but being too timid to fight, thus being cowardly.",
+    "created": "2026-02-06T11:30:53.300Z",
+    "tones": [
+      "诺",
+      "懦"
+    ],
+    "examples": [],
+    "similars": [
+      "需"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlat1f25lb3l6li66",
+    "index": 3008,
+    "symbol": "窄",
+    "isRadical": false,
+    "pinyin": "zhǎi",
+    "meaning": "narrow",
+    "radical": " ⺮ (bamboo) - signifies things made of bamboo, often related to writing or structure.",
+    "category": "adjective",
+    "strokeCount": 10,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '窄' visually combines '竹' (bamboo) on top and '则' (rule/standard) below. Imagine a narrow bamboo ruler or a strict, narrow standard.",
+    "created": "2026-02-06T11:31:15.965Z",
+    "tones": [
+      "宅",
+      "摘",
+      "斋",
+      "债"
+    ],
+    "examples": [],
+    "similars": [
+      "则"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlat1s819b4zq4ap3",
+    "index": 3008,
+    "symbol": "窍",
+    "isRadical": false,
+    "pinyin": "qiào",
+    "meaning": "hole, opening, clever, ingenious",
+    "radical": "穴 (xuè) - cave, hole",
+    "category": "noun, adjective",
+    "strokeCount": 12,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts a cave (穴) with a mouth (口) inside, suggesting an opening or a hidden place. It can also imply cleverness, as if one has found a secret way or solution.",
+    "created": "2026-02-06T11:31:33.025Z",
+    "tones": [
+      "窍",
+      "巧",
+      "俏",
+      "峭"
+    ],
+    "examples": [],
+    "similars": [
+      "穴",
+      "空"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlat240h56nxdriq0",
+    "index": 3009,
+    "symbol": "俏",
+    "isRadical": false,
+    "pinyin": "qiào",
+    "meaning": "pretty, handsome, clever, witty",
+    "radical": "人 (rén) - person",
+    "category": "adjective",
+    "strokeCount": 9,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '俏' combines '人' (person) and '少' (few, less). It suggests a person who is notably attractive or clever, standing out from the crowd.",
+    "created": "2026-02-06T11:31:48.305Z",
+    "tones": [
+      "峭",
+      "窍",
+      "雀"
+    ],
+    "examples": [],
+    "similars": [
+      "少",
+      "峭"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlat2inzts53qrwq9",
+    "index": 3009,
+    "symbol": "窖",
+    "isRadical": false,
+    "pinyin": "jiào",
+    "meaning": "cellar, pit, storehouse",
+    "radical": "穴 (xuè) - cave, hole",
+    "category": "noun",
+    "strokeCount": 13,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '窖' depicts a cave (穴) with a mouth (口) and a base (土), suggesting a dug-out space or cellar for storage.",
+    "created": "2026-02-06T11:32:07.295Z",
+    "tones": [
+      "叫",
+      "轿",
+      "校",
+      "窍"
+    ],
+    "examples": [],
+    "similars": [
+      "窍"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlau0wv1vcnc3cw6e",
+    "index": 3010,
+    "symbol": "窗",
+    "isRadical": false,
+    "pinyin": "chuāng",
+    "meaning": "window",
+    "radical": "穴 (xuè) - cave, hole, opening",
+    "category": "noun",
+    "strokeCount": 11,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts a window with a frame and a crossbar, resembling a cave opening (穴) with something inside.",
+    "created": "2026-02-06T11:58:51.997Z",
+    "tones": [
+      "窗",
+      "床",
+      "创"
+    ],
+    "examples": [],
+    "similars": [
+      "囱"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlau16i7ik7dk6vmu",
+    "index": 3010,
+    "symbol": "窜",
+    "isRadical": false,
+    "pinyin": "cuàn",
+    "meaning": "to flee; to escape; to run away; to dash; to move back and forth; to change (in text); to tamper with",
+    "radical": "穴 (xuè) - cave, hole",
+    "category": "verb",
+    "strokeCount": 11,
+    "isSimplified": true,
+    "traditionalForm": "竄",
+    "notes": "The character depicts a mouse (representing small creatures) escaping from a cave (穴). Think of a mouse 'dashing' out of its hole to escape.",
+    "created": "2026-02-06T11:59:04.495Z",
+    "tones": [
+      "窜",
+      "劝",
+      "券",
+      "撰",
+      "喘"
+    ],
+    "examples": [],
+    "similars": [
+      "窜",
+      "穴"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlau1rfe0g87cibpw",
+    "index": 3011,
+    "symbol": "窟",
+    "isRadical": false,
+    "pinyin": "kū",
+    "meaning": "cave, hole, den",
+    "radical": "穴 (xuè) - cave, hole",
+    "category": "noun",
+    "strokeCount": 13,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '窟' visually represents a cave or hole. The radical '穴' (xuè) means 'cave' or 'hole', and the component '骨' (gǔ) which sounds like 'kū' (though it means 'bone') helps with pronunciation. Imagine a cave ('穴') where bones ('骨') might be found.",
+    "created": "2026-02-06T11:59:31.610Z",
+    "tones": [
+      "哭",
+      "枯",
+      "裤"
+    ],
+    "examples": [],
+    "similars": [
+      "穴",
+      "窃"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlau2lewmxam8airk",
+    "index": 3011,
+    "symbol": "窥",
+    "isRadical": false,
+    "pinyin": "kuī",
+    "meaning": "to peep; to spy; to pry into",
+    "radical": "穴 (xuè) - cave, hole",
+    "category": "verb",
+    "strokeCount": 16,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts a person (人) peeping through a hole (穴) in a wall. Imagine someone trying to peek into a cave.",
+    "created": "2026-02-06T12:00:10.472Z",
+    "tones": [
+      "亏",
+      "盔"
+    ],
+    "examples": [],
+    "similars": [
+      "省"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlau2vxci0r6z91fq",
+    "index": 3012,
+    "symbol": "竖",
+    "isRadical": false,
+    "pinyin": "shù",
+    "meaning": "vertical; upright",
+    "radical": "立 (lì) - stand; establish",
+    "category": "adjective",
+    "strokeCount": 10,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts a person standing upright. The '立' radical emphasizes the idea of standing.",
+    "created": "2026-02-06T12:00:24.096Z",
+    "tones": [
+      "术",
+      "述",
+      "树",
+      "束",
+      "恕"
+    ],
+    "examples": [],
+    "similars": [
+      "竖"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlau3a26mlwjrweq8",
+    "index": 3012,
+    "symbol": "端",
+    "isRadical": false,
+    "pinyin": "duān",
+    "meaning": "end, beginning, origin, to lead, to initiate, to hold, to carry (in both hands)",
+    "radical": "立 (lì) - stand",
+    "category": "verb/noun",
+    "strokeCount": 12,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts a person standing at the beginning of something, signifying 'end' or 'beginning'. The top part resembles a flag or banner, suggesting leadership or initiation.",
+    "created": "2026-02-06T12:00:42.414Z",
+    "tones": [
+      "端",
+      "端"
+    ],
+    "examples": [],
+    "similars": [
+      "立",
+      "童"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlau4efslvyglt54e",
+    "index": 3013,
+    "symbol": "競",
+    "isRadical": false,
+    "pinyin": "jìng",
+    "meaning": "to compete, to contend, to strive, to rush",
+    "radical": "立 (lì) - to stand",
+    "category": "verb",
+    "strokeCount": 15,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts people (人) standing (立) and competing, emphasizing the effort and struggle involved in a contest.",
+    "created": "2026-02-06T12:01:34.744Z",
+    "tones": [
+      "竟",
+      "鏡",
+      "敬",
+      "境",
+      "勁"
+    ],
+    "examples": [],
+    "similars": [
+      "竟",
+      "景"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlau4kwbc4jhxuro3",
+    "index": 3013,
+    "symbol": "竽",
+    "isRadical": false,
+    "pinyin": "yú",
+    "meaning": "ancient musical instrument, a type of reed pipe",
+    "radical": "竹 (zhú) - bamboo",
+    "category": "noun",
+    "strokeCount": 7,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts bamboo (竹) on top, signifying its use in making musical instruments, and a mouth (口) below, representing the sound produced.",
+    "created": "2026-02-06T12:01:43.115Z",
+    "tones": [
+      "余",
+      "愉",
+      "渔",
+      "愚"
+    ],
+    "examples": [],
+    "similars": [
+      "乎",
+      "无"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlau4sbizcbp8rh87",
+    "index": 3014,
+    "symbol": "竿",
+    "isRadical": false,
+    "pinyin": "gān",
+    "meaning": "pole, rod, stick",
+    "radical": "竹 (bamboo)",
+    "category": "noun",
+    "strokeCount": 7,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts bamboo (竹) used to make a pole or rod.",
+    "created": "2026-02-06T12:01:52.734Z",
+    "tones": [
+      "干",
+      "肝",
+      "甘",
+      "赶",
+      "感"
+    ],
+    "examples": [],
+    "similars": [
+      "箱"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlau54vl6h6qyp5it",
+    "index": 3014,
+    "symbol": "笋",
+    "isRadical": false,
+    "pinyin": "sǔn",
+    "meaning": "bamboo shoot",
+    "radical": "⺮ (bamboo)",
+    "category": "noun",
+    "strokeCount": 12,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character looks like bamboo (⺮) growing out of the ground, representing a young bamboo shoot.",
+    "created": "2026-02-06T12:02:09.009Z",
+    "tones": [
+      "算",
+      "散",
+      "送"
+    ],
+    "examples": [],
+    "similars": [
+      "笛",
+      "答"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlau5clo1etyk0d5j",
+    "index": 3015,
+    "symbol": "笙",
+    "isRadical": false,
+    "pinyin": "shēng",
+    "meaning": "mouth organ (musical instrument)",
+    "radical": "竹 (zhú) - bamboo",
+    "category": "noun",
+    "strokeCount": 11,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts bamboo (竹) on top, signifying its use in making musical instruments, and a mouth (口) below, representing how it's played. Think of a bamboo pipe played with the mouth.",
+    "created": "2026-02-06T12:02:19.020Z",
+    "tones": [
+      "声",
+      "生",
+      "升",
+      "甥"
+    ],
+    "examples": [],
+    "similars": [
+      "童",
+      "笑"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlau5ki215fs4r702",
+    "index": 3015,
+    "symbol": "笛",
+    "isRadical": false,
+    "pinyin": "dí",
+    "meaning": "flute",
+    "radical": "竹 (bamboo)",
+    "category": "noun",
+    "strokeCount": 13,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '笛' is composed of the 'bamboo' radical (竹) on top, signifying that flutes were traditionally made of bamboo. The bottom part (啇) contributes to the sound.",
+    "created": "2026-02-06T12:02:29.258Z",
+    "tones": [
+      "敌",
+      "迪",
+      "低",
+      "滴"
+    ],
+    "examples": [],
+    "similars": [
+      "第"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlau5skbpxyl7luoh",
+    "index": 3016,
+    "symbol": "符",
+    "isRadical": false,
+    "pinyin": "fú",
+    "meaning": "tally; symbol; charm; to contain; to hold; to agree",
+    "radical": "竹 (bamboo)",
+    "category": "noun, verb",
+    "strokeCount": 7,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '符' is composed of the 'bamboo' radical (竹) on top and '付' (to give, to pay) on the bottom. Historically, bamboo tallies were used as official documents or tokens of authority. Think of a split bamboo stick used for verification.",
+    "created": "2026-02-06T12:02:39.707Z",
+    "tones": [
+      "服",
+      "幅",
+      "福",
+      "扶",
+      "俘"
+    ],
+    "examples": [],
+    "similars": [
+      "付"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlau771rrpz91khzl",
+    "index": 3016,
+    "symbol": "凭",
+    "isRadical": false,
+    "pinyin": "píng",
+    "meaning": "to rely on, to lean on, to be based on, to avail oneself of, no matter (how, etc.)",
+    "radical": "二 (èr) - two, double",
+    "category": "verb, preposition",
+    "strokeCount": 8,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '凭' depicts a person (the top part resembling a person standing) leaning against something (the bottom part). Think of 'leaning' on someone or something for support.",
+    "created": "2026-02-06T12:03:45.135Z",
+    "tones": [
+      "平",
+      "瓶",
+      "评",
+      "坪"
+    ],
+    "examples": [],
+    "similars": [
+      "仿",
+      "假"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlau7dz62zv52syjz",
+    "index": 3017,
+    "symbol": "第",
+    "isRadical": false,
+    "pinyin": "dì",
+    "meaning": "prefix for ordinal numbers, number in a series",
+    "radical": "竹 (bamboo)",
+    "category": "prefix",
+    "strokeCount": 11,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The bamboo radical (竹) at the top signifies its original use in writing. The rest of the character (帝) is phonetic, representing the sound 'di'. Think of it as numbering bamboo slips.",
+    "created": "2026-02-06T12:03:54.114Z",
+    "tones": [
+      "帝",
+      "缔",
+      "递"
+    ],
+    "examples": [],
+    "similars": [
+      "帝"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlau7lxeu89irgls6",
+    "index": 3017,
+    "symbol": "筏",
+    "isRadical": false,
+    "pinyin": "fá",
+    "meaning": "raft",
+    "radical": "竹 (bamboo)",
+    "category": "noun",
+    "strokeCount": 12,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '筏' depicts bamboo (竹) used to construct a raft. Imagine bamboo poles tied together to float on water.",
+    "created": "2026-02-06T12:04:04.418Z",
+    "tones": [
+      "发",
+      "法",
+      "乏"
+    ],
+    "examples": [],
+    "similars": [
+      "适",
+      "答"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlau7tq4y8jtrmwn0",
+    "index": 3018,
+    "symbol": "筐",
+    "isRadical": false,
+    "pinyin": "kuāng",
+    "meaning": "basket; hamper; winnowing basket",
+    "radical": "竹 (bamboo)",
+    "category": "noun",
+    "strokeCount": 11,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '筐' is composed of the 'bamboo' radical (竹) on top, signifying its use in making baskets, and '王' (king) at the bottom, which might serve as a phonetic component or simply to complete the character. Imagine a king using a special bamboo basket.",
+    "created": "2026-02-06T12:04:14.524Z",
+    "tones": [
+      "匡",
+      "况"
+    ],
+    "examples": [],
+    "similars": [
+      "筺"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlau812cpjx73gyaq",
+    "index": 3018,
+    "symbol": "匡",
+    "isRadical": false,
+    "pinyin": "kuāng",
+    "meaning": "to correct, to rectify, to assist, to help, to save, to rescue, to protect, to enclose, to surround",
+    "radical": "匚 (fāng) - box, chest, case",
+    "category": "verb",
+    "strokeCount": 6,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '匡' visually resembles a box (匚) containing something, suggesting the idea of enclosing or protecting. It can also imply 'correcting' something that is out of place within the box.",
+    "created": "2026-02-06T12:04:24.036Z",
+    "tones": [
+      "筐",
+      "胱"
+    ],
+    "examples": [],
+    "similars": [
+      "匚",
+      "匠"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlau87zysq9684asw",
+    "index": 3019,
+    "symbol": "筑",
+    "isRadical": false,
+    "pinyin": "zhù",
+    "meaning": "to build; to construct",
+    "radical": "竹 (bamboo)",
+    "category": "verb",
+    "strokeCount": 12,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts bamboo (竹) on top of a wall (乍), symbolizing the construction of a building using bamboo.",
+    "created": "2026-02-06T12:04:33.022Z",
+    "tones": [
+      "住",
+      "注",
+      "祝",
+      "助"
+    ],
+    "examples": [],
+    "similars": [
+      "乍"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlau8fsimty3ib8qu",
+    "index": 3019,
+    "symbol": "筒",
+    "isRadical": false,
+    "pinyin": "tǒng",
+    "meaning": "tube, pipe, cylinder, can, roll (of paper, etc.)",
+    "radical": "竹 (bamboo)",
+    "category": "noun",
+    "strokeCount": 12,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The bamboo radical (竹) on top signifies that this object is traditionally made of bamboo. The '同' (tóng) part sounds like 'tong' and means 'same', perhaps suggesting uniformity or a consistent shape like a tube.",
+    "created": "2026-02-06T12:04:43.122Z",
+    "tones": [
+      "同",
+      "童",
+      "铜",
+      "桐"
+    ],
+    "examples": [],
+    "similars": [
+      "同",
+      "童"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlau8mfdsi2i1gxyy",
+    "index": 3020,
+    "symbol": "策",
+    "isRadical": false,
+    "pinyin": "cè",
+    "meaning": "plan, scheme, policy, strategy, to plan, to scheme",
+    "radical": "竹 (bamboo)",
+    "category": "noun, verb",
+    "strokeCount": 10,
+    "isSimplified": true,
+    "traditionalForm": "策",
+    "notes": "The bamboo radical (竹) suggests that this character originally related to bamboo slips used for writing or recording plans. The right side (朿) contributes to the sound and also depicts a 'thorn' or 'point', perhaps implying a sharp or focused strategy.",
+    "created": "2026-02-06T12:04:51.721Z",
+    "tones": [
+      "测",
+      "侧",
+      "厕"
+    ],
+    "examples": [],
+    "similars": [
+      "束",
+      "朿"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlau8ss07vf6bv56m",
+    "index": 3020,
+    "symbol": "朿",
+    "isRadical": false,
+    "pinyin": "cì",
+    "meaning": "thorn, prick, sting",
+    "radical": "木 (mù) - tree, wood",
+    "category": "noun",
+    "strokeCount": 7,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts a tree with thorns, visually representing the meaning of 'thorn' or 'prick'.",
+    "created": "2026-02-06T12:04:59.952Z",
+    "tones": [
+      "次",
+      "赐",
+      "伺"
+    ],
+    "examples": [],
+    "similars": [
+      "束"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlau93r3qpksikbww",
+    "index": 3021,
+    "symbol": "伺",
+    "isRadical": false,
+    "pinyin": "cì",
+    "meaning": "to wait upon, to serve, to look towards, to face",
+    "radical": "人 (rén) - person",
+    "category": "verb",
+    "strokeCount": 7,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts a person (人) standing and looking (二), suggesting the act of waiting or observing.",
+    "created": "2026-02-06T12:05:14.175Z",
+    "tones": [
+      "次",
+      "赐",
+      "刺",
+      "厕"
+    ],
+    "examples": [],
+    "similars": [
+      "借"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlau9cwq97xgy6qpn",
+    "index": 3021,
+    "symbol": "筷",
+    "isRadical": false,
+    "pinyin": "kuài",
+    "meaning": "chopsticks",
+    "radical": "竹 (bamboo)",
+    "category": "noun",
+    "strokeCount": 11,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '筷' is composed of '竹' (bamboo) on top, representing the material chopsticks are often made from, and '失' (lose) on the bottom. A common mnemonic is that chopsticks help you 'not lose' your food!",
+    "created": "2026-02-06T12:05:26.042Z",
+    "tones": [
+      "快",
+      "块",
+      "溃"
+    ],
+    "examples": [],
+    "similars": [
+      "失"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlau9kcx8gefi9diz",
+    "index": 3022,
+    "symbol": "筺",
+    "isRadical": false,
+    "pinyin": "kuāng",
+    "meaning": "frame, box, case, shell, casing, skeleton",
+    "radical": "竹 (bamboo)",
+    "category": "noun",
+    "strokeCount": 11,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The bamboo radical (竹) at the top suggests the character's origin in something made of bamboo, like a basket or frame. The '匡' part contributes to the sound and meaning of enclosure or bounding.",
+    "created": "2026-02-06T12:05:35.697Z",
+    "tones": [
+      "筐",
+      "匡",
+      "壙"
+    ],
+    "examples": [],
+    "similars": [
+      "匡"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlau9qegtrjlx3nef",
+    "index": 3022,
+    "symbol": "壙",
+    "isRadical": false,
+    "pinyin": "guǎng",
+    "meaning": "grave, tomb",
+    "radical": "土 (earth)",
+    "category": "noun",
+    "strokeCount": 13,
+    "isSimplified": true,
+    "traditionalForm": "壙",
+    "notes": "The character '壙' is composed of '土' (earth) and '广' (wide). It depicts an open space of earth, often associated with a grave or tomb.",
+    "created": "2026-02-06T12:05:43.528Z",
+    "tones": [
+      "广",
+      "逛"
+    ],
+    "examples": [],
+    "similars": [
+      "广",
+      "厂"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlaua5gcj1a6vxf68",
+    "index": 3023,
+    "symbol": "筹",
+    "isRadical": false,
+    "pinyin": "chóu",
+    "meaning": "to plan, to devise, to count, funds, expenses",
+    "radical": "竹 (bamboo)",
+    "category": "verb, noun",
+    "strokeCount": 14,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The 'bamboo' radical (竹) suggests that this character originally related to bamboo slips used for counting or recording. The right side (卮) contributes to the sound and meaning of planning or funds.",
+    "created": "2026-02-06T12:06:03.036Z",
+    "tones": [
+      "酬",
+      "儔",
+      "仇",
+      "愁",
+      "畴"
+    ],
+    "examples": [],
+    "similars": [
+      "寿",
+      "卮"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlauadanqstm7nnzp",
+    "index": 3023,
+    "symbol": "卮",
+    "isRadical": false,
+    "pinyin": "zhī",
+    "meaning": "ancient wine vessel; cup; measure word for wine",
+    "radical": "卩 (seal)",
+    "category": "noun",
+    "strokeCount": 7,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character resembles a cup or vessel, with the 'seal' radical suggesting its use in formal or official contexts, perhaps for ceremonial wine.",
+    "created": "2026-02-06T12:06:13.199Z",
+    "tones": [
+      "知",
+      "支",
+      "直",
+      "植",
+      "值"
+    ],
+    "examples": [],
+    "similars": [
+      "卩",
+      "卵"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlauam0xf3xzlqrng",
+    "index": 3024,
+    "symbol": "签",
+    "isRadical": false,
+    "pinyin": "qiān",
+    "meaning": "sign, sign up, autograph, ticket, list, to draw (lots)",
+    "radical": "⺮ (bamboo), meaning 'bamboo' or 'writing'",
+    "category": "verb, noun",
+    "strokeCount": 11,
+    "isSimplified": true,
+    "traditionalForm": "簽",
+    "notes": "The character '签' combines the 'bamboo' radical (⺮) with the phonetic component '兼' (jiān). Imagine signing your name on a bamboo slip or a list.",
+    "created": "2026-02-06T12:06:24.513Z",
+    "tones": [
+      "千",
+      "迁",
+      "浅",
+      "钱",
+      "潜"
+    ],
+    "examples": [],
+    "similars": [
+      "兼"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlauas3ul7jcqmyhm",
+    "index": 3024,
+    "symbol": "简",
+    "isRadical": false,
+    "pinyin": "jiǎn",
+    "meaning": "simple, brief, to simplify",
+    "radical": "竹 (bamboo)",
+    "category": "adjective, verb",
+    "strokeCount": 12,
+    "isSimplified": true,
+    "traditionalForm": "簡",
+    "notes": "The bamboo radical (竹) suggests that this character originally related to bamboo slips used for writing. The combination implies simplicity, perhaps due to the ease of writing on bamboo or the brevity of messages written on them.",
+    "created": "2026-02-06T12:06:32.394Z",
+    "tones": [
+      "检",
+      "捡",
+      "剪"
+    ],
+    "examples": [],
+    "similars": [
+      "间"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlauay90kdb2vq72m",
+    "index": 3025,
+    "symbol": "箋",
+    "isRadical": false,
+    "pinyin": "jiān",
+    "meaning": "a note, a letter, a message, a slip of paper",
+    "radical": "竹 (bamboo)",
+    "category": "noun",
+    "strokeCount": 15,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The bamboo radical (竹) suggests that this character originally related to writing on bamboo slips. The right side (柬) contributes to the sound and meaning, often related to selecting or choosing, implying a carefully written message.",
+    "created": "2026-02-06T12:06:40.356Z",
+    "tones": [
+      "監",
+      "肩",
+      "奸",
+      "尖",
+      "艱",
+      "兼",
+      "殲"
+    ],
+    "examples": [],
+    "similars": [
+      "柬"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlaub57q6vt8dkw69",
+    "index": 3025,
+    "symbol": "箏",
+    "isRadical": false,
+    "pinyin": "zhēng",
+    "meaning": "zither, a Chinese stringed instrument",
+    "radical": "⺮ (bamboo grass radical) - often relates to items made of bamboo or wood",
+    "category": "noun",
+    "strokeCount": 13,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character visually resembles a musical instrument with strings. The bamboo radical at the top suggests it's made of natural materials.",
+    "created": "2026-02-06T12:06:49.382Z",
+    "tones": [
+      "蒸",
+      "挣",
+      "征",
+      "狰"
+    ],
+    "examples": [],
+    "similars": [
+      "滕"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlaubfsiqjmygr9nh",
+    "index": 3026,
+    "symbol": "筝",
+    "isRadical": false,
+    "pinyin": "zhēng",
+    "meaning": "zither (a stringed instrument)",
+    "radical": "⺮ (bamboo grass radical) - signifies things made of bamboo",
+    "category": "noun",
+    "strokeCount": 10,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character visually resembles bamboo (⺮) on top and a musical instrument (筝) below, hinting at its use for stringed instruments made from bamboo.",
+    "created": "2026-02-06T12:07:03.090Z",
+    "tones": [
+      "蒸",
+      "挣",
+      "征",
+      "睁"
+    ],
+    "examples": [],
+    "similars": [
+      "筹"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlaubljnl6g4x4kfc",
+    "index": 3026,
+    "symbol": "算",
+    "isRadical": false,
+    "pinyin": "suàn",
+    "meaning": "to calculate, to count, to compute, to figure",
+    "radical": "竹 (bamboo)",
+    "category": "verb",
+    "strokeCount": 12,
+    "isSimplified": true,
+    "traditionalForm": "膆",
+    "notes": "The character '算' combines the bamboo radical (竹) with the phonetic component '目' (eye) and '廾' (two hands). Imagine counting bamboo slips using your hands and eyes.",
+    "created": "2026-02-06T12:07:10.547Z",
+    "tones": [
+      "算",
+      "蒜",
+      "窜"
+    ],
+    "examples": [],
+    "similars": [
+      "算",
+      "窜"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlaucy3fdn3n5hm4f",
+    "index": 3027,
+    "symbol": "管",
+    "isRadical": false,
+    "pinyin": "guǎn",
+    "meaning": "to manage, to control, to be in charge of; pipe, tube",
+    "radical": "竹 (zhú) - bamboo",
+    "category": "verb, noun",
+    "strokeCount": 14,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '管' is composed of the 'bamboo' radical (竹) on top and '官' (official) on the bottom. Imagine an official using a bamboo tube to manage or control something.",
+    "created": "2026-02-06T12:08:13.467Z",
+    "tones": [
+      "馆",
+      "灌",
+      "惯"
+    ],
+    "examples": [],
+    "similars": [
+      "官"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlaud46x4y43uyv8k",
+    "index": 3027,
+    "symbol": "箩",
+    "isRadical": false,
+    "pinyin": "luó",
+    "meaning": "basket; to select, to choose",
+    "radical": "竹 (bamboo)",
+    "category": "noun, verb",
+    "strokeCount": 12,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The 'bamboo' radical (竹) at the top signifies that this character is related to bamboo. The 'luo' phonetic component suggests the sound. Imagine a bamboo basket used for selecting things.",
+    "created": "2026-02-06T12:08:21.369Z",
+    "tones": [
+      "罗",
+      "螺"
+    ],
+    "examples": [],
+    "similars": [
+      "罗"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlauda78yuls2w2eu",
+    "index": 3028,
+    "symbol": "箫",
+    "isRadical": false,
+    "pinyin": "xiāo",
+    "meaning": "vertical flute; end-blown flute",
+    "radical": "竹 (bamboo)",
+    "category": "noun",
+    "strokeCount": 13,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The bamboo radical (竹) at the top signifies that this instrument is made of bamboo. The rest of the character represents the sound or the act of playing.",
+    "created": "2026-02-06T12:08:29.156Z",
+    "tones": [
+      "消",
+      "宵",
+      "硝"
+    ],
+    "examples": [],
+    "similars": [
+      "舞",
+      "室"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlaudfv8qurklc65r",
+    "index": 3028,
+    "symbol": "硝",
+    "isRadical": false,
+    "pinyin": "xiāo",
+    "meaning": "saltpeter; nitre; gunpowder",
+    "radical": "石 (shí) - stone, rock",
+    "category": "noun",
+    "strokeCount": 11,
+    "isSimplified": true,
+    "traditionalForm": "硝",
+    "notes": "The character '硝' is composed of the 'stone' radical (石) and the phonetic component '肖' (xiāo). It relates to minerals and salts, like saltpeter, which are often found in rocky or earthy deposits.",
+    "created": "2026-02-06T12:08:36.500Z",
+    "tones": [
+      "消",
+      "宵",
+      "销"
+    ],
+    "examples": [],
+    "similars": [
+      "消",
+      "宵",
+      "销"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlaudlizbvlr4z0r6",
+    "index": 3029,
+    "symbol": "篝",
+    "isRadical": false,
+    "pinyin": "gōu",
+    "meaning": "bonfire; campfire",
+    "radical": "竹 (bamboo)",
+    "category": "noun",
+    "strokeCount": 10,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The bamboo radical (竹) at the top suggests the material used for a fire, like kindling. The rest of the character represents the fire itself.",
+    "created": "2026-02-06T12:08:43.835Z",
+    "tones": [
+      "钩",
+      "勾",
+      "佝"
+    ],
+    "examples": [],
+    "similars": [
+      "笼"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlaudzjibv70niiah",
+    "index": 3029,
+    "symbol": "篮",
+    "isRadical": false,
+    "pinyin": "lán",
+    "meaning": "basket",
+    "radical": "竹 (bamboo)",
+    "category": "noun",
+    "strokeCount": 15,
+    "isSimplified": true,
+    "traditionalForm": "籃",
+    "notes": "The 'bamboo' radical (竹) on top hints that baskets are often made of bamboo. The 'land' radical (皿) below might be a phonetic component or suggest a container placed on the ground.",
+    "created": "2026-02-06T12:09:01.998Z",
+    "tones": [
+      "蓝",
+      "栏",
+      "兰"
+    ],
+    "examples": [],
+    "similars": [
+      "监"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlaue5cwxstkl0zfy",
+    "index": 3030,
+    "symbol": "篷",
+    "isRadical": false,
+    "pinyin": "péng",
+    "meaning": "tent; canvas; sail",
+    "radical": "竹 (bamboo)",
+    "category": "noun",
+    "strokeCount": 13,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '篷' is composed of the 'bamboo' radical (竹) on top, signifying its use in making tents or sails, and the phonetic component '逢' (féng), which sounds similar to 'péng'. Think of bamboo poles forming the structure of a tent.",
+    "created": "2026-02-06T12:09:09.536Z",
+    "tones": [
+      "朋",
+      "鹏",
+      "捧",
+      "缝"
+    ],
+    "examples": [],
+    "similars": [
+      "逢"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlaued3yogqddpcc3",
+    "index": 3030,
+    "symbol": "粗",
+    "isRadical": false,
+    "pinyin": "cū",
+    "meaning": "coarse, rough, crude, thick",
+    "radical": "米 (mǐ) - rice",
+    "category": "adjective",
+    "strokeCount": 11,
+    "isSimplified": true,
+    "traditionalForm": "粗",
+    "notes": "The character '粗' is composed of '米' (rice) and '且' (a phonetic component). Imagine rice grains that are not finely milled, hence they are coarse or rough.",
+    "created": "2026-02-06T12:09:19.582Z",
+    "tones": [
+      "粗",
+      "觗",
+      "毻"
+    ],
+    "examples": [],
+    "similars": [
+      "且"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlauejh9ixbsjkamp",
+    "index": 3031,
+    "symbol": "毻",
+    "isRadical": false,
+    "pinyin": "shān",
+    "meaning": "to ascend; to climb; to go up",
+    "radical": "山 (shān) - mountain",
+    "category": "verb",
+    "strokeCount": 10,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts a mountain (山) with a path leading upwards, symbolizing ascent or climbing.",
+    "created": "2026-02-06T12:09:27.837Z",
+    "tones": [
+      "山",
+      "删",
+      "煽",
+      "衫",
+      "闪"
+    ],
+    "examples": [],
+    "similars": [
+      "出",
+      "岳"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlauep72i3nuu3tzb",
+    "index": 3031,
+    "symbol": "篱",
+    "isRadical": false,
+    "pinyin": "lí",
+    "meaning": "fence; hedge",
+    "radical": "竹 (zhú) - bamboo",
+    "category": "noun",
+    "strokeCount": 15,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '篱' is composed of the 'bamboo' radical (竹) on top and '里' (lǐ - inside, village) on the bottom. Imagine a fence made of bamboo surrounding a village.",
+    "created": "2026-02-06T12:09:35.246Z",
+    "tones": [
+      "离",
+      "梨",
+      "鹂"
+    ],
+    "examples": [],
+    "similars": [
+      "里"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlauev0r2ksat5424",
+    "index": 3032,
+    "symbol": "笆",
+    "isRadical": false,
+    "pinyin": "bā",
+    "meaning": "bamboo fence; hurdle",
+    "radical": "竹 (zhú) - bamboo",
+    "category": "noun",
+    "strokeCount": 7,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '笆' is composed of the 'bamboo' radical (竹) on top and '八' (bā) meaning 'eight' at the bottom. Imagine eight pieces of bamboo tied together to form a fence.",
+    "created": "2026-02-06T12:09:42.795Z",
+    "tones": [
+      "八",
+      "吧",
+      "疤"
+    ],
+    "examples": [],
+    "similars": [
+      "具",
+      "共"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlauf13ecdf98clgi",
+    "index": 3032,
+    "symbol": "簡",
+    "isRadical": false,
+    "pinyin": "jiǎn",
+    "meaning": "simple, brief, to simplify, letter, note",
+    "radical": "竹 (bamboo)",
+    "category": "adjective, verb, noun",
+    "strokeCount": 13,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The bamboo radical (竹) at the top suggests that ancient 'simple' messages or documents were written on bamboo slips. The remaining part (间) contributes to the meaning of 'between' or 'space', implying brevity.",
+    "created": "2026-02-06T12:09:50.666Z",
+    "tones": [
+      "檢",
+      "減",
+      "剪",
+      "漸",
+      "件"
+    ],
+    "examples": [],
+    "similars": [
+      "間"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlaufa7qdonqkwxd7",
+    "index": 3033,
+    "symbol": "單",
+    "isRadical": false,
+    "pinyin": "dān",
+    "meaning": "single, alone, simple, unit",
+    "radical": "十 (ten)",
+    "category": "adjective, noun",
+    "strokeCount": 12,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '單' depicts a roof (一) over a 'ten' (十) and a 'mouth' (口), suggesting a simple dwelling or a single unit. It often implies singularity or simplicity.",
+    "created": "2026-02-06T12:10:02.486Z",
+    "tones": [
+      "担",
+      "耽",
+      "丹",
+      "禅",
+      "禅"
+    ],
+    "examples": [],
+    "similars": [
+      "南"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlauffqf8kmwqdrjn",
+    "index": 3033,
+    "symbol": "獨",
+    "isRadical": false,
+    "pinyin": "dú",
+    "meaning": "alone, single, solitary; unique, outstanding",
+    "radical": "犬 (dog)",
+    "category": "adjective, adverb",
+    "strokeCount": 14,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '獨' depicts a dog (犬) standing alone (一) on a hilltop (山). This imagery helps remember its meaning of 'alone' or 'solitary'.",
+    "created": "2026-02-06T12:10:09.639Z",
+    "tones": [
+      "讀",
+      "毒",
+      "瀆"
+    ],
+    "examples": [],
+    "similars": [
+      "蜀"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlaufmi3k1i6rb203",
+    "index": 3034,
+    "symbol": "瀆",
+    "isRadical": false,
+    "pinyin": "dú",
+    "meaning": "ditch; channel; to clear away; to obstruct",
+    "radical": "水 (shuǐ) - water",
+    "category": "noun, verb",
+    "strokeCount": 13,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '瀆' depicts water (水) flowing into a ditch or channel. It can refer to a ditch itself or the action of clearing something away, but also carries a negative connotation of obstruction or impurity.",
+    "created": "2026-02-06T12:10:18.411Z",
+    "tones": [
+      "獨",
+      "讀",
+      "毒",
+      "肚",
+      "渡",
+      "杜"
+    ],
+    "examples": [],
+    "similars": [
+      "漉"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlaufs81u91so37cw",
+    "index": 3034,
+    "symbol": "溝",
+    "isRadical": false,
+    "pinyin": "gōu",
+    "meaning": "ditch, groove, channel, drain",
+    "radical": "水 (shuǐ) - water",
+    "category": "noun",
+    "strokeCount": 11,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '溝' depicts water (氵) flowing through a channel or ditch (冓). Imagine water carving out a path.",
+    "created": "2026-02-06T12:10:25.825Z",
+    "tones": [
+      "勾",
+      "佝",
+      "佝"
+    ],
+    "examples": [],
+    "similars": [
+      "冓"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlaufykols0i6wv2p",
+    "index": 3035,
+    "symbol": "漉",
+    "isRadical": false,
+    "pinyin": "lù",
+    "meaning": "wet; damp; to filter; to strain",
+    "radical": "氵 (water radical) - signifies a connection to water or liquids.",
+    "category": "verb",
+    "strokeCount": 14,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '漉' combines the water radical '氵' with the phonetic component '漉'. Imagine water (氵) being strained or filtered (漉) through something, making it wet.",
+    "created": "2026-02-06T12:10:34.056Z",
+    "tones": [
+      "路",
+      "陆",
+      "录",
+      "露",
+      "禄"
+    ],
+    "examples": [],
+    "similars": [
+      "漉"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlaug4niuxq3ykch3",
+    "index": 3035,
+    "symbol": "簧",
+    "isRadical": false,
+    "pinyin": "huáng",
+    "meaning": "reed; spring; pipe of a musical instrument",
+    "radical": "竹 (zhú) - bamboo",
+    "category": "noun",
+    "strokeCount": 13,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The bamboo radical (竹) at the top signifies its use in making musical instruments or parts like reeds and springs. The phonetic component (皇) suggests the sound.",
+    "created": "2026-02-06T12:10:41.934Z",
+    "tones": [
+      "皇",
+      "惶",
+      "煌",
+      "惶惶"
+    ],
+    "examples": [],
+    "similars": [
+      "常",
+      "堂"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlaugcoyi881b5pcw",
+    "index": 3036,
+    "symbol": "籍",
+    "isRadical": false,
+    "pinyin": "jí",
+    "meaning": "register; record; book; surname",
+    "radical": "艸 (grass)",
+    "category": "noun",
+    "strokeCount": 13,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '籍' depicts grass growing, symbolizing ancient records kept on bamboo slips, which were often made from grass. Think of it as a 'grass-roots' record.",
+    "created": "2026-02-06T12:10:52.354Z",
+    "tones": [
+      "集",
+      "极",
+      "急",
+      "及",
+      "汲",
+      "嫉",
+      "籍"
+    ],
+    "examples": [],
+    "similars": [
+      "碧",
+      "福"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlaugi9gvr6c00xkv",
+    "index": 3036,
+    "symbol": "粑",
+    "isRadical": false,
+    "pinyin": "bā",
+    "meaning": "steamed bun; cake; pastry",
+    "radical": "米 (mǐ) - rice",
+    "category": "noun",
+    "strokeCount": 10,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '粑' depicts rice (米) being used to make a type of steamed cake or bun. Think of 'rice cakes' when you see this character.",
+    "created": "2026-02-06T12:10:59.572Z",
+    "tones": [
+      "八",
+      "吧",
+      "疤"
+    ],
+    "examples": [],
+    "similars": [
+      "巴"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlaugpbrrnkbx00id",
+    "index": 3037,
+    "symbol": "粥",
+    "isRadical": false,
+    "pinyin": "zhōu",
+    "meaning": "congee, porridge",
+    "radical": "米 (mǐ) - rice",
+    "category": "noun",
+    "strokeCount": 10,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '粥' depicts a bowl of rice (米) being cooked over a fire (represented by the strokes above). It signifies a simple, nourishing rice porridge.",
+    "created": "2026-02-06T12:11:08.727Z",
+    "tones": [
+      "州",
+      "周",
+      "轴",
+      "肘"
+    ],
+    "examples": [],
+    "similars": [
+      "锈"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlaugxpucw636h6z4",
+    "index": 3037,
+    "symbol": "粪",
+    "isRadical": false,
+    "pinyin": "fèn",
+    "meaning": "dung, manure, excrement",
+    "radical": "禾 (hé) - grain, rice plant",
+    "category": "noun",
+    "strokeCount": 10,
+    "isSimplified": true,
+    "traditionalForm": "糞",
+    "notes": "The character depicts grain (禾) being used as fertilizer, highlighting its connection to agriculture and organic matter. It's a simplified character.",
+    "created": "2026-02-06T12:11:19.602Z",
+    "tones": [
+      "份",
+      "奋",
+      "愤"
+    ],
+    "examples": [],
+    "similars": [
+      "禾"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlauh2p1h6e8t6xho",
+    "index": 3038,
+    "symbol": "粮",
+    "isRadical": false,
+    "pinyin": "liáng",
+    "meaning": "grain; cereals; food",
+    "radical": "米 (mǐ) - rice",
+    "category": "noun",
+    "strokeCount": 12,
+    "isSimplified": true,
+    "traditionalForm": "糧",
+    "notes": "The character '粮' is composed of the 'rice' radical (米) and the phonetic component '廩' (lǐn). It signifies food derived from grain.",
+    "created": "2026-02-06T12:11:26.053Z",
+    "tones": [
+      "梁",
+      "量",
+      "俩"
+    ],
+    "examples": [],
+    "similars": [
+      "梁"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlauh98r8rpl23n12",
+    "index": 3038,
+    "symbol": "粹",
+    "isRadical": false,
+    "pinyin": "cuì",
+    "meaning": "pure, unadulterated, essence",
+    "radical": "米 (mǐ) - rice",
+    "category": "adjective",
+    "strokeCount": 11,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '粹' is composed of '米' (rice) and '卒' (soldier/complete). Imagine pure, unadulterated rice, like the finest grains, representing the essence of something. The '卒' part can also hint at completion or finality, suggesting the ultimate or purest form.",
+    "created": "2026-02-06T12:11:34.539Z",
+    "tones": [
+      "翠",
+      "璀"
+    ],
+    "examples": [],
+    "similars": [
+      "卒"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlauhfw3xn9m3rook",
+    "index": 3039,
+    "symbol": "璀",
+    "isRadical": false,
+    "pinyin": "cuǐ",
+    "meaning": "brilliant; bright; sparkling; lustrous",
+    "radical": "石 (shí) - stone",
+    "category": "adjective",
+    "strokeCount": 14,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '璀' combines '石' (stone) and '最' (most). Imagine the most brilliant, sparkling stone, like a gem.",
+    "created": "2026-02-06T12:11:43.155Z",
+    "tones": [
+      "最",
+      "醉",
+      "璀",
+      "璀璨"
+    ],
+    "examples": [],
+    "similars": [
+      "最"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlauhkrf9eqlwjuxd",
+    "index": 3039,
+    "symbol": "璨",
+    "isRadical": false,
+    "pinyin": "càn",
+    "meaning": "brilliant; bright; glittering",
+    "radical": "玉 (yù) - jade",
+    "category": "adjective",
+    "strokeCount": 14,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '璨' is composed of '王' (king, often simplified to '玉' in radicals) and '粲' (phonetic component). It evokes the image of a kingly jade, suggesting brilliance and preciousness.",
+    "created": "2026-02-06T12:11:49.467Z",
+    "tones": [
+      "灿",
+      "餐",
+      "参",
+      "惭",
+      "惨"
+    ],
+    "examples": [],
+    "similars": [
+      "灿"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlauhqkjxxa0xqgoz",
+    "index": 3040,
+    "symbol": "粼",
+    "isRadical": false,
+    "pinyin": "lín",
+    "meaning": "sparkling (of water); ripples",
+    "radical": "氵 (water)",
+    "category": "adjective",
+    "strokeCount": 10,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '粼' depicts water (氵) with a component that suggests a shimmering or rippling effect, like light reflecting off waves.",
+    "created": "2026-02-06T12:11:56.995Z",
+    "tones": [
+      "邻",
+      "淋",
+      "琳",
+      "霖"
+    ],
+    "examples": [],
+    "similars": [
+      "磷"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlauhw52ywx3jhe6i",
+    "index": 3040,
+    "symbol": "磷",
+    "isRadical": false,
+    "pinyin": "lín",
+    "meaning": "phosphorus",
+    "radical": "石 (stone)",
+    "category": "noun",
+    "strokeCount": 13,
+    "isSimplified": true,
+    "traditionalForm": "磷",
+    "notes": "The character '磷' is composed of '石' (stone) and '粦' (sound component). It refers to the element phosphorus, which was historically discovered in minerals and has a glowing property, sometimes associated with 'spirit' or 'ghostly' light.",
+    "created": "2026-02-06T12:12:04.214Z",
+    "tones": [
+      "临",
+      "邻",
+      "淋",
+      "琳"
+    ],
+    "examples": [],
+    "similars": [
+      "粦"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlaui2gn2ed8gcuuw",
+    "index": 3041,
+    "symbol": "粦",
+    "isRadical": false,
+    "pinyin": "lín",
+    "meaning": "firefly; phosphorescent",
+    "radical": "火 (huǒ) - fire",
+    "category": "noun",
+    "strokeCount": 9,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '粦' depicts fire (火) on the left and a person (人) on the right, suggesting a connection to light or fireflies, which are small and glow like fire.",
+    "created": "2026-02-06T12:12:12.407Z",
+    "tones": [
+      "邻",
+      "淋",
+      "林",
+      "琳"
+    ],
+    "examples": [],
+    "similars": [
+      "鳞"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlaui8i6jx9x782p7",
+    "index": 3041,
+    "symbol": "粽",
+    "isRadical": false,
+    "pinyin": "zòng",
+    "meaning": "rice dumpling (sticky rice wrapped in leaves)",
+    "radical": "糸 (mì) - silk, thread",
+    "category": "noun",
+    "strokeCount": 10,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts sticky rice (米) wrapped in leaves (艹), with silk (糸) used to tie it. It's a visual representation of a zongzi.",
+    "created": "2026-02-06T12:12:20.238Z",
+    "tones": [
+      "纵",
+      "送",
+      "总"
+    ],
+    "examples": [],
+    "similars": [
+      "米",
+      "草"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlauienb717em0uxz",
+    "index": 3042,
+    "symbol": "糕",
+    "isRadical": false,
+    "pinyin": "gāo",
+    "meaning": "cake, pastry, steamed bun",
+    "radical": "米 (mǐ) - rice",
+    "category": "noun",
+    "strokeCount": 16,
+    "isSimplified": true,
+    "traditionalForm": "糕",
+    "notes": "The character '糕' is composed of the 'rice' radical (米) on the left and the phonetic component '羔' (gāo) on the right. The 'rice' radical signifies that the character relates to food made from grain, and in this case, specifically a type of baked or steamed good. The '羔' component provides the pronunciation.",
+    "created": "2026-02-06T12:12:28.199Z",
+    "tones": [
+      "高",
+      "搞",
+      "告",
+      "购"
+    ],
+    "examples": [],
+    "similars": [
+      "羔"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlauikys53orvd5xv",
+    "index": 3042,
+    "symbol": "糟",
+    "isRadical": false,
+    "pinyin": "zāo",
+    "meaning": "dregs, waste, spoiled, rotten",
+    "radical": "酉 (yǒu) - wine vessel, alcohol",
+    "category": "noun, adjective, verb",
+    "strokeCount": 13,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The radical '酉' (wine vessel) hints at things related to alcohol or fermentation. '糟' often refers to the dregs left after brewing alcohol, hence its association with waste or spoiled substances.",
+    "created": "2026-02-06T12:12:36.388Z",
+    "tones": [
+      "遭",
+      "澡",
+      "早"
+    ],
+    "examples": [],
+    "similars": [
+      "遭"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlauiquabn6zm2aia",
+    "index": 3043,
+    "symbol": "粕",
+    "isRadical": false,
+    "pinyin": "pò",
+    "meaning": "dregs, lees, residue",
+    "radical": "米 (mǐ) - rice",
+    "category": "noun",
+    "strokeCount": 11,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character 粕 is composed of the 'rice' radical (米) and the phonetic component  βασ (bā). It visually suggests the residue left after processing rice, like bran or dregs.",
+    "created": "2026-02-06T12:12:44.002Z",
+    "tones": [
+      "破",
+      "坡",
+      "泼",
+      "魄"
+    ],
+    "examples": [],
+    "similars": [
+      "米",
+      "束"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlauixkkyz3gkd4a5",
+    "index": 3043,
+    "symbol": "糠",
+    "isRadical": false,
+    "pinyin": "kāng",
+    "meaning": "chaff; bran",
+    "radical": "米 (mǐ) - rice",
+    "category": "noun",
+    "strokeCount": 15,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts rice grains (米) being processed, with the top part suggesting something being removed or separated, representing chaff or bran.",
+    "created": "2026-02-06T12:12:52.724Z",
+    "tones": [
+      "康",
+      "扛",
+      "慷",
+      "糠"
+    ],
+    "examples": [],
+    "similars": [
+      "康"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlauj3vqshus996pc",
+    "index": 3044,
+    "symbol": "糧",
+    "isRadical": false,
+    "pinyin": "liáng",
+    "meaning": "grain; cereals; food; provisions",
+    "radical": "米 (mǐ) - rice",
+    "category": "noun",
+    "strokeCount": 17,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts rice (米) on the left and a phonetic component on the right. Think of 'rice' as essential 'food' or 'provisions'.",
+    "created": "2026-02-06T12:13:00.902Z",
+    "tones": [
+      "梁",
+      "量",
+      "兩"
+    ],
+    "examples": [],
+    "similars": [
+      "梁",
+      "場"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlauj9m7bpjllsy75",
+    "index": 3044,
+    "symbol": "紊",
+    "isRadical": false,
+    "pinyin": "wěn",
+    "meaning": "disorderly, chaotic, confused",
+    "radical": "糸 (mì) - silk, thread",
+    "category": "adjective",
+    "strokeCount": 10,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The silk radical (糸) suggests threads getting tangled, leading to a state of disorder.",
+    "created": "2026-02-06T12:13:08.335Z",
+    "tones": [
+      "稳"
+    ],
+    "examples": [],
+    "similars": [
+      "昏",
+      "温"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlaujim4htn24hqfb",
+    "index": 3045,
+    "symbol": "紙",
+    "isRadical": false,
+    "pinyin": "zhǐ",
+    "meaning": "paper",
+    "radical": "糸 (mì) - silk, thread",
+    "category": "noun",
+    "strokeCount": 10,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '紙' is composed of the radical '糸' (silk) and the phonetic component '氐'. Historically, paper was made from silk or other fibrous materials, hence the 'silk' radical.",
+    "created": "2026-02-06T12:13:19.996Z",
+    "tones": [
+      "止",
+      "只",
+      "咫"
+    ],
+    "examples": [],
+    "similars": [
+      "氏",
+      "氐"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlaujpny4gi910959",
+    "index": 3045,
+    "symbol": "張",
+    "isRadical": false,
+    "pinyin": "zhāng",
+    "meaning": "to stretch, to spread, to open, to draw (a bow), to issue (a check, a statement), classifier for large objects or documents",
+    "radical": "弓 (gōng) - bow",
+    "category": "verb/noun/classifier",
+    "strokeCount": 11,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts a bow being drawn, symbolizing stretching or opening. The top part resembles a banner or flag, suggesting spreading.",
+    "created": "2026-02-06T12:13:29.134Z",
+    "tones": [
+      "張",
+      "張",
+      "長",
+      "長"
+    ],
+    "examples": [],
+    "similars": [
+      "長"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlaujw1mvlu1da4wz",
+    "index": 3046,
+    "symbol": "索",
+    "isRadical": false,
+    "pinyin": "suǒ",
+    "meaning": "to search; to look for; to seek; rope; to pull; to collect",
+    "radical": "糸 (mì) - silk",
+    "category": "verb, noun",
+    "strokeCount": 12,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The 'silk' radical (糸) suggests a connection to ropes or threads, which historically were used for pulling or searching. Think of 'searching' for a lost silk thread.",
+    "created": "2026-02-06T12:13:37.402Z",
+    "tones": [
+      "锁",
+      "所",
+      "羧"
+    ],
+    "examples": [],
+    "similars": [
+      "繁",
+      "系"
+    ],
+    "edited": true
   }
 ]
