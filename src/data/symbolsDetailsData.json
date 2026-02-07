@@ -18936,45 +18936,18 @@
     "meaning": "carboxyl"
   },
   {
-<<<<<<< HEAD
     "id": "mlbycrugqda8s03j8",
-=======
-    "id": "mlbqzfgngqfjb6eo8",
-    "symbol": "拮",
-    "pinyin": "jié",
-    "meaning": "distressed, to struggle"
-  },
-  {
-    "id": "mlbqzfgn4gluq6a14",
-    "symbol": "婕",
-    "pinyin": "jié",
-    "meaning": "a type of palace maid (historical)"
-  },
-  {
-    "id": "mlbqzfgnmsab8p94q",
-    "symbol": "結",
-    "pinyin": "jiē",
-    "meaning": "to receive, to welcome"
-  },
-  {
-    "id": "mlbr18gbegroqt1i9",
->>>>>>> ddb3031f1d7fedc51538c9a509993314225c5999
     "symbol": "細",
     "pinyin": "xì",
     "meaning": "thin, slender, fine, subtle, detailed"
   },
   {
-<<<<<<< HEAD
     "id": "mlbycrugsmkw92dmb",
-=======
-    "id": "mlbr18gbrbq9fyuta",
->>>>>>> ddb3031f1d7fedc51538c9a509993314225c5999
     "symbol": "戲",
     "pinyin": "xì",
     "meaning": "play, drama, game"
   },
   {
-<<<<<<< HEAD
     "id": "mlbycrugjdbwdyggo",
     "symbol": "錫",
     "pinyin": "xī",
@@ -19513,11 +19486,5 @@
     "symbol": "蓑",
     "pinyin": "suō",
     "meaning": "straw raincoat"
-=======
-    "id": "mlbr2nyr0v7382qpa",
-    "symbol": "屆",
-    "pinyin": "jiè",
-    "meaning": "to reach; to arrive; period; time"
->>>>>>> ddb3031f1d7fedc51538c9a509993314225c5999
   }
 ]
