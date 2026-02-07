@@ -182377,5 +182377,375 @@
         "clickable": true
       }
     ]
+  },
+  {
+    "id": "wc1770434490094_0",
+    "word": "結果",
+    "pinyin": "jiéguǒ",
+    "meaning": "result, outcome",
+    "category": "verb",
+    "createdDate": "2026-02-07T03:21:30.094Z",
+    "symbols": [
+      {
+        "char": "結",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "果",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770434490096_1",
+    "word": "結婚",
+    "pinyin": "jiéhūn",
+    "meaning": "to marry",
+    "category": "verb",
+    "createdDate": "2026-02-07T03:21:30.096Z",
+    "symbols": [
+      {
+        "char": "結",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "婚",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770434490097_2",
+    "word": "結尾",
+    "pinyin": "jiéwěi",
+    "meaning": "ending, conclusion",
+    "category": "verb",
+    "createdDate": "2026-02-07T03:21:30.097Z",
+    "symbols": [
+      {
+        "char": "結",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "尾",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770434490098_3",
+    "word": "結識",
+    "pinyin": "jiéshí",
+    "meaning": "to get acquainted with",
+    "category": "verb",
+    "createdDate": "2026-02-07T03:21:30.098Z",
+    "symbols": [
+      {
+        "char": "結",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "識",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770434490099_4",
+    "word": "結算",
+    "pinyin": "jiésuàn",
+    "meaning": "to settle (accounts)",
+    "category": "verb",
+    "createdDate": "2026-02-07T03:21:30.099Z",
+    "symbols": [
+      {
+        "char": "結",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "算",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770434509692_0",
+    "word": "拮据",
+    "pinyin": "jiéjù",
+    "meaning": "financially strained; short of money",
+    "category": "verb",
+    "createdDate": "2026-02-07T03:21:49.692Z",
+    "symbols": [
+      {
+        "char": "拮",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "据",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770434509695_1",
+    "word": "拮据不安",
+    "pinyin": "jiéjù bù'ān",
+    "meaning": "financially strained and uneasy",
+    "category": "verb",
+    "createdDate": "2026-02-07T03:21:49.695Z",
+    "symbols": [
+      {
+        "char": "拮",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "据",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "不",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "安",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770434540310_0",
+    "word": "婕妤",
+    "pinyin": "jiéyú",
+    "meaning": "a title for a lady-in-waiting in ancient China",
+    "category": "adjective",
+    "createdDate": "2026-02-07T03:22:20.310Z",
+    "symbols": [
+      {
+        "char": "婕",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "妤",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770434574326_0",
+    "word": "細節",
+    "pinyin": "xìjié",
+    "meaning": "detail",
+    "category": "adjective",
+    "createdDate": "2026-02-07T03:22:54.326Z",
+    "symbols": [
+      {
+        "char": "細",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "節",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770434574328_1",
+    "word": "細菌",
+    "pinyin": "xìjūn",
+    "meaning": "bacteria",
+    "category": "adjective",
+    "createdDate": "2026-02-07T03:22:54.328Z",
+    "symbols": [
+      {
+        "char": "細",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "菌",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770434574330_2",
+    "word": "細心",
+    "pinyin": "xìxīn",
+    "meaning": "careful, meticulous",
+    "category": "adjective",
+    "createdDate": "2026-02-07T03:22:54.330Z",
+    "symbols": [
+      {
+        "char": "細",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "心",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770434574331_3",
+    "word": "細長",
+    "pinyin": "xìcháng",
+    "meaning": "long and thin",
+    "category": "adjective",
+    "createdDate": "2026-02-07T03:22:54.331Z",
+    "symbols": [
+      {
+        "char": "細",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "長",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770434591907_4",
+    "word": "看戏",
+    "pinyin": "kànxì",
+    "meaning": "to watch a play",
+    "category": "noun, verb",
+    "createdDate": "2026-02-07T03:23:11.907Z",
+    "symbols": [
+      {
+        "char": "看",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "戏",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770434641087_0",
+    "word": "節日",
+    "pinyin": "jiérì",
+    "meaning": "festival; holiday",
+    "category": "noun, verb",
+    "createdDate": "2026-02-07T03:24:01.087Z",
+    "symbols": [
+      {
+        "char": "節",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "日",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770434641088_1",
+    "word": "春節",
+    "pinyin": "Chūnjié",
+    "meaning": "Spring Festival; Chinese New Year",
+    "category": "noun, verb",
+    "createdDate": "2026-02-07T03:24:01.088Z",
+    "symbols": [
+      {
+        "char": "春",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "節",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770434641089_2",
+    "word": "節奏",
+    "pinyin": "jiézòu",
+    "meaning": "rhythm",
+    "category": "noun, verb",
+    "createdDate": "2026-02-07T03:24:01.089Z",
+    "symbols": [
+      {
+        "char": "節",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "奏",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770434641090_3",
+    "word": "關節",
+    "pinyin": "guānjié",
+    "meaning": "joint (in the body)",
+    "category": "noun, verb",
+    "createdDate": "2026-02-07T03:24:01.090Z",
+    "symbols": [
+      {
+        "char": "關",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "節",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770434641091_4",
+    "word": "調節",
+    "pinyin": "tiáojié",
+    "meaning": "to adjust; to regulate",
+    "category": "noun, verb",
+    "createdDate": "2026-02-07T03:24:01.091Z",
+    "symbols": [
+      {
+        "char": "調",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "節",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
   }
 ]
