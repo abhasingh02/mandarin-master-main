@@ -18934,5 +18934,557 @@
     "symbol": "羧",
     "pinyin": "suō",
     "meaning": "carboxyl"
+  },
+  {
+    "id": "mlbycrugqda8s03j8",
+    "symbol": "細",
+    "pinyin": "xì",
+    "meaning": "thin, slender, fine, subtle, detailed"
+  },
+  {
+    "id": "mlbycrugsmkw92dmb",
+    "symbol": "戲",
+    "pinyin": "xì",
+    "meaning": "play, drama, game"
+  },
+  {
+    "id": "mlbycrugjdbwdyggo",
+    "symbol": "錫",
+    "pinyin": "xī",
+    "meaning": "tin"
+  },
+  {
+    "id": "mlbycrughorpmuo1s",
+    "symbol": "鑫",
+    "pinyin": "xīn",
+    "meaning": "prosperous (used in names)"
+  },
+  {
+    "id": "mlbycruhuvdaegb2e",
+    "symbol": "興",
+    "pinyin": "xīng",
+    "meaning": "to rise, to flourish"
+  },
+  {
+    "id": "mlbydjq36cplmqpw9",
+    "symbol": "結",
+    "pinyin": "jié",
+    "meaning": "to tie; to bind; to form; to conclude"
+  },
+  {
+    "id": "mlbydjq3qj394sp4k",
+    "symbol": "屆",
+    "pinyin": "jiè",
+    "meaning": "to arrive; to reach; period; time"
+  },
+  {
+    "id": "mlbye3jvsms455ck4",
+    "symbol": "節",
+    "pinyin": "jié",
+    "meaning": "festival, joint,節操 (integrity)"
+  },
+  {
+    "id": "mlbyeqd9tm19hkn34",
+    "symbol": "銅",
+    "pinyin": "tóng",
+    "meaning": "copper"
+  },
+  {
+    "id": "mlbyeqd9460tknxkq",
+    "symbol": "筒",
+    "pinyin": "tǒng",
+    "meaning": "tube; pipe; cylinder"
+  },
+  {
+    "id": "mlbyf1eqvyupc03oo",
+    "symbol": "兢",
+    "pinyin": "jīng",
+    "meaning": "cautious, timid"
+  },
+  {
+    "id": "mlbyf1eqdn5ojdard",
+    "symbol": "莖",
+    "pinyin": "jīng",
+    "meaning": "stem (of a plant)"
+  },
+  {
+    "id": "mlcc17trc5v6r1i0j",
+    "symbol": "佛",
+    "pinyin": "fó",
+    "meaning": "Buddha, Buddhism"
+  },
+  {
+    "id": "mlcc1v2tismd9677r",
+    "symbol": "劑",
+    "pinyin": "jì",
+    "meaning": "dose; medicine"
+  },
+  {
+    "id": "mlcc1v2trpkw9pbsa",
+    "symbol": "計",
+    "pinyin": "jì",
+    "meaning": "to count; to plan; scheme"
+  },
+  {
+    "id": "mlcc1v2t6d5nl61s4",
+    "symbol": "記",
+    "pinyin": "jì",
+    "meaning": "to remember; to record"
+  },
+  {
+    "id": "mlcc1v2tasu43ndsc",
+    "symbol": "紀",
+    "pinyin": "jì",
+    "meaning": "to record; era; order"
+  },
+  {
+    "id": "mlcc1v2tw98ecxmy3",
+    "symbol": "繼",
+    "pinyin": "jì",
+    "meaning": "to continue; to succeed"
+  },
+  {
+    "id": "mlcc1v2ta6xtj01h9",
+    "symbol": "際",
+    "pinyin": "jì",
+    "meaning": "border; edge; time; occasion"
+  },
+  {
+    "id": "mlcc27hbnfr2u7vbt",
+    "symbol": "濟",
+    "pinyin": "jì",
+    "meaning": "to cross (a river); to save; to help; beneficial"
+  },
+  {
+    "id": "mlcc27hb5xj53re7j",
+    "symbol": "則",
+    "pinyin": "zé",
+    "meaning": "rule; standard; to emulate"
+  },
+  {
+    "id": "mlcc2gsurfvaphr6n",
+    "symbol": "迮",
+    "pinyin": "zé",
+    "meaning": "narrow, to press"
+  },
+  {
+    "id": "mlcc3bg61vb37h98a",
+    "symbol": "違",
+    "pinyin": "wéi",
+    "meaning": "to violate; to disobey; to go against; far"
+  },
+  {
+    "id": "mlcc3bg60isglgox4",
+    "symbol": "萎",
+    "pinyin": "wěi",
+    "meaning": "to wither; to fade"
+  },
+  {
+    "id": "mlcc3iisxkzuysztm",
+    "symbol": "緊",
+    "pinyin": "jǐn",
+    "meaning": "tight, close, urgent"
+  },
+  {
+    "id": "mlcc3iis0wwj1hg3k",
+    "symbol": "錦",
+    "pinyin": "jǐn",
+    "meaning": "brocade, fine silk"
+  },
+  {
+    "id": "mlcc3iisllfr32s93",
+    "symbol": "僅",
+    "pinyin": "jǐn",
+    "meaning": "only, merely"
+  },
+  {
+    "id": "mlcc4de12idhzupyc",
+    "symbol": "調",
+    "pinyin": "diào",
+    "meaning": "to adjust, to transfer; tone, melody"
+  },
+  {
+    "id": "mlcc4de1evno5qj3d",
+    "symbol": "喬",
+    "pinyin": "qiáo",
+    "meaning": "tall, lofty; surname"
+  },
+  {
+    "id": "mlcc4kb8kt76p186m",
+    "symbol": "鍬",
+    "pinyin": "qiāo",
+    "meaning": "hoe; spade"
+  },
+  {
+    "id": "mlcc4kb8let9xh764",
+    "symbol": "竅",
+    "pinyin": "qiào",
+    "meaning": "hole; aperture"
+  },
+  {
+    "id": "mlcc4s7mf5g5slvn5",
+    "symbol": "翘",
+    "pinyin": "qiào",
+    "meaning": "to raise, to curl up"
+  },
+  {
+    "id": "mlcc4yr2v647lijrz",
+    "symbol": "葦",
+    "pinyin": "wěi",
+    "meaning": "reed; rush"
+  },
+  {
+    "id": "mlcc5517h42m0rzha",
+    "symbol": "谨",
+    "pinyin": "jǐn",
+    "meaning": "cautious, prudent"
+  },
+  {
+    "id": "mlcc5biews5v301uy",
+    "symbol": "約",
+    "pinyin": "yuē",
+    "meaning": "to make an appointment; to invite; approximately"
+  },
+  {
+    "id": "mlcc5biesb2hkflxr",
+    "symbol": "閱",
+    "pinyin": "yuè",
+    "meaning": "to read; to review"
+  },
+  {
+    "id": "mlcc5bieua7dedo9f",
+    "symbol": "樂",
+    "pinyin": "lè",
+    "meaning": "happy; joyful"
+  },
+  {
+    "id": "mlcc6mop9fxv914vn",
+    "symbol": "總",
+    "pinyin": "zǒng",
+    "meaning": "to assemble, general, total"
+  },
+  {
+    "id": "mlcc6un9i3v3lt3aj",
+    "symbol": "膳",
+    "pinyin": "shàn",
+    "meaning": "meal, provisions"
+  },
+  {
+    "id": "mlcc79i23sj4oznk4",
+    "symbol": "續",
+    "pinyin": "xù",
+    "meaning": "to continue; to succeed; to follow"
+  },
+  {
+    "id": "mlcc79i25dssp4m4b",
+    "symbol": "蓄",
+    "pinyin": "xù",
+    "meaning": "to store up; to accumulate; to raise (livestock)"
+  },
+  {
+    "id": "mlcc7gkhysml5jrmn",
+    "symbol": "纏",
+    "pinyin": "chán",
+    "meaning": "to wind around, to entangle, to involve"
+  },
+  {
+    "id": "mlcc7gkh2mhgggx7f",
+    "symbol": "蟬",
+    "pinyin": "chán",
+    "meaning": "cicada"
+  },
+  {
+    "id": "mlcc7gkhm0yezh3ck",
+    "symbol": "殘",
+    "pinyin": "cán",
+    "meaning": "to remain, to be left over; cruel, brutal"
+  },
+  {
+    "id": "mlcc7gkh4r4jtu86v",
+    "symbol": "網",
+    "pinyin": "wǎng",
+    "meaning": "net"
+  },
+  {
+    "id": "mlcc7gkhux80eqf16",
+    "symbol": "羅",
+    "pinyin": "luó",
+    "meaning": "gauze, net"
+  },
+  {
+    "id": "mlcc7o3kgse3jarvv",
+    "symbol": "參",
+    "pinyin": "cān",
+    "meaning": "to participate, to join"
+  },
+  {
+    "id": "mlcc7o3koau8e7mr2",
+    "symbol": "慚",
+    "pinyin": "cán",
+    "meaning": "ashamed"
+  },
+  {
+    "id": "mlcc7o3k5udgasxp0",
+    "symbol": "棧",
+    "pinyin": "zhàn",
+    "meaning": "stable, inn"
+  },
+  {
+    "id": "mlcc7v7gtt16yirhj",
+    "symbol": "燦",
+    "pinyin": "càn",
+    "meaning": "brilliant; bright; splendid; to shine"
+  },
+  {
+    "id": "mlcc8gv25p5o1w6y4",
+    "symbol": "糾",
+    "pinyin": "jiū",
+    "meaning": "to twist; to coil; to entangle; to investigate; to harass"
+  },
+  {
+    "id": "mlcca8zxqy35fyd4o",
+    "symbol": "罔",
+    "pinyin": "wǎng",
+    "meaning": "to not have, to lack; net"
+  },
+  {
+    "id": "mlccag3tonagu4gsn",
+    "symbol": "酪",
+    "pinyin": "lào",
+    "meaning": "cheese; dairy product; curd"
+  },
+  {
+    "id": "mlccag3tnf4qltlrz",
+    "symbol": "絡",
+    "pinyin": "luò",
+    "meaning": "to connect; to link; to network; to entangle"
+  },
+  {
+    "id": "mlccaosmeba522phi",
+    "symbol": "絕",
+    "pinyin": "jué",
+    "meaning": "to cut off; to sever; to die; absolutely; to forbid; to prohibit"
+  },
+  {
+    "id": "mlccawukucteicy9d",
+    "symbol": "斷",
+    "pinyin": "duàn",
+    "meaning": "to break, to snap, to cut off, to stop"
+  },
+  {
+    "id": "mlccawukhmkn3q2k8",
+    "symbol": "緞",
+    "pinyin": "duàn",
+    "meaning": "satin"
+  },
+  {
+    "id": "mlccawuk8esvqgp4t",
+    "symbol": "鍛",
+    "pinyin": "duàn",
+    "meaning": "to forge, to temper"
+  },
+  {
+    "id": "mlccbhk45i0gq8enr",
+    "symbol": "黛",
+    "pinyin": "dài",
+    "meaning": "dark blue, black (eyebrow pigment)"
+  },
+  {
+    "id": "mlccbhk46msjkmoue",
+    "symbol": "蒂",
+    "pinyin": "dì",
+    "meaning": "stem (of a flower or fruit)"
+  },
+  {
+    "id": "mlccciahkzhc94jyv",
+    "symbol": "签",
+    "pinyin": "qiān",
+    "meaning": "sign, signature, to sign"
+  },
+  {
+    "id": "mlcccxomg3330tcny",
+    "symbol": "移",
+    "pinyin": "yí",
+    "meaning": "to move; to shift"
+  },
+  {
+    "id": "mlcccxom1kg9ypvsj",
+    "symbol": "矣",
+    "pinyin": "yǐ",
+    "meaning": "final particle indicating completion"
+  },
+  {
+    "id": "mlccdl6qjoa94fe7t",
+    "symbol": "继",
+    "pinyin": "jì",
+    "meaning": "to continue, to succeed"
+  },
+  {
+    "id": "mlccg3awnj9soc90z",
+    "symbol": "棕",
+    "pinyin": "zōng",
+    "meaning": "brown, palm tree"
+  },
+  {
+    "id": "mlccgl4mg4e94tb4t",
+    "symbol": "酚",
+    "pinyin": "fēn",
+    "meaning": "phenol"
+  },
+  {
+    "id": "mlccgzb77xyc8zd58",
+    "symbol": "纺",
+    "pinyin": "fǎng",
+    "meaning": "to spin, to weave"
+  },
+  {
+    "id": "mlcch9mbaqnz3a5zl",
+    "symbol": "阻",
+    "pinyin": "zǔ",
+    "meaning": "to obstruct, to hinder, obstacle"
+  },
+  {
+    "id": "mlcchgqbrtips6l5k",
+    "symbol": "终",
+    "pinyin": "zhōng",
+    "meaning": "end, finish, death"
+  },
+  {
+    "id": "mlcchgqba5qn29plu",
+    "symbol": "钟",
+    "pinyin": "zhōng",
+    "meaning": "clock, bell; to concentrate"
+  },
+  {
+    "id": "mlcciktkojqmwfzmb",
+    "symbol": "尗",
+    "pinyin": "shū",
+    "meaning": "a type of bean (rare)"
+  },
+  {
+    "id": "mlcckkwux9gvh7fyk",
+    "symbol": "绕",
+    "pinyin": "rào",
+    "meaning": "to wind; to coil"
+  },
+  {
+    "id": "mlcg9z01xl1j9gxue",
+    "symbol": "蓅",
+    "pinyin": "liú",
+    "meaning": "to flow"
+  },
+  {
+    "id": "mlcg9z01quhsnrnfi",
+    "symbol": "彴",
+    "pinyin": "zhuó",
+    "meaning": "to walk on ice"
+  },
+  {
+    "id": "mlcgt57dizzrwrfv9",
+    "symbol": "绪",
+    "pinyin": "xù",
+    "meaning": "beginning; clue; thread; reason; cause; sequence"
+  },
+  {
+    "id": "mlcgwujosdv5pmnij",
+    "symbol": "给",
+    "pinyin": "gěi",
+    "meaning": "to give"
+  },
+  {
+    "id": "mlcgwujoobc455a3t",
+    "symbol": "佮",
+    "pinyin": "gé",
+    "meaning": "to join; to meet (rare)"
+  },
+  {
+    "id": "mlcgx2gwd4bxd7wf8",
+    "symbol": "膈",
+    "pinyin": "gé",
+    "meaning": "diaphragm"
+  },
+  {
+    "id": "mlcgx2gwz7x9dia3x",
+    "symbol": "蛤",
+    "pinyin": "gé",
+    "meaning": "clam; shellfish"
+  },
+  {
+    "id": "mlcgxj7odhd6y2vzm",
+    "symbol": "袖",
+    "pinyin": "xiù",
+    "meaning": "sleeve"
+  },
+  {
+    "id": "mlcgxqhgi7re9dty3",
+    "symbol": "纪",
+    "pinyin": "jì",
+    "meaning": "to record, discipline"
+  },
+  {
+    "id": "mlcgxxitm1ved3bzf",
+    "symbol": "승",
+    "pinyin": "shèng",
+    "meaning": "victory"
+  },
+  {
+    "id": "mlcgxxitbqkelcxot",
+    "symbol": "纟",
+    "pinyin": "sī",
+    "meaning": "silk radical"
+  },
+  {
+    "id": "mlcgzwz9mr4gk0p5s",
+    "symbol": "绸",
+    "pinyin": "chóu",
+    "meaning": "silk; satin"
+  },
+  {
+    "id": "mlch05rxvmj2pqrhd",
+    "symbol": "赘",
+    "pinyin": "zhuì",
+    "meaning": "superfluous, tumor"
+  },
+  {
+    "id": "mlch0bz9ec9htc5r2",
+    "symbol": "简历",
+    "pinyin": "jiǎnlì",
+    "meaning": "resume; curriculum vitae"
+  },
+  {
+    "id": "mlch0oevy6yvinbkt",
+    "symbol": "缕",
+    "pinyin": "lǚ",
+    "meaning": "thread; strand"
+  },
+  {
+    "id": "mlch0vaau8y5qhxio",
+    "symbol": "辨",
+    "pinyin": "biàn",
+    "meaning": "to distinguish, to discern"
+  },
+  {
+    "id": "mlch1u9hp432l3vv2",
+    "symbol": "铸",
+    "pinyin": "zhù",
+    "meaning": "to cast (metal); to found"
+  },
+  {
+    "id": "mlch1u9hf8hbcdanq",
+    "symbol": "纴",
+    "pinyin": "rèn",
+    "meaning": "to weave"
+  },
+  {
+    "id": "mlch32j4pleqn749c",
+    "symbol": "艘",
+    "pinyin": "sōu",
+    "meaning": "measure word for ships"
+  },
+  {
+    "id": "mlch32j4y58ftdi6a",
+    "symbol": "蓑",
+    "pinyin": "suō",
+    "meaning": "straw raincoat"
   }
 ]

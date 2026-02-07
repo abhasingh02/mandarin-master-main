@@ -85160,5 +85160,2823 @@
       "系"
     ],
     "edited": true
+  },
+  {
+    "id": "mlbycnumbfvscidqe",
+    "index": 3046,
+    "symbol": "細",
+    "isRadical": false,
+    "pinyin": "xì",
+    "meaning": "thin, slender, fine, subtle, detailed",
+    "radical": "糸 (mì) - silk, thread",
+    "category": "adjective",
+    "strokeCount": 11,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '細' depicts silk threads (糸) being gathered together, suggesting fineness and detail. Think of fine silk threads making up something intricate.",
+    "created": "2026-02-07T06:47:44.830Z",
+    "tones": [
+      "細",
+      "戲",
+      "係",
+      "夕",
+      "西",
+      "息",
+      "惜",
+      "錫",
+      "昔",
+      "析",
+      "稀",
+      "犀",
+      "溪",
+      "犧",
+      "鑫",
+      "心",
+      "新",
+      "信",
+      "興",
+      "星",
+      "行",
+      "形",
+      "姓",
+      "幸"
+    ],
+    "examples": [],
+    "similars": [
+      "微",
+      "寸"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlbyd75gey1h2v2pm",
+    "index": 3047,
+    "symbol": "戲",
+    "isRadical": false,
+    "pinyin": "xì",
+    "meaning": "play; drama; show; game",
+    "radical": "田 (tián) - field",
+    "category": "noun, verb",
+    "strokeCount": 15,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts a performance on a stage (日) within a field (田). Think of a play happening in an open field.",
+    "created": "2026-02-07T06:48:09.844Z",
+    "tones": [
+      "细",
+      "隙",
+      "锡",
+      "夕"
+    ],
+    "examples": [],
+    "similars": [
+      "戊",
+      "戌"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlbydi4fp28s9ieu4",
+    "index": 3047,
+    "symbol": "節",
+    "isRadical": false,
+    "pinyin": "jié",
+    "meaning": "festival; holiday; node; joint; segment; moral principle; to regulate; to restrain",
+    "radical": "竹 (bamboo)",
+    "category": "noun, verb",
+    "strokeCount": 11,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '節' is composed of '竹' (bamboo) on top and '卩' (seal/kneeling person) on the bottom. Imagine bamboo stalks tied together, representing segments or joints. This visual can help remember its meanings related to segments, joints, and also the idea of restraint or regulation, like controlling the growth of bamboo.",
+    "created": "2026-02-07T06:48:24.063Z",
+    "tones": [
+      "結",
+      "潔",
+      "屆",
+      "借"
+    ],
+    "examples": [],
+    "similars": [
+      "即",
+      "邸"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlbydrohzek7du5hz",
+    "index": 3048,
+    "symbol": "屆",
+    "isRadical": false,
+    "pinyin": "jiè",
+    "meaning": "period of time; year; to arrive; to reach; classifier for years or periods",
+    "radical": "尸 (shī) - corpse, body",
+    "category": "noun, verb, classifier",
+    "strokeCount": 8,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts a body (尸) within a boundary or frame, suggesting a delimited period or space.",
+    "created": "2026-02-07T06:48:36.449Z",
+    "tones": [
+      "界",
+      "戒",
+      "借",
+      "械"
+    ],
+    "examples": [],
+    "similars": [
+      "尺"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlbye1le4umca5fgi",
+    "index": 3048,
+    "symbol": "結",
+    "isRadical": false,
+    "pinyin": "jié",
+    "meaning": "to tie, to bind, to conclude, to form, to join",
+    "radical": "糸 (mì) - silk, thread",
+    "category": "verb",
+    "strokeCount": 12,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '結' depicts silk threads being tied together, symbolizing connection, binding, and the formation of something. Think of tying a knot in a silk thread to conclude a process or form a bond.",
+    "created": "2026-02-07T06:48:49.298Z",
+    "tones": [
+      "節",
+      "潔",
+      "解",
+      "姐"
+    ],
+    "examples": [],
+    "similars": [
+      "結",
+      "結"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlbyed2hwfbjkbpho",
+    "index": 3049,
+    "symbol": "絮",
+    "isRadical": false,
+    "pinyin": "xù",
+    "meaning": "fluff; stuffing; to entangle; to involve",
+    "radical": "糸 (mì) - silk",
+    "category": "noun, verb",
+    "strokeCount": 12,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '絮' depicts silk threads (糸) being scattered or tangled, representing fluff or something that entangles.",
+    "created": "2026-02-07T06:49:04.169Z",
+    "tones": [
+      "叙",
+      "续",
+      "旭",
+      "裕"
+    ],
+    "examples": [],
+    "similars": [
+      "繁",
+      "繁"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlbyeoeisulxpcuri",
+    "index": 3049,
+    "symbol": "統",
+    "isRadical": false,
+    "pinyin": "tǒng",
+    "meaning": "to unite; to unify; to rule; to govern; to lead",
+    "radical": "糸 (mì - silk)",
+    "category": "verb",
+    "strokeCount": 12,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The silk radical (糸) suggests connection and binding, while the other part (充) can be remembered as 'filling' or 'completing' the union. Together, they form the idea of bringing things together and making them complete.",
+    "created": "2026-02-07T06:49:18.858Z",
+    "tones": [
+      "童",
+      "銅",
+      "筒",
+      "痛"
+    ],
+    "examples": [],
+    "similars": [
+      "充"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlbyezyyi8ebhqtwy",
+    "index": 3050,
+    "symbol": "經",
+    "isRadical": false,
+    "pinyin": "jīng",
+    "meaning": "pass through, undergo, experience, scripture, longitude",
+    "radical": "糸 (sī) - silk",
+    "category": "verb, noun",
+    "strokeCount": 12,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '經' depicts silk threads passing through a loom, symbolizing 'passing through' or 'longitude'. It's also used for 'scriptures' due to the idea of passing down knowledge.",
+    "created": "2026-02-07T06:49:33.850Z",
+    "tones": [
+      "精",
+      "驚",
+      "晶",
+      "荊",
+      "兢"
+    ],
+    "examples": [],
+    "similars": [
+      "莖"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlcc1623cgqxz8mmq",
+    "index": 3050,
+    "symbol": "佛",
+    "isRadical": false,
+    "pinyin": "fó",
+    "meaning": "Buddha, Buddhism",
+    "radical": "人 (rén) - person",
+    "category": "noun",
+    "strokeCount": 7,
+    "isSimplified": true,
+    "traditionalForm": "佛",
+    "notes": "The character depicts a person sitting in meditation. It's a key character for understanding Buddhism.",
+    "created": "2026-02-07T13:10:43.179Z",
+    "tones": [
+      "佛",
+      "否",
+      "抚",
+      "赴"
+    ],
+    "examples": [],
+    "similars": [
+      "弗"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlcc1fn40zvfmz3ou",
+    "index": 3051,
+    "symbol": "兢",
+    "isRadical": false,
+    "pinyin": "jīng",
+    "meaning": "cautious; vigilant; solemn; respectful",
+    "radical": "人 (rén) - person",
+    "category": "adjective",
+    "strokeCount": 13,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '兢' combines '人' (person) on the left with '共' (gòng - together, common) on the right. Imagine a person being very careful and solemn when working together with others.",
+    "created": "2026-02-07T13:10:55.600Z",
+    "tones": [
+      "经",
+      "惊",
+      "晶",
+      "精",
+      "睛"
+    ],
+    "examples": [],
+    "similars": [
+      "共"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlcc1t22e281ti5rm",
+    "index": 3051,
+    "symbol": "濟",
+    "isRadical": false,
+    "pinyin": "jì",
+    "meaning": "to ferry across; to relieve; to help; to aid; to cross",
+    "radical": "水 (water)",
+    "category": "verb",
+    "strokeCount": 15,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts water (水) flowing over a bridge (related to the component 齊, which can imply order or arrangement, here suggesting a structured crossing). It signifies crossing water or helping others overcome difficulties, like ferrying them across a river.",
+    "created": "2026-02-07T13:11:12.986Z",
+    "tones": [
+      "祭",
+      "劑",
+      "計",
+      "寄",
+      "記",
+      "紀",
+      "技",
+      "寂",
+      "繼",
+      "際"
+    ],
+    "examples": [],
+    "similars": [
+      "齊"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlcc2624b7nc0zjix",
+    "index": 3052,
+    "symbol": "劑",
+    "isRadical": false,
+    "pinyin": "jì",
+    "meaning": "medicine; drug; dose; agent",
+    "radical": "乙 (yǐ) - second; bent",
+    "category": "noun",
+    "strokeCount": 11,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '劑' is composed of '乙' (bent) and '刀' (knife). Imagine a knife carefully cutting or preparing medicine, emphasizing precision in dosage.",
+    "created": "2026-02-07T13:11:29.836Z",
+    "tones": [
+      "計",
+      "紀",
+      "忌",
+      "季",
+      "寂",
+      "祭",
+      "濟"
+    ],
+    "examples": [],
+    "similars": [
+      "則",
+      "剛"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlcc2f73hfhf05ftf",
+    "index": 3052,
+    "symbol": "則",
+    "isRadical": false,
+    "pinyin": "zé",
+    "meaning": "rule, regulation, standard, to emulate, then, thus",
+    "radical": "刀 (dāo) - knife, blade",
+    "category": "noun, adverb",
+    "strokeCount": 6,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character 則 visually combines 'knife' (刀) and 'mouth' (口), suggesting a rule or standard that is 'cut' or decreed and spoken.",
+    "created": "2026-02-07T13:11:41.679Z",
+    "tones": [
+      "则",
+      "责",
+      "择",
+      "迮"
+    ],
+    "examples": [],
+    "similars": [
+      "刻"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlcc2owljvc5hfjha",
+    "index": 3053,
+    "symbol": "紀",
+    "isRadical": false,
+    "pinyin": "jì",
+    "meaning": "to record, to write down, chronicle, history",
+    "radical": "糸 (mì) - silk",
+    "category": "verb",
+    "strokeCount": 8,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The silk radical (糸) suggests the idea of threads or records, like weaving a story or history. Think of 'history' as a long thread of events.",
+    "created": "2026-02-07T13:11:54.261Z",
+    "tones": [
+      "計",
+      "技",
+      "季",
+      "祭",
+      "忌",
+      "妓",
+      "劑"
+    ],
+    "examples": [],
+    "similars": [
+      "己",
+      "已"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlcc38znqwual5mbt",
+    "index": 3053,
+    "symbol": "維",
+    "isRadical": false,
+    "pinyin": "wéi",
+    "meaning": "to preserve; to maintain; to guard; to protect; to arrange; to store; dimension; to extend",
+    "radical": "糸 (mì - silk)",
+    "category": "verb",
+    "strokeCount": 14,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The 'silk' radical (糸) suggests a connection to threads or weaving, hinting at the idea of 'holding together' or 'maintaining'. The character visually represents something being bound or connected.",
+    "created": "2026-02-07T13:12:20.291Z",
+    "tones": [
+      "為",
+      "圍",
+      "違",
+      "桅",
+      "萎"
+    ],
+    "examples": [],
+    "similars": [
+      "圍"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlcc3gz9o2hlt9zj7",
+    "index": 3054,
+    "symbol": "緊",
+    "isRadical": false,
+    "pinyin": "jǐn",
+    "meaning": "tight, close, urgent, tense",
+    "radical": "糸 (mì) - silk, thread",
+    "category": "adjective",
+    "strokeCount": 14,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts silk threads (糸) being pulled taut (often represented by the 'action' part of the character), creating a sense of tightness or urgency.",
+    "created": "2026-02-07T13:12:30.645Z",
+    "tones": [
+      "緊",
+      "錦",
+      "僅"
+    ],
+    "examples": [],
+    "similars": [
+      "僅"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlcc3w1fx00slgw3o",
+    "index": 3054,
+    "symbol": "線",
+    "isRadical": false,
+    "pinyin": "xiàn",
+    "meaning": "line; thread; string; wire",
+    "radical": "糸 (mì) - silk, thread",
+    "category": "noun",
+    "strokeCount": 12,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts silk threads woven together, representing the concept of a line or string.",
+    "created": "2026-02-07T13:12:50.163Z",
+    "tones": [
+      "現",
+      "陷",
+      "縣",
+      "憲"
+    ],
+    "examples": [],
+    "similars": [
+      "系"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlcc4c13iwnlv3zux",
+    "index": 3055,
+    "symbol": "條",
+    "isRadical": false,
+    "pinyin": "tiáo",
+    "meaning": "long, slender; strip; item; classifier for long, thin things",
+    "radical": "木 (mù) - tree, wood",
+    "category": "classifier, noun",
+    "strokeCount": 10,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '條' depicts a plant or branch (木) growing and extending, symbolizing something long and slender. Think of a long, thin branch.",
+    "created": "2026-02-07T13:13:10.887Z",
+    "tones": [
+      "調",
+      "調"
+    ],
+    "examples": [],
+    "similars": [
+      "喬",
+      "票"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlcc4iyqwekua6899",
+    "index": 3055,
+    "symbol": "喬",
+    "isRadical": false,
+    "pinyin": "qiáo",
+    "meaning": "tall; high; lofty; eminent",
+    "radical": "U+4E56 (九, nine)",
+    "category": "adjective",
+    "strokeCount": 10,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '喬' depicts a tall bird (represented by '高' which is similar to '喬' in shape and meaning) perched high up. Think of a tall bird 'qiáo'ing in the sky.",
+    "created": "2026-02-07T13:13:19.874Z",
+    "tones": [
+      "橋",
+      "敲",
+      "鍬",
+      "峭",
+      "竅"
+    ],
+    "examples": [],
+    "similars": [
+      "高"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlcc4qqii2r24i3yd",
+    "index": 3056,
+    "symbol": "竅",
+    "isRadical": false,
+    "pinyin": "qiào",
+    "meaning": "hole, opening, aperture; to bore a hole; clever, intelligent",
+    "radical": "穴 (xuè) - cave, hole",
+    "category": "noun, verb, adjective",
+    "strokeCount": 12,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts a cave or opening, suggesting the meaning of a hole or aperture. The additional components hint at cleverness or intelligence, perhaps derived from the idea of a 'clever opening' or insight.",
+    "created": "2026-02-07T13:13:29.946Z",
+    "tones": [
+      "窍",
+      "巧",
+      "桥",
+      "悄",
+      "翘"
+    ],
+    "examples": [],
+    "similars": [
+      "穴",
+      "空"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlcc4xb1bpouw2qvx",
+    "index": 3056,
+    "symbol": "緯",
+    "isRadical": false,
+    "pinyin": "wěi",
+    "meaning": "latitude; weft (of woven fabric); longitude",
+    "radical": "糸 (mì) - silk",
+    "category": "noun",
+    "strokeCount": 14,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '緯' is composed of the 'silk' radical (糸) on the left and the phonetic component '葦' (wěi) on the right. Imagine silk threads being woven into fabric, representing the weft or latitude lines.",
+    "created": "2026-02-07T13:13:38.461Z",
+    "tones": [
+      "葦",
+      "偉",
+      "萎",
+      "尾"
+    ],
+    "examples": [],
+    "similars": [
+      "葦"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlcc53zbw1vdbi5oq",
+    "index": 3057,
+    "symbol": "僅",
+    "isRadical": false,
+    "pinyin": "jǐn",
+    "meaning": "only, merely, just",
+    "radical": "人 (rén) - person",
+    "category": "adverb",
+    "strokeCount": 10,
+    "isSimplified": true,
+    "traditionalForm": "僅",
+    "notes": "The character '僅' is composed of '人' (person) on the left and '厽' on the right. Think of a person who is 'only' able to do something with great effort, as if struggling to climb over an obstacle represented by '厽'.",
+    "created": "2026-02-07T13:13:47.111Z",
+    "tones": [
+      "锦",
+      "谨",
+      "锦",
+      "紧"
+    ],
+    "examples": [],
+    "similars": [
+      "紧"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlcc5a0ojlpjk2t3t",
+    "index": 3057,
+    "symbol": "約",
+    "isRadical": false,
+    "pinyin": "yuē",
+    "meaning": "approximately; to make an appointment; to invite; to reduce; to be about to",
+    "radical": "糸 (sī - silk)",
+    "category": "adverb/verb",
+    "strokeCount": 11,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '約' visually combines '糸' (silk) and '勺' (spoon). Imagine tying a silk thread into a knot, representing a promise or an agreement, which often involves setting a specific time or reducing something.",
+    "created": "2026-02-07T13:13:54.936Z",
+    "tones": [
+      "約",
+      "閱",
+      "樂",
+      "樂"
+    ],
+    "examples": [],
+    "similars": [
+      "芍"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlcc5gsw5htg0v454",
+    "index": 3058,
+    "symbol": "樂",
+    "isRadical": false,
+    "pinyin": "lè",
+    "meaning": "happy, joyous, cheerful",
+    "radical": "幺 (yāo) - small, tiny",
+    "category": "adjective",
+    "strokeCount": 15,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts a musical instrument, symbolizing joy and music. Think of 'music' bringing 'happiness'.",
+    "created": "2026-02-07T13:14:03.728Z",
+    "tones": [
+      "乐",
+      "乐",
+      "叻",
+      "了"
+    ],
+    "examples": [],
+    "similars": [
+      "忈"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlcc5n5v4u4ivcdok",
+    "index": 3058,
+    "symbol": "紅",
+    "isRadical": false,
+    "pinyin": "hóng",
+    "meaning": "red",
+    "radical": "糸 (mì) - silk, thread",
+    "category": "adjective",
+    "strokeCount": 6,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '紅' depicts a silken thread dyed red, symbolizing vibrancy and good fortune. Think of a bright red silk ribbon.",
+    "created": "2026-02-07T13:14:11.971Z",
+    "tones": [
+      "宏",
+      "虹",
+      "惶",
+      "洪"
+    ],
+    "examples": [],
+    "similars": [
+      "江",
+      "工"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlcc61j92w4plr21r",
+    "index": 3059,
+    "symbol": "縣",
+    "isRadical": false,
+    "pinyin": "xiàn",
+    "meaning": "county; administrative division",
+    "radical": "糸 (mì) - silk",
+    "category": "noun",
+    "strokeCount": 20,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts a silken banner hanging from a pole, symbolizing authority or a banner of command, which historically represented a region or administrative division.",
+    "created": "2026-02-07T13:14:30.597Z",
+    "tones": [
+      "现",
+      "线",
+      "陷",
+      "限"
+    ],
+    "examples": [],
+    "similars": [
+      "悬"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlcc67z064s19fwp7",
+    "index": 3059,
+    "symbol": "縫",
+    "isRadical": false,
+    "pinyin": "féng",
+    "meaning": "to sew; to stitch; seam",
+    "radical": "糸 (mì) - silk",
+    "category": "verb",
+    "strokeCount": 11,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts silk threads being used to join two pieces of fabric, forming a seam.",
+    "created": "2026-02-07T13:14:38.940Z",
+    "tones": [
+      "风",
+      "丰",
+      "峰",
+      "逢"
+    ],
+    "examples": [],
+    "similars": [
+      "逢"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlcc6e6k4ocx31pk4",
+    "index": 3060,
+    "symbol": "紉",
+    "isRadical": false,
+    "pinyin": "rèn",
+    "meaning": "to sew; to mend; to join",
+    "radical": "糸 (mì) - silk",
+    "category": "verb",
+    "strokeCount": 9,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts silk threads being used to sew or join things together. Think of 're-newing' or 're-pairing' something with thread.",
+    "created": "2026-02-07T13:14:46.988Z",
+    "tones": [
+      "任",
+      "韧",
+      "认",
+      "刃"
+    ],
+    "examples": [],
+    "similars": [
+      "分",
+      "刀"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlcc6l6w55inzqb2x",
+    "index": 3060,
+    "symbol": "總",
+    "isRadical": false,
+    "pinyin": "zǒng",
+    "meaning": "to assemble, to gather, to collect; general, total, overall",
+    "radical": "糸 (mì - silk)",
+    "category": "verb, adjective",
+    "strokeCount": 14,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '總' is composed of the radical '糸' (silk) on the left and '囱' on the right. The '囱' part can be remembered as a window or a chimney, suggesting the idea of gathering things together, like collecting smoke or looking out over a total scene. It's often used in words related to 'total' or 'general'.",
+    "created": "2026-02-07T13:14:56.072Z",
+    "tones": [
+      "總",
+      "總",
+      "總",
+      "總"
+    ],
+    "examples": [],
+    "similars": [
+      "囱"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlcc6swxje7tftck0",
+    "index": 3061,
+    "symbol": "繕",
+    "isRadical": false,
+    "pinyin": "shàn",
+    "meaning": "to mend, to repair, to make",
+    "radical": "⺶ (糸) - silk",
+    "category": "verb",
+    "strokeCount": 16,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts silk threads being used to mend or repair something, emphasizing the act of careful construction or restoration.",
+    "created": "2026-02-07T13:15:06.081Z",
+    "tones": [
+      "善",
+      "扇",
+      "膳"
+    ],
+    "examples": [],
+    "similars": [
+      "善",
+      "膳"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlcc712u2env97vko",
+    "index": 3061,
+    "symbol": "繼",
+    "isRadical": false,
+    "pinyin": "jì",
+    "meaning": "to continue, to succeed, to inherit",
+    "radical": "糸 (mì) - silk, thread",
+    "category": "verb",
+    "strokeCount": 19,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts silk threads (糸) being passed down, symbolizing inheritance or continuation.",
+    "created": "2026-02-07T13:15:16.662Z",
+    "tones": [
+      "計",
+      "紀",
+      "季",
+      "祭",
+      "妓",
+      "忌",
+      "劑"
+    ],
+    "examples": [],
+    "similars": [
+      "紀"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlcc780ms0vvy3ovb",
+    "index": 3062,
+    "symbol": "續",
+    "isRadical": false,
+    "pinyin": "xù",
+    "meaning": "to continue; to succeed; to follow",
+    "radical": "糸 (mì) - silk",
+    "category": "verb",
+    "strokeCount": 15,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The silk radical (糸) suggests the idea of something being woven or connected, leading to the meaning of continuation or succession.",
+    "created": "2026-02-07T13:15:25.654Z",
+    "tones": [
+      "續",
+      "序",
+      "旭",
+      "畜",
+      "蓄"
+    ],
+    "examples": [],
+    "similars": [
+      "讀"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlcc7f4a4hc07jvxa",
+    "index": 3062,
+    "symbol": "纏",
+    "isRadical": false,
+    "pinyin": "chán",
+    "meaning": "to wind around, to entangle, to involve",
+    "radical": "糸 (mì) - silk, thread",
+    "category": "verb",
+    "strokeCount": 16,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The 'silk' radical (糸) suggests something thin and flexible, like thread, which can be used to wrap or entangle. Think of silk threads winding around something.",
+    "created": "2026-02-07T13:15:34.858Z",
+    "tones": [
+      "纏",
+      "蟬",
+      "殘",
+      "產"
+    ],
+    "examples": [],
+    "similars": [
+      "網",
+      "羅"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlcc7m51n8vmwdmy0",
+    "index": 3063,
+    "symbol": "殘",
+    "isRadical": false,
+    "pinyin": "cán",
+    "meaning": "cruel, brutal, inhuman, disabled, weak",
+    "radical": "歹 (dǎi) - bad, evil",
+    "category": "adjective",
+    "strokeCount": 13,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '殘' depicts a bone (骨) on a bad/evil (歹) foundation, suggesting something broken or evil. It's often associated with cruelty and disability.",
+    "created": "2026-02-07T13:15:43.957Z",
+    "tones": [
+      "殘",
+      "餐",
+      "參",
+      "慚"
+    ],
+    "examples": [],
+    "similars": [
+      "棧",
+      "戰"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlcc7tsp5qjhfo7uv",
+    "index": 3063,
+    "symbol": "參",
+    "isRadical": false,
+    "pinyin": "cān",
+    "meaning": "to participate; to take part in; to join; to attend; to consult; to look into; to visit",
+    "radical": "人 (rén) - person",
+    "category": "verb",
+    "strokeCount": 11,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '參' depicts a person (人) entering a cave or a complex structure, suggesting the idea of 'entering into' or 'participating in' something.",
+    "created": "2026-02-07T13:15:53.881Z",
+    "tones": [
+      "參",
+      "餐",
+      "殘",
+      "燦"
+    ],
+    "examples": [],
+    "similars": [
+      "春",
+      "替"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlcc7zvq9mhvooubm",
+    "index": 3064,
+    "symbol": "慚",
+    "isRadical": false,
+    "pinyin": "cán",
+    "meaning": "ashamed, to be ashamed",
+    "radical": "心 (xīn) - heart",
+    "category": "adjective",
+    "strokeCount": 14,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The 'heart' radical (心) on the left indicates the feeling of shame comes from within. The right side (斬) suggests a cutting or decisive action, perhaps implying a sharp realization of wrongdoing.",
+    "created": "2026-02-07T13:16:01.766Z",
+    "tones": [
+      "惭",
+      "餐",
+      "参",
+      "灿"
+    ],
+    "examples": [],
+    "similars": [
+      "斩"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlcc86rygla7h62kk",
+    "index": 3064,
+    "symbol": "棧",
+    "isRadical": false,
+    "pinyin": "zhàn",
+    "meaning": "barracks;棧;warehouse;wharf",
+    "radical": "木 (mù) - tree, wood",
+    "category": "noun",
+    "strokeCount": 10,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '棧' depicts a wooden structure (木) built on a platform or elevated ground, often used for storing goods or housing soldiers, hence its meanings related to warehouses, barracks, and wharves.",
+    "created": "2026-02-07T13:16:10.702Z",
+    "tones": [
+      "站",
+      "占",
+      "戰"
+    ],
+    "examples": [],
+    "similars": [
+      "感",
+      "咸"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlcc8fk0h7c1u7os6",
+    "index": 3065,
+    "symbol": "糾",
+    "isRadical": false,
+    "pinyin": "jiū",
+    "meaning": "to twist; to coil; to entangle; to investigate; to harass",
+    "radical": "糸 (mì) - silk",
+    "category": "verb",
+    "strokeCount": 12,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '糾' visually resembles threads (糸) being twisted or coiled together, representing the idea of entanglement or investigation.",
+    "created": "2026-02-07T13:16:22.080Z",
+    "tones": [
+      "九",
+      "久",
+      "救",
+      "就",
+      "究"
+    ],
+    "examples": [],
+    "similars": [
+      "糾"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlcc8olc4w3dpdkb5",
+    "index": 3065,
+    "symbol": "偵",
+    "isRadical": false,
+    "pinyin": "zhēn",
+    "meaning": "to investigate, to spy, to reconnoiter",
+    "radical": "人 (rén) - person",
+    "category": "verb",
+    "strokeCount": 14,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts a person (人) looking closely (貝) to investigate or spy.",
+    "created": "2026-02-07T13:16:33.792Z",
+    "tones": [
+      "真",
+      "珍",
+      "針",
+      "貞"
+    ],
+    "examples": [],
+    "similars": [
+      "貝"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlcc8x80lek8buo8g",
+    "index": 3066,
+    "symbol": "燦",
+    "isRadical": false,
+    "pinyin": "càn",
+    "meaning": "brilliant, splendid, glorious",
+    "radical": "火 (huǒ) - fire",
+    "category": "adjective",
+    "strokeCount": 14,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '燦' combines '火' (fire) with '山' (mountain). Imagine a brilliant fire shining atop a mountain, creating a glorious and splendid sight.",
+    "created": "2026-02-07T13:16:44.976Z",
+    "tones": [
+      "餐",
+      "参",
+      "惭",
+      "残"
+    ],
+    "examples": [],
+    "similars": [
+      "餐",
+      "散"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlcc92lfa81sczgzq",
+    "index": 3066,
+    "symbol": "紛",
+    "isRadical": false,
+    "pinyin": "fēn",
+    "meaning": "numerous, disorderly, confusing, tangled",
+    "radical": "糸 (mì) - silk",
+    "category": "adjective",
+    "strokeCount": 8,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The 'silk' radical (糸) suggests threads tangled together, leading to the meaning of 'confusing' or 'disorderly'.",
+    "created": "2026-02-07T13:16:51.939Z",
+    "tones": [
+      "分",
+      "吩",
+      "奮"
+    ],
+    "examples": [],
+    "similars": [
+      "分"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlcc9ugbpopbiteh6",
+    "index": 3067,
+    "symbol": "網",
+    "isRadical": false,
+    "pinyin": "wǎng",
+    "meaning": "net, network",
+    "radical": "糸 (mì) - silk, thread",
+    "category": "noun",
+    "strokeCount": 6,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character looks like a net with threads. It's used for both physical nets and abstract networks like the internet.",
+    "created": "2026-02-07T13:17:28.043Z",
+    "tones": [
+      "往",
+      "罔"
+    ],
+    "examples": [],
+    "similars": [
+      "罔"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlccaeeh9acuztdz3",
+    "index": 3067,
+    "symbol": "絡",
+    "isRadical": false,
+    "pinyin": "luò",
+    "meaning": "to connect; to link; to network; to entangle",
+    "radical": "糸 (mì) - silk",
+    "category": "verb",
+    "strokeCount": 11,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The radical 'silk' (糸) hints at the character's meaning of 'connecting' or 'entangling' like threads. Think of silk threads weaving together to form a network.",
+    "created": "2026-02-07T13:17:53.897Z",
+    "tones": [
+      "落",
+      "洛",
+      "酪"
+    ],
+    "examples": [],
+    "similars": [
+      "絡",
+      "各"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlccamu07ddqnnsri",
+    "index": 3068,
+    "symbol": "絕",
+    "isRadical": false,
+    "pinyin": "jué",
+    "meaning": "to cut off; to sever; to die; absolutely; to forbid; to prohibit",
+    "radical": "糸 (sī) - silk",
+    "category": "verb, adverb",
+    "strokeCount": 11,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts silk threads being cut, symbolizing severance or ending. The top part resembles a 'knife' (刀) cutting through the threads.",
+    "created": "2026-02-07T13:18:04.824Z",
+    "tones": [
+      "絕",
+      "絕"
+    ],
+    "examples": [],
+    "similars": [
+      "兑",
+      "决"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlccav4fa6pgszwdp",
+    "index": 3068,
+    "symbol": "斷",
+    "isRadical": false,
+    "pinyin": "duàn",
+    "meaning": "to break, to snap, to cut off, to stop",
+    "radical": "斤 (jīn) - axe, to chop",
+    "category": "verb",
+    "strokeCount": 15,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts an axe (斤) cutting through something, symbolizing breaking or severing.",
+    "created": "2026-02-07T13:18:15.567Z",
+    "tones": [
+      "斷",
+      "段",
+      "緞",
+      "鍛"
+    ],
+    "examples": [],
+    "similars": [
+      "斯",
+      "新"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlccb1zpqwjac4dye",
+    "index": 3069,
+    "symbol": "綿",
+    "isRadical": false,
+    "pinyin": "mián",
+    "meaning": "cotton; soft; to wind around",
+    "radical": "糸 (sī) - silk, thread",
+    "category": "adjective, noun, verb",
+    "strokeCount": 13,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '綿' depicts silk threads (糸) being woven together, representing the soft and continuous nature of cotton or textiles. Think of 'many threads' making something soft.",
+    "created": "2026-02-07T13:18:24.469Z",
+    "tones": [
+      "眠",
+      "勉",
+      "免",
+      "面"
+    ],
+    "examples": [],
+    "similars": [
+      "网",
+      "糸"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlccb8ugc2m4tp2ll",
+    "index": 3069,
+    "symbol": "緞",
+    "isRadical": false,
+    "pinyin": "duàn",
+    "meaning": "satin",
+    "radical": "糸 (mì) - silk",
+    "category": "noun",
+    "strokeCount": 13,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The silk radical (糸) clearly indicates this character relates to fabric. The right side (專) suggests a focus or specialization, perhaps hinting at the smooth, specialized finish of satin.",
+    "created": "2026-02-07T13:18:33.352Z",
+    "tones": [
+      "斷",
+      "段",
+      "鍛"
+    ],
+    "examples": [],
+    "similars": [
+      "斷",
+      "段",
+      "鍛"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlccbfws1t24nzc33",
+    "index": 3070,
+    "symbol": "帶",
+    "isRadical": false,
+    "pinyin": "dài",
+    "meaning": "to bring, to carry, to lead, to wear, to introduce",
+    "radical": "巾 (jīn) - cloth, towel",
+    "category": "verb",
+    "strokeCount": 12,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '帶' visually resembles a ribbon or belt (巾) being carried or worn. Think of 'carrying' a ribbon.",
+    "created": "2026-02-07T13:18:42.508Z",
+    "tones": [
+      "待",
+      "贷",
+      "代",
+      "黛"
+    ],
+    "examples": [],
+    "similars": [
+      "帝",
+      "蒂"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlccbnu4wao4u3ekf",
+    "index": 3070,
+    "symbol": "絲",
+    "isRadical": false,
+    "pinyin": "sī",
+    "meaning": "silk; thread",
+    "radical": "糸 (mì) - silk, thread",
+    "category": "noun",
+    "strokeCount": 12,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '絲' depicts a silken thread. It's a traditional character, and its simplified form is '丝'. Think of 'silk' as the core meaning.",
+    "created": "2026-02-07T13:18:52.780Z",
+    "tones": [
+      "斯",
+      "思",
+      "私",
+      "撕"
+    ],
+    "examples": [],
+    "similars": [
+      "系",
+      "米"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlccbu6598rm4hjfj",
+    "index": 3071,
+    "symbol": "綢",
+    "isRadical": false,
+    "pinyin": "chóu",
+    "meaning": "silk; fine silk fabric",
+    "radical": "糸 (mì) - silk",
+    "category": "noun",
+    "strokeCount": 12,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The 'silk' radical (糸) clearly indicates the meaning. The right side (周) sounds similar to the character's pronunciation and can help with memorization.",
+    "created": "2026-02-07T13:19:00.989Z",
+    "tones": [
+      "愁",
+      "酬",
+      "畴",
+      "踌"
+    ],
+    "examples": [],
+    "similars": [
+      "周"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlccc2car6idfuawd",
+    "index": 3071,
+    "symbol": "緝",
+    "isRadical": false,
+    "pinyin": "jī",
+    "meaning": "to collect; to gather; to arrest; to seize",
+    "radical": "糸 (mì) - silk",
+    "category": "verb",
+    "strokeCount": 13,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '緝' depicts silk threads being gathered or woven together, symbolizing the act of collecting or bringing things together. Think of 'collecting' silk threads.",
+    "created": "2026-02-07T13:19:11.578Z",
+    "tones": [
+      "雞",
+      "機",
+      "基",
+      "積",
+      "擊"
+    ],
+    "examples": [],
+    "similars": [
+      "感",
+      "惑"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlccc8w09xgx9s5qe",
+    "index": 3072,
+    "symbol": "繆",
+    "isRadical": false,
+    "pinyin": "miù",
+    "meaning": "tangled; confused; to involve; to implicate",
+    "radical": "糸 (sī) - silk",
+    "category": "verb",
+    "strokeCount": 14,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '繆' depicts silk threads tangled together, symbolizing confusion or being implicated. Think of 'muddled' silk.",
+    "created": "2026-02-07T13:19:20.064Z",
+    "tones": [
+      "妙",
+      "喵"
+    ],
+    "examples": [],
+    "similars": [
+      "眇"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlcccgsv74zhdmns1",
+    "index": 3072,
+    "symbol": "牽",
+    "isRadical": false,
+    "pinyin": "qiān",
+    "meaning": "to lead; to pull; to involve; to attract",
+    "radical": "牛 (niú) - ox, cow",
+    "category": "verb",
+    "strokeCount": 10,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts an ox (牛) pulling something with a rope (represented by the strokes on the right). Imagine an ox leading the way.",
+    "created": "2026-02-07T13:19:30.319Z",
+    "tones": [
+      "千",
+      "签",
+      "迁",
+      "浅",
+      "钱",
+      "潜"
+    ],
+    "examples": [],
+    "similars": [
+      "夫",
+      "失"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlcccn4kdtb6j7kk0",
+    "index": 3073,
+    "symbol": "牵",
+    "isRadical": false,
+    "pinyin": "qiān",
+    "meaning": "to lead; to pull; to involve; to draw",
+    "radical": "大 (dà) - big",
+    "category": "verb",
+    "strokeCount": 6,
+    "isSimplified": true,
+    "traditionalForm": "牽",
+    "notes": "The character '牵' visually resembles a person ('大') pulling something. Imagine a big person leading a smaller entity.",
+    "created": "2026-02-07T13:19:38.516Z",
+    "tones": [
+      "千",
+      "迁",
+      "浅",
+      "签"
+    ],
+    "examples": [],
+    "similars": [
+      "大"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlcccuym61yzi22tg",
+    "index": 3073,
+    "symbol": "繹",
+    "isRadical": false,
+    "pinyin": "yi4",
+    "meaning": "to deduce; to explain; to unravel; to draw (a line)",
+    "radical": "糸 (mì - silk)",
+    "category": "verb",
+    "strokeCount": 15,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The 'silk' radical (糸) suggests threads or connections, helping to remember that this character relates to unraveling or explaining complex ideas, like following a thread of thought.",
+    "created": "2026-02-07T13:19:48.670Z",
+    "tones": [
+      "义",
+      "艺",
+      "易",
+      "亿",
+      "意",
+      "异",
+      "益",
+      "议",
+      "亿",
+      "仪",
+      "疑",
+      "移",
+      "姨",
+      "椅",
+      "已",
+      "以",
+      "倚",
+      "蚁",
+      "矣"
+    ],
+    "examples": [],
+    "similars": [
+      "系",
+      "繁"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlccd2vzgahy2e3xs",
+    "index": 3074,
+    "symbol": "纠",
+    "isRadical": false,
+    "pinyin": "jiū",
+    "meaning": "to twist; to twine; to coil; to involve; to implicate; to investigate",
+    "radical": "糸 (mì - silk)",
+    "category": "verb",
+    "strokeCount": 8,
+    "isSimplified": true,
+    "traditionalForm": "糾",
+    "notes": "The silk radical (糸) suggests the character's original meaning related to threads or ropes. Think of twisting threads together to form a rope, which can then 'involve' or 'entangle' someone.",
+    "created": "2026-02-07T13:19:58.943Z",
+    "tones": [
+      "九",
+      "久",
+      "救",
+      "旧",
+      "就",
+      "句",
+      "具"
+    ],
+    "examples": [],
+    "similars": [
+      "吞",
+      "吞"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlccdarp7md31xtgs",
+    "index": 3074,
+    "symbol": "纤",
+    "isRadical": false,
+    "pinyin": "xiān",
+    "meaning": "thin, slender, delicate",
+    "radical": "纟 (sī) - silk",
+    "category": "adjective",
+    "strokeCount": 7,
+    "isSimplified": true,
+    "traditionalForm": "纖",
+    "notes": "The 'silk' radical (纟) suggests the meaning of thinness or delicacy, like fine silk threads.",
+    "created": "2026-02-07T13:20:09.157Z",
+    "tones": [
+      "仙",
+      "先",
+      "鲜"
+    ],
+    "examples": [],
+    "similars": [
+      "微"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlccdiyjpko7k35a1",
+    "index": 3075,
+    "symbol": "纪",
+    "isRadical": false,
+    "pinyin": "jì",
+    "meaning": "to record; to register; era; chronological order",
+    "radical": "纟 (sī) - silk",
+    "category": "verb, noun",
+    "strokeCount": 7,
+    "isSimplified": true,
+    "traditionalForm": "紀",
+    "notes": "The silk radical (纟) suggests something written or recorded, like on silk scrolls. The character itself represents keeping things in order or recording events.",
+    "created": "2026-02-07T13:20:19.771Z",
+    "tones": [
+      "记",
+      "济",
+      "季",
+      "继",
+      "籍"
+    ],
+    "examples": [],
+    "similars": [
+      "己",
+      "已"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlccdqnjchej7kh1o",
+    "index": 3075,
+    "symbol": "纫",
+    "isRadical": false,
+    "pinyin": "rèn yī",
+    "meaning": "to sew; to thread a needle",
+    "radical": "糸 (mì) - silk, thread",
+    "category": "verb",
+    "strokeCount": 10,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character combines 'silk' (糸) on the left with 'work' (工) on the right, suggesting the act of working with silk threads, like sewing.",
+    "created": "2026-02-07T13:20:29.743Z",
+    "tones": [
+      "任",
+      "认",
+      "忍"
+    ],
+    "examples": [],
+    "similars": [
+      "认",
+      "任"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlccfut5pfekwklsy",
+    "index": 3076,
+    "symbol": "纳",
+    "isRadical": false,
+    "pinyin": "nà",
+    "meaning": "to accept, to take in, to pay (taxes)",
+    "radical": "糸 (mì) - silk",
+    "category": "verb",
+    "strokeCount": 10,
+    "isSimplified": true,
+    "traditionalForm": "納",
+    "notes": "The character '纳' depicts silk (糸) being gathered or taken in, symbolizing acceptance or payment.",
+    "created": "2026-02-07T13:22:08.441Z",
+    "tones": [
+      "那",
+      "哪",
+      "呐"
+    ],
+    "examples": [],
+    "similars": [
+      "认"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlccg1v3ajp4eamzj",
+    "index": 3076,
+    "symbol": "纵",
+    "isRadical": false,
+    "pinyin": "zòng",
+    "meaning": "long; vertical; to indulge; to follow (someone's lead); to let go; to relax",
+    "radical": "糸 (mì - silk)",
+    "category": "adverb, verb, adjective",
+    "strokeCount": 11,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '纵' is composed of the silk radical '糸' and the phonetic component '从'. The silk radical suggests a connection to threads or lines, which relates to the meaning of 'vertical' or 'long'. The '从' component hints at following or letting go. Think of letting silk threads hang loosely.",
+    "created": "2026-02-07T13:22:17.583Z",
+    "tones": [
+      "从",
+      "棕",
+      "宗",
+      "总",
+      "纵"
+    ],
+    "examples": [],
+    "similars": [
+      "从"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlccg7sihfy30hp3q",
+    "index": 3077,
+    "symbol": "棕",
+    "isRadical": false,
+    "pinyin": "zōng",
+    "meaning": "brown; palm tree",
+    "radical": "木 (mù) - tree, wood",
+    "category": "noun, adjective",
+    "strokeCount": 10,
+    "isSimplified": true,
+    "traditionalForm": "棕",
+    "notes": "The character '棕' is composed of '木' (wood/tree) on the left and '公' (gōng - public/male) on the right. Imagine a public tree, perhaps a palm tree, which is often associated with brown colors.",
+    "created": "2026-02-07T13:22:25.266Z",
+    "tones": [
+      "宗",
+      "踪",
+      "纵"
+    ],
+    "examples": [],
+    "similars": [
+      "公"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlccge2asz2xi8nls",
+    "index": 3077,
+    "symbol": "榈",
+    "isRadical": false,
+    "pinyin": "lú",
+    "meaning": "palm tree",
+    "radical": "木 (mù) - tree, wood",
+    "category": "noun",
+    "strokeCount": 15,
+    "isSimplified": true,
+    "traditionalForm": "櫚",
+    "notes": "The character '榈' is composed of '木' (wood/tree) and '吕' (a phonetic component). Imagine a palm tree ('榈') made of wood ('木') with many '吕' layers.",
+    "created": "2026-02-07T13:22:33.394Z",
+    "tones": [
+      "炉",
+      "芦",
+      "颅"
+    ],
+    "examples": [],
+    "similars": [
+      "吕"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlccgjp0joc14y61w",
+    "index": 3078,
+    "symbol": "纷",
+    "isRadical": false,
+    "pinyin": "fēn",
+    "meaning": "numerous, many, confused, disordered",
+    "radical": "糸 (mì) - silk",
+    "category": "adjective",
+    "strokeCount": 7,
+    "isSimplified": true,
+    "traditionalForm": "紛",
+    "notes": "The 'silk' radical (糸) suggests threads or strands, implying a multitude or entanglement, leading to the meaning of 'numerous' or 'disordered'.",
+    "created": "2026-02-07T13:22:40.692Z",
+    "tones": [
+      "分",
+      "吩",
+      "酚"
+    ],
+    "examples": [],
+    "similars": [
+      "分"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlccgqb7r4x1u0w7c",
+    "index": 3078,
+    "symbol": "纹",
+    "isRadical": false,
+    "pinyin": "wén",
+    "meaning": "pattern, lines, grain (in wood), wrinkle",
+    "radical": "纟 (sī) - silk",
+    "category": "noun",
+    "strokeCount": 7,
+    "isSimplified": true,
+    "traditionalForm": "紋",
+    "notes": "The silk radical (纟) suggests that the patterns are like threads or woven designs. Think of intricate patterns woven into silk.",
+    "created": "2026-02-07T13:22:49.267Z",
+    "tones": [
+      "闻",
+      "问",
+      "文",
+      "吻"
+    ],
+    "examples": [],
+    "similars": [
+      "文"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlccgww6abcx89xua",
+    "index": 3079,
+    "symbol": "纺",
+    "isRadical": false,
+    "pinyin": "fǎng",
+    "meaning": "to spin (thread); to weave; to twist",
+    "radical": "纟 (sī) - silk, thread",
+    "category": "verb",
+    "strokeCount": 7,
+    "isSimplified": true,
+    "traditionalForm": "紡",
+    "notes": "The silk radical (纟) on the left hints at the meaning related to threads or weaving. The right part, 昉 (fǎng), suggests 'beginning' or 'to start', perhaps implying the start of spinning or weaving.",
+    "created": "2026-02-07T13:22:57.798Z",
+    "tones": [
+      "仿",
+      "访",
+      "纺"
+    ],
+    "examples": [],
+    "similars": [
+      "仿",
+      "访"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlcch80muidp46o7f",
+    "index": 3079,
+    "symbol": "组",
+    "isRadical": false,
+    "pinyin": "zǔ",
+    "meaning": "to form, to organize, group, set",
+    "radical": "糸 (mì) - silk",
+    "category": "verb, noun",
+    "strokeCount": 7,
+    "isSimplified": true,
+    "traditionalForm": "組",
+    "notes": "The silk radical (糸) suggests that '组' relates to things being tied or put together, like threads forming a rope or group. Think of 'tying' a group together.",
+    "created": "2026-02-07T13:23:12.214Z",
+    "tones": [
+      "租",
+      "阻",
+      "走"
+    ],
+    "examples": [],
+    "similars": [
+      "且"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlcchf2cqgox0qd5b",
+    "index": 3080,
+    "symbol": "终",
+    "isRadical": false,
+    "pinyin": "zhōng",
+    "meaning": "end, finish, death",
+    "radical": "纟 (silk)",
+    "category": "verb, noun",
+    "strokeCount": 8,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '终' depicts silk threads coming to an end, symbolizing completion or finality. Think of weaving a tapestry until the very last thread.",
+    "created": "2026-02-07T13:23:21.348Z",
+    "tones": [
+      "终",
+      "忠",
+      "中",
+      "钟"
+    ],
+    "examples": [],
+    "similars": [
+      "春",
+      "糸"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlcchluoav9h5jfg1",
+    "index": 3080,
+    "symbol": "绊",
+    "isRadical": false,
+    "pinyin": "bàn",
+    "meaning": "to trip; to stumble; to hinder; to impede",
+    "radical": "糸 (mì) - silk",
+    "category": "verb",
+    "strokeCount": 7,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The silk radical (糸) suggests something that can entangle or trip you up, like a loose thread.",
+    "created": "2026-02-07T13:23:30.144Z",
+    "tones": [
+      "伴",
+      "办",
+      "板",
+      "半"
+    ],
+    "examples": [],
+    "similars": [
+      "半"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlcchso0ex2zfqpkf",
+    "index": 3081,
+    "symbol": "绎",
+    "isRadical": false,
+    "pinyin": "yi4",
+    "meaning": "to deduce, to infer, to explain, to unfold, to unravel, to weave",
+    "radical": "糸 (mì) - silk, thread",
+    "category": "verb",
+    "strokeCount": 12,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '绎' visually combines '糸' (silk) with '屮' (grass/sprout), suggesting the idea of unraveling or unfolding something complex, like a thread or a story. Think of 'unraveling' a silk thread to understand its origin.",
+    "created": "2026-02-07T13:23:38.976Z",
+    "tones": [
+      "义",
+      "艺",
+      "易",
+      "亿",
+      "异",
+      "议",
+      "意"
+    ],
+    "examples": [],
+    "similars": [
+      "织",
+      "绝"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlcci13nyey6ewfm7",
+    "index": 3081,
+    "symbol": "绑",
+    "isRadical": false,
+    "pinyin": "bǎng",
+    "meaning": "to tie; to bind; to fasten",
+    "radical": "糸 (mì) - silk",
+    "category": "verb",
+    "strokeCount": 11,
+    "isSimplified": true,
+    "traditionalForm": "綁",
+    "notes": "The character '绑' is composed of the 'silk' radical (糸) on the left and '旁' (páng - side, near) on the right. Imagine silk threads being used to tie something up, with the '旁' element suggesting something being held close or to the side.",
+    "created": "2026-02-07T13:23:49.907Z",
+    "tones": [
+      "帮",
+      "邦",
+      "榜",
+      "膀"
+    ],
+    "examples": [],
+    "similars": [
+      "旁"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlccia28buo3a9ku5",
+    "index": 3082,
+    "symbol": "绒",
+    "isRadical": false,
+    "pinyin": "róng",
+    "meaning": "fluff, down, wool, velvet",
+    "radical": "糸 (mì) - silk",
+    "category": "noun",
+    "strokeCount": 12,
+    "isSimplified": true,
+    "traditionalForm": "絨",
+    "notes": "The 'silk' radical (糸) hints at the soft, fibrous nature of things like wool or down. The right side (戎) sounds like 'róng' and can be a mnemonic.",
+    "created": "2026-02-07T13:24:01.521Z",
+    "tones": [
+      "容",
+      "融",
+      "荣",
+      "溶",
+      "茸"
+    ],
+    "examples": [],
+    "similars": [
+      "戎"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlcciiv7uzs026s8j",
+    "index": 3082,
+    "symbol": "绍",
+    "isRadical": false,
+    "pinyin": "shào",
+    "meaning": "to introduce; to recommend; to connect; to inherit",
+    "radical": "纟 (silk)",
+    "category": "verb",
+    "strokeCount": 8,
+    "isSimplified": true,
+    "traditionalForm": "紹",
+    "notes": "The silk radical (纟) suggests connection or weaving, linking to the meaning of introducing or inheriting. The right side (尗) sounds similar to the pinyin 'shào'.",
+    "created": "2026-02-07T13:24:12.931Z",
+    "tones": [
+      "少",
+      "哨",
+      "勺"
+    ],
+    "examples": [],
+    "similars": [
+      "尗"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlccis54mlay6xq14",
+    "index": 3083,
+    "symbol": "尗",
+    "isRadical": false,
+    "pinyin": "shū",
+    "meaning": "a type of legume; bean",
+    "radical": "尗 (shū) - a variant of 叔 (shū), meaning 'uncle' or 'younger brother of father', but in this context, it's used phonetically and semantically related to legumes.",
+    "category": "noun",
+    "strokeCount": 8,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character 尗 visually resembles a plant with roots, hinting at its meaning related to legumes or beans. The radical 尗 itself is a phonetic component.",
+    "created": "2026-02-07T13:24:24.952Z",
+    "tones": [
+      "书",
+      "输",
+      "舒"
+    ],
+    "examples": [],
+    "similars": [
+      "叔"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlcckiyo29qsx1s5h",
+    "index": 3083,
+    "symbol": "绕",
+    "isRadical": false,
+    "pinyin": "rào",
+    "meaning": "to wind; to coil; to loop; to entangle; to involve",
+    "radical": "糸 (mì) - silk",
+    "category": "verb",
+    "strokeCount": 11,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The 'silk' radical (糸) suggests something that winds or coils, like threads. Imagine silk threads being wound around something.",
+    "created": "2026-02-07T13:25:46.368Z",
+    "tones": [
+      "扰",
+      "若",
+      "绕"
+    ],
+    "examples": [],
+    "similars": [
+      "绕",
+      "扰"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlcg9wins5c50jejg",
+    "index": 3084,
+    "symbol": "调",
+    "isRadical": false,
+    "pinyin": "diào",
+    "meaning": "to adjust; to tune; to regulate; to transfer",
+    "radical": "言 (yán) - speech, words",
+    "category": "verb",
+    "strokeCount": 11,
+    "isSimplified": true,
+    "traditionalForm": "調",
+    "notes": "The character '调' combines '言' (speech) with '周' (complete, thorough). Imagine adjusting something to make it complete or perfect through speech or instruction.",
+    "created": "2026-02-07T15:09:29.183Z",
+    "tones": [
+      "调",
+      "调",
+      "蓅",
+      "彴"
+    ],
+    "examples": [],
+    "similars": [
+      "周"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlcgs6xpcj2c4u6ig",
+    "index": 3084,
+    "symbol": "彴",
+    "isRadical": false,
+    "pinyin": "zhuó",
+    "meaning": "to bind; to tie; to fasten",
+    "radical": "弓 (gōng) - bow",
+    "category": "verb",
+    "strokeCount": 8,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts a bow (弓) and a tool (工) used for binding or fastening, suggesting the action of tying or securing something with a bow.",
+    "created": "2026-02-07T15:23:42.493Z",
+    "tones": [
+      "卓",
+      "灼",
+      "浊",
+      "捉",
+      "拙"
+    ],
+    "examples": [],
+    "similars": [
+      "认",
+      "论"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlcgsrq83counf3qe",
+    "index": 3085,
+    "symbol": "统",
+    "isRadical": false,
+    "pinyin": "tǒng",
+    "meaning": "to unite; to unify; to rule; to govern; to command; to lead",
+    "radical": "纟 (sī) - silk",
+    "category": "verb",
+    "strokeCount": 12,
+    "isSimplified": true,
+    "traditionalForm": "統",
+    "notes": "The silk radical (纟) suggests threads being brought together, symbolizing unity and control. Think of weaving threads into a single cloth to represent unification.",
+    "created": "2026-02-07T15:24:09.440Z",
+    "tones": [
+      "同",
+      "童",
+      "铜",
+      "筒",
+      "痛"
+    ],
+    "examples": [],
+    "similars": [
+      "充"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlcgt3qc1iy8ft2sj",
+    "index": 3085,
+    "symbol": "绪",
+    "isRadical": false,
+    "pinyin": "xù",
+    "meaning": "beginning; clue; thread; reason; cause; sequence",
+    "radical": "纟 (sī) - silk",
+    "category": "noun",
+    "strokeCount": 11,
+    "isSimplified": true,
+    "traditionalForm": "緒",
+    "notes": "The silk radical (纟) suggests threads or connections, hinting at the character's meaning of sequence or beginning. Think of starting a project with a thread.",
+    "created": "2026-02-07T15:24:24.996Z",
+    "tones": [
+      "序",
+      "叙",
+      "旭",
+      "畜"
+    ],
+    "examples": [],
+    "similars": [
+      "视",
+      "绪"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlcgtas4m41uzjcmv",
+    "index": 3086,
+    "symbol": "续",
+    "isRadical": false,
+    "pinyin": "xù",
+    "meaning": "to continue, to succeed, to add",
+    "radical": "糸 (mì) - silk",
+    "category": "verb",
+    "strokeCount": 12,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '续' is composed of the 'silk' radical (糸) on the left and '卖' (mài - to sell) on the right. Imagine selling silk thread to continue a story or a task.",
+    "created": "2026-02-07T15:24:34.132Z",
+    "tones": [
+      "叙",
+      "旭",
+      "畜",
+      "裕"
+    ],
+    "examples": [],
+    "similars": [
+      "读",
+      "卖"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlcgwt3bsli103zc3",
+    "index": 3086,
+    "symbol": "给",
+    "isRadical": false,
+    "pinyin": "gěi",
+    "meaning": "to give; to grant; to allow; for; to",
+    "radical": "给 (gěi) - meaning 'to give', also used as a phonetic component.",
+    "category": "verb",
+    "strokeCount": 7,
+    "isSimplified": true,
+    "traditionalForm": "給",
+    "notes": "Think of 'giving' someone a 'gift' (gěi). The character visually resembles a hand offering something.",
+    "created": "2026-02-07T15:27:17.831Z",
+    "tones": [
+      "给",
+      "给"
+    ],
+    "examples": [],
+    "similars": [
+      "佮"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlcgx0ntc2lsk47zs",
+    "index": 3087,
+    "symbol": "佮",
+    "isRadical": false,
+    "pinyin": "gé",
+    "meaning": "to join; to meet",
+    "radical": "人 (rén) - person",
+    "category": "verb",
+    "strokeCount": 10,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts two people (人) coming together, signifying joining or meeting. The top part resembles a person's head and shoulders.",
+    "created": "2026-02-07T15:27:27.641Z",
+    "tones": [
+      "格",
+      "膈",
+      "蛤"
+    ],
+    "examples": [],
+    "similars": [
+      "合"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlcgxi43qlv23yuf8",
+    "index": 3087,
+    "symbol": "绣",
+    "isRadical": false,
+    "pinyin": "xiù",
+    "meaning": "to embroider; to sew",
+    "radical": "纟 (sī) - silk, thread",
+    "category": "verb",
+    "strokeCount": 11,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts silk threads being used to create intricate patterns, representing the art of embroidery.",
+    "created": "2026-02-07T15:27:50.259Z",
+    "tones": [
+      "秀",
+      "袖",
+      "锈"
+    ],
+    "examples": [],
+    "similars": [
+      "美",
+      "祥"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlcgxotjj7yun11rb",
+    "index": 3088,
+    "symbol": "继",
+    "isRadical": false,
+    "pinyin": "jì",
+    "meaning": "to continue, to succeed, to inherit",
+    "radical": "纟 (sī) - silk",
+    "category": "verb",
+    "strokeCount": 13,
+    "isSimplified": true,
+    "traditionalForm": "繼",
+    "notes": "The silk radical (纟) suggests connection or continuation, like threads linking together. The right side (巠) hints at a flowing or continuous path, reinforcing the meaning of 'to continue'.",
+    "created": "2026-02-07T15:27:58.951Z",
+    "tones": [
+      "计",
+      "季",
+      "济",
+      "纪",
+      "祭"
+    ],
+    "examples": [],
+    "similars": [
+      "纪",
+      "己"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlcgxw64obuzxhe48",
+    "index": 3088,
+    "symbol": "绳",
+    "isRadical": false,
+    "pinyin": "shéng",
+    "meaning": "rope, string, cord",
+    "radical": "纟 (sī) - silk, thread",
+    "category": "noun",
+    "strokeCount": 11,
+    "isSimplified": true,
+    "traditionalForm": "繩",
+    "notes": "The character '绳' is composed of the 'silk' radical (纟) on the left and '同' (tóng - same, together) on the right. Imagine silk threads tied together to form a rope.",
+    "created": "2026-02-07T15:28:08.476Z",
+    "tones": [
+      "生",
+      "声",
+      " 승",
+      "胜"
+    ],
+    "examples": [],
+    "similars": [
+      "纟"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlcgy3nm3iucoqgeg",
+    "index": 3089,
+    "symbol": "维",
+    "isRadical": false,
+    "pinyin": "wéi",
+    "meaning": "to preserve; to maintain; to guard; to protect; to arrange; to filter",
+    "radical": "糸 (mì) - silk",
+    "category": "verb",
+    "strokeCount": 11,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The 'silk' radical (糸) suggests a connection to threads or weaving, hinting at the idea of holding things together or maintaining order.",
+    "created": "2026-02-07T15:28:18.178Z",
+    "tones": [
+      "为",
+      "围",
+      "违",
+      "微"
+    ],
+    "examples": [],
+    "similars": [
+      "美",
+      "网"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlcgyc5fowugwwury",
+    "index": 3089,
+    "symbol": "纟",
+    "isRadical": false,
+    "pinyin": "si",
+    "meaning": "silk",
+    "radical": "糸 (mì) - silk",
+    "category": "radical",
+    "strokeCount": 3,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "This radical often indicates a connection to silk, threads, weaving, or related concepts. It's a simplified form of 糸.",
+    "created": "2026-02-07T15:28:29.187Z",
+    "tones": [
+      "四",
+      "似",
+      "寺",
+      "肆"
+    ],
+    "examples": [],
+    "similars": [
+      "糸"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlcgzl5tkkw6e1zbh",
+    "index": 3090,
+    "symbol": "绵",
+    "isRadical": false,
+    "pinyin": "mián",
+    "meaning": "continuous; soft; lingering",
+    "radical": "纟 (sī): silk, thread",
+    "category": "adjective",
+    "strokeCount": 9,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The silk radical (纟) suggests softness and continuity, like threads woven together. Imagine soft, continuous threads.",
+    "created": "2026-02-07T15:29:27.521Z",
+    "tones": [
+      "眠",
+      "勉",
+      "免",
+      "面"
+    ],
+    "examples": [],
+    "similars": [
+      "麻",
+      "微"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlcgzucgajvi08rxv",
+    "index": 3090,
+    "symbol": "绸",
+    "isRadical": false,
+    "pinyin": "chóu",
+    "meaning": "silk; satin",
+    "radical": "纟 (sī) - silk, thread",
+    "category": "noun",
+    "strokeCount": 7,
+    "isSimplified": true,
+    "traditionalForm": "綢",
+    "notes": "The 'silk' radical (纟) on the left clearly indicates the meaning. The right side, '周' (zhōu), sounds similar and can help remember the pronunciation.",
+    "created": "2026-02-07T15:29:39.424Z",
+    "tones": [
+      "绸",
+      "酬",
+      "愁",
+      "畴",
+      "稠"
+    ],
+    "examples": [],
+    "similars": [
+      "周"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlch03eo1hicbq17d",
+    "index": 3091,
+    "symbol": "缀",
+    "isRadical": false,
+    "pinyin": "zhuì",
+    "meaning": "to sew, to adorn, to append, to join",
+    "radical": "糸 (mì) - silk, thread",
+    "category": "verb",
+    "strokeCount": 11,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '缀' visually combines '糸' (silk/thread) with '叕' (to fall, to join). Imagine sewing or joining things together with silk thread.",
+    "created": "2026-02-07T15:29:51.168Z",
+    "tones": [
+      "坠",
+      "赘"
+    ],
+    "examples": [],
+    "similars": [
+      "叕"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlch0asvbrg69rv04",
+    "index": 3091,
+    "symbol": "缄",
+    "isRadical": false,
+    "pinyin": "jiān",
+    "meaning": "to seal; to close; to stop; to be silent",
+    "radical": "糸 (mì) - silk",
+    "category": "verb",
+    "strokeCount": 12,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The 'silk' radical (糸) suggests something being tied or bound, relating to the idea of sealing or closing. The right side (咸 xián) phonetically hints at the pronunciation.",
+    "created": "2026-02-07T15:30:00.751Z",
+    "tones": [
+      "监",
+      "尖",
+      "肩",
+      "奸",
+      "简历"
+    ],
+    "examples": [],
+    "similars": [
+      "咸"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlch0h1r8jou7kogw",
+    "index": 3092,
+    "symbol": "缔",
+    "isRadical": false,
+    "pinyin": "dì",
+    "meaning": "to tie, to conclude, to establish, to found",
+    "radical": "糸 (mì) - silk thread",
+    "category": "verb",
+    "strokeCount": 12,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The 'silk thread' radical (糸) suggests the idea of binding or connecting things together, which relates to the character's meaning of tying, concluding, or establishing.",
+    "created": "2026-02-07T15:30:08.847Z",
+    "tones": [
+      "帝",
+      "第",
+      "迪",
+      "敌",
+      "滴"
+    ],
+    "examples": [],
+    "similars": [
+      "帝",
+      "带"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlch0mwqu5e5qywe0",
+    "index": 3092,
+    "symbol": "缕",
+    "isRadical": false,
+    "pinyin": "lǚ",
+    "meaning": "thread; strand; classifier for threads, strings, etc.",
+    "radical": "糸 (mì) - silk",
+    "category": "noun",
+    "strokeCount": 11,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '缕' depicts silk threads. Imagine a single thread ('一') being unraveled from a ball of silk ('糸').",
+    "created": "2026-02-07T15:30:16.442Z",
+    "tones": [
+      "旅",
+      "吕",
+      "屡"
+    ],
+    "examples": [],
+    "similars": [
+      "缕"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlch0tvzpzyk6voxu",
+    "index": 3093,
+    "symbol": "编",
+    "isRadical": false,
+    "pinyin": "biān",
+    "meaning": "to weave, to compile, to edit, to organize",
+    "radical": "糸 (mì) - silk, thread",
+    "category": "verb",
+    "strokeCount": 11,
+    "isSimplified": true,
+    "traditionalForm": "編",
+    "notes": "The 'silk' radical (糸) suggests the character's origin in weaving or interlacing threads. Think of 'weaving' together different pieces of information to 'compile' or 'edit' a book.",
+    "created": "2026-02-07T15:30:25.487Z",
+    "tones": [
+      "边",
+      "变",
+      "辨",
+      "扁"
+    ],
+    "examples": [],
+    "similars": [
+      "扁"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlch115hdsaaun759",
+    "index": 3093,
+    "symbol": "缘",
+    "isRadical": false,
+    "pinyin": "yuán",
+    "meaning": "reason, cause; relationship; fate, destiny; edge, brink",
+    "radical": "糸 (mì) - silk thread",
+    "category": "noun",
+    "strokeCount": 12,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The silk radical (糸) suggests connections and relationships, like threads weaving together. The top part (广) can be seen as a roof or shelter, implying a shared space or connection. Together, they evoke the idea of fate or destiny that binds people or things.",
+    "created": "2026-02-07T15:30:34.901Z",
+    "tones": [
+      "元",
+      "员",
+      "圆",
+      "猿",
+      "援"
+    ],
+    "examples": [],
+    "similars": [
+      "缓"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlch17hqka0s37s8d",
+    "index": 3094,
+    "symbol": "缚",
+    "isRadical": false,
+    "pinyin": "fù",
+    "meaning": "to bind; to tie; to restrict",
+    "radical": "纟 (sī) - silk",
+    "category": "verb",
+    "strokeCount": 13,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The silk radical (纟) suggests the character relates to threads or ropes used for binding. Think of silk ropes tying something down.",
+    "created": "2026-02-07T15:30:43.118Z",
+    "tones": [
+      "父",
+      "负",
+      "复",
+      "副",
+      "富",
+      "傅"
+    ],
+    "examples": [],
+    "similars": [
+      "服",
+      "复"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlch1eutagfxuyb4a",
+    "index": 3094,
+    "symbol": "缝",
+    "isRadical": false,
+    "pinyin": "féng",
+    "meaning": "sew; stitch",
+    "radical": "糸 (mì) - silk thread",
+    "category": "verb",
+    "strokeCount": 11,
+    "isSimplified": true,
+    "traditionalForm": "縫",
+    "notes": "The character depicts silk threads (糸) being used to join pieces of cloth, visually representing the act of sewing.",
+    "created": "2026-02-07T15:30:52.661Z",
+    "tones": [
+      "风",
+      "峰",
+      "枫",
+      "逢"
+    ],
+    "examples": [],
+    "similars": [
+      "逢"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlch1laxfspugbczc",
+    "index": 3095,
+    "symbol": "缟",
+    "isRadical": false,
+    "pinyin": "gǎo",
+    "meaning": "white silk; plain white",
+    "radical": "糸 (mì) - silk",
+    "category": "adjective",
+    "strokeCount": 11,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The 'silk' radical (糸) hints at the character's meaning related to fabric. The '高' (gāo) component suggests 'high' or 'tall', which can be a mnemonic for the pure, unadulterated quality of white silk.",
+    "created": "2026-02-07T15:31:01.017Z",
+    "tones": [
+      "搞",
+      "稿"
+    ],
+    "examples": [],
+    "similars": [
+      "高"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlch1sapc90v6z9lc",
+    "index": 3095,
+    "symbol": "纻",
+    "isRadical": false,
+    "pinyin": "zhù",
+    "meaning": "linen cloth; hempen cloth",
+    "radical": "糸 (mì) - silk",
+    "category": "noun",
+    "strokeCount": 11,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The 'silk' radical (糸) hints at the character's meaning related to textiles or fabric.",
+    "created": "2026-02-07T15:31:10.081Z",
+    "tones": [
+      "住",
+      "注",
+      "祝",
+      "助",
+      "铸"
+    ],
+    "examples": [],
+    "similars": [
+      "缕",
+      "纴"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlch1yym2uqb8d05s",
+    "index": 3096,
+    "symbol": "纴",
+    "isRadical": false,
+    "pinyin": "rèn",
+    "meaning": "to put on clothes; to dress",
+    "radical": "糸 (mì) - silk",
+    "category": "verb",
+    "strokeCount": 11,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The 'silk' radical (糸) suggests a connection to fabric or clothing, which aligns with the meaning of dressing or putting on clothes.",
+    "created": "2026-02-07T15:31:18.718Z",
+    "tones": [
+      "任",
+      "韧"
+    ],
+    "examples": [],
+    "similars": [
+      "焚",
+      "奔"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlch2e0szg14iymx8",
+    "index": 3096,
+    "symbol": "缠",
+    "isRadical": false,
+    "pinyin": "chán",
+    "meaning": "to wind, to twine, to wrap, to involve, to bother",
+    "radical": "糸 (mì) - silk",
+    "category": "verb",
+    "strokeCount": 11,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The 'silk' radical (糸) suggests something thin and flexible, like thread, which can be wound or twisted. Think of silk threads wrapping around something.",
+    "created": "2026-02-07T15:31:38.236Z",
+    "tones": [
+      "禅",
+      "蝉",
+      "铲",
+      "阐",
+      "颤"
+    ],
+    "examples": [],
+    "similars": [
+      "缠",
+      "缠"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlch2lixhmby476ki",
+    "index": 3097,
+    "symbol": "缤",
+    "isRadical": false,
+    "pinyin": "bīn",
+    "meaning": "colorful; abundant; numerous; to involve; to include",
+    "radical": "糸 (mì - silk)",
+    "category": "adjective",
+    "strokeCount": 12,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The 'silk' radical (糸) suggests a connection to threads or weaving, hinting at the idea of many threads coming together to create something colorful or abundant.",
+    "created": "2026-02-07T15:31:47.961Z",
+    "tones": [
+      "宾",
+      "濒"
+    ],
+    "examples": [],
+    "similars": [
+      "愤"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlch2stj4sqdri4l3",
+    "index": 3097,
+    "symbol": "纭",
+    "isRadical": false,
+    "pinyin": "yún",
+    "meaning": "dense; numerous; abundant",
+    "radical": "糸 (mì) - silk",
+    "category": "adjective",
+    "strokeCount": 7,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The 'silk' radical (糸) hints at threads or fibers, suggesting the idea of many things woven or gathered together, like clouds or crowds.",
+    "created": "2026-02-07T15:31:57.415Z",
+    "tones": [
+      "云",
+      "匀"
+    ],
+    "examples": [],
+    "similars": [
+      "云",
+      "匀"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlch30wss21emmo8v",
+    "index": 3098,
+    "symbol": "缩",
+    "isRadical": false,
+    "pinyin": "suō",
+    "meaning": "to shrink, to contract, to reduce, to withdraw",
+    "radical": "糸 (mì) - silk, thread",
+    "category": "verb",
+    "strokeCount": 11,
+    "isSimplified": true,
+    "traditionalForm": "縮",
+    "notes": "The 'silk' radical (糸) suggests something being drawn in or gathered, like threads being pulled together, leading to contraction or shrinking.",
+    "created": "2026-02-07T15:32:07.900Z",
+    "tones": [
+      "说",
+      "搜",
+      "艘",
+      "蓑"
+    ],
+    "examples": [],
+    "similars": [
+      "缩",
+      "缩"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlch37nyx1fydr8t0",
+    "index": 3098,
+    "symbol": "缰",
+    "isRadical": false,
+    "pinyin": "jiāng",
+    "meaning": "rein, bridle",
+    "radical": "馬 (horse)",
+    "category": "noun",
+    "strokeCount": 24,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts a horse (馬) with reins (纟) attached, symbolizing control or restraint.",
+    "created": "2026-02-07T15:32:16.654Z",
+    "tones": [
+      "江",
+      "姜",
+      "僵"
+    ],
+    "examples": [],
+    "similars": [
+      "講"
+    ],
+    "edited": true
   }
 ]
