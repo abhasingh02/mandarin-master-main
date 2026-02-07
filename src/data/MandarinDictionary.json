@@ -85162,8 +85162,123 @@
     "edited": true
   },
   {
+<<<<<<< HEAD
     "id": "mlbycnumbfvscidqe",
     "index": 3046,
+=======
+    "id": "mlbqymlelfh8y1ii6",
+    "index": 3046,
+    "symbol": "結",
+    "isRadical": false,
+    "pinyin": "jié",
+    "meaning": "to tie, to bind, to conclude, to form, to join",
+    "radical": "糸 (mì) - silk, thread",
+    "category": "verb",
+    "strokeCount": 12,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '結' depicts silk threads being tied together, symbolizing connection, binding, and the formation of something. Think of tying a knot with silk.",
+    "created": "2026-02-07T03:20:52.706Z",
+    "tones": [
+      "杰",
+      "洁",
+      "竭",
+      "拮",
+      "婕"
+    ],
+    "examples": [],
+    "similars": [
+      "結"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlbqzt2bm5sb63ou3",
+    "index": 3047,
+    "symbol": "拮",
+    "isRadical": false,
+    "pinyin": "jié",
+    "meaning": "to pick up; to gather; to collect; to select; to choose",
+    "radical": "扌 (hand)",
+    "category": "verb",
+    "strokeCount": 7,
+    "isSimplified": true,
+    "traditionalForm": "拮",
+    "notes": "The character '拮' is composed of the 'hand' radical (扌) on the left and '吉' (jí - lucky, auspicious) on the right. Imagine using your hand to pick up or gather lucky items.",
+    "created": "2026-02-07T03:21:47.747Z",
+    "tones": [
+      "拮",
+      "节",
+      "洁",
+      "杰",
+      "解",
+      "界"
+    ],
+    "examples": [],
+    "similars": [
+      "吉"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlbr0gj3wx9xijko6",
+    "index": 3047,
+    "symbol": "婕",
+    "isRadical": false,
+    "pinyin": "jié",
+    "meaning": "elegant; graceful",
+    "radical": "人 (rén) - person",
+    "category": "adjective",
+    "strokeCount": 11,
+    "isSimplified": true,
+    "traditionalForm": "",
+    "notes": "The character '婕' is often used in names to convey elegance and grace. It's composed of '人' (person) and '节' (joint,节操 - integrity,节约 - save). The '节' part can be seen as representing a well-formed or structured person.",
+    "created": "2026-02-07T03:22:18.159Z",
+    "tones": [
+      "节",
+      "洁",
+      "杰",
+      "解",
+      "解"
+    ],
+    "examples": [],
+    "similars": [
+      "节",
+      "涉"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlbr0t17grejiv8ds",
+    "index": 3048,
+    "symbol": "妤",
+    "isRadical": false,
+    "pinyin": "yú",
+    "meaning": "good, beautiful, virtuous (archaic)",
+    "radical": "女 (woman)",
+    "category": "adjective",
+    "strokeCount": 7,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '妤' combines the 'woman' radical (女) with the phonetic component '予' (yǔ, meaning 'give'). It historically denoted a virtuous or beautiful woman, often used in ancient court contexts.",
+    "created": "2026-02-07T03:22:34.363Z",
+    "tones": [
+      "予",
+      "余",
+      "愉",
+      "虞"
+    ],
+    "examples": [],
+    "similars": [
+      "予",
+      "她"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlbr16vl4tw0ecfgj",
+    "index": 3048,
+>>>>>>> ddb3031f1d7fedc51538c9a509993314225c5999
     "symbol": "細",
     "isRadical": false,
     "pinyin": "xì",
@@ -85173,6 +85288,7 @@
     "strokeCount": 11,
     "isSimplified": false,
     "traditionalForm": "",
+<<<<<<< HEAD
     "notes": "The character '細' depicts silk threads (糸) being gathered together, suggesting fineness and detail. Think of fine silk threads making up something intricate.",
     "created": "2026-02-07T06:47:44.830Z",
     "tones": [
@@ -85205,10 +85321,26 @@
     "similars": [
       "微",
       "寸"
+=======
+    "notes": "The character '細' depicts silk threads (糸) being gathered together, suggesting fineness and detail. Think of fine silk threads to remember its meaning.",
+    "created": "2026-02-07T03:22:52.305Z",
+    "tones": [
+      "細",
+      "系",
+      "戲",
+      "械",
+      "謝"
+    ],
+    "examples": [],
+    "similars": [
+      "田",
+      "由"
+>>>>>>> ddb3031f1d7fedc51538c9a509993314225c5999
     ],
     "edited": true
   },
   {
+<<<<<<< HEAD
     "id": "mlbyd75gey1h2v2pm",
     "index": 3047,
     "symbol": "戲",
@@ -85216,13 +85348,29 @@
     "pinyin": "xì",
     "meaning": "play; drama; show; game",
     "radical": "田 (tián) - field",
+=======
+    "id": "mlbr1i6ilvvzxgo1h",
+    "index": 3049,
+    "symbol": "戲",
+    "isRadical": false,
+    "pinyin": "xì",
+    "meaning": "play, drama, show, game",
+    "radical": "戈 (gē) - dagger-axe, weapon",
+>>>>>>> ddb3031f1d7fedc51538c9a509993314225c5999
     "category": "noun, verb",
     "strokeCount": 15,
     "isSimplified": false,
     "traditionalForm": "",
+<<<<<<< HEAD
     "notes": "The character depicts a performance on a stage (日) within a field (田). Think of a play happening in an open field.",
     "created": "2026-02-07T06:48:09.844Z",
     "tones": [
+=======
+    "notes": "The character depicts a performance or game, with the '戈' radical suggesting a playful or mock combat, or perhaps a dramatic representation of conflict. Think of a stage performance where actors might 'fight' or engage in dramatic action.",
+    "created": "2026-02-07T03:23:06.954Z",
+    "tones": [
+      "戏",
+>>>>>>> ddb3031f1d7fedc51538c9a509993314225c5999
       "细",
       "隙",
       "锡",
@@ -85236,8 +85384,13 @@
     "edited": true
   },
   {
+<<<<<<< HEAD
     "id": "mlbydi4fp28s9ieu4",
     "index": 3047,
+=======
+    "id": "mlbr1zea8wrryp1qh",
+    "index": 3049,
+>>>>>>> ddb3031f1d7fedc51538c9a509993314225c5999
     "symbol": "節",
     "isRadical": false,
     "pinyin": "jié",
@@ -85247,8 +85400,13 @@
     "strokeCount": 11,
     "isSimplified": false,
     "traditionalForm": "",
+<<<<<<< HEAD
     "notes": "The character '節' is composed of '竹' (bamboo) on top and '卩' (seal/kneeling person) on the bottom. Imagine bamboo stalks tied together, representing segments or joints. This visual can help remember its meanings related to segments, joints, and also the idea of restraint or regulation, like controlling the growth of bamboo.",
     "created": "2026-02-07T06:48:24.063Z",
+=======
+    "notes": "The bamboo radical (竹) at the top suggests that this character originally related to bamboo slips used for recording or marking. The bottom part (卩) can be seen as a person kneeling or a seal, implying a 'joint' or 'segment' of something, leading to meanings like 'node' or 'festival' (a segment of time).",
+    "created": "2026-02-07T03:23:29.266Z",
+>>>>>>> ddb3031f1d7fedc51538c9a509993314225c5999
     "tones": [
       "結",
       "潔",
@@ -85258,6 +85416,7 @@
     "examples": [],
     "similars": [
       "即",
+<<<<<<< HEAD
       "邸"
     ],
     "edited": true
@@ -87976,6 +88135,9 @@
     "examples": [],
     "similars": [
       "講"
+=======
+      "即"
+>>>>>>> ddb3031f1d7fedc51538c9a509993314225c5999
     ],
     "edited": true
   }
