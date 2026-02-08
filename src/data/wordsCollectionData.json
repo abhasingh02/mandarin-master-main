@@ -190357,5 +190357,6415 @@
         "clickable": true
       }
     ]
+  },
+  {
+    "id": "wc1770561390935_0",
+    "word": "耿耿于怀",
+    "pinyin": "gěng gěng yú huái",
+    "meaning": "to be unable to put one's mind at rest; to be on one's mind",
+    "category": "adjective, noun, surname",
+    "createdDate": "2026-02-08T14:36:30.935Z",
+    "symbols": [
+      {
+        "char": "耿",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "耿",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "于",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "怀",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770561390936_1",
+    "word": "光明正大",
+    "pinyin": "guāng míng zhèng dà",
+    "meaning": "bright and honorable; open and aboveboard (related to the meaning of 耿)",
+    "category": "adjective, noun, surname",
+    "createdDate": "2026-02-08T14:36:30.936Z",
+    "symbols": [
+      {
+        "char": "光",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "明",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "正",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "大",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770561425420_1",
+    "word": "聂耳",
+    "pinyin": "niè ěr",
+    "meaning": "to eavesdrop; to listen in on",
+    "category": "verb",
+    "createdDate": "2026-02-08T14:37:05.420Z",
+    "symbols": [
+      {
+        "char": "聂",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "耳",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770561442560_0",
+    "word": "涅槃",
+    "pinyin": "nièpán",
+    "meaning": "nirvana (extinguishing of suffering and rebirth)",
+    "category": "verb",
+    "createdDate": "2026-02-08T14:37:22.560Z",
+    "symbols": [
+      {
+        "char": "涅",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "槃",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770561455970_0",
+    "word": "反思",
+    "pinyin": "fǎnsī",
+    "meaning": "to reflect, to introspect",
+    "category": "noun, verb",
+    "createdDate": "2026-02-08T14:37:35.970Z",
+    "symbols": [
+      {
+        "char": "反",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "思",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770561455971_1",
+    "word": "沉思",
+    "pinyin": "chénsī",
+    "meaning": "to ponder, to meditate",
+    "category": "noun, verb",
+    "createdDate": "2026-02-08T14:37:35.971Z",
+    "symbols": [
+      {
+        "char": "沉",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "思",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770561606489_0",
+    "word": "聘请",
+    "pinyin": "pìnqǐng",
+    "meaning": "to invite; to hire",
+    "category": "verb",
+    "createdDate": "2026-02-08T14:40:06.489Z",
+    "symbols": [
+      {
+        "char": "聘",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "请",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770561606489_1",
+    "word": "聘用",
+    "pinyin": "pìnyòng",
+    "meaning": "to employ; to hire",
+    "category": "verb",
+    "createdDate": "2026-02-08T14:40:06.489Z",
+    "symbols": [
+      {
+        "char": "聘",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "用",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770561606490_2",
+    "word": "聘任",
+    "pinyin": "pìn rèn",
+    "meaning": "to appoint and employ",
+    "category": "verb",
+    "createdDate": "2026-02-08T14:40:06.490Z",
+    "symbols": [
+      {
+        "char": "聘",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "任",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770561685118_4",
+    "word": "联想",
+    "pinyin": "liánxiǎng",
+    "meaning": "to associate (mentally); to imagine",
+    "category": "verb",
+    "createdDate": "2026-02-08T14:41:25.118Z",
+    "symbols": [
+      {
+        "char": "联",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "想",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770561692384_0",
+    "word": "聱牙",
+    "pinyin": "ráoyá",
+    "meaning": "harsh and discordant (sound)",
+    "category": "adjective",
+    "createdDate": "2026-02-08T14:41:32.384Z",
+    "symbols": [
+      {
+        "char": "聱",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "牙",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770561692384_1",
+    "word": "聱然",
+    "pinyin": "ráorán",
+    "meaning": "loudly; noisily",
+    "category": "adjective",
+    "createdDate": "2026-02-08T14:41:32.384Z",
+    "symbols": [
+      {
+        "char": "聱",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "然",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770561709267_0",
+    "word": "肆虐",
+    "pinyin": "sì nüè",
+    "meaning": "to ravage, to play havoc",
+    "category": "numeral, adjective, verb",
+    "createdDate": "2026-02-08T14:41:49.267Z",
+    "symbols": [
+      {
+        "char": "肆",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "虐",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770561709267_1",
+    "word": "放肆",
+    "pinyin": "fàng sì",
+    "meaning": "unbridled, unrestrained, presumptuous",
+    "category": "numeral, adjective, verb",
+    "createdDate": "2026-02-08T14:41:49.267Z",
+    "symbols": [
+      {
+        "char": "放",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "肆",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770561709268_2",
+    "word": "肆意",
+    "pinyin": "sì yì",
+    "meaning": "wantonly, recklessly",
+    "category": "numeral, adjective, verb",
+    "createdDate": "2026-02-08T14:41:49.268Z",
+    "symbols": [
+      {
+        "char": "肆",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "意",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770561718022_0",
+    "word": "肋骨",
+    "pinyin": "lè gǔ",
+    "meaning": "rib bone",
+    "category": "noun",
+    "createdDate": "2026-02-08T14:41:58.022Z",
+    "symbols": [
+      {
+        "char": "肋",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "骨",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770561718023_1",
+    "word": "排骨",
+    "pinyin": "pái gǔ",
+    "meaning": "pork chop; ribs",
+    "category": "noun",
+    "createdDate": "2026-02-08T14:41:58.023Z",
+    "symbols": [
+      {
+        "char": "排",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "骨",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770561729648_1",
+    "word": "肌肤",
+    "pinyin": "jī fū",
+    "meaning": "skin (literary)",
+    "category": "noun",
+    "createdDate": "2026-02-08T14:42:09.648Z",
+    "symbols": [
+      {
+        "char": "肌",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "肤",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770561781065_0",
+    "word": "胳膊肘",
+    "pinyin": "gē bo zhǒu",
+    "meaning": "elbow",
+    "category": "noun",
+    "createdDate": "2026-02-08T14:43:01.065Z",
+    "symbols": [
+      {
+        "char": "胳",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "膊",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "肘",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770561781067_1",
+    "word": "拐肘",
+    "pinyin": "guǎi zhǒu",
+    "meaning": "to bend the elbow; to make a sharp turn",
+    "category": "noun",
+    "createdDate": "2026-02-08T14:43:01.067Z",
+    "symbols": [
+      {
+        "char": "拐",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "肘",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770561781068_2",
+    "word": "肘击",
+    "pinyin": "zhǒu jī",
+    "meaning": "elbow strike",
+    "category": "noun",
+    "createdDate": "2026-02-08T14:43:01.068Z",
+    "symbols": [
+      {
+        "char": "肘",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "击",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770561790020_3",
+    "word": "一股",
+    "pinyin": "yī gǔ",
+    "meaning": "a stream (of smoke, etc.), a group (of people), a force",
+    "category": "noun",
+    "createdDate": "2026-02-08T14:43:10.020Z",
+    "symbols": [
+      {
+        "char": "一",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "股",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770561797827_1",
+    "word": "肥肉",
+    "pinyin": "féiròu",
+    "meaning": "fatty meat",
+    "category": "adjective",
+    "createdDate": "2026-02-08T14:43:17.827Z",
+    "symbols": [
+      {
+        "char": "肥",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "肉",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770561797829_3",
+    "word": "肥胖",
+    "pinyin": "féipàng",
+    "meaning": "obese; fat",
+    "category": "adjective",
+    "createdDate": "2026-02-08T14:43:17.829Z",
+    "symbols": [
+      {
+        "char": "肥",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "胖",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770561806466_0",
+    "word": "肮脏",
+    "pinyin": "āngzāng",
+    "meaning": "dirty, filthy",
+    "category": "adjective",
+    "createdDate": "2026-02-08T14:43:26.466Z",
+    "symbols": [
+      {
+        "char": "肮",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "脏",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770561816375_1",
+    "word": "肯定",
+    "pinyin": "kěndìng",
+    "meaning": "to affirm; to be sure; definitely",
+    "category": "verb",
+    "createdDate": "2026-02-08T14:43:36.375Z",
+    "symbols": [
+      {
+        "char": "肯",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "定",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770561816375_2",
+    "word": "不肯",
+    "pinyin": "bù kěn",
+    "meaning": "unwilling",
+    "category": "verb",
+    "createdDate": "2026-02-08T14:43:36.375Z",
+    "symbols": [
+      {
+        "char": "不",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "肯",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770561826020_0",
+    "word": "肺结核",
+    "pinyin": "fèi jié hé",
+    "meaning": "tuberculosis",
+    "category": "noun",
+    "createdDate": "2026-02-08T14:43:46.020Z",
+    "symbols": [
+      {
+        "char": "肺",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "结",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "核",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770561826022_2",
+    "word": "心肺功能",
+    "pinyin": "xīn fèi gōng néng",
+    "meaning": "cardiopulmonary function",
+    "category": "noun",
+    "createdDate": "2026-02-08T14:43:46.022Z",
+    "symbols": [
+      {
+        "char": "心",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "肺",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "功",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "能",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770561893101_0",
+    "word": "佳肴",
+    "pinyin": "jiā yáo",
+    "meaning": "delicacies, fine food",
+    "category": "noun",
+    "createdDate": "2026-02-08T14:44:53.101Z",
+    "symbols": [
+      {
+        "char": "佳",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "肴",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770561893101_1",
+    "word": "荤肴",
+    "pinyin": "hūn yáo",
+    "meaning": "meat dishes",
+    "category": "noun",
+    "createdDate": "2026-02-08T14:44:53.101Z",
+    "symbols": [
+      {
+        "char": "荤",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "肴",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770561900892_0",
+    "word": "肿胀",
+    "pinyin": "zhǒngzhàng",
+    "meaning": "swelling; edema",
+    "category": "adjective, noun",
+    "createdDate": "2026-02-08T14:45:00.892Z",
+    "symbols": [
+      {
+        "char": "肿",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "胀",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770561900893_1",
+    "word": "发肿",
+    "pinyin": "fāzhǒng",
+    "meaning": "to swell up",
+    "category": "adjective, noun",
+    "createdDate": "2026-02-08T14:45:00.893Z",
+    "symbols": [
+      {
+        "char": "发",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "肿",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770561900894_2",
+    "word": "水肿",
+    "pinyin": "shuǐzhǒng",
+    "meaning": "edema; dropsy",
+    "category": "adjective, noun",
+    "createdDate": "2026-02-08T14:45:00.894Z",
+    "symbols": [
+      {
+        "char": "水",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "肿",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770561908689_0",
+    "word": "膨胀",
+    "pinyin": "péngzhàng",
+    "meaning": "to expand; to swell; inflation",
+    "category": "verb",
+    "createdDate": "2026-02-08T14:45:08.689Z",
+    "symbols": [
+      {
+        "char": "膨",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "胀",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770561908690_1",
+    "word": "发胀",
+    "pinyin": "fāzhàng",
+    "meaning": "to swell up; to bloat",
+    "category": "verb",
+    "createdDate": "2026-02-08T14:45:08.690Z",
+    "symbols": [
+      {
+        "char": "发",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "胀",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770561908690_2",
+    "word": "腹胀",
+    "pinyin": "fùzhàng",
+    "meaning": "abdominal distension; bloating",
+    "category": "verb",
+    "createdDate": "2026-02-08T14:45:08.690Z",
+    "symbols": [
+      {
+        "char": "腹",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "胀",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770561916913_0",
+    "word": "胁迫",
+    "pinyin": "xiépò",
+    "meaning": "to coerce, to force",
+    "category": "verb, noun",
+    "createdDate": "2026-02-08T14:45:16.913Z",
+    "symbols": [
+      {
+        "char": "胁",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "迫",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770561916914_1",
+    "word": "胁持",
+    "pinyin": "xiéchí",
+    "meaning": "to kidnap, to hold hostage",
+    "category": "verb, noun",
+    "createdDate": "2026-02-08T14:45:16.914Z",
+    "symbols": [
+      {
+        "char": "胁",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "持",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770561916914_2",
+    "word": "胁肩",
+    "pinyin": "xiéjiān",
+    "meaning": "to shrug shoulders (often in a subservient or hesitant manner)",
+    "category": "verb, noun",
+    "createdDate": "2026-02-08T14:45:16.914Z",
+    "symbols": [
+      {
+        "char": "胁",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "肩",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770561924886_0",
+    "word": "胃病",
+    "pinyin": "wèibìng",
+    "meaning": "stomach illness; gastritis",
+    "category": "noun",
+    "createdDate": "2026-02-08T14:45:24.886Z",
+    "symbols": [
+      {
+        "char": "胃",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "病",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770561924887_1",
+    "word": "胃口",
+    "pinyin": "wèikǒu",
+    "meaning": "appetite",
+    "category": "noun",
+    "createdDate": "2026-02-08T14:45:24.887Z",
+    "symbols": [
+      {
+        "char": "胃",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "口",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770561924888_2",
+    "word": "胃酸",
+    "pinyin": "wèisuān",
+    "meaning": "stomach acid",
+    "category": "noun",
+    "createdDate": "2026-02-08T14:45:24.888Z",
+    "symbols": [
+      {
+        "char": "胃",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "酸",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770561924888_3",
+    "word": "胃癌",
+    "pinyin": "wèiai",
+    "meaning": "stomach cancer",
+    "category": "noun",
+    "createdDate": "2026-02-08T14:45:24.888Z",
+    "symbols": [
+      {
+        "char": "胃",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "癌",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770561932393_0",
+    "word": "王胄",
+    "pinyin": "wáng zhòu",
+    "meaning": "royal descendant",
+    "category": "noun",
+    "createdDate": "2026-02-08T14:45:32.393Z",
+    "symbols": [
+      {
+        "char": "王",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "胄",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770561932394_1",
+    "word": "先胄",
+    "pinyin": "xiān zhòu",
+    "meaning": "ancestor's descendant",
+    "category": "noun",
+    "createdDate": "2026-02-08T14:45:32.394Z",
+    "symbols": [
+      {
+        "char": "先",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "胄",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770561942165_0",
+    "word": "胆量",
+    "pinyin": "dǎnliàng",
+    "meaning": "courage, guts",
+    "category": "noun",
+    "createdDate": "2026-02-08T14:45:42.165Z",
+    "symbols": [
+      {
+        "char": "胆",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "量",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770561942166_1",
+    "word": "胆小",
+    "pinyin": "dǎnxiǎo",
+    "meaning": "timid, cowardly",
+    "category": "noun",
+    "createdDate": "2026-02-08T14:45:42.166Z",
+    "symbols": [
+      {
+        "char": "胆",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "小",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770561942166_2",
+    "word": "胆固醇",
+    "pinyin": "dǎngùchún",
+    "meaning": "cholesterol",
+    "category": "noun",
+    "createdDate": "2026-02-08T14:45:42.166Z",
+    "symbols": [
+      {
+        "char": "胆",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "固",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "醇",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770561942167_3",
+    "word": "壮胆",
+    "pinyin": "zhuàngdǎn",
+    "meaning": "to pluck up courage",
+    "category": "noun",
+    "createdDate": "2026-02-08T14:45:42.167Z",
+    "symbols": [
+      {
+        "char": "壮",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "胆",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770561949860_0",
+    "word": "胖子",
+    "pinyin": "pàngzi",
+    "meaning": "fat person, fatty",
+    "category": "adjective",
+    "createdDate": "2026-02-08T14:45:49.860Z",
+    "symbols": [
+      {
+        "char": "胖",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "子",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770561949861_1",
+    "word": "发胖",
+    "pinyin": "fāpàng",
+    "meaning": "to gain weight, to get fat",
+    "category": "adjective",
+    "createdDate": "2026-02-08T14:45:49.861Z",
+    "symbols": [
+      {
+        "char": "发",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "胖",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770562002691_3",
+    "word": "胜诉",
+    "pinyin": "shèngsù",
+    "meaning": "to win a lawsuit",
+    "category": "verb",
+    "createdDate": "2026-02-08T14:46:42.691Z",
+    "symbols": [
+      {
+        "char": "胜",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "诉",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770562010140_1",
+    "word": "胎胞",
+    "pinyin": "tāibāo",
+    "meaning": "fetus; embryo",
+    "category": "noun",
+    "createdDate": "2026-02-08T14:46:50.140Z",
+    "symbols": [
+      {
+        "char": "胎",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "胞",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770562010141_2",
+    "word": "胞衣",
+    "pinyin": "bāoyī",
+    "meaning": "placenta",
+    "category": "noun",
+    "createdDate": "2026-02-08T14:46:50.141Z",
+    "symbols": [
+      {
+        "char": "胞",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "衣",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770562025956_1",
+    "word": "尿胱",
+    "pinyin": "niàoguāng",
+    "meaning": "urinary bladder (less common)",
+    "category": "noun",
+    "createdDate": "2026-02-08T14:47:05.956Z",
+    "symbols": [
+      {
+        "char": "尿",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "胱",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770562033998_1",
+    "word": "袖子",
+    "pinyin": "xiùzi",
+    "meaning": "sleeve",
+    "category": "noun",
+    "createdDate": "2026-02-08T14:47:13.998Z",
+    "symbols": [
+      {
+        "char": "袖",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "子",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770562041483_0",
+    "word": "胶水",
+    "pinyin": "jiāoshuǐ",
+    "meaning": "glue",
+    "category": "noun, adjective",
+    "createdDate": "2026-02-08T14:47:21.483Z",
+    "symbols": [
+      {
+        "char": "胶",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "水",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770562041484_1",
+    "word": "橡胶",
+    "pinyin": "xiàngjiāo",
+    "meaning": "rubber",
+    "category": "noun, adjective",
+    "createdDate": "2026-02-08T14:47:21.484Z",
+    "symbols": [
+      {
+        "char": "橡",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "胶",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770562041485_2",
+    "word": "粘胶",
+    "pinyin": "zhānjiāo",
+    "meaning": "adhesive",
+    "category": "noun, adjective",
+    "createdDate": "2026-02-08T14:47:21.485Z",
+    "symbols": [
+      {
+        "char": "粘",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "胶",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770562049334_0",
+    "word": "橡树",
+    "pinyin": "xiàngshù",
+    "meaning": "oak tree",
+    "category": "noun",
+    "createdDate": "2026-02-08T14:47:29.334Z",
+    "symbols": [
+      {
+        "char": "橡",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "树",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770562049336_2",
+    "word": "橡皮",
+    "pinyin": "xiàngpí",
+    "meaning": "eraser",
+    "category": "noun",
+    "createdDate": "2026-02-08T14:47:29.336Z",
+    "symbols": [
+      {
+        "char": "橡",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "皮",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770562059034_1",
+    "word": "胺基",
+    "pinyin": "ànjī",
+    "meaning": "amino group",
+    "category": "noun",
+    "createdDate": "2026-02-08T14:47:39.034Z",
+    "symbols": [
+      {
+        "char": "胺",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "基",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770562066728_0",
+    "word": "胼手胝足",
+    "pinyin": "pián shǒu zhī zú",
+    "meaning": "to work with calloused hands and feet; to toil laboriously",
+    "category": "verb",
+    "createdDate": "2026-02-08T14:47:46.728Z",
+    "symbols": [
+      {
+        "char": "胼",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "手",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "胝",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "足",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770562074811_0",
+    "word": "胝胝",
+    "pinyin": "zhīzhī",
+    "meaning": "calloused; thick-skinned",
+    "category": "noun",
+    "createdDate": "2026-02-08T14:47:54.811Z",
+    "symbols": [
+      {
+        "char": "胝",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "胝",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770562082920_0",
+    "word": "脂肪",
+    "pinyin": "zhīfáng",
+    "meaning": "fat, grease",
+    "category": "noun",
+    "createdDate": "2026-02-08T14:48:02.920Z",
+    "symbols": [
+      {
+        "char": "脂",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "肪",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770562082921_1",
+    "word": "油脂",
+    "pinyin": "yóuzhī",
+    "meaning": "grease, oil",
+    "category": "noun",
+    "createdDate": "2026-02-08T14:48:02.921Z",
+    "symbols": [
+      {
+        "char": "油",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "脂",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770562082921_2",
+    "word": "脂粉",
+    "pinyin": "zhīfěn",
+    "meaning": "cosmetics (literally 'grease and powder')",
+    "category": "noun",
+    "createdDate": "2026-02-08T14:48:02.921Z",
+    "symbols": [
+      {
+        "char": "脂",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "粉",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770562091300_1",
+    "word": "肥肪",
+    "pinyin": "féifáng",
+    "meaning": "fat; adipose tissue",
+    "category": "noun",
+    "createdDate": "2026-02-08T14:48:11.300Z",
+    "symbols": [
+      {
+        "char": "肥",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "肪",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770562099362_0",
+    "word": "脆皮",
+    "pinyin": "cuì pí",
+    "meaning": "crispy skin",
+    "category": "adjective",
+    "createdDate": "2026-02-08T14:48:19.362Z",
+    "symbols": [
+      {
+        "char": "脆",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "皮",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770562099363_1",
+    "word": "酥脆",
+    "pinyin": "sū cuì",
+    "meaning": "flaky and crisp",
+    "category": "adjective",
+    "createdDate": "2026-02-08T14:48:19.363Z",
+    "symbols": [
+      {
+        "char": "酥",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "脆",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770562099364_2",
+    "word": "脆性",
+    "pinyin": "cuì xìng",
+    "meaning": "brittleness",
+    "category": "adjective",
+    "createdDate": "2026-02-08T14:48:19.364Z",
+    "symbols": [
+      {
+        "char": "脆",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "性",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770562106147_0",
+    "word": "脊椎",
+    "pinyin": "jǐzhuī",
+    "meaning": "vertebral column, spine",
+    "category": "noun",
+    "createdDate": "2026-02-08T14:48:26.147Z",
+    "symbols": [
+      {
+        "char": "脊",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "椎",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770562106148_1",
+    "word": "脊背",
+    "pinyin": "jǐbèi",
+    "meaning": "back (of the body)",
+    "category": "noun",
+    "createdDate": "2026-02-08T14:48:26.148Z",
+    "symbols": [
+      {
+        "char": "脊",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "背",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770562106149_2",
+    "word": "龙脊",
+    "pinyin": "lóngjǐ",
+    "meaning": "Dragon's Backbone (a famous terraced landscape)",
+    "category": "noun",
+    "createdDate": "2026-02-08T14:48:26.149Z",
+    "symbols": [
+      {
+        "char": "龙",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "脊",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770562114654_0",
+    "word": "椎骨",
+    "pinyin": "zhuīgǔ",
+    "meaning": "vertebra",
+    "category": "noun, verb",
+    "createdDate": "2026-02-08T14:48:34.654Z",
+    "symbols": [
+      {
+        "char": "椎",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "骨",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770562114655_2",
+    "word": "椎心",
+    "pinyin": "zhuīxīn",
+    "meaning": "to pierce the heart; to grieve deeply",
+    "category": "noun, verb",
+    "createdDate": "2026-02-08T14:48:34.655Z",
+    "symbols": [
+      {
+        "char": "椎",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "心",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770562129354_0",
+    "word": "脏话",
+    "pinyin": "zāng huà",
+    "meaning": "dirty talk; obscenity",
+    "category": "adjective",
+    "createdDate": "2026-02-08T14:48:49.354Z",
+    "symbols": [
+      {
+        "char": "脏",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "话",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770562129355_1",
+    "word": "脏水",
+    "pinyin": "zāng shuǐ",
+    "meaning": "dirty water; sewage",
+    "category": "adjective",
+    "createdDate": "2026-02-08T14:48:49.355Z",
+    "symbols": [
+      {
+        "char": "脏",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "水",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770562129356_2",
+    "word": "脏乱",
+    "pinyin": "zāng luàn",
+    "meaning": "dirty and messy",
+    "category": "adjective",
+    "createdDate": "2026-02-08T14:48:49.356Z",
+    "symbols": [
+      {
+        "char": "脏",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "乱",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770562136921_1",
+    "word": "广阔",
+    "pinyin": "guǎngkuò",
+    "meaning": "vast, wide",
+    "category": "adjective",
+    "createdDate": "2026-02-08T14:48:56.921Z",
+    "symbols": [
+      {
+        "char": "广",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "阔",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770562145826_0",
+    "word": "脫衣服",
+    "pinyin": "tuō yīfu",
+    "meaning": "to take off clothes",
+    "category": "verb",
+    "createdDate": "2026-02-08T14:49:05.826Z",
+    "symbols": [
+      {
+        "char": "脫",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "衣",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "服",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770562145827_1",
+    "word": "脫毛",
+    "pinyin": "tuō máo",
+    "meaning": "to shed hair; to depilate",
+    "category": "verb",
+    "createdDate": "2026-02-08T14:49:05.827Z",
+    "symbols": [
+      {
+        "char": "脫",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "毛",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770562145827_2",
+    "word": "脫險",
+    "pinyin": "tuō xiǎn",
+    "meaning": "to escape danger",
+    "category": "verb",
+    "createdDate": "2026-02-08T14:49:05.827Z",
+    "symbols": [
+      {
+        "char": "脫",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "險",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770562145828_3",
+    "word": "脫節",
+    "pinyin": "tuō jié",
+    "meaning": "to become disjointed; out of touch",
+    "category": "verb",
+    "createdDate": "2026-02-08T14:49:05.828Z",
+    "symbols": [
+      {
+        "char": "脫",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "節",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770562153483_0",
+    "word": "橢圓",
+    "pinyin": "tuǒyuán",
+    "meaning": "oval; ellipse",
+    "category": "adjective",
+    "createdDate": "2026-02-08T14:49:13.483Z",
+    "symbols": [
+      {
+        "char": "橢",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "圓",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770562153484_1",
+    "word": "橢球",
+    "pinyin": "tuǒqiú",
+    "meaning": "ellipsoid",
+    "category": "adjective",
+    "createdDate": "2026-02-08T14:49:13.484Z",
+    "symbols": [
+      {
+        "char": "橢",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "球",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770562168610_0",
+    "word": "脾气",
+    "pinyin": "píqi",
+    "meaning": "temper, disposition",
+    "category": "noun",
+    "createdDate": "2026-02-08T14:49:28.610Z",
+    "symbols": [
+      {
+        "char": "脾",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "气",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770562168611_1",
+    "word": "脾胃",
+    "pinyin": "píwèi",
+    "meaning": "spleen and stomach (in TCM)",
+    "category": "noun",
+    "createdDate": "2026-02-08T14:49:28.611Z",
+    "symbols": [
+      {
+        "char": "脾",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "胃",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770562176414_0",
+    "word": "腌制",
+    "pinyin": "yān zhì",
+    "meaning": "to pickle, to cure",
+    "category": "verb",
+    "createdDate": "2026-02-08T14:49:36.414Z",
+    "symbols": [
+      {
+        "char": "腌",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "制",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770562176415_1",
+    "word": "腌菜",
+    "pinyin": "yān cài",
+    "meaning": "pickled vegetables",
+    "category": "verb",
+    "createdDate": "2026-02-08T14:49:36.415Z",
+    "symbols": [
+      {
+        "char": "腌",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "菜",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770562176416_2",
+    "word": "腌黄瓜",
+    "pinyin": "yān huáng guā",
+    "meaning": "pickled cucumber",
+    "category": "verb",
+    "createdDate": "2026-02-08T14:49:36.416Z",
+    "symbols": [
+      {
+        "char": "腌",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "黄",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "瓜",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770562176417_3",
+    "word": "腌肉",
+    "pinyin": "yān ròu",
+    "meaning": "cured meat, salted meat",
+    "category": "verb",
+    "createdDate": "2026-02-08T14:49:36.417Z",
+    "symbols": [
+      {
+        "char": "腌",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "肉",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770562183789_0",
+    "word": "腥味",
+    "pinyin": "xīngwèi",
+    "meaning": "fishy smell",
+    "category": "adjective",
+    "createdDate": "2026-02-08T14:49:43.789Z",
+    "symbols": [
+      {
+        "char": "腥",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "味",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770562183790_1",
+    "word": "腥膻",
+    "pinyin": "xīngshān",
+    "meaning": "fishy and gamey smell",
+    "category": "adjective",
+    "createdDate": "2026-02-08T14:49:43.790Z",
+    "symbols": [
+      {
+        "char": "腥",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "膻",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770562190658_0",
+    "word": "腰包",
+    "pinyin": "yāobāo",
+    "meaning": "fanny pack, waist bag",
+    "category": "noun",
+    "createdDate": "2026-02-08T14:49:50.658Z",
+    "symbols": [
+      {
+        "char": "腰",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "包",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770562190659_2",
+    "word": "腰部",
+    "pinyin": "yāobù",
+    "meaning": "waist area, lumbar region",
+    "category": "noun",
+    "createdDate": "2026-02-08T14:49:50.659Z",
+    "symbols": [
+      {
+        "char": "腰",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "部",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770562198242_0",
+    "word": "肥腴",
+    "pinyin": "féi yú",
+    "meaning": "plump; corpulent",
+    "category": "adjective",
+    "createdDate": "2026-02-08T14:49:58.242Z",
+    "symbols": [
+      {
+        "char": "肥",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "腴",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770562198243_1",
+    "word": "丰腴",
+    "pinyin": "fēng yú",
+    "meaning": "plump and graceful; full-figured",
+    "category": "adjective",
+    "createdDate": "2026-02-08T14:49:58.243Z",
+    "symbols": [
+      {
+        "char": "丰",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "腴",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770562205909_0",
+    "word": "腺体",
+    "pinyin": "xiàn tǐ",
+    "meaning": "gland (body)",
+    "category": "noun",
+    "createdDate": "2026-02-08T14:50:05.909Z",
+    "symbols": [
+      {
+        "char": "腺",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "体",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770562205910_1",
+    "word": "内分泌腺",
+    "pinyin": "nèi fēn mì xiàn",
+    "meaning": "endocrine gland",
+    "category": "noun",
+    "createdDate": "2026-02-08T14:50:05.910Z",
+    "symbols": [
+      {
+        "char": "内",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "分",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "泌",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "腺",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770562205910_2",
+    "word": "唾液腺",
+    "pinyin": "tuò yè xiàn",
+    "meaning": "salivary gland",
+    "category": "noun",
+    "createdDate": "2026-02-08T14:50:05.910Z",
+    "symbols": [
+      {
+        "char": "唾",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "液",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "腺",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770562205911_3",
+    "word": "泪腺",
+    "pinyin": "lèi xiàn",
+    "meaning": "tear gland",
+    "category": "noun",
+    "createdDate": "2026-02-08T14:50:05.911Z",
+    "symbols": [
+      {
+        "char": "泪",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "腺",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770562212747_0",
+    "word": "隔膜",
+    "pinyin": "gé mó",
+    "meaning": "diaphragm; membrane; barrier",
+    "category": "noun",
+    "createdDate": "2026-02-08T14:50:12.747Z",
+    "symbols": [
+      {
+        "char": "隔",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "膜",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770562212748_1",
+    "word": "隔壁",
+    "pinyin": "gé bì",
+    "meaning": "next door; neighbor",
+    "category": "noun",
+    "createdDate": "2026-02-08T14:50:12.748Z",
+    "symbols": [
+      {
+        "char": "隔",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "壁",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770562212748_2",
+    "word": "隔离",
+    "pinyin": "gé lí",
+    "meaning": "to isolate; to separate; to quarantine",
+    "category": "noun",
+    "createdDate": "2026-02-08T14:50:12.748Z",
+    "symbols": [
+      {
+        "char": "隔",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "离",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770562226323_0",
+    "word": "细胞膜",
+    "pinyin": "xìbāo mó",
+    "meaning": "cell membrane",
+    "category": "noun",
+    "createdDate": "2026-02-08T14:50:26.323Z",
+    "symbols": [
+      {
+        "char": "细",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "胞",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "膜",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770562226324_1",
+    "word": "薄膜",
+    "pinyin": "bó mó",
+    "meaning": "thin film, membrane",
+    "category": "noun",
+    "createdDate": "2026-02-08T14:50:26.324Z",
+    "symbols": [
+      {
+        "char": "薄",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "膜",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770562226325_2",
+    "word": "鼓膜",
+    "pinyin": "gǔ mó",
+    "meaning": "eardrum",
+    "category": "noun",
+    "createdDate": "2026-02-08T14:50:26.325Z",
+    "symbols": [
+      {
+        "char": "鼓",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "膜",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770562226325_3",
+    "word": "角膜",
+    "pinyin": "jiǎo mó",
+    "meaning": "cornea",
+    "category": "noun",
+    "createdDate": "2026-02-08T14:50:26.325Z",
+    "symbols": [
+      {
+        "char": "角",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "膜",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770562232920_0",
+    "word": "肩膞",
+    "pinyin": "jiān zhuǎn",
+    "meaning": "shoulder blade",
+    "category": "noun",
+    "createdDate": "2026-02-08T14:50:32.920Z",
+    "symbols": [
+      {
+        "char": "肩",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "膞",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770562240801_0",
+    "word": "胎膧",
+    "pinyin": "tāi tóng",
+    "meaning": "fetus and womb",
+    "category": "noun",
+    "createdDate": "2026-02-08T14:50:40.801Z",
+    "symbols": [
+      {
+        "char": "胎",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "膧",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770562251274_1",
+    "word": "膨大",
+    "pinyin": "péngdà",
+    "meaning": "to swell; to enlarge",
+    "category": "verb",
+    "createdDate": "2026-02-08T14:50:51.274Z",
+    "symbols": [
+      {
+        "char": "膨",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "大",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770562251275_2",
+    "word": "膨化",
+    "pinyin": "pénghuà",
+    "meaning": "to puff (food)",
+    "category": "verb",
+    "createdDate": "2026-02-08T14:50:51.275Z",
+    "symbols": [
+      {
+        "char": "膨",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "化",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770562311998_0",
+    "word": "肥膪",
+    "pinyin": "féi chuǎn",
+    "meaning": "fatty meat; lard",
+    "category": "noun",
+    "createdDate": "2026-02-08T14:51:51.998Z",
+    "symbols": [
+      {
+        "char": "肥",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "膪",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770562320073_0",
+    "word": "膳食",
+    "pinyin": "shànshí",
+    "meaning": "meal; food and drink",
+    "category": "noun",
+    "createdDate": "2026-02-08T14:52:00.073Z",
+    "symbols": [
+      {
+        "char": "膳",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "食",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770562327124_0",
+    "word": "膴膴",
+    "pinyin": "wǔ wǔ",
+    "meaning": "abundant; rich; prosperous",
+    "category": "adjective",
+    "createdDate": "2026-02-08T14:52:07.124Z",
+    "symbols": [
+      {
+        "char": "膴",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "膴",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770562334756_0",
+    "word": "膶肠",
+    "pinyin": "zhuó cháng",
+    "meaning": "liver and intestines (of animals)",
+    "category": "noun",
+    "createdDate": "2026-02-08T14:52:14.756Z",
+    "symbols": [
+      {
+        "char": "膶",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "肠",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770562344009_0",
+    "word": "肠道",
+    "pinyin": "chángdào",
+    "meaning": "intestinal tract",
+    "category": "noun",
+    "createdDate": "2026-02-08T14:52:24.009Z",
+    "symbols": [
+      {
+        "char": "肠",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "道",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770562344010_1",
+    "word": "小肠",
+    "pinyin": "xiǎocháng",
+    "meaning": "small intestine",
+    "category": "noun",
+    "createdDate": "2026-02-08T14:52:24.010Z",
+    "symbols": [
+      {
+        "char": "小",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "肠",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770562344011_2",
+    "word": "大肠",
+    "pinyin": "dàcháng",
+    "meaning": "large intestine",
+    "category": "noun",
+    "createdDate": "2026-02-08T14:52:24.011Z",
+    "symbols": [
+      {
+        "char": "大",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "肠",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770562351058_0",
+    "word": "膺受",
+    "pinyin": "yīng shòu",
+    "meaning": "to accept, to receive (honor, responsibility)",
+    "category": "verb",
+    "createdDate": "2026-02-08T14:52:31.058Z",
+    "symbols": [
+      {
+        "char": "膺",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "受",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770562351059_1",
+    "word": "膺品",
+    "pinyin": "yīng pǐn",
+    "meaning": "chest, breast (of clothing)",
+    "category": "verb",
+    "createdDate": "2026-02-08T14:52:31.059Z",
+    "symbols": [
+      {
+        "char": "膺",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "品",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770562358440_0",
+    "word": "手臂",
+    "pinyin": "shǒu bì",
+    "meaning": "arm (from shoulder to wrist)",
+    "category": "noun",
+    "createdDate": "2026-02-08T14:52:38.440Z",
+    "symbols": [
+      {
+        "char": "手",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "臂",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770562358441_1",
+    "word": "长臂",
+    "pinyin": "cháng bì",
+    "meaning": "long arm",
+    "category": "noun",
+    "createdDate": "2026-02-08T14:52:38.441Z",
+    "symbols": [
+      {
+        "char": "长",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "臂",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770562358442_2",
+    "word": "右臂",
+    "pinyin": "yòu bì",
+    "meaning": "right arm",
+    "category": "noun",
+    "createdDate": "2026-02-08T14:52:38.442Z",
+    "symbols": [
+      {
+        "char": "右",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "臂",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770562358442_3",
+    "word": "左臂",
+    "pinyin": "zuǒ bì",
+    "meaning": "left arm",
+    "category": "noun",
+    "createdDate": "2026-02-08T14:52:38.442Z",
+    "symbols": [
+      {
+        "char": "左",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "臂",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770562358443_4",
+    "word": "失臂",
+    "pinyin": "shī bì",
+    "meaning": "to lose an arm",
+    "category": "noun",
+    "createdDate": "2026-02-08T14:52:38.443Z",
+    "symbols": [
+      {
+        "char": "失",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "臂",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770562364785_0",
+    "word": "臃肿",
+    "pinyin": "yōngzhǒng",
+    "meaning": "swollen; bloated",
+    "category": "adjective",
+    "createdDate": "2026-02-08T14:52:44.785Z",
+    "symbols": [
+      {
+        "char": "臃",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "肿",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770562375260_0",
+    "word": "臭味",
+    "pinyin": "chòu wèi",
+    "meaning": "stench, bad smell",
+    "category": "adjective",
+    "createdDate": "2026-02-08T14:52:55.260Z",
+    "symbols": [
+      {
+        "char": "臭",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "味",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770562375260_1",
+    "word": "臭虫",
+    "pinyin": "chòu chóng",
+    "meaning": "bedbug",
+    "category": "adjective",
+    "createdDate": "2026-02-08T14:52:55.260Z",
+    "symbols": [
+      {
+        "char": "臭",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "虫",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770562375261_2",
+    "word": "遗臭万年",
+    "pinyin": "yí chòu wàn nián",
+    "meaning": "to leave a bad name for thousands of years; to be infamous forever",
+    "category": "adjective",
+    "createdDate": "2026-02-08T14:52:55.261Z",
+    "symbols": [
+      {
+        "char": "遗",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "臭",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "万",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "年",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770562375262_3",
+    "word": "臭名昭著",
+    "pinyin": "chòu míng zhāo zhù",
+    "meaning": "infamous, notorious",
+    "category": "adjective",
+    "createdDate": "2026-02-08T14:52:55.262Z",
+    "symbols": [
+      {
+        "char": "臭",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "名",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "昭",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "著",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770562384435_0",
+    "word": "膻味",
+    "pinyin": "shānwèi",
+    "meaning": "gamey smell; reek",
+    "category": "noun",
+    "createdDate": "2026-02-08T14:53:04.435Z",
+    "symbols": [
+      {
+        "char": "膻",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "味",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770562391774_0",
+    "word": "木舄",
+    "pinyin": "mù xì",
+    "meaning": "wooden clogs",
+    "category": "noun",
+    "createdDate": "2026-02-08T14:53:11.774Z",
+    "symbols": [
+      {
+        "char": "木",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "舄",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770562391775_1",
+    "word": "朝服舄",
+    "pinyin": "cháo fú xì",
+    "meaning": "court shoes",
+    "category": "noun",
+    "createdDate": "2026-02-08T14:53:11.775Z",
+    "symbols": [
+      {
+        "char": "朝",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "服",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "舄",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770562398827_0",
+    "word": "舀水",
+    "pinyin": "yǎo shuǐ",
+    "meaning": "to ladle water",
+    "category": "verb",
+    "createdDate": "2026-02-08T14:53:18.827Z",
+    "symbols": [
+      {
+        "char": "舀",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "水",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770562398828_1",
+    "word": "舀汤",
+    "pinyin": "yǎo tāng",
+    "meaning": "to ladle soup",
+    "category": "verb",
+    "createdDate": "2026-02-08T14:53:18.828Z",
+    "symbols": [
+      {
+        "char": "舀",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "汤",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770562406328_0",
+    "word": "興奮",
+    "pinyin": "xīngfèn",
+    "meaning": "excited",
+    "category": "verb",
+    "createdDate": "2026-02-08T14:53:26.328Z",
+    "symbols": [
+      {
+        "char": "興",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "奮",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770562406329_1",
+    "word": "興起",
+    "pinyin": "xīngqǐ",
+    "meaning": "to rise; to emerge",
+    "category": "verb",
+    "createdDate": "2026-02-08T14:53:26.329Z",
+    "symbols": [
+      {
+        "char": "興",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "起",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770562406330_2",
+    "word": "興隆",
+    "pinyin": "xīnglóng",
+    "meaning": "prosperous; flourishing",
+    "category": "verb",
+    "createdDate": "2026-02-08T14:53:26.330Z",
+    "symbols": [
+      {
+        "char": "興",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "隆",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770562406330_3",
+    "word": "興盛",
+    "pinyin": "xīngshèng",
+    "meaning": "flourishing; thriving",
+    "category": "verb",
+    "createdDate": "2026-02-08T14:53:26.330Z",
+    "symbols": [
+      {
+        "char": "興",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "盛",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770562413393_0",
+    "word": "舔狗",
+    "pinyin": "tiǎngǒu",
+    "meaning": "lickspittle (derogatory term for someone overly subservient or fawning)",
+    "category": "verb",
+    "createdDate": "2026-02-08T14:53:33.393Z",
+    "symbols": [
+      {
+        "char": "舔",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "狗",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770562413394_1",
+    "word": "舔了一下",
+    "pinyin": "tiǎn le yī xià",
+    "meaning": "licked it once",
+    "category": "verb",
+    "createdDate": "2026-02-08T14:53:33.394Z",
+    "symbols": [
+      {
+        "char": "舔",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "了",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "一",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "下",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770562421685_0",
+    "word": "舜帝",
+    "pinyin": "shùn dì",
+    "meaning": "Emperor Shun",
+    "category": "noun, verb",
+    "createdDate": "2026-02-08T14:53:41.685Z",
+    "symbols": [
+      {
+        "char": "舜",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "帝",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770562421686_1",
+    "word": "孝舜",
+    "pinyin": "xiào shùn",
+    "meaning": "filial Emperor Shun",
+    "category": "noun, verb",
+    "createdDate": "2026-02-08T14:53:41.686Z",
+    "symbols": [
+      {
+        "char": "孝",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "舜",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770562429518_0",
+    "word": "航空",
+    "pinyin": "hángkōng",
+    "meaning": "aviation; air travel",
+    "category": "verb",
+    "createdDate": "2026-02-08T14:53:49.518Z",
+    "symbols": [
+      {
+        "char": "航",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "空",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770562429519_1",
+    "word": "航行",
+    "pinyin": "hángxíng",
+    "meaning": "to sail; to navigate (a ship or aircraft)",
+    "category": "verb",
+    "createdDate": "2026-02-08T14:53:49.519Z",
+    "symbols": [
+      {
+        "char": "航",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "行",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770562429519_2",
+    "word": "船航",
+    "pinyin": "chuánháng",
+    "meaning": "ship navigation",
+    "category": "verb",
+    "createdDate": "2026-02-08T14:53:49.519Z",
+    "symbols": [
+      {
+        "char": "船",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "航",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770562429520_3",
+    "word": "领航",
+    "pinyin": "lǐngháng",
+    "meaning": "to navigate; to pilot",
+    "category": "verb",
+    "createdDate": "2026-02-08T14:53:49.520Z",
+    "symbols": [
+      {
+        "char": "领",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "航",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770562437425_0",
+    "word": "杭州",
+    "pinyin": "Hángzhōu",
+    "meaning": "Hangzhou (city name)",
+    "category": "noun",
+    "createdDate": "2026-02-08T14:53:57.425Z",
+    "symbols": [
+      {
+        "char": "杭",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "州",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770562437426_1",
+    "word": "杭线",
+    "pinyin": "hángxiàn",
+    "meaning": "hang line (a type of thread)",
+    "category": "noun",
+    "createdDate": "2026-02-08T14:53:57.426Z",
+    "symbols": [
+      {
+        "char": "杭",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "线",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770562445590_0",
+    "word": "一般",
+    "pinyin": "yìbān",
+    "meaning": "general, ordinary, common",
+    "category": "adjective",
+    "createdDate": "2026-02-08T14:54:05.590Z",
+    "symbols": [
+      {
+        "char": "一",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "般",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770562445591_1",
+    "word": "般配",
+    "pinyin": "bānpèi",
+    "meaning": "well-matched, suitable",
+    "category": "adjective",
+    "createdDate": "2026-02-08T14:54:05.591Z",
+    "symbols": [
+      {
+        "char": "般",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "配",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770562445592_2",
+    "word": "如般",
+    "pinyin": "rú bān",
+    "meaning": "like, as if",
+    "category": "adjective",
+    "createdDate": "2026-02-08T14:54:05.592Z",
+    "symbols": [
+      {
+        "char": "如",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "般",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770562453388_0",
+    "word": "机舱",
+    "pinyin": "jīcāng",
+    "meaning": "aircraft cabin",
+    "category": "noun",
+    "createdDate": "2026-02-08T14:54:13.388Z",
+    "symbols": [
+      {
+        "char": "机",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "舱",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770562453389_1",
+    "word": "船舱",
+    "pinyin": "chuáncāng",
+    "meaning": "ship's cabin",
+    "category": "noun",
+    "createdDate": "2026-02-08T14:54:13.389Z",
+    "symbols": [
+      {
+        "char": "船",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "舱",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770562453389_2",
+    "word": "货舱",
+    "pinyin": "huòcāng",
+    "meaning": "cargo hold",
+    "category": "noun",
+    "createdDate": "2026-02-08T14:54:13.389Z",
+    "symbols": [
+      {
+        "char": "货",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "舱",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770562453390_3",
+    "word": "驾驶舱",
+    "pinyin": "jiàshǐcāng",
+    "meaning": "cockpit",
+    "category": "noun",
+    "createdDate": "2026-02-08T14:54:13.390Z",
+    "symbols": [
+      {
+        "char": "驾",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "驶",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "舱",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770562555140_0",
+    "word": "戡乱",
+    "pinyin": "kān luàn",
+    "meaning": "to suppress rebellion",
+    "category": "verb",
+    "createdDate": "2026-02-08T14:55:55.140Z",
+    "symbols": [
+      {
+        "char": "戡",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "乱",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770562555141_1",
+    "word": "戡平",
+    "pinyin": "kān píng",
+    "meaning": "to quell; to pacify",
+    "category": "verb",
+    "createdDate": "2026-02-08T14:55:55.141Z",
+    "symbols": [
+      {
+        "char": "戡",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "平",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770562572963_0",
+    "word": "沧海",
+    "pinyin": "cāng hǎi",
+    "meaning": "vast sea",
+    "category": "adjective",
+    "createdDate": "2026-02-08T14:56:12.963Z",
+    "symbols": [
+      {
+        "char": "沧",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "海",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770562572964_1",
+    "word": "沧桑",
+    "pinyin": "cāng sāng",
+    "meaning": "vicissitudes of life; great changes",
+    "category": "adjective",
+    "createdDate": "2026-02-08T14:56:12.964Z",
+    "symbols": [
+      {
+        "char": "沧",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "桑",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770562572965_2",
+    "word": "沧茫",
+    "pinyin": "cāng máng",
+    "meaning": "boundless, vast",
+    "category": "adjective",
+    "createdDate": "2026-02-08T14:56:12.965Z",
+    "symbols": [
+      {
+        "char": "沧",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "茫",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770562588425_0",
+    "word": "船长",
+    "pinyin": "chuánzhǎng",
+    "meaning": "captain",
+    "category": "noun",
+    "createdDate": "2026-02-08T14:56:28.425Z",
+    "symbols": [
+      {
+        "char": "船",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "长",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770562588426_1",
+    "word": "轮船",
+    "pinyin": "lúnchuán",
+    "meaning": "steamer, liner",
+    "category": "noun",
+    "createdDate": "2026-02-08T14:56:28.426Z",
+    "symbols": [
+      {
+        "char": "轮",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "船",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770562588426_3",
+    "word": "潜水艇",
+    "pinyin": "qiánshuǐtǐng",
+    "meaning": "submarine",
+    "category": "noun",
+    "createdDate": "2026-02-08T14:56:28.426Z",
+    "symbols": [
+      {
+        "char": "潜",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "水",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "艇",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770562599425_0",
+    "word": "游艇",
+    "pinyin": "yóutǐng",
+    "meaning": "yacht",
+    "category": "noun",
+    "createdDate": "2026-02-08T14:56:39.425Z",
+    "symbols": [
+      {
+        "char": "游",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "艇",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770562599426_1",
+    "word": "快艇",
+    "pinyin": "kuàitǐng",
+    "meaning": "speedboat",
+    "category": "noun",
+    "createdDate": "2026-02-08T14:56:39.426Z",
+    "symbols": [
+      {
+        "char": "快",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "艇",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770562607720_0",
+    "word": "一艘船",
+    "pinyin": "yī sōu chuán",
+    "meaning": "one ship",
+    "category": "measure word",
+    "createdDate": "2026-02-08T14:56:47.720Z",
+    "symbols": [
+      {
+        "char": "一",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "艘",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "船",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770562607721_1",
+    "word": "这艘船很大",
+    "pinyin": "zhè sōu chuán hěn dà",
+    "meaning": "this ship is very big",
+    "category": "measure word",
+    "createdDate": "2026-02-08T14:56:47.721Z",
+    "symbols": [
+      {
+        "char": "这",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "艘",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "船",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "很",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "大",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770562607721_2",
+    "word": "货船",
+    "pinyin": "huò chuán",
+    "meaning": "freighter, cargo ship",
+    "category": "measure word",
+    "createdDate": "2026-02-08T14:56:47.721Z",
+    "symbols": [
+      {
+        "char": "货",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "船",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770562615963_0",
+    "word": "良好",
+    "pinyin": "liánghǎo",
+    "meaning": "good, fine",
+    "category": "adjective",
+    "createdDate": "2026-02-08T14:56:55.963Z",
+    "symbols": [
+      {
+        "char": "良",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "好",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770562615964_2",
+    "word": "良心",
+    "pinyin": "liángxīn",
+    "meaning": "conscience",
+    "category": "adjective",
+    "createdDate": "2026-02-08T14:56:55.964Z",
+    "symbols": [
+      {
+        "char": "良",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "心",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770562615965_3",
+    "word": "优良",
+    "pinyin": "yōuliáng",
+    "meaning": "fine, good, excellent",
+    "category": "adjective",
+    "createdDate": "2026-02-08T14:56:55.965Z",
+    "symbols": [
+      {
+        "char": "优",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "良",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770562623554_0",
+    "word": "牡丹",
+    "pinyin": "mǔdān",
+    "meaning": "peony",
+    "category": "noun",
+    "createdDate": "2026-02-08T14:57:03.554Z",
+    "symbols": [
+      {
+        "char": "牡",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "丹",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770562631791_0",
+    "word": "船艙",
+    "pinyin": "chuán cāng",
+    "meaning": "ship's cabin",
+    "category": "noun",
+    "createdDate": "2026-02-08T14:57:11.791Z",
+    "symbols": [
+      {
+        "char": "船",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "艙",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770562631792_1",
+    "word": "機艙",
+    "pinyin": "jī cāng",
+    "meaning": "airplane cabin/cockpit",
+    "category": "noun",
+    "createdDate": "2026-02-08T14:57:11.792Z",
+    "symbols": [
+      {
+        "char": "機",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "艙",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770562631792_2",
+    "word": "駕駛艙",
+    "pinyin": "jià shǐ cāng",
+    "meaning": "cockpit",
+    "category": "noun",
+    "createdDate": "2026-02-08T14:57:11.792Z",
+    "symbols": [
+      {
+        "char": "駕",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "駛",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "艙",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770562631793_3",
+    "word": "貨艙",
+    "pinyin": "huò cāng",
+    "meaning": "cargo hold",
+    "category": "noun",
+    "createdDate": "2026-02-08T14:57:11.793Z",
+    "symbols": [
+      {
+        "char": "貨",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "艙",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770562639605_0",
+    "word": "滄海",
+    "pinyin": "cānghǎi",
+    "meaning": "blue sea, vast ocean",
+    "category": "adjective, verb",
+    "createdDate": "2026-02-08T14:57:19.605Z",
+    "symbols": [
+      {
+        "char": "滄",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "海",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770562639606_1",
+    "word": "滄桑",
+    "pinyin": "cāngsāng",
+    "meaning": "vicissitudes of life, the ravages of time",
+    "category": "adjective, verb",
+    "createdDate": "2026-02-08T14:57:19.606Z",
+    "symbols": [
+      {
+        "char": "滄",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "桑",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770562639606_2",
+    "word": "滄波",
+    "pinyin": "cāngbō",
+    "meaning": "blue waves",
+    "category": "adjective, verb",
+    "createdDate": "2026-02-08T14:57:19.606Z",
+    "symbols": [
+      {
+        "char": "滄",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "波",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770562648074_0",
+    "word": "牡蛎",
+    "pinyin": "mǔlì",
+    "meaning": "oyster",
+    "category": "noun",
+    "createdDate": "2026-02-08T14:57:28.074Z",
+    "symbols": [
+      {
+        "char": "牡",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "蛎",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770562648075_1",
+    "word": "公牡",
+    "pinyin": "gōngmǔ",
+    "meaning": "male animal (livestock)",
+    "category": "noun",
+    "createdDate": "2026-02-08T14:57:28.075Z",
+    "symbols": [
+      {
+        "char": "公",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "牡",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770562663996_0",
+    "word": "保姆",
+    "pinyin": "bǎomǔ",
+    "meaning": "nanny; housekeeper",
+    "category": "noun",
+    "createdDate": "2026-02-08T14:57:43.996Z",
+    "symbols": [
+      {
+        "char": "保",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "姆",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770562663997_1",
+    "word": "姆妈",
+    "pinyin": "mǔmā",
+    "meaning": "nanny; amah",
+    "category": "noun",
+    "createdDate": "2026-02-08T14:57:43.997Z",
+    "symbols": [
+      {
+        "char": "姆",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "妈",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770562674174_0",
+    "word": "艱難",
+    "pinyin": "jiānnán",
+    "meaning": "difficult, hard",
+    "category": "adjective",
+    "createdDate": "2026-02-08T14:57:54.174Z",
+    "symbols": [
+      {
+        "char": "艱",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "難",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770562674175_1",
+    "word": "艱苦",
+    "pinyin": "jiānkǔ",
+    "meaning": "arduous, difficult",
+    "category": "adjective",
+    "createdDate": "2026-02-08T14:57:54.175Z",
+    "symbols": [
+      {
+        "char": "艱",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "苦",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770562674176_2",
+    "word": "艱辛",
+    "pinyin": "jiānxīn",
+    "meaning": "hardship, difficult",
+    "category": "adjective",
+    "createdDate": "2026-02-08T14:57:54.176Z",
+    "symbols": [
+      {
+        "char": "艱",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "辛",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770562682874_0",
+    "word": "艳丽",
+    "pinyin": "yànlì",
+    "meaning": "gorgeous, colorful",
+    "category": "adjective",
+    "createdDate": "2026-02-08T14:58:02.874Z",
+    "symbols": [
+      {
+        "char": "艳",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "丽",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770562682876_2",
+    "word": "艳情",
+    "pinyin": "yànqíng",
+    "meaning": "erotic, amorous",
+    "category": "adjective",
+    "createdDate": "2026-02-08T14:58:02.876Z",
+    "symbols": [
+      {
+        "char": "艳",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "情",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770562697184_0",
+    "word": "快点嘞！",
+    "pinyin": "kuài diǎn lei!",
+    "meaning": "Hurry up!",
+    "category": "particle",
+    "createdDate": "2026-02-08T14:58:17.184Z",
+    "symbols": [
+      {
+        "char": "快",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "点",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "嘞",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "！",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770562697185_1",
+    "word": "走嘞！",
+    "pinyin": "zǒu lei!",
+    "meaning": "Let's go!",
+    "category": "particle",
+    "createdDate": "2026-02-08T14:58:17.185Z",
+    "symbols": [
+      {
+        "char": "走",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "嘞",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "！",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770562704856_1",
+    "word": "清芬",
+    "pinyin": "qīngfēn",
+    "meaning": "pure fragrance",
+    "category": "adjective",
+    "createdDate": "2026-02-08T14:58:24.856Z",
+    "symbols": [
+      {
+        "char": "清",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "芬",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770562713909_0",
+    "word": "芯片",
+    "pinyin": "xīnpiàn",
+    "meaning": "chip (electronic)",
+    "category": "noun",
+    "createdDate": "2026-02-08T14:58:33.909Z",
+    "symbols": [
+      {
+        "char": "芯",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "片",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770562713910_2",
+    "word": "灯芯",
+    "pinyin": "dēngxīn",
+    "meaning": "lamp wick",
+    "category": "noun",
+    "createdDate": "2026-02-08T14:58:33.910Z",
+    "symbols": [
+      {
+        "char": "灯",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "芯",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770562721312_0",
+    "word": "芸香",
+    "pinyin": "yúnxiāng",
+    "meaning": "rue (a plant)",
+    "category": "noun, verb",
+    "createdDate": "2026-02-08T14:58:41.312Z",
+    "symbols": [
+      {
+        "char": "芸",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "香",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770562721313_1",
+    "word": "耕芸",
+    "pinyin": "gēngyún",
+    "meaning": "to plow and cultivate",
+    "category": "noun, verb",
+    "createdDate": "2026-02-08T14:58:41.313Z",
+    "symbols": [
+      {
+        "char": "耕",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "芸",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770562728579_0",
+    "word": "苁蓉",
+    "pinyin": "cōng róng",
+    "meaning": "herba cistanches (a traditional Chinese medicine)",
+    "category": "noun",
+    "createdDate": "2026-02-08T14:58:48.579Z",
+    "symbols": [
+      {
+        "char": "苁",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "蓉",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770562736673_1",
+    "word": "河苇",
+    "pinyin": "héwěi",
+    "meaning": "river reed",
+    "category": "noun",
+    "createdDate": "2026-02-08T14:58:56.673Z",
+    "symbols": [
+      {
+        "char": "河",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "苇",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770562819684_0",
+    "word": "苍白",
+    "pinyin": "cāngbái",
+    "meaning": "pale, wan",
+    "category": "adjective",
+    "createdDate": "2026-02-08T15:00:19.684Z",
+    "symbols": [
+      {
+        "char": "苍",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "白",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770562819685_1",
+    "word": "苍老",
+    "pinyin": "cānglǎo",
+    "meaning": "old and grey, aged",
+    "category": "adjective",
+    "createdDate": "2026-02-08T15:00:19.685Z",
+    "symbols": [
+      {
+        "char": "苍",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "老",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770562819686_2",
+    "word": "苍穹",
+    "pinyin": "cāngqióng",
+    "meaning": "the firmament, the vault of heaven",
+    "category": "adjective",
+    "createdDate": "2026-02-08T15:00:19.686Z",
+    "symbols": [
+      {
+        "char": "苍",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "穹",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770562819687_3",
+    "word": "苍翠",
+    "pinyin": "cāngcuì",
+    "meaning": "verdant, lush green",
+    "category": "adjective",
+    "createdDate": "2026-02-08T15:00:19.687Z",
+    "symbols": [
+      {
+        "char": "苍",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "翠",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770562826638_0",
+    "word": "穹顶",
+    "pinyin": "qióng dǐng",
+    "meaning": "dome",
+    "category": "noun",
+    "createdDate": "2026-02-08T15:00:26.638Z",
+    "symbols": [
+      {
+        "char": "穹",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "顶",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770562835986_1",
+    "word": "苏醒",
+    "pinyin": "sūxǐng",
+    "meaning": "to awaken; to regain consciousness",
+    "category": "verb",
+    "createdDate": "2026-02-08T15:00:35.986Z",
+    "symbols": [
+      {
+        "char": "苏",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "醒",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770562844963_0",
+    "word": "书苑",
+    "pinyin": "shū yuàn",
+    "meaning": "library, collection of books",
+    "category": "noun",
+    "createdDate": "2026-02-08T15:00:44.963Z",
+    "symbols": [
+      {
+        "char": "书",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "苑",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770562844964_1",
+    "word": "御苑",
+    "pinyin": "yù yuàn",
+    "meaning": "imperial garden",
+    "category": "noun",
+    "createdDate": "2026-02-08T15:00:44.964Z",
+    "symbols": [
+      {
+        "char": "御",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "苑",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770562844965_2",
+    "word": "百花园",
+    "pinyin": "bǎi huā yuán",
+    "meaning": "a garden of a hundred flowers; a place where diverse talents flourish",
+    "category": "noun",
+    "createdDate": "2026-02-08T15:00:44.965Z",
+    "symbols": [
+      {
+        "char": "百",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "花",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "园",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770562855520_0",
+    "word": "幼苗",
+    "pinyin": "yòumiáo",
+    "meaning": "seedling",
+    "category": "noun",
+    "createdDate": "2026-02-08T15:00:55.520Z",
+    "symbols": [
+      {
+        "char": "幼",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "苗",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770562855521_2",
+    "word": "苗圃",
+    "pinyin": "miáopǔ",
+    "meaning": "seedbed, nursery",
+    "category": "noun",
+    "createdDate": "2026-02-08T15:00:55.521Z",
+    "symbols": [
+      {
+        "char": "苗",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "圃",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770562864559_2",
+    "word": "圃",
+    "pinyin": "pǔ",
+    "meaning": "garden; orchard; park",
+    "category": "noun",
+    "createdDate": "2026-02-08T15:01:04.559Z",
+    "symbols": [
+      {
+        "char": "圃",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770562873936_0",
+    "word": "苟且",
+    "pinyin": "gǒuqiě",
+    "meaning": "to make do with things; to get by; to live or exist in a makeshift way",
+    "category": "adverb, verb",
+    "createdDate": "2026-02-08T15:01:13.936Z",
+    "symbols": [
+      {
+        "char": "苟",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "且",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770562873937_1",
+    "word": "苟同",
+    "pinyin": "gǒutóng",
+    "meaning": "to agree blindly; to echo others' opinions",
+    "category": "adverb, verb",
+    "createdDate": "2026-02-08T15:01:13.937Z",
+    "symbols": [
+      {
+        "char": "苟",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "同",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770562873938_2",
+    "word": "苟延残喘",
+    "pinyin": "gǒuyáncánchuǎn",
+    "meaning": "to prolong one's miserable existence; to cling to life",
+    "category": "adverb, verb",
+    "createdDate": "2026-02-08T15:01:13.938Z",
+    "symbols": [
+      {
+        "char": "苟",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "延",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "残",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "喘",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770562882445_2",
+    "word": "苦瓜",
+    "pinyin": "kǔguā",
+    "meaning": "bitter melon (vegetable)",
+    "category": "adjective, noun",
+    "createdDate": "2026-02-08T15:01:22.445Z",
+    "symbols": [
+      {
+        "char": "苦",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "瓜",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770562882446_3",
+    "word": "吃苦",
+    "pinyin": "chīkǔ",
+    "meaning": "to bear hardships",
+    "category": "adjective, noun",
+    "createdDate": "2026-02-08T15:01:22.446Z",
+    "symbols": [
+      {
+        "char": "吃",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "苦",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770562889908_0",
+    "word": "苫盖",
+    "pinyin": "shāngài",
+    "meaning": "to cover, to lid",
+    "category": "verb",
+    "createdDate": "2026-02-08T15:01:29.908Z",
+    "symbols": [
+      {
+        "char": "苫",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "盖",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770562889909_1",
+    "word": "苫蔽",
+    "pinyin": "shānbì",
+    "meaning": "to cover, to conceal",
+    "category": "verb",
+    "createdDate": "2026-02-08T15:01:29.909Z",
+    "symbols": [
+      {
+        "char": "苫",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "蔽",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770562910307_0",
+    "word": "英国",
+    "pinyin": "Yīngguó",
+    "meaning": "England, UK",
+    "category": "noun, adjective",
+    "createdDate": "2026-02-08T15:01:50.307Z",
+    "symbols": [
+      {
+        "char": "英",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "国",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770562910309_3",
+    "word": "精英",
+    "pinyin": "jīngyīng",
+    "meaning": "elite",
+    "category": "noun, adjective",
+    "createdDate": "2026-02-08T15:01:50.309Z",
+    "symbols": [
+      {
+        "char": "精",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "英",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770562923303_0",
+    "word": "中央",
+    "pinyin": "zhōngyāng",
+    "meaning": "center, central",
+    "category": "noun, verb",
+    "createdDate": "2026-02-08T15:02:03.303Z",
+    "symbols": [
+      {
+        "char": "中",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "央",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770562923303_1",
+    "word": "央视",
+    "pinyin": "Yāngshì",
+    "meaning": "CCTV (China Central Television)",
+    "category": "noun, verb",
+    "createdDate": "2026-02-08T15:02:03.303Z",
+    "symbols": [
+      {
+        "char": "央",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "视",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770562923304_2",
+    "word": "担当",
+    "pinyin": "dāndāng",
+    "meaning": "to undertake, to bear responsibility",
+    "category": "noun, verb",
+    "createdDate": "2026-02-08T15:02:03.304Z",
+    "symbols": [
+      {
+        "char": "担",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "当",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770562931150_0",
+    "word": "苴麻",
+    "pinyin": "jū má",
+    "meaning": "hemp",
+    "category": "noun",
+    "createdDate": "2026-02-08T15:02:11.150Z",
+    "symbols": [
+      {
+        "char": "苴",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "麻",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770562947013_0",
+    "word": "芙蓉",
+    "pinyin": "fúróng",
+    "meaning": "hibiscus; lotus",
+    "category": "noun",
+    "createdDate": "2026-02-08T15:02:27.013Z",
+    "symbols": [
+      {
+        "char": "芙",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "蓉",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770562978801_0",
+    "word": "荒芜",
+    "pinyin": "huāngwú",
+    "meaning": "overgrown with weeds; uncultivated",
+    "category": "noun",
+    "createdDate": "2026-02-08T15:02:58.801Z",
+    "symbols": [
+      {
+        "char": "荒",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "芜",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770562978802_1",
+    "word": "芜杂",
+    "pinyin": "wúzá",
+    "meaning": "mixed and disorderly;杂乱",
+    "category": "noun",
+    "createdDate": "2026-02-08T15:02:58.802Z",
+    "symbols": [
+      {
+        "char": "芜",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "杂",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770562991391_0",
+    "word": "苹果手机",
+    "pinyin": "píngguǒ shǒujī",
+    "meaning": "iPhone (Apple phone)",
+    "category": "noun",
+    "createdDate": "2026-02-08T15:03:11.391Z",
+    "symbols": [
+      {
+        "char": "苹",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "果",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "手",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "机",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770562991392_1",
+    "word": "苹果酱",
+    "pinyin": "píngguǒ jiàng",
+    "meaning": "apple jam",
+    "category": "noun",
+    "createdDate": "2026-02-08T15:03:11.392Z",
+    "symbols": [
+      {
+        "char": "苹",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "果",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "酱",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770562991392_2",
+    "word": "苹果派",
+    "pinyin": "píngguǒ pài",
+    "meaning": "apple pie",
+    "category": "noun",
+    "createdDate": "2026-02-08T15:03:11.392Z",
+    "symbols": [
+      {
+        "char": "苹",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "果",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "派",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770563011162_0",
+    "word": "茁壮成长",
+    "pinyin": "zhuó zhuàng chéng zhǎng",
+    "meaning": "to grow up strong and healthy",
+    "category": "verb",
+    "createdDate": "2026-02-08T15:03:31.162Z",
+    "symbols": [
+      {
+        "char": "茁",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "壮",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "成",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "长",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770563020037_0",
+    "word": "茄子",
+    "pinyin": "qiézi",
+    "meaning": "eggplant",
+    "category": "noun",
+    "createdDate": "2026-02-08T15:03:40.037Z",
+    "symbols": [
+      {
+        "char": "茄",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "子",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770563020037_1",
+    "word": "番茄",
+    "pinyin": "fānqié",
+    "meaning": "tomato",
+    "category": "noun",
+    "createdDate": "2026-02-08T15:03:40.037Z",
+    "symbols": [
+      {
+        "char": "番",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "茄",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770563020038_2",
+    "word": "茄汁",
+    "pinyin": "qiézhī",
+    "meaning": "tomato juice",
+    "category": "noun",
+    "createdDate": "2026-02-08T15:03:40.038Z",
+    "symbols": [
+      {
+        "char": "茄",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "汁",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770563031182_1",
+    "word": "一番",
+    "pinyin": "yī fān",
+    "meaning": "one time, once",
+    "category": "adjective, noun, classifier",
+    "createdDate": "2026-02-08T15:03:51.182Z",
+    "symbols": [
+      {
+        "char": "一",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "番",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770563031183_2",
+    "word": "海番",
+    "pinyin": "hǎi fān",
+    "meaning": "foreigners (archaic)",
+    "category": "adjective, noun, classifier",
+    "createdDate": "2026-02-08T15:03:51.183Z",
+    "symbols": [
+      {
+        "char": "海",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "番",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770563043579_0",
+    "word": "花茎",
+    "pinyin": "huājīng",
+    "meaning": "flower stalk",
+    "category": "noun",
+    "createdDate": "2026-02-08T15:04:03.579Z",
+    "symbols": [
+      {
+        "char": "花",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "茎",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770563043580_1",
+    "word": "茎叶",
+    "pinyin": "jīngyè",
+    "meaning": "stem and leaves",
+    "category": "noun",
+    "createdDate": "2026-02-08T15:04:03.580Z",
+    "symbols": [
+      {
+        "char": "茎",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "叶",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770563043580_2",
+    "word": "根茎",
+    "pinyin": "gēnjīng",
+    "meaning": "root and stem",
+    "category": "noun",
+    "createdDate": "2026-02-08T15:04:03.580Z",
+    "symbols": [
+      {
+        "char": "根",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "茎",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770563050869_0",
+    "word": "茫茫",
+    "pinyin": "máng máng",
+    "meaning": "vast; boundless",
+    "category": "adjective",
+    "createdDate": "2026-02-08T15:04:10.869Z",
+    "symbols": [
+      {
+        "char": "茫",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "茫",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770563050870_1",
+    "word": "茫然",
+    "pinyin": "máng rán",
+    "meaning": "blank; vacant; dazed",
+    "category": "adjective",
+    "createdDate": "2026-02-08T15:04:10.870Z",
+    "symbols": [
+      {
+        "char": "茫",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "然",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770563063739_0",
+    "word": "荊棘",
+    "pinyin": "jīngjí",
+    "meaning": "thorns; brambles",
+    "category": "noun, verb",
+    "createdDate": "2026-02-08T15:04:23.739Z",
+    "symbols": [
+      {
+        "char": "荊",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "棘",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770563063740_1",
+    "word": "荊州",
+    "pinyin": "Jīngzhōu",
+    "meaning": "Jing Province (historical region)",
+    "category": "noun, verb",
+    "createdDate": "2026-02-08T15:04:23.740Z",
+    "symbols": [
+      {
+        "char": "荊",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "州",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770563071689_0",
+    "word": "粳米",
+    "pinyin": "jīngmǐ",
+    "meaning": "uncooked rice; non-glutinous rice",
+    "category": "noun",
+    "createdDate": "2026-02-08T15:04:31.689Z",
+    "symbols": [
+      {
+        "char": "粳",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "米",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770563078488_0",
+    "word": "荒凉",
+    "pinyin": "huāngliáng",
+    "meaning": "desolate, bleak",
+    "category": "adjective",
+    "createdDate": "2026-02-08T15:04:38.488Z",
+    "symbols": [
+      {
+        "char": "荒",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "凉",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770563078489_1",
+    "word": "荒野",
+    "pinyin": "huāngyě",
+    "meaning": "wilderness, wasteland",
+    "category": "adjective",
+    "createdDate": "2026-02-08T15:04:38.489Z",
+    "symbols": [
+      {
+        "char": "荒",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "野",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770563078490_2",
+    "word": "荒废",
+    "pinyin": "huāngfèi",
+    "meaning": "abandoned, go to ruin",
+    "category": "adjective",
+    "createdDate": "2026-02-08T15:04:38.490Z",
+    "symbols": [
+      {
+        "char": "荒",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "废",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770563078491_3",
+    "word": "荒唐",
+    "pinyin": "huāngtáng",
+    "meaning": "absurd, preposterous",
+    "category": "adjective",
+    "createdDate": "2026-02-08T15:04:38.491Z",
+    "symbols": [
+      {
+        "char": "荒",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "唐",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770563093844_0",
+    "word": "弶旗",
+    "pinyin": "jiǎng qí",
+    "meaning": "banner flag",
+    "category": "noun",
+    "createdDate": "2026-02-08T15:04:53.844Z",
+    "symbols": [
+      {
+        "char": "弶",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "旗",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770563093845_1",
+    "word": "陷弶",
+    "pinyin": "xiàn jiǎng",
+    "meaning": "to fall into a trap",
+    "category": "noun",
+    "createdDate": "2026-02-08T15:04:53.845Z",
+    "symbols": [
+      {
+        "char": "陷",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "弶",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770563101466_1",
+    "word": "荚果",
+    "pinyin": "jiáguǒ",
+    "meaning": "pod (fruit)",
+    "category": "noun",
+    "createdDate": "2026-02-08T15:05:01.466Z",
+    "symbols": [
+      {
+        "char": "荚",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "果",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770563109841_0",
+    "word": "荏苒",
+    "pinyin": "rěnrǎn",
+    "meaning": "time flies; to pass quickly (of time)",
+    "category": "adjective",
+    "createdDate": "2026-02-08T15:05:09.841Z",
+    "symbols": [
+      {
+        "char": "荏",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "苒",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770563117095_0",
+    "word": "荜门",
+    "pinyin": "bì mén",
+    "meaning": "hut door; humble dwelling",
+    "category": "noun",
+    "createdDate": "2026-02-08T15:05:17.095Z",
+    "symbols": [
+      {
+        "char": "荜",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "门",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770563117096_1",
+    "word": "荜户",
+    "pinyin": "bì hù",
+    "meaning": "hut; humble dwelling",
+    "category": "noun",
+    "createdDate": "2026-02-08T15:05:17.096Z",
+    "symbols": [
+      {
+        "char": "荜",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "户",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770563127919_0",
+    "word": "荄菜",
+    "pinyin": "gāi cài",
+    "meaning": "edible roots of plants",
+    "category": "noun, verb",
+    "createdDate": "2026-02-08T15:05:27.919Z",
+    "symbols": [
+      {
+        "char": "荄",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "菜",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770563136484_0",
+    "word": "海岬",
+    "pinyin": "hǎi jiǎ",
+    "meaning": "sea cape",
+    "category": "noun",
+    "createdDate": "2026-02-08T15:05:36.484Z",
+    "symbols": [
+      {
+        "char": "海",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "岬",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770563136485_1",
+    "word": "岬角",
+    "pinyin": "jiǎ jiǎo",
+    "meaning": "cape, headland",
+    "category": "noun",
+    "createdDate": "2026-02-08T15:05:36.485Z",
+    "symbols": [
+      {
+        "char": "岬",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "角",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770563144647_0",
+    "word": "苒苒",
+    "pinyin": "rǎnrǎn",
+    "meaning": "luxuriantly; lushly (describing plants)",
+    "category": "adverb",
+    "createdDate": "2026-02-08T15:05:44.647Z",
+    "symbols": [
+      {
+        "char": "苒",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "苒",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770563153118_0",
+    "word": "荡秋千",
+    "pinyin": "dàng qiūqiān",
+    "meaning": "to swing on a swing",
+    "category": "verb",
+    "createdDate": "2026-02-08T15:05:53.118Z",
+    "symbols": [
+      {
+        "char": "荡",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "秋",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "千",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770563153119_1",
+    "word": "荡涤",
+    "pinyin": "dàngdí",
+    "meaning": "to cleanse; to purify",
+    "category": "verb",
+    "createdDate": "2026-02-08T15:05:53.119Z",
+    "symbols": [
+      {
+        "char": "荡",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "涤",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770563153120_2",
+    "word": "动荡",
+    "pinyin": "dòngdàng",
+    "meaning": "unrest; turmoil; upheaval",
+    "category": "verb",
+    "createdDate": "2026-02-08T15:05:53.120Z",
+    "symbols": [
+      {
+        "char": "动",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "荡",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770563153121_3",
+    "word": "荡漾",
+    "pinyin": "dàngyàng",
+    "meaning": "to ripple; to undulate",
+    "category": "verb",
+    "createdDate": "2026-02-08T15:05:53.121Z",
+    "symbols": [
+      {
+        "char": "荡",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "漾",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770563267272_0",
+    "word": "枷锁",
+    "pinyin": "jiā suǒ",
+    "meaning": "fetters, shackles",
+    "category": "verb",
+    "createdDate": "2026-02-08T15:07:47.272Z",
+    "symbols": [
+      {
+        "char": "枷",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "锁",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770563267273_1",
+    "word": "枷刑",
+    "pinyin": "jiā xíng",
+    "meaning": "fettering punishment (historical)",
+    "category": "verb",
+    "createdDate": "2026-02-08T15:07:47.273Z",
+    "symbols": [
+      {
+        "char": "枷",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "刑",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770563275792_1",
+    "word": "漾开",
+    "pinyin": "yàngkāi",
+    "meaning": "to spread out (like ink in water)",
+    "category": "verb",
+    "createdDate": "2026-02-08T15:07:55.792Z",
+    "symbols": [
+      {
+        "char": "漾",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "开",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770563283918_0",
+    "word": "荞麦",
+    "pinyin": "qiáomài",
+    "meaning": "buckwheat",
+    "category": "noun",
+    "createdDate": "2026-02-08T15:08:03.918Z",
+    "symbols": [
+      {
+        "char": "荞",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "麦",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770563283918_1",
+    "word": "荞麦面",
+    "pinyin": "qiáomài miàn",
+    "meaning": "buckwheat noodles",
+    "category": "noun",
+    "createdDate": "2026-02-08T15:08:03.918Z",
+    "symbols": [
+      {
+        "char": "荞",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "麦",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "面",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770563290128_0",
+    "word": "茂盛",
+    "pinyin": "mào shèng",
+    "meaning": "flourishing; luxuriant; abundant",
+    "category": "adjective",
+    "createdDate": "2026-02-08T15:08:10.128Z",
+    "symbols": [
+      {
+        "char": "茂",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "盛",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770563290129_1",
+    "word": "繁茂",
+    "pinyin": "fán mào",
+    "meaning": "luxuriant; abundant",
+    "category": "adjective",
+    "createdDate": "2026-02-08T15:08:10.129Z",
+    "symbols": [
+      {
+        "char": "繁",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "茂",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770563312055_0",
+    "word": "树荫",
+    "pinyin": "shùyīn",
+    "meaning": "tree shade",
+    "category": "noun, verb",
+    "createdDate": "2026-02-08T15:08:32.055Z",
+    "symbols": [
+      {
+        "char": "树",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "荫",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770563312056_1",
+    "word": "荫蔽",
+    "pinyin": "yīnbì",
+    "meaning": "to shade, to shelter",
+    "category": "noun, verb",
+    "createdDate": "2026-02-08T15:08:32.056Z",
+    "symbols": [
+      {
+        "char": "荫",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "蔽",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770563319893_2",
+    "word": "莓果",
+    "pinyin": "méiguǒ",
+    "meaning": "berry (fruit)",
+    "category": "noun",
+    "createdDate": "2026-02-08T15:08:39.893Z",
+    "symbols": [
+      {
+        "char": "莓",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "果",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770563336790_0",
+    "word": "荼毒",
+    "pinyin": "tú dú",
+    "meaning": "to poison; to inflict suffering",
+    "category": "noun",
+    "createdDate": "2026-02-08T15:08:56.790Z",
+    "symbols": [
+      {
+        "char": "荼",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "毒",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770563344410_0",
+    "word": "花莖",
+    "pinyin": "huājīng",
+    "meaning": "flower stalk",
+    "category": "noun",
+    "createdDate": "2026-02-08T15:09:04.410Z",
+    "symbols": [
+      {
+        "char": "花",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "莖",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770563344411_1",
+    "word": "草莖",
+    "pinyin": "cǎojīng",
+    "meaning": "blade of grass; stem",
+    "category": "noun",
+    "createdDate": "2026-02-08T15:09:04.411Z",
+    "symbols": [
+      {
+        "char": "草",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "莖",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770563344411_2",
+    "word": "莖幹",
+    "pinyin": "jīnggàn",
+    "meaning": "stem and trunk",
+    "category": "noun",
+    "createdDate": "2026-02-08T15:09:04.411Z",
+    "symbols": [
+      {
+        "char": "莖",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "幹",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770563354922_0",
+    "word": "荤菜",
+    "pinyin": "hūncài",
+    "meaning": "meat dishes",
+    "category": "noun, verb",
+    "createdDate": "2026-02-08T15:09:14.922Z",
+    "symbols": [
+      {
+        "char": "荤",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "菜",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770563354923_1",
+    "word": "荤素搭配",
+    "pinyin": "hūnsùdāpèi",
+    "meaning": "a balanced diet of meat and vegetables",
+    "category": "noun, verb",
+    "createdDate": "2026-02-08T15:09:14.923Z",
+    "symbols": [
+      {
+        "char": "荤",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "素",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "搭",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "配",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770563362148_0",
+    "word": "惛憃",
+    "pinyin": "hūnchòng",
+    "meaning": "stupid and dull",
+    "category": "adjective",
+    "createdDate": "2026-02-08T15:09:22.148Z",
+    "symbols": [
+      {
+        "char": "惛",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "憃",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770563362149_1",
+    "word": "惛惑",
+    "pinyin": "hūnhuò",
+    "meaning": "confused and bewildered",
+    "category": "adjective",
+    "createdDate": "2026-02-08T15:09:22.149Z",
+    "symbols": [
+      {
+        "char": "惛",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "惑",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770563368520_0",
+    "word": "憃颜",
+    "pinyin": "chuàng yán",
+    "meaning": "ashamed face",
+    "category": "verb",
+    "createdDate": "2026-02-08T15:09:28.520Z",
+    "symbols": [
+      {
+        "char": "憃",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "颜",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770563368521_1",
+    "word": "憃然而",
+    "pinyin": "chuàng rán ér",
+    "meaning": "ashamedly; embarrassedly",
+    "category": "verb",
+    "createdDate": "2026-02-08T15:09:28.521Z",
+    "symbols": [
+      {
+        "char": "憃",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "然",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "而",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770563376860_0",
+    "word": "莒国",
+    "pinyin": "jǔ guó",
+    "meaning": "the ancient state of Lu",
+    "category": "noun",
+    "createdDate": "2026-02-08T15:09:36.860Z",
+    "symbols": [
+      {
+        "char": "莒",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "国",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770563376861_1",
+    "word": "莒父",
+    "pinyin": "jǔ fù",
+    "meaning": "a title of nobility in ancient Lu",
+    "category": "noun",
+    "createdDate": "2026-02-08T15:09:36.861Z",
+    "symbols": [
+      {
+        "char": "莒",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "父",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770563393572_0",
+    "word": "竹莛",
+    "pinyin": "zhú tíng",
+    "meaning": "bamboo stalk",
+    "category": "noun",
+    "createdDate": "2026-02-08T15:09:53.572Z",
+    "symbols": [
+      {
+        "char": "竹",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "莛",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770563403071_0",
+    "word": "锄莝",
+    "pinyin": "chú zuǒ",
+    "meaning": "to weed",
+    "category": "verb",
+    "createdDate": "2026-02-08T15:10:03.071Z",
+    "symbols": [
+      {
+        "char": "锄",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "莝",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770563423759_0",
+    "word": "头胄",
+    "pinyin": "tóu zhòu",
+    "meaning": "helmet",
+    "category": "noun",
+    "createdDate": "2026-02-08T15:10:23.759Z",
+    "symbols": [
+      {
+        "char": "头",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "胄",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770563432124_1",
+    "word": "莲藕",
+    "pinyin": "lián'ǒu",
+    "meaning": "lotus root",
+    "category": "noun",
+    "createdDate": "2026-02-08T15:10:32.124Z",
+    "symbols": [
+      {
+        "char": "莲",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "藕",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770563432125_2",
+    "word": "莲子",
+    "pinyin": "liánzǐ",
+    "meaning": "lotus seed",
+    "category": "noun",
+    "createdDate": "2026-02-08T15:10:32.125Z",
+    "symbols": [
+      {
+        "char": "莲",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "子",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770563441108_0",
+    "word": "莹润",
+    "pinyin": "yíng rùn",
+    "meaning": "lustrous and smooth (often used to describe jade or skin)",
+    "category": "adjective",
+    "createdDate": "2026-02-08T15:10:41.108Z",
+    "symbols": [
+      {
+        "char": "莹",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "润",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770563441109_1",
+    "word": "清莹",
+    "pinyin": "qīng yíng",
+    "meaning": "clear and bright, limpid",
+    "category": "adjective",
+    "createdDate": "2026-02-08T15:10:41.109Z",
+    "symbols": [
+      {
+        "char": "清",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "莹",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770563449022_0",
+    "word": "莦姓",
+    "pinyin": "xuān xìng",
+    "meaning": "the surname Xuan",
+    "category": "noun",
+    "createdDate": "2026-02-08T15:10:49.022Z",
+    "symbols": [
+      {
+        "char": "莦",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "姓",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770563457003_0",
+    "word": "蘑菇",
+    "pinyin": "mógu",
+    "meaning": "mushroom",
+    "category": "noun",
+    "createdDate": "2026-02-08T15:10:57.003Z",
+    "symbols": [
+      {
+        "char": "蘑",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "菇",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770563457004_2",
+    "word": "真菌",
+    "pinyin": "zhēnjūn",
+    "meaning": "fungus",
+    "category": "noun",
+    "createdDate": "2026-02-08T15:10:57.004Z",
+    "symbols": [
+      {
+        "char": "真",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "菌",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770563457005_3",
+    "word": "霉菌",
+    "pinyin": "méijūn",
+    "meaning": "mold",
+    "category": "noun",
+    "createdDate": "2026-02-08T15:10:57.005Z",
+    "symbols": [
+      {
+        "char": "霉",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "菌",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770563468874_0",
+    "word": "香菇",
+    "pinyin": "xiānggū",
+    "meaning": "shiitake mushroom",
+    "category": "noun",
+    "createdDate": "2026-02-08T15:11:08.874Z",
+    "symbols": [
+      {
+        "char": "香",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "菇",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770563468875_2",
+    "word": "草菇",
+    "pinyin": "cǎogū",
+    "meaning": "straw mushroom",
+    "category": "noun",
+    "createdDate": "2026-02-08T15:11:08.875Z",
+    "symbols": [
+      {
+        "char": "草",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "菇",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770563476788_0",
+    "word": "菲律宾",
+    "pinyin": "Fēilǜbīn",
+    "meaning": "Philippines",
+    "category": "adjective",
+    "createdDate": "2026-02-08T15:11:16.788Z",
+    "symbols": [
+      {
+        "char": "菲",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "律",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "宾",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770563476789_1",
+    "word": "芳菲",
+    "pinyin": "fāngfēi",
+    "meaning": "fragrant; fragrant flowers",
+    "category": "adjective",
+    "createdDate": "2026-02-08T15:11:16.789Z",
+    "symbols": [
+      {
+        "char": "芳",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "菲",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770563484322_0",
+    "word": "尼姑庵",
+    "pinyin": "ní gū ān",
+    "meaning": "nunnery",
+    "category": "noun",
+    "createdDate": "2026-02-08T15:11:24.322Z",
+    "symbols": [
+      {
+        "char": "尼",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "姑",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "庵",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770563484322_1",
+    "word": "茅庵",
+    "pinyin": "máo ān",
+    "meaning": "thatched hut",
+    "category": "noun",
+    "createdDate": "2026-02-08T15:11:24.322Z",
+    "symbols": [
+      {
+        "char": "茅",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "庵",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770563491881_0",
+    "word": "菊花",
+    "pinyin": "júhuā",
+    "meaning": "chrysanthemum (flower)",
+    "category": "noun",
+    "createdDate": "2026-02-08T15:11:31.881Z",
+    "symbols": [
+      {
+        "char": "菊",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "花",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770563491882_1",
+    "word": "菊科",
+    "pinyin": "júkē",
+    "meaning": "Asteraceae family (botany)",
+    "category": "noun",
+    "createdDate": "2026-02-08T15:11:31.882Z",
+    "symbols": [
+      {
+        "char": "菊",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "科",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770563491883_2",
+    "word": "秋菊",
+    "pinyin": "qiūjú",
+    "meaning": "autumn chrysanthemum",
+    "category": "noun",
+    "createdDate": "2026-02-08T15:11:31.883Z",
+    "symbols": [
+      {
+        "char": "秋",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "菊",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770563510959_0",
+    "word": "茅草",
+    "pinyin": "máo cǎo",
+    "meaning": "thatch;茅 grass",
+    "category": "noun",
+    "createdDate": "2026-02-08T15:11:50.959Z",
+    "symbols": [
+      {
+        "char": "茅",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "草",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770563510960_1",
+    "word": "茅台酒",
+    "pinyin": "Máo tái jiǔ",
+    "meaning": "Maotai liquor (famous Chinese liquor)",
+    "category": "noun",
+    "createdDate": "2026-02-08T15:11:50.960Z",
+    "symbols": [
+      {
+        "char": "茅",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "台",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "酒",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
   }
 ]

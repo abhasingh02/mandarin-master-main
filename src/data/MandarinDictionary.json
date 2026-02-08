@@ -88994,5 +88994,4106 @@
       "弓"
     ],
     "edited": true
+  },
+  {
+    "id": "mldujad0rh3r76lag",
+    "index": 3119,
+    "symbol": "耿",
+    "isRadical": false,
+    "pinyin": "gěng",
+    "meaning": "bright; honest; upright; surname",
+    "radical": "耳 (ěr) - ear",
+    "category": "adjective, noun, surname",
+    "strokeCount": 10,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character 耿 depicts an ear (耳) and a person (田, simplified from 生). It suggests listening attentively or being upright like a person standing tall.",
+    "created": "2026-02-08T14:36:27.828Z",
+    "tones": [
+      "梗",
+      "哽",
+      "埂"
+    ],
+    "examples": [],
+    "similars": [
+      "更"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mldujl18l5ihx3ad9",
+    "index": 3119,
+    "symbol": "聂",
+    "isRadical": false,
+    "pinyin": "niè",
+    "meaning": "to approach; to draw near; to get close to",
+    "radical": "耳 (ěr) - ear",
+    "category": "verb",
+    "strokeCount": 11,
+    "isSimplified": true,
+    "traditionalForm": "聶",
+    "notes": "The character '聂' visually combines '耳' (ear) and '又' (hand). Imagine someone cupping their ear with their hand to listen closely, symbolizing 'approaching' or 'drawing near' to hear something.",
+    "created": "2026-02-08T14:36:41.660Z",
+    "tones": [
+      "捏",
+      "涅"
+    ],
+    "examples": [],
+    "similars": [
+      "邪",
+      "耶"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mldukf58wtu89drcc",
+    "index": 3120,
+    "symbol": "涅",
+    "isRadical": false,
+    "pinyin": "niè",
+    "meaning": "to be destroyed; to perish; to extinguish (flames)",
+    "radical": "水 (water)",
+    "category": "verb",
+    "strokeCount": 11,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '涅' is often associated with destruction or perishing, particularly in Buddhist contexts referring to the extinguishing of suffering or the cycle of rebirth. The water radical (水) can evoke the idea of water extinguishing a fire, symbolizing an end.",
+    "created": "2026-02-08T14:37:20.684Z",
+    "tones": [
+      "捏",
+      "聂"
+    ],
+    "examples": [],
+    "similars": [
+      "捏",
+      "聂"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlduklc64z0heikx9",
+    "index": 3120,
+    "symbol": "槃",
+    "isRadical": false,
+    "pinyin": "pán",
+    "meaning": "large water- சேகரிப்பு, tray, basin; to reflect, to ponder",
+    "radical": "木 (mù) - tree, wood",
+    "category": "noun, verb",
+    "strokeCount": 15,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts a wooden basin or tray. The '半' (bàn - half) component might suggest something that is divided or used for holding things, leading to meanings like 'tray' or 'basin'. It can also be used metaphorically for contemplation.",
+    "created": "2026-02-08T14:37:28.710Z",
+    "tones": [
+      "盘",
+      "盼",
+      "叛"
+    ],
+    "examples": [],
+    "similars": [
+      "盘"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mldumbdczexkq7vov",
+    "index": 3121,
+    "symbol": "肙",
+    "isRadical": false,
+    "pinyin": "yuán",
+    "meaning": "a type of ancient ritual bronze vessel",
+    "radical": "月 (moon)",
+    "category": "noun",
+    "strokeCount": 7,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "This character depicts a ritual bronze vessel, often used in ancient ceremonies. The 'moon' radical might hint at the cyclical nature of rituals or the time of day they were performed.",
+    "created": "2026-02-08T14:38:49.104Z",
+    "tones": [
+      "元",
+      "圆",
+      "员",
+      "猿"
+    ],
+    "examples": [],
+    "similars": [
+      "円"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mldumr523xvabsua9",
+    "index": 3121,
+    "symbol": "聘",
+    "isRadical": false,
+    "pinyin": "pìn",
+    "meaning": "to hire; to employ; to invite",
+    "radical": "耳 (ěr) - ear",
+    "category": "verb",
+    "strokeCount": 11,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character combines '耳' (ear) and '冺' (a phonetic component). It historically related to listening to a messenger or envoy, which evolved into the meaning of inviting or employing someone.",
+    "created": "2026-02-08T14:39:09.542Z",
+    "tones": [
+      "品",
+      "品"
+    ],
+    "examples": [],
+    "similars": [
+      "审"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlduo7cp61c53jiub",
+    "index": 3122,
+    "symbol": "聞",
+    "isRadical": false,
+    "pinyin": "wén",
+    "meaning": "to hear; to smell; news; to smell a rat",
+    "radical": "耳 (ěr) - ear",
+    "category": "verb",
+    "strokeCount": 14,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '聞' depicts an ear (耳) listening to something coming from a door (門). It's a great visual for 'to hear'.",
+    "created": "2026-02-08T14:40:17.209Z",
+    "tones": [
+      "文",
+      "问",
+      "吻"
+    ],
+    "examples": [],
+    "similars": [
+      "门"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mldupmom7eyxgyh2s",
+    "index": 3122,
+    "symbol": "聯",
+    "isRadical": false,
+    "pinyin": "lián",
+    "meaning": "to link; to connect; to join; to unite",
+    "radical": "耳 (ěr) - ear",
+    "category": "verb",
+    "strokeCount": 16,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '聯' depicts ears (耳) coming together, symbolizing connection and unity. Think of ears 'linking' to hear something together.",
+    "created": "2026-02-08T14:41:23.734Z",
+    "tones": [
+      "连",
+      "怜",
+      "涟",
+      "涟漪"
+    ],
+    "examples": [],
+    "similars": [
+      "车",
+      "耳"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mldupsa4dlew1vql9",
+    "index": 3123,
+    "symbol": "聱",
+    "isRadical": false,
+    "pinyin": "ráo",
+    "meaning": "harsh-sounding; loud; noisy",
+    "radical": "耳 (ěr) - ear",
+    "category": "adjective",
+    "strokeCount": 12,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '聱' combines the radical 'ear' (耳) with the phonetic component '矛' (máo - spear). Imagine a loud, harsh sound like a spear piercing an ear.",
+    "created": "2026-02-08T14:41:30.988Z",
+    "tones": [
+      "饶",
+      "扰"
+    ],
+    "examples": [],
+    "similars": [
+      "矛"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mldupy9f4l425jkh9",
+    "index": 3123,
+    "symbol": "職",
+    "isRadical": false,
+    "pinyin": "zhí",
+    "meaning": "duty, profession, occupation, to take office",
+    "radical": "耳 (ěr) - ear",
+    "category": "noun, verb",
+    "strokeCount": 18,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '職' combines '耳' (ear) and '首' (head). Imagine listening carefully to instructions (ear) from a superior (head) to understand your duties.",
+    "created": "2026-02-08T14:41:38.739Z",
+    "tones": [
+      "值",
+      "直",
+      "植",
+      "执"
+    ],
+    "examples": [],
+    "similars": [
+      "識"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlduq4zsuc019m7mj",
+    "index": 3124,
+    "symbol": "肆",
+    "isRadical": false,
+    "pinyin": "sì",
+    "meaning": "four; unrestrained; extravagant; to arrange",
+    "radical": "网 (wǎng) - net",
+    "category": "numeral, adjective, verb",
+    "strokeCount": 10,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '肆' originally depicted a shop or market stall. It evolved to mean 'four' and also carries connotations of being unrestrained or extravagant, perhaps due to the idea of a large, open market. Think of a large, 'unrestrained' market stall when remembering it.",
+    "created": "2026-02-08T14:41:47.464Z",
+    "tones": [
+      "四",
+      "寺",
+      "似",
+      "赐"
+    ],
+    "examples": [],
+    "similars": [
+      "网"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlduqberd636jr4nd",
+    "index": 3124,
+    "symbol": "肋",
+    "isRadical": false,
+    "pinyin": "lè",
+    "meaning": "rib",
+    "radical": "月 (meat/moon)",
+    "category": "noun",
+    "strokeCount": 6,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts a rib bone, often associated with meat. Think of 'ribs' as a cut of meat.",
+    "created": "2026-02-08T14:41:55.779Z",
+    "tones": [
+      "乐",
+      "了"
+    ],
+    "examples": [],
+    "similars": [
+      "胁"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlduqi4fs6ocfassf",
+    "index": 3125,
+    "symbol": "肌",
+    "isRadical": false,
+    "pinyin": "jī",
+    "meaning": "muscle; flesh",
+    "radical": "月 (meat)",
+    "category": "noun",
+    "strokeCount": 6,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character combines 'meat' (月) and 'knife' (几, phonetic component). It relates to the flesh or muscles of the body.",
+    "created": "2026-02-08T14:42:04.479Z",
+    "tones": [
+      "鸡",
+      "积",
+      "机",
+      "基",
+      "饥",
+      "迹",
+      "忌",
+      "季"
+    ],
+    "examples": [],
+    "similars": [
+      "几"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mldurnl98nabx3djj",
+    "index": 3125,
+    "symbol": "肘",
+    "isRadical": false,
+    "pinyin": "zhǒu",
+    "meaning": "elbow",
+    "radical": "月 (moon, flesh)",
+    "category": "noun",
+    "strokeCount": 7,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts a bent arm, representing the elbow joint. Think of the 'moon' radical as the shape of a bent arm.",
+    "created": "2026-02-08T14:42:58.221Z",
+    "tones": [
+      "走",
+      "奏",
+      "帚",
+      "丑"
+    ],
+    "examples": [],
+    "similars": [
+      "月",
+      "朋"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mldurv7eb3zt39m8p",
+    "index": 3126,
+    "symbol": "股",
+    "isRadical": false,
+    "pinyin": "gǔ",
+    "meaning": "thigh; share (stock); classifier for legs/troops",
+    "radical": "月 (meat/flesh)",
+    "category": "noun",
+    "strokeCount": 8,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts a thigh, with the 'meat' radical on the left and the phonetic component '古' (gǔ - ancient) on the right. Think of ancient thighs being strong!",
+    "created": "2026-02-08T14:43:08.090Z",
+    "tones": [
+      "古",
+      "估",
+      "孤",
+      "姑",
+      "骨",
+      "鼓"
+    ],
+    "examples": [],
+    "similars": [
+      "古",
+      "骨"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mldus1h76qpt5sjxe",
+    "index": 3126,
+    "symbol": "肥",
+    "isRadical": false,
+    "pinyin": "féi",
+    "meaning": "fat; fertile",
+    "radical": "月 (yuè) - moon, flesh",
+    "category": "adjective",
+    "strokeCount": 7,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character combines '月' (flesh/moon) and '已' (already). Imagine flesh that has already grown, suggesting fatness or fertility.",
+    "created": "2026-02-08T14:43:16.219Z",
+    "tones": [
+      "飞",
+      "非",
+      "妃",
+      "菲"
+    ],
+    "examples": [],
+    "similars": [
+      "已"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mldus8d00efjp5umv",
+    "index": 3127,
+    "symbol": "肮",
+    "isRadical": false,
+    "pinyin": "ang",
+    "meaning": "dirty, filthy, foul",
+    "radical": "月 (moon, flesh)",
+    "category": "adjective",
+    "strokeCount": 8,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character combines '月' (flesh/moon) and '工' (work). Imagine working with raw meat (flesh) which can get dirty.",
+    "created": "2026-02-08T14:43:25.140Z",
+    "tones": [
+      "昂",
+      "肮",
+      "盎"
+    ],
+    "examples": [],
+    "similars": [
+      "昂"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlduse6q024ive1y0",
+    "index": 3127,
+    "symbol": "肯",
+    "isRadical": false,
+    "pinyin": "kěn",
+    "meaning": "to be willing; to agree; to consent",
+    "radical": "月 (moon)",
+    "category": "verb",
+    "strokeCount": 7,
+    "isSimplified": true,
+    "traditionalForm": "肯",
+    "notes": "The character '肯' is composed of '月' (moon) and '止' (stop). Imagine the moon stopping its course, implying a willingness or agreement to pause or change direction.",
+    "created": "2026-02-08T14:43:32.690Z",
+    "tones": [
+      "恳",
+      "垦"
+    ],
+    "examples": [],
+    "similars": [
+      "止"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mldusn3si934vcqzs",
+    "index": 3128,
+    "symbol": "肺",
+    "isRadical": false,
+    "pinyin": "fèi",
+    "meaning": "lung",
+    "radical": "月 (meat/moon)",
+    "category": "noun",
+    "strokeCount": 10,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts a lung, with the '月' radical representing flesh or meat, and the phonetic component '市' (shì) sounding somewhat like 'fèi'. Think of lungs as the 'meat' of your breathing system.",
+    "created": "2026-02-08T14:43:44.248Z",
+    "tones": [
+      "费",
+      "废"
+    ],
+    "examples": [],
+    "similars": [
+      "市"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlduu2y4ls15euk7k",
+    "index": 3128,
+    "symbol": "肴",
+    "isRadical": false,
+    "pinyin": "yáo",
+    "meaning": "cooked meat; dish; food",
+    "radical": "月 (meat/moon)",
+    "category": "noun",
+    "strokeCount": 8,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts cooked meat. The radical '月' often relates to meat or flesh in Chinese characters, not the moon.",
+    "created": "2026-02-08T14:44:51.436Z",
+    "tones": [
+      "摇",
+      "瑶",
+      "咬",
+      "药"
+    ],
+    "examples": [],
+    "similars": [
+      "狡"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlduu8xhsunt6qzbd",
+    "index": 3129,
+    "symbol": "肿",
+    "isRadical": false,
+    "pinyin": "zhǒng",
+    "meaning": "swollen; tumor",
+    "radical": "月 (moon, flesh)",
+    "category": "adjective, noun",
+    "strokeCount": 7,
+    "isSimplified": true,
+    "traditionalForm": "腫",
+    "notes": "The character '肿' is composed of the radical '月' (moon/flesh) and '中' (middle). Think of swelling as something that happens to the flesh, often appearing in the middle of a body part.",
+    "created": "2026-02-08T14:44:59.189Z",
+    "tones": [
+      "种",
+      "重",
+      "仲"
+    ],
+    "examples": [],
+    "similars": [
+      "忠",
+      "种"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlduuf5b0z9lsj0kl",
+    "index": 3129,
+    "symbol": "胀",
+    "isRadical": false,
+    "pinyin": "zhàng",
+    "meaning": "to swell; to bloat; to expand",
+    "radical": "月 (moon, flesh)",
+    "category": "verb",
+    "strokeCount": 7,
+    "isSimplified": true,
+    "traditionalForm": "脹",
+    "notes": "The character combines 'flesh' (月) and 'long' (长), suggesting flesh becoming long or swollen.",
+    "created": "2026-02-08T14:45:07.247Z",
+    "tones": [
+      "丈",
+      "杖",
+      "胀"
+    ],
+    "examples": [],
+    "similars": [
+      "长"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlduulj7ntk1x7xfl",
+    "index": 3130,
+    "symbol": "胁",
+    "isRadical": false,
+    "pinyin": "xié",
+    "meaning": "to coerce, to force, to threaten, side (body)",
+    "radical": "肉 (ròu) - flesh",
+    "category": "verb, noun",
+    "strokeCount": 11,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts flesh on the side of the body, leading to meanings related to the side and coercion (forcing someone's side).",
+    "created": "2026-02-08T14:45:15.523Z",
+    "tones": [
+      "协",
+      "携",
+      "鞋",
+      "解",
+      "解"
+    ],
+    "examples": [],
+    "similars": [
+      "协",
+      "集"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlduur99cge3zyjsu",
+    "index": 3130,
+    "symbol": "胃",
+    "isRadical": false,
+    "pinyin": "wèi",
+    "meaning": "stomach",
+    "radical": "月 (meat/flesh)",
+    "category": "noun",
+    "strokeCount": 10,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts a vessel (the top part) containing meat (the bottom part), representing the stomach.",
+    "created": "2026-02-08T14:45:22.941Z",
+    "tones": [
+      "未",
+      "喂",
+      "卫",
+      "谓"
+    ],
+    "examples": [],
+    "similars": [
+      "胄"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlduuxech2iykf3wf",
+    "index": 3131,
+    "symbol": "胄",
+    "isRadical": false,
+    "pinyin": "zhòu",
+    "meaning": "helmet; descendant; heir",
+    "radical": "月 (moon)",
+    "category": "noun",
+    "strokeCount": 6,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '胄' depicts a helmet, often associated with protection and lineage. The '月' radical here is a phonetic component, not related to the moon.",
+    "created": "2026-02-08T14:45:30.900Z",
+    "tones": [
+      "昼",
+      "咒",
+      "酎"
+    ],
+    "examples": [],
+    "similars": [
+      "月",
+      "冑"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlduv4ih9wh70gr6k",
+    "index": 3131,
+    "symbol": "胆",
+    "isRadical": false,
+    "pinyin": "dǎn",
+    "meaning": "gallbladder; courage, nerve",
+    "radical": "月 (yuè) - moon, flesh",
+    "category": "noun",
+    "strokeCount": 5,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character combines 'flesh' (月) and '力' (lì - strength), suggesting the physical organ associated with bravery or the seat of courage.",
+    "created": "2026-02-08T14:45:40.121Z",
+    "tones": [
+      "但",
+      "旦",
+      "担",
+      "淡",
+      "惮"
+    ],
+    "examples": [],
+    "similars": [
+      "月",
+      "力"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlduvayws2a1ik320",
+    "index": 3132,
+    "symbol": "胖",
+    "isRadical": false,
+    "pinyin": "pàng",
+    "meaning": "fat, plump, stout",
+    "radical": "月 (moon, flesh)",
+    "category": "adjective",
+    "strokeCount": 7,
+    "isSimplified": true,
+    "traditionalForm": "胖",
+    "notes": "The character combines '月' (flesh) and '半' (half), suggesting 'half-flesh', which can be a mnemonic for being plump or having excess flesh.",
+    "created": "2026-02-08T14:45:48.488Z",
+    "tones": [
+      "盼",
+      "盘",
+      "判",
+      "庞",
+      "捧"
+    ],
+    "examples": [],
+    "similars": [
+      "半"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlduwfgcspf2txqwx",
+    "index": 3132,
+    "symbol": "胜",
+    "isRadical": false,
+    "pinyin": "shèng",
+    "meaning": "victory, triumph, defeat (in the sense of overcoming)",
+    "radical": "月 (moon)",
+    "category": "verb",
+    "strokeCount": 9,
+    "isSimplified": true,
+    "traditionalForm": "勝",
+    "notes": "The character '胜' combines '月' (moon) and '力' (strength). Imagine the moon's power waxing, signifying a powerful victory.",
+    "created": "2026-02-08T14:46:40.956Z",
+    "tones": [
+      "剩",
+      "盛"
+    ],
+    "examples": [],
+    "similars": [
+      "胀"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlduwlepudayh90sx",
+    "index": 3133,
+    "symbol": "胞",
+    "isRadical": false,
+    "pinyin": "bāo",
+    "meaning": "womb; fetus; placenta",
+    "radical": "月 (moon, flesh)",
+    "category": "noun",
+    "strokeCount": 11,
+    "isSimplified": true,
+    "traditionalForm": "胞",
+    "notes": "The character combines '月' (flesh/moon) and '包' (wrap/bag). Imagine a baby wrapped up inside the flesh, like in a bag.",
+    "created": "2026-02-08T14:46:48.673Z",
+    "tones": [
+      "褒",
+      "抱",
+      "豹",
+      "饱"
+    ],
+    "examples": [],
+    "similars": [
+      "包"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlduwrpi6rjq8gtla",
+    "index": 3133,
+    "symbol": "胧",
+    "isRadical": false,
+    "pinyin": "lóng",
+    "meaning": "hazy, dim, obscure",
+    "radical": "月 (moon)",
+    "category": "adjective",
+    "strokeCount": 10,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character combines 'moon' (月) and 'long' (厐, phonetic component). Imagine the moon being obscured by something long and hazy.",
+    "created": "2026-02-08T14:46:56.838Z",
+    "tones": [
+      "龙",
+      "隆"
+    ],
+    "examples": [],
+    "similars": [
+      "庞"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlduwxp4p1yj82imx",
+    "index": 3134,
+    "symbol": "胱",
+    "isRadical": false,
+    "pinyin": "guāng",
+    "meaning": "bladder",
+    "radical": "月 (moon, flesh)",
+    "category": "noun",
+    "strokeCount": 11,
+    "isSimplified": true,
+    "traditionalForm": "胱",
+    "notes": "The character '胱' is composed of the radical '月' (meaning flesh or moon) and '光' (guāng, meaning light). It refers to the bladder, a hollow organ that stores urine, which is part of the body's flesh.",
+    "created": "2026-02-08T14:47:04.600Z",
+    "tones": [
+      "光",
+      "广",
+      "逛"
+    ],
+    "examples": [],
+    "similars": [
+      "光",
+      "广"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mldux3u6ccatr28bl",
+    "index": 3134,
+    "symbol": "胳",
+    "isRadical": false,
+    "pinyin": "gē",
+    "meaning": "arm; sleeve",
+    "radical": "月 (meat/flesh)",
+    "category": "noun",
+    "strokeCount": 10,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '胳' depicts flesh (月) on the arm. Think of the arm as a part of the body with flesh.",
+    "created": "2026-02-08T14:47:12.558Z",
+    "tones": [
+      "歌",
+      "哥",
+      "搁"
+    ],
+    "examples": [],
+    "similars": [
+      "各"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mldux9ngnn8yajwq6",
+    "index": 3135,
+    "symbol": "胶",
+    "isRadical": false,
+    "pinyin": "jiāo",
+    "meaning": "glue, gum, sticky, rubber",
+    "radical": "月 (moon, flesh)",
+    "category": "noun, adjective",
+    "strokeCount": 9,
+    "isSimplified": true,
+    "traditionalForm": "膠",
+    "notes": "The character '胶' depicts a pig (月 radical, often used for animal flesh) and a part that looks like a mouth or opening, suggesting something sticky or viscous, like animal fat or glue.",
+    "created": "2026-02-08T14:47:20.092Z",
+    "tones": [
+      "交",
+      "焦",
+      "郊",
+      "浇"
+    ],
+    "examples": [],
+    "similars": [
+      "狡"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlduxfsuzoux1itk5",
+    "index": 3135,
+    "symbol": "橡",
+    "isRadical": false,
+    "pinyin": "xiàng",
+    "meaning": "oak; rubber",
+    "radical": "木 (mù) - tree, wood",
+    "category": "noun",
+    "strokeCount": 12,
+    "isSimplified": true,
+    "traditionalForm": "橡",
+    "notes": "The character '橡' is composed of '木' (wood) on the left and '象' (elephant, image) on the right. Think of a large, strong tree (wood) that resembles an elephant in its sturdiness, or perhaps an ancient tree that elephants might have roamed under.",
+    "created": "2026-02-08T14:47:28.062Z",
+    "tones": [
+      "象",
+      "像",
+      "相",
+      "香"
+    ],
+    "examples": [],
+    "similars": [
+      "象"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlduxlcw43xnsoljx",
+    "index": 3136,
+    "symbol": "胺",
+    "isRadical": false,
+    "pinyin": "àn",
+    "meaning": "amine (chemistry)",
+    "radical": "歹 (bad, evil)",
+    "category": "noun",
+    "strokeCount": 11,
+    "isSimplified": true,
+    "traditionalForm": "胺",
+    "notes": "The character '胺' is composed of the radical '歹' (bad/evil) and the phonetic component '安' (peace/safe). In chemistry, amines are organic compounds derived from ammonia, often associated with unpleasant odors, hence the 'bad' radical. The '安' component might serve as a phonetic hint or a contrast to the nature of the chemical group.",
+    "created": "2026-02-08T14:47:35.264Z",
+    "tones": [
+      "暗",
+      "岸",
+      "案",
+      "胺"
+    ],
+    "examples": [],
+    "similars": [
+      "安"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlduxsytwnfsfea5c",
+    "index": 3136,
+    "symbol": "胼",
+    "isRadical": false,
+    "pinyin": "pián",
+    "meaning": "to push open; to open (a door, etc.)",
+    "radical": "戶 (hù) - door",
+    "category": "verb",
+    "strokeCount": 11,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts a hand (又) pushing open a door (戶). Think of a hand 'pushing' the 'door' open.",
+    "created": "2026-02-08T14:47:45.125Z",
+    "tones": [
+      "篇",
+      "偏",
+      "翩"
+    ],
+    "examples": [],
+    "similars": [
+      "辨",
+      "辩"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlduxyy7ophzdm87y",
+    "index": 3137,
+    "symbol": "胝",
+    "isRadical": false,
+    "pinyin": "zhī",
+    "meaning": "callus; thick skin",
+    "radical": "月 (meat/moon)",
+    "category": "noun",
+    "strokeCount": 6,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character 胝 depicts a hand (月 can also represent hand in some contexts) with a thick layer on it, symbolizing a callus or thick skin formed from repeated action.",
+    "created": "2026-02-08T14:47:52.879Z",
+    "tones": [
+      "知",
+      "支",
+      "织",
+      "直",
+      "值",
+      "只",
+      "只"
+    ],
+    "examples": [],
+    "similars": [
+      "底",
+      "旨"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlduy4xko1r8nm4g6",
+    "index": 3137,
+    "symbol": "脂",
+    "isRadical": false,
+    "pinyin": "zhī",
+    "meaning": "fat, grease, lard; adipose tissue",
+    "radical": "月 (yuè) - moon, flesh",
+    "category": "noun",
+    "strokeCount": 10,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '脂' is composed of the 'flesh' radical (月) and the phonetic component '旨' (zhǐ). Think of fat as being related to the flesh of an animal.",
+    "created": "2026-02-08T14:48:00.632Z",
+    "tones": [
+      "知",
+      "肢",
+      "芝",
+      "直",
+      "值",
+      "植",
+      "只",
+      "只"
+    ],
+    "examples": [],
+    "similars": [
+      "旨",
+      "肢"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlduybh6vdspflzs3",
+    "index": 3138,
+    "symbol": "肪",
+    "isRadical": false,
+    "pinyin": "fáng",
+    "meaning": "fat; grease",
+    "radical": "月 (moon, flesh)",
+    "category": "noun",
+    "strokeCount": 8,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The '月' radical here refers to flesh or the body, and '方' (fāng) indicates direction or squareness, suggesting fat within the body.",
+    "created": "2026-02-08T14:48:09.114Z",
+    "tones": [
+      "防",
+      "房",
+      "坊",
+      "仿",
+      "访"
+    ],
+    "examples": [],
+    "similars": [
+      "防",
+      "房",
+      "坊"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlduyi9yx2adj7goa",
+    "index": 3138,
+    "symbol": "脆",
+    "isRadical": false,
+    "pinyin": "cuì",
+    "meaning": "crisp, brittle, fragile",
+    "radical": "月 (meat/flesh)",
+    "category": "adjective",
+    "strokeCount": 11,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character combines 'meat' (月) and '最' (most), suggesting something that is 'most like meat' in its texture, implying a crisp or brittle quality.",
+    "created": "2026-02-08T14:48:17.926Z",
+    "tones": [
+      "最",
+      "醉",
+      "璀"
+    ],
+    "examples": [],
+    "similars": [
+      "最"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlduynffw1bwq3n9i",
+    "index": 3139,
+    "symbol": "脊",
+    "isRadical": false,
+    "pinyin": "jǐ",
+    "meaning": "spine, backbone, ridge",
+    "radical": "月 (meat/flesh)",
+    "category": "noun",
+    "strokeCount": 11,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts a spine with ribs. The radical '月' here refers to flesh or meat, emphasizing the fleshy aspect of the spine.",
+    "created": "2026-02-08T14:48:24.603Z",
+    "tones": [
+      "几",
+      "几",
+      "己",
+      "杞"
+    ],
+    "examples": [],
+    "similars": [
+      "宾"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlduytzqd15m98qpb",
+    "index": 3139,
+    "symbol": "椎",
+    "isRadical": false,
+    "pinyin": "zhuī",
+    "meaning": "vertebra; spine; to pound; to ram",
+    "radical": "木 (mù) - tree, wood",
+    "category": "noun, verb",
+    "strokeCount": 12,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '椎' is composed of '木' (wood) and '隹' (a bird, often used phonetically). It originally referred to a type of wooden club or pestle, and later came to mean vertebra, likely due to the segmented nature resembling stacked wood.",
+    "created": "2026-02-08T14:48:33.110Z",
+    "tones": [
+      "锥",
+      "追",
+      "缀"
+    ],
+    "examples": [],
+    "similars": [
+      "锥"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlduz52gisg9778ya",
+    "index": 3140,
+    "symbol": "脏",
+    "isRadical": false,
+    "pinyin": "zāng",
+    "meaning": "dirty; filthy; unclean",
+    "radical": "月 (moon)",
+    "category": "adjective",
+    "strokeCount": 7,
+    "isSimplified": true,
+    "traditionalForm": "髒",
+    "notes": "The character '脏' is composed of '月' (moon) and '爿' (a bed or mat). The original meaning related to internal organs, but it evolved to mean 'dirty' or 'filthy'. Think of something being so dirty it's like it's been left out in the elements, away from the purity of the moon.",
+    "created": "2026-02-08T14:48:47.464Z",
+    "tones": [
+      "脏",
+      "藏",
+      "藏"
+    ],
+    "examples": [],
+    "similars": [
+      "月",
+      "片"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlduzb2fajoyl1q2v",
+    "index": 3140,
+    "symbol": "脙",
+    "isRadical": false,
+    "pinyin": "guǎng",
+    "meaning": "wide, broad",
+    "radical": "月 (moon)",
+    "category": "adjective",
+    "strokeCount": 12,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character combines 'moon' (月) and 'white' (白), suggesting the broad, white expanse of the moon in the sky.",
+    "created": "2026-02-08T14:48:55.239Z",
+    "tones": [
+      "广",
+      "逛"
+    ],
+    "examples": [],
+    "similars": [
+      "厂",
+      "广"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlduzi06eujt5qkds",
+    "index": 3141,
+    "symbol": "脫",
+    "isRadical": false,
+    "pinyin": "tuō",
+    "meaning": "to take off, to shed, to escape, to remove",
+    "radical": "月 (moon)",
+    "category": "verb",
+    "strokeCount": 10,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '脫' depicts a pig (豕) escaping from a enclosure (口), symbolizing shedding or breaking free. The '月' radical here is a phonetic component, not related to the moon.",
+    "created": "2026-02-08T14:49:04.230Z",
+    "tones": [
+      "拖",
+      "託",
+      "妥",
+      "橢"
+    ],
+    "examples": [],
+    "similars": [
+      "脦"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlduzo3qk0upwlshp",
+    "index": 3141,
+    "symbol": "橢",
+    "isRadical": false,
+    "pinyin": "tuǒ",
+    "meaning": "oval; elliptical",
+    "radical": "月 (moon)",
+    "category": "adjective",
+    "strokeCount": 10,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '橢' depicts an oval shape, often associated with the moon's appearance. The radical '月' (moon) can be a mnemonic for its roundish, elliptical form.",
+    "created": "2026-02-08T14:49:12.134Z",
+    "tones": [
+      "妥",
+      "鸵",
+      "脱"
+    ],
+    "examples": [],
+    "similars": [
+      "卵"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlduztsfpfdc6fq2d",
+    "index": 3142,
+    "symbol": "脦",
+    "isRadical": false,
+    "pinyin": "zè",
+    "meaning": "to be arrogant; to be presumptuous",
+    "radical": "肉 (ròu) - flesh",
+    "category": "adjective",
+    "strokeCount": 10,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '脦' is composed of '肉' (flesh) and '先' (first/before). It suggests a sense of being 'ahead' or 'first' in a negative way, leading to arrogance or presumption.",
+    "created": "2026-02-08T14:49:19.503Z",
+    "tones": [
+      "则",
+      "责",
+      "择"
+    ],
+    "examples": [],
+    "similars": [
+      "死",
+      "老"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlduzzqx1uejq73hi",
+    "index": 3142,
+    "symbol": "脾",
+    "isRadical": false,
+    "pinyin": "pí",
+    "meaning": "spleen",
+    "radical": "月 (yuè) - moon, flesh",
+    "category": "noun",
+    "strokeCount": 10,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '脾' is composed of the radical '月' (flesh) and '卑' (bēi - low, humble). It refers to the spleen, an organ associated with flesh and bodily functions in traditional Chinese medicine.",
+    "created": "2026-02-08T14:49:27.225Z",
+    "tones": [
+      "皮",
+      "疲",
+      "匹"
+    ],
+    "examples": [],
+    "similars": [
+      "卑"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mldv05i52qyyyme1q",
+    "index": 3143,
+    "symbol": "腌",
+    "isRadical": false,
+    "pinyin": "yān",
+    "meaning": "to salt; to pickle",
+    "radical": "肉 (ròu) - flesh, meat",
+    "category": "verb",
+    "strokeCount": 11,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts meat (肉) being preserved with salt (厂, which can be interpreted as a salt container or a cliff where salt might be found). It's a visual representation of salting or pickling.",
+    "created": "2026-02-08T14:49:34.685Z",
+    "tones": [
+      "烟",
+      "淹",
+      "咽"
+    ],
+    "examples": [],
+    "similars": [
+      "焉"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mldv0b98xmgmerucm",
+    "index": 3143,
+    "symbol": "腥",
+    "isRadical": false,
+    "pinyin": "xīng",
+    "meaning": "fishy smell; raw smell",
+    "radical": "肉 (ròu) - flesh, meat",
+    "category": "adjective",
+    "strokeCount": 14,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character combines 'flesh' (肉) with 'sun' (日), suggesting the smell of raw or uncooked meat/fish exposed to the sun.",
+    "created": "2026-02-08T14:49:42.140Z",
+    "tones": [
+      "星",
+      "兴",
+      "行",
+      "形"
+    ],
+    "examples": [],
+    "similars": [
+      "腥"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mldv0gvzvh0nnyl7g",
+    "index": 3144,
+    "symbol": "腰",
+    "isRadical": false,
+    "pinyin": "yāo",
+    "meaning": "waist, lower back, middle, key part",
+    "radical": "月 (meat/flesh)",
+    "category": "noun",
+    "strokeCount": 7,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts a person bending at the waist. The '月' radical here refers to flesh or body.",
+    "created": "2026-02-08T14:49:49.439Z",
+    "tones": [
+      "要",
+      "邀",
+      "夭"
+    ],
+    "examples": [],
+    "similars": [
+      "要"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mldv0lqyxaac8oi6p",
+    "index": 3144,
+    "symbol": "腴",
+    "isRadical": false,
+    "pinyin": "yú",
+    "meaning": "fat; fertile; abundant",
+    "radical": "月 (moon; flesh)",
+    "category": "adjective",
+    "strokeCount": 10,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '腴' combines '月' (flesh) and '夫' (man). It originally depicted a man with a full belly, signifying abundance or fatness. Think of a well-fed man to remember its meaning.",
+    "created": "2026-02-08T14:49:55.738Z",
+    "tones": [
+      "余",
+      "愉",
+      "虞",
+      "愚"
+    ],
+    "examples": [],
+    "similars": [
+      "夫"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mldv0sigruh6oqu0b",
+    "index": 3145,
+    "symbol": "腺",
+    "isRadical": false,
+    "pinyin": "xiàn",
+    "meaning": "gland",
+    "radical": "月 (yuè) - moon, flesh",
+    "category": "noun",
+    "strokeCount": 17,
+    "isSimplified": true,
+    "traditionalForm": "腺",
+    "notes": "The character '腺' is composed of '月' (moon/flesh) and '泉' (spring). Imagine a spring of liquid coming from a gland, like the moon waxing and waning, or flesh producing something.",
+    "created": "2026-02-08T14:50:04.504Z",
+    "tones": [
+      "陷",
+      "现",
+      "线",
+      "献"
+    ],
+    "examples": [],
+    "similars": [
+      "泉"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mldv0xoj6awq71ctr",
+    "index": 3145,
+    "symbol": "膈",
+    "isRadical": false,
+    "pinyin": "gé",
+    "meaning": "diaphragm; partition; barrier",
+    "radical": "肉 (ròu) - flesh, meat",
+    "category": "noun",
+    "strokeCount": 15,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts a partition (卪) within the flesh (肉), representing a diaphragm or barrier.",
+    "created": "2026-02-08T14:50:11.203Z",
+    "tones": [
+      "格",
+      "葛",
+      "蛤"
+    ],
+    "examples": [],
+    "similars": [
+      "喝",
+      "客"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mldv12bzgfll5z90t",
+    "index": 3146,
+    "symbol": "膊",
+    "isRadical": false,
+    "pinyin": "bó",
+    "meaning": "arm; shoulder; upper arm",
+    "radical": "月 (moon, flesh)",
+    "category": "noun",
+    "strokeCount": 11,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '膊' depicts flesh (月) on the arm. Think of the arm as a substantial part of the body's flesh.",
+    "created": "2026-02-08T14:50:17.231Z",
+    "tones": [
+      "伯",
+      "泊",
+      "勃",
+      "舶"
+    ],
+    "examples": [],
+    "similars": [
+      "腹",
+      "博"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mldv188kditke7311",
+    "index": 3146,
+    "symbol": "膜",
+    "isRadical": false,
+    "pinyin": "mó",
+    "meaning": "membrane; film; thin skin",
+    "radical": "月 (meat/moon)",
+    "category": "noun",
+    "strokeCount": 14,
+    "isSimplified": true,
+    "traditionalForm": "膜",
+    "notes": "The character '膜' is composed of '月' (moon/meat) and '莫' (no/not). Imagine a thin, moon-like film covering something, or a thin layer of meat.",
+    "created": "2026-02-08T14:50:24.884Z",
+    "tones": [
+      "模",
+      "摩",
+      "蘑"
+    ],
+    "examples": [],
+    "similars": [
+      "莫"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mldv1d4x36k3zzkoc",
+    "index": 3147,
+    "symbol": "膞",
+    "isRadical": false,
+    "pinyin": "zhuǎn",
+    "meaning": "shoulder blade",
+    "radical": "肉 (ròu) - flesh",
+    "category": "noun",
+    "strokeCount": 15,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '膞' depicts flesh (肉) on the side (專), referring to the shoulder blade.",
+    "created": "2026-02-08T14:50:31.233Z",
+    "tones": [
+      "转",
+      "转"
+    ],
+    "examples": [],
+    "similars": [
+      "专"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mldv1j49fyofnnoa3",
+    "index": 3147,
+    "symbol": "膧",
+    "isRadical": false,
+    "pinyin": "tóng",
+    "meaning": "uterus; womb",
+    "radical": "肉 (ròu) - flesh",
+    "category": "noun",
+    "strokeCount": 15,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '膧' is composed of the 'flesh' radical (肉) on the left and '同' (tóng - same, together) on the right. The 'flesh' radical indicates the character relates to the body or organs, and '同' might suggest the shared biological function of reproduction or the internal, 'same' space within a female body.",
+    "created": "2026-02-08T14:50:38.985Z",
+    "tones": [
+      "童",
+      "铜",
+      "筒",
+      "同"
+    ],
+    "examples": [],
+    "similars": [
+      "同"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mldv1rft8jxbh65d8",
+    "index": 3148,
+    "symbol": "膨",
+    "isRadical": false,
+    "pinyin": "péng",
+    "meaning": "to swell; to expand; to bulge",
+    "radical": "月 (moon)",
+    "category": "verb",
+    "strokeCount": 12,
+    "isSimplified": true,
+    "traditionalForm": "膨",
+    "notes": "The character combines 'moon' (月) and 'force' ( 동). Imagine the moon swelling or expanding in the sky, or a force causing something to expand.",
+    "created": "2026-02-08T14:50:49.769Z",
+    "tones": [
+      "朋",
+      "棚",
+      "鹏"
+    ],
+    "examples": [],
+    "similars": [
+      "朋"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mldv323w9i7jb6gzd",
+    "index": 3148,
+    "symbol": "膪",
+    "isRadical": false,
+    "pinyin": "chuǎn",
+    "meaning": "fat; lard; grease",
+    "radical": "肉 (ròu) - flesh",
+    "category": "noun",
+    "strokeCount": 15,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts flesh (肉) with a phonetic component (川 chuān) suggesting the flow or abundance of fat.",
+    "created": "2026-02-08T14:51:50.252Z",
+    "tones": [
+      "喘",
+      "膪"
+    ],
+    "examples": [],
+    "similars": [
+      "川"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mldv387arqbmmm47u",
+    "index": 3149,
+    "symbol": "膳",
+    "isRadical": false,
+    "pinyin": "shàn",
+    "meaning": "food; provisions; meal",
+    "radical": "月 (yuè) - moon, flesh. In this context, it refers to meat or flesh, indicating food.",
+    "category": "noun",
+    "strokeCount": 15,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '膳' is composed of '月' (flesh/meat) and '善' (good). Think of it as 'good food' or 'good meat' to remember its meaning.",
+    "created": "2026-02-08T14:51:58.150Z",
+    "tones": [
+      "善",
+      "散",
+      "扇"
+    ],
+    "examples": [],
+    "similars": [
+      "善"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mldv3e2g06omo4n62",
+    "index": 3149,
+    "symbol": "膴",
+    "isRadical": false,
+    "pinyin": "wǔ",
+    "meaning": "fat; rich; abundant",
+    "radical": "肉 (ròu) - flesh",
+    "category": "adjective",
+    "strokeCount": 15,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '膴' is composed of '肉' (flesh) and '豊' (a phonetic component that also suggests abundance or richness). Imagine rich, abundant flesh, signifying 'fat' or 'richness'.",
+    "created": "2026-02-08T14:52:05.752Z",
+    "tones": [
+      "武",
+      "舞",
+      "午",
+      "妩"
+    ],
+    "examples": [],
+    "similars": [
+      "豊"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mldv3jsiphc4e3rs4",
+    "index": 3150,
+    "symbol": "膶",
+    "isRadical": false,
+    "pinyin": "zhuó",
+    "meaning": "liver (of animals)",
+    "radical": "肉 (ròu) - flesh",
+    "category": "noun",
+    "strokeCount": 14,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts flesh (肉) on the left and a phonetic component (蜀) on the right. It specifically refers to the liver, often in the context of animal organs.",
+    "created": "2026-02-08T14:52:13.170Z",
+    "tones": [
+      "浊",
+      "灼",
+      "卓"
+    ],
+    "examples": [],
+    "similars": [
+      "蜀"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mldv3qff58533tndl",
+    "index": 3150,
+    "symbol": "肠",
+    "isRadical": false,
+    "pinyin": "cháng",
+    "meaning": "intestine",
+    "radical": "月 (moon, flesh)",
+    "category": "noun",
+    "strokeCount": 7,
+    "isSimplified": true,
+    "traditionalForm": "腸",
+    "notes": "The character '肠' is composed of the '月' radical (often representing flesh in compounds) and the phonetic component '昜'. It refers to the intestines, a part of the digestive system.",
+    "created": "2026-02-08T14:52:21.771Z",
+    "tones": [
+      "长",
+      "常",
+      "尝",
+      "厂",
+      "场",
+      "唱"
+    ],
+    "examples": [],
+    "similars": [
+      "扬",
+      "汤"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mldv3wfy80czv9wo0",
+    "index": 3151,
+    "symbol": "膺",
+    "isRadical": false,
+    "pinyin": "yīng",
+    "meaning": "to accept, to receive, to bear (responsibility), chest",
+    "radical": "革 (gé) - leather, skin",
+    "category": "verb",
+    "strokeCount": 19,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '膺' visually combines '革' (leather) and '卬' (to rise, to accept). Imagine receiving a leather shield or armor, signifying acceptance or bearing responsibility.",
+    "created": "2026-02-08T14:52:29.566Z",
+    "tones": [
+      "英",
+      "鹰",
+      "应"
+    ],
+    "examples": [],
+    "similars": [
+      "卬"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mldv41xx4q4k9jspk",
+    "index": 3151,
+    "symbol": "臂",
+    "isRadical": false,
+    "pinyin": "bì",
+    "meaning": "arm",
+    "radical": "月 (moon, flesh)",
+    "category": "noun",
+    "strokeCount": 15,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts a person (尸) holding a weapon (爿), suggesting the arm's use in action or defense. The 'flesh' radical reinforces its connection to the body.",
+    "created": "2026-02-08T14:52:36.693Z",
+    "tones": [
+      "必",
+      "避",
+      "碧",
+      "弊"
+    ],
+    "examples": [],
+    "similars": [
+      "卑"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mldv475xesg9eemkn",
+    "index": 3152,
+    "symbol": "臃",
+    "isRadical": false,
+    "pinyin": "yōng",
+    "meaning": "fat; obese;臃肿 (yōngzhǒng) - swollen",
+    "radical": "月 (yuè) - moon, flesh",
+    "category": "adjective",
+    "strokeCount": 13,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '臃' is composed of the 'flesh' radical (月) and the phonetic component '童' (tóng). It visually suggests something related to flesh or body, leading to its meaning of 'fat' or 'obese'.",
+    "created": "2026-02-08T14:52:43.461Z",
+    "tones": [
+      "拥",
+      "佣",
+      "雍"
+    ],
+    "examples": [],
+    "similars": [
+      "童"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mldv4drhz4pj8x125",
+    "index": 3152,
+    "symbol": "臭",
+    "isRadical": false,
+    "pinyin": "chòu",
+    "meaning": "stinky, smelly, foul",
+    "radical": "自 (self)",
+    "category": "adjective",
+    "strokeCount": 13,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character combines 'ear' (耳) and 'mouth' (口) which are parts of the body, suggesting something that comes from oneself and can be unpleasant. Think of a bad smell coming from your own body.",
+    "created": "2026-02-08T14:52:52.013Z",
+    "tones": [
+      "丑",
+      "瞅",
+      "婥",
+      "抽",
+      "绸",
+      "酬",
+      "畴",
+      "愁",
+      "畴",
+      "儔",
+      "廋",
+      "搜",
+      "艘",
+      "廋",
+      "搜",
+      "艘"
+    ],
+    "examples": [],
+    "similars": [
+      "自"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mldv4ltkygsxhptka",
+    "index": 3153,
+    "symbol": "膻",
+    "isRadical": false,
+    "pinyin": "shān",
+    "meaning": "reek; strong smell (of meat or animals)",
+    "radical": "羊 (yáng) - sheep, goat",
+    "category": "noun",
+    "strokeCount": 14,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character combines 'sheep' (羊) with 'heart' (心), suggesting the strong, gamey smell associated with sheep or goats.",
+    "created": "2026-02-08T14:53:02.456Z",
+    "tones": [
+      "山",
+      "闪",
+      "善",
+      "散"
+    ],
+    "examples": [],
+    "similars": [
+      "祥"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mldv4rv5lvj0mp0cc",
+    "index": 3153,
+    "symbol": "舄",
+    "isRadical": false,
+    "pinyin": "xì",
+    "meaning": "shoe; footwear",
+    "radical": "臼 (mortar)",
+    "category": "noun",
+    "strokeCount": 11,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts a shoe with a sole and upper. The radical '臼' (mortar) might be a phonetic component or a visual hint towards something used on the ground.",
+    "created": "2026-02-08T14:53:10.289Z",
+    "tones": [
+      "戏",
+      "细",
+      "锡"
+    ],
+    "examples": [],
+    "similars": [
+      "鼠",
+      "舀"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mldv4x72hh701b2ce",
+    "index": 3154,
+    "symbol": "舀",
+    "isRadical": false,
+    "pinyin": "yǎo",
+    "meaning": "to ladle; to scoop",
+    "radical": "臼 (jiù - mortar)",
+    "category": "verb",
+    "strokeCount": 11,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts a hand (the top part) scooping something from a container (the bottom part, resembling a mortar). Think of scooping rice with a ladle.",
+    "created": "2026-02-08T14:53:17.198Z",
+    "tones": [
+      "舀",
+      "咬",
+      "夭",
+      "腰"
+    ],
+    "examples": [],
+    "similars": [
+      "臼"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mldv52vj4fo5y1q3e",
+    "index": 3154,
+    "symbol": "興",
+    "isRadical": false,
+    "pinyin": "xīng",
+    "meaning": "to rise; to flourish; to prosper; to excite; to stir up",
+    "radical": " ⺼ (肉/月) - flesh/moon",
+    "category": "verb",
+    "strokeCount": 16,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts a bird (隹) flying upwards from a roof (⺫), symbolizing rising or flourishing. Think of a bird taking flight to new heights!",
+    "created": "2026-02-08T14:53:24.559Z",
+    "tones": [
+      "星",
+      "腥",
+      "行",
+      "杏",
+      "幸",
+      "信"
+    ],
+    "examples": [],
+    "similars": [
+      "晃",
+      "晃"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mldv58d0rgomxpusu",
+    "index": 3155,
+    "symbol": "舔",
+    "isRadical": false,
+    "pinyin": "tiǎn",
+    "meaning": "to lick",
+    "radical": "大 (dà) - big, great",
+    "category": "verb",
+    "strokeCount": 11,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts a tongue (舌) extending from a mouth (口) to lick something. The 'big' radical might emphasize the action of licking something large or with gusto.",
+    "created": "2026-02-08T14:53:31.668Z",
+    "tones": [
+      "天",
+      "田",
+      "填",
+      "贴",
+      "铁"
+    ],
+    "examples": [],
+    "similars": [
+      "甜"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mldv5eq1am86qzmpd",
+    "index": 3155,
+    "symbol": "舜",
+    "isRadical": false,
+    "pinyin": "shùn",
+    "meaning": "to obey; to allow; smooth; favorable; Emperor Shun (legendary ruler)",
+    "radical": "舛 (chuǎn) - to walk against; to oppose",
+    "category": "noun, verb",
+    "strokeCount": 12,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts a person (工) standing on a field (田), suggesting someone working diligently or a ruler overseeing their domain. It's famously associated with Emperor Shun, a model of filial piety and good governance.",
+    "created": "2026-02-08T14:53:39.913Z",
+    "tones": [
+      "顺",
+      "瞬",
+      "吮"
+    ],
+    "examples": [],
+    "similars": [
+      "舞"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mldv5l0ay7i305f8f",
+    "index": 3156,
+    "symbol": "航",
+    "isRadical": false,
+    "pinyin": "háng",
+    "meaning": "to sail; to navigate; to fly; ship; aircraft",
+    "radical": "舟 (zhōu) - boat",
+    "category": "verb",
+    "strokeCount": 10,
+    "isSimplified": true,
+    "traditionalForm": "航",
+    "notes": "The character '航' is composed of '舟' (boat) and '亢' (kàng - high, to reach). Imagine a boat sailing high on the water or reaching a destination.",
+    "created": "2026-02-08T14:53:48.058Z",
+    "tones": [
+      "行",
+      "行",
+      "杭"
+    ],
+    "examples": [],
+    "similars": [
+      "亢"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mldv5r9cjx1cvq1p0",
+    "index": 3156,
+    "symbol": "杭",
+    "isRadical": false,
+    "pinyin": "háng",
+    "meaning": "hang (as in hangzhou)",
+    "radical": "木 (mù) - tree, wood",
+    "category": "noun",
+    "strokeCount": 8,
+    "isSimplified": true,
+    "traditionalForm": "杭",
+    "notes": "The character '杭' is famously associated with Hangzhou, a major city in China. The '木' radical suggests a connection to wood or trees, which historically were abundant in the region.",
+    "created": "2026-02-08T14:53:56.160Z",
+    "tones": [
+      "行",
+      "行",
+      "航",
+      "昂"
+    ],
+    "examples": [],
+    "similars": [
+      "亢"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mldv5xa5mcqq687fm",
+    "index": 3157,
+    "symbol": "般",
+    "isRadical": false,
+    "pinyin": "bān",
+    "meaning": "type, kind, sort; similar to; like; as if",
+    "radical": "月 (moon)",
+    "category": "adjective",
+    "strokeCount": 10,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '般' depicts a boat (舟) on water, suggesting a journey or a type of vessel. It's often used to indicate similarity or a general category.",
+    "created": "2026-02-08T14:54:03.965Z",
+    "tones": [
+      "班",
+      "扳",
+      "颁"
+    ],
+    "examples": [],
+    "similars": [
+      "舟"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mldv6354ldj6ht0nn",
+    "index": 3157,
+    "symbol": "舱",
+    "isRadical": false,
+    "pinyin": "cāng",
+    "meaning": "cabin, compartment, hold (of a ship or aircraft)",
+    "radical": "舟 (zhōu) - boat",
+    "category": "noun",
+    "strokeCount": 11,
+    "isSimplified": true,
+    "traditionalForm": "艙",
+    "notes": "The character depicts a boat (舟) with a mouth (口) inside, suggesting a space or compartment within a vessel.",
+    "created": "2026-02-08T14:54:11.560Z",
+    "tones": [
+      "苍",
+      "仓",
+      "沧",
+      "戡"
+    ],
+    "examples": [],
+    "similars": [
+      "仓"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mldv692ao437liy6h",
+    "index": 3158,
+    "symbol": "戡",
+    "isRadical": false,
+    "pinyin": "kān",
+    "meaning": "to suppress, to quell, to put down (rebellion)",
+    "radical": "Hand (手)",
+    "category": "verb",
+    "strokeCount": 11,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts a hand (手) holding a weapon or tool, suggesting an action of control or suppression.",
+    "created": "2026-02-08T14:54:19.234Z",
+    "tones": [
+      "刊",
+      "勘",
+      "侃"
+    ],
+    "examples": [],
+    "similars": [
+      "刊",
+      "勘"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mldv8iusla2yw0d39",
+    "index": 3158,
+    "symbol": "沧",
+    "isRadical": false,
+    "pinyin": "cāng",
+    "meaning": "vast, boundless, blue",
+    "radical": "氵 (water)",
+    "category": "adjective",
+    "strokeCount": 10,
+    "isSimplified": true,
+    "traditionalForm": "滄",
+    "notes": "The character '沧' is often associated with water (radical 氵) and vastness, like a boundless ocean or sky.",
+    "created": "2026-02-08T14:56:05.236Z",
+    "tones": [
+      "苍",
+      "舱",
+      "仓",
+      "娼",
+      "窗",
+      "床",
+      "长"
+    ],
+    "examples": [],
+    "similars": [
+      "苍",
+      "仓"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mldv8z8t2hi5nspcj",
+    "index": 3159,
+    "symbol": "船",
+    "isRadical": false,
+    "pinyin": "chuán",
+    "meaning": "boat, ship",
+    "radical": "舟 (zhōu) - boat",
+    "category": "noun",
+    "strokeCount": 11,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character visually resembles a boat with a sail and a hull.",
+    "created": "2026-02-08T14:56:26.477Z",
+    "tones": [
+      "传",
+      "喘",
+      "串"
+    ],
+    "examples": [],
+    "similars": [
+      "舟"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mldv96w4bb521f3gq",
+    "index": 3159,
+    "symbol": "艇",
+    "isRadical": false,
+    "pinyin": "tǐng",
+    "meaning": "boat, ship",
+    "radical": "舟 (zhōu) - boat",
+    "category": "noun",
+    "strokeCount": 11,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '艇' depicts a boat (舟) with a top part that might suggest a covering or a specific type of vessel. It's often used for smaller boats.",
+    "created": "2026-02-08T14:56:36.388Z",
+    "tones": [
+      "挺",
+      "厅"
+    ],
+    "examples": [],
+    "similars": [
+      "舟"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mldv9dwza76aq6rpy",
+    "index": 3160,
+    "symbol": "艘",
+    "isRadical": false,
+    "pinyin": "sōu",
+    "meaning": "measure word for ships or boats",
+    "radical": "舟 (zhōu) - boat",
+    "category": "measure word",
+    "strokeCount": 12,
+    "isSimplified": true,
+    "traditionalForm": "艘",
+    "notes": "The character 艘 depicts a boat (舟) with a component suggesting its size or capacity. It's used to count large vessels.",
+    "created": "2026-02-08T14:56:45.491Z",
+    "tones": [
+      "搜",
+      "廋"
+    ],
+    "examples": [],
+    "similars": [
+      "舟"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mldv9kygjchljtkzk",
+    "index": 3160,
+    "symbol": "良",
+    "isRadical": false,
+    "pinyin": "liáng",
+    "meaning": "good, fine, virtuous",
+    "radical": "艮 (gèn) - root, origin",
+    "category": "adjective",
+    "strokeCount": 7,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '良' depicts a sheep (represented by '羊') standing on a field or land (represented by '丶' or a similar stroke). This combination signifies something good or abundant, like a good harvest or a well-fed flock.",
+    "created": "2026-02-08T14:56:54.616Z",
+    "tones": [
+      "良",
+      "凉",
+      "俩"
+    ],
+    "examples": [],
+    "similars": [
+      "艰",
+      "艮"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mldv9qixhve4su4vt",
+    "index": 3161,
+    "symbol": "芍",
+    "isRadical": false,
+    "pinyin": "sháo",
+    "meaning": "peony",
+    "radical": "勹 (bāo) - wrap, enclose",
+    "category": "noun",
+    "strokeCount": 6,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts a flower (represented by the '少' component) being wrapped or enclosed (by the '勹' radical), symbolizing the peony flower.",
+    "created": "2026-02-08T14:57:01.833Z",
+    "tones": [
+      "少",
+      "勺",
+      "哨"
+    ],
+    "examples": [],
+    "similars": [
+      "少",
+      "勺"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mldv9wqht0dpmsg9z",
+    "index": 3161,
+    "symbol": "艙",
+    "isRadical": false,
+    "pinyin": "cāng",
+    "meaning": "cabin, compartment",
+    "radical": "舟 (zhōu) - boat",
+    "category": "noun",
+    "strokeCount": 14,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '艙' depicts a boat ('舟') with a mouth ('口') inside, suggesting a space or compartment within a vessel.",
+    "created": "2026-02-08T14:57:09.881Z",
+    "tones": [
+      "蒼",
+      "倉",
+      "滄"
+    ],
+    "examples": [],
+    "similars": [
+      "倉"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mldva2u8orpqcxr88",
+    "index": 3162,
+    "symbol": "滄",
+    "isRadical": false,
+    "pinyin": "cāng",
+    "meaning": "vast, blue, green, immense, to rinse",
+    "radical": "氵 (water)",
+    "category": "adjective, verb",
+    "strokeCount": 11,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts water (氵) combined with a phonetic component that suggests vastness or a deep color. Imagine the immense, deep blue of the ocean.",
+    "created": "2026-02-08T14:57:17.792Z",
+    "tones": [
+      "蒼",
+      "艙",
+      "蒼",
+      "娼",
+      "窗",
+      "倉"
+    ],
+    "examples": [],
+    "similars": [
+      "蒼"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mldva9i483c0elozt",
+    "index": 3162,
+    "symbol": "牡",
+    "isRadical": false,
+    "pinyin": "mǔ",
+    "meaning": "male (animal); oyster",
+    "radical": "父 (father)",
+    "category": "noun",
+    "strokeCount": 5,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '牡' is composed of '父' (father) and '日' (sun). It signifies the male parent, often in the context of animals. Think of a father figure associated with the sun, representing masculinity.",
+    "created": "2026-02-08T14:57:26.428Z",
+    "tones": [
+      "母",
+      "姆"
+    ],
+    "examples": [],
+    "similars": [
+      "父",
+      "母"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mldvalw55ghcxhgqh",
+    "index": 3163,
+    "symbol": "姆",
+    "isRadical": false,
+    "pinyin": "mǔ",
+    "meaning": "mother; nurse; female elder",
+    "radical": "女 (nǚ) - woman",
+    "category": "noun",
+    "strokeCount": 11,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '姆' is composed of '女' (woman) and '母' (mother). It specifically refers to a motherly figure or a nurse, emphasizing the nurturing aspect.",
+    "created": "2026-02-08T14:57:42.485Z",
+    "tones": [
+      "母",
+      "牡",
+      "墓",
+      "慕",
+      "暮"
+    ],
+    "examples": [],
+    "similars": [
+      "母"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mldvatjq5dozzz37e",
+    "index": 3163,
+    "symbol": "艱",
+    "isRadical": false,
+    "pinyin": "jiān",
+    "meaning": "difficult, hard, arduous",
+    "radical": "⾕ (Valley)",
+    "category": "adjective",
+    "strokeCount": 14,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts a valley (谷) with a vertical line (丨) running through it, symbolizing a difficult or obstructed path.",
+    "created": "2026-02-08T14:57:52.406Z",
+    "tones": [
+      "奸",
+      "尖",
+      "肩",
+      "監",
+      "煎",
+      "緘",
+      "殲",
+      "蠊"
+    ],
+    "examples": [],
+    "similars": [
+      "勘"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mldvb0f99xavl38qp",
+    "index": 3164,
+    "symbol": "艳",
+    "isRadical": false,
+    "pinyin": "yàn",
+    "meaning": "glamorous, gorgeous, colorful, dazzling",
+    "radical": "色 (sè) - color",
+    "category": "adjective",
+    "strokeCount": 10,
+    "isSimplified": true,
+    "traditionalForm": "艷",
+    "notes": "The character '艳' combines '色' (color) with a phonetic component. Imagine vibrant colors creating a dazzling, glamorous effect.",
+    "created": "2026-02-08T14:58:01.317Z",
+    "tones": [
+      "宴",
+      "验",
+      "彦"
+    ],
+    "examples": [],
+    "similars": [
+      "色"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mldvb6a653ganav2i",
+    "index": 3164,
+    "symbol": "艻",
+    "isRadical": false,
+    "pinyin": "lè",
+    "meaning": "a type of grass; surname",
+    "radical": "艹 (grass radical)",
+    "category": "noun",
+    "strokeCount": 10,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The grass radical (艹) suggests a connection to plants. The right side (乐) is a phonetic component, but its meaning of 'happy' is not directly related here.",
+    "created": "2026-02-08T14:58:08.910Z",
+    "tones": [
+      "乐",
+      "嘞"
+    ],
+    "examples": [],
+    "similars": [
+      "乐"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mldvbbf7t3l05xqzz",
+    "index": 3165,
+    "symbol": "嘞",
+    "isRadical": false,
+    "pinyin": "lei",
+    "meaning": "a particle indicating an exclamation or urging",
+    "radical": "革 (gé) - leather, skin, to renovate",
+    "category": "particle",
+    "strokeCount": 15,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '嘞' is often used at the end of a sentence to express a sense of urging or exclamation, similar to 'hey!' or 'come on!' in English. It's composed of the '革' radical (leather) and ' LEP' (phonetic component).",
+    "created": "2026-02-08T14:58:15.571Z",
+    "tones": [
+      "累",
+      "雷",
+      "蕾",
+      "擂"
+    ],
+    "examples": [],
+    "similars": [
+      "勒"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mldvbh8egnltlxml5",
+    "index": 3165,
+    "symbol": "芬",
+    "isRadical": false,
+    "pinyin": "fēn",
+    "meaning": "fragrant, aromatic",
+    "radical": "艹 (grass radical) - signifies plants, vegetation, or things related to nature.",
+    "category": "adjective",
+    "strokeCount": 7,
+    "isSimplified": true,
+    "traditionalForm": "芬",
+    "notes": "The grass radical (艹) on top hints at the character's connection to plants and their scents. Think of fragrant flowers blooming from grass.",
+    "created": "2026-02-08T14:58:23.102Z",
+    "tones": [
+      "分",
+      "吩",
+      "雰"
+    ],
+    "examples": [],
+    "similars": [
+      "分"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mldvbn4j52xc6xx6p",
+    "index": 3166,
+    "symbol": "芯",
+    "isRadical": false,
+    "pinyin": "xīn",
+    "meaning": "core, heart, inner part",
+    "radical": "艹 (grass radical) - symbolizes plants, growth, or something growing from the ground.",
+    "category": "noun",
+    "strokeCount": 7,
+    "isSimplified": true,
+    "traditionalForm": "心",
+    "notes": "The character '芯' is a simplified form of '心'. The grass radical '艹' on top suggests something growing from the heart or core, often referring to the inner part of something, like the core of a plant or a computer chip.",
+    "created": "2026-02-08T14:58:30.739Z",
+    "tones": [
+      "心",
+      "新",
+      "辛",
+      "信"
+    ],
+    "examples": [],
+    "similars": [
+      "心"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mldvbu4nwybyve9uj",
+    "index": 3166,
+    "symbol": "芸",
+    "isRadical": false,
+    "pinyin": "yún",
+    "meaning": "artemisia (a type of plant); to cultivate; to engrave",
+    "radical": "艸 (grass)",
+    "category": "noun, verb",
+    "strokeCount": 7,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The radical 艸 (grass) hints at its original meaning related to plants. The character can be remembered as cultivating grass.",
+    "created": "2026-02-08T14:58:39.815Z",
+    "tones": [
+      "云",
+      "允",
+      "韵"
+    ],
+    "examples": [],
+    "similars": [
+      "花",
+      "苗"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mldvbzscfrrt5qly6",
+    "index": 3167,
+    "symbol": "苁",
+    "isRadical": false,
+    "pinyin": "cōng",
+    "meaning": "flax; hemp",
+    "radical": "艸 (grass)",
+    "category": "noun",
+    "strokeCount": 7,
+    "isSimplified": true,
+    "traditionalForm": "苁",
+    "notes": "The grass radical (艸) suggests a connection to plants. This character specifically refers to flax or hemp.",
+    "created": "2026-02-08T14:58:47.148Z",
+    "tones": [
+      "葱",
+      "匆",
+      "囱"
+    ],
+    "examples": [],
+    "similars": [
+      "从"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mldvc61dcbg911xx1",
+    "index": 3167,
+    "symbol": "苇",
+    "isRadical": false,
+    "pinyin": "wěi",
+    "meaning": "reed",
+    "radical": "艸 (grass)",
+    "category": "noun",
+    "strokeCount": 11,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts grass growing. The top part looks like grass, and the bottom part represents the roots or growth.",
+    "created": "2026-02-08T14:58:55.249Z",
+    "tones": [
+      "伟",
+      "萎",
+      "伪"
+    ],
+    "examples": [],
+    "similars": [
+      "草"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mldvdy0hq8l9wwqq1",
+    "index": 3168,
+    "symbol": "苍",
+    "isRadical": false,
+    "pinyin": "cāng",
+    "meaning": "vast, grey, blue-grey, dark green",
+    "radical": "艹 (grass radical)",
+    "category": "adjective",
+    "strokeCount": 6,
+    "isSimplified": true,
+    "traditionalForm": "蒼",
+    "notes": "The grass radical (艹) suggests a connection to plants or nature. The character evokes a sense of vastness, like a wide expanse of green or a grey sky.",
+    "created": "2026-02-08T15:00:18.161Z",
+    "tones": [
+      "仓",
+      "舱",
+      "沧"
+    ],
+    "examples": [],
+    "similars": [
+      "仓",
+      "沧"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mldve36sdniegcsmv",
+    "index": 3168,
+    "symbol": "穹",
+    "isRadical": false,
+    "pinyin": "qióng",
+    "meaning": "dome, vault, firmament",
+    "radical": "穴 (cave, hole)",
+    "category": "noun",
+    "strokeCount": 9,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts a cave (穴) with a roof, symbolizing a dome or the sky.",
+    "created": "2026-02-08T15:00:24.868Z",
+    "tones": [
+      "琼",
+      "穷"
+    ],
+    "examples": [],
+    "similars": [
+      "穴"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mldvea2ppoee0bh6q",
+    "index": 3169,
+    "symbol": "苏",
+    "isRadical": false,
+    "pinyin": "sū",
+    "meaning": "to revive; to restore; to rouse; Jiangsu province",
+    "radical": "艹 (grass radical) - represents plants, vegetation, or things growing from the ground.",
+    "category": "verb",
+    "strokeCount": 7,
+    "isSimplified": true,
+    "traditionalForm": "蘇",
+    "notes": "The grass radical (艹) at the top suggests growth or revival. The bottom part (页) can be remembered as a 'head' or 'page', implying reviving a 'head' or 'page' of knowledge.",
+    "created": "2026-02-08T15:00:33.793Z",
+    "tones": [
+      "苏",
+      "酥",
+      "旾"
+    ],
+    "examples": [],
+    "similars": [
+      "些",
+      "些"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mldvegercytcbrsm4",
+    "index": 3169,
+    "symbol": "苑",
+    "isRadical": false,
+    "pinyin": "yuàn",
+    "meaning": "garden, park, orchard; collection (of literary works)",
+    "radical": "艸 (grass)",
+    "category": "noun",
+    "strokeCount": 8,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '苑' depicts grass (艸) growing within a boundary (元). Think of a grassy enclosure or park.",
+    "created": "2026-02-08T15:00:42.003Z",
+    "tones": [
+      "愿",
+      "院",
+      "怨"
+    ],
+    "examples": [],
+    "similars": [
+      "完",
+      "元"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mldveo7nyhwq134nn",
+    "index": 3170,
+    "symbol": "苗",
+    "isRadical": false,
+    "pinyin": "miáo",
+    "meaning": "seedling, sprout",
+    "radical": "艸 (grass)",
+    "category": "noun",
+    "strokeCount": 11,
+    "isSimplified": true,
+    "traditionalForm": "苗",
+    "notes": "The character looks like a young plant (the top part) growing from the ground (the bottom part). It represents new growth and potential.",
+    "created": "2026-02-08T15:00:52.115Z",
+    "tones": [
+      "描",
+      "妙",
+      "喵"
+    ],
+    "examples": [],
+    "similars": [
+      "艹"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mldvewnxiymc67lpq",
+    "index": 3170,
+    "symbol": "圃",
+    "isRadical": false,
+    "pinyin": "pǔ",
+    "meaning": "garden; orchard; park",
+    "radical": "囗 (wéi) - enclosure, to surround",
+    "category": "noun",
+    "strokeCount": 9,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The enclosure radical '囗' suggests a contained area, like a garden. The '甫' phonetic component hints at 'abundant' or 'to begin', perhaps implying a place where things grow abundantly.",
+    "created": "2026-02-08T15:01:03.069Z",
+    "tones": [
+      "普",
+      "谱"
+    ],
+    "examples": [],
+    "similars": [
+      "国",
+      "图"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mldvf3w2ls8swehns",
+    "index": 3171,
+    "symbol": "苟",
+    "isRadical": false,
+    "pinyin": "gǒu",
+    "meaning": "if; in that case; to seek; to pursue; to beg; to request; to flatter; to curry favor",
+    "radical": "艹 (grass)",
+    "category": "adverb, verb",
+    "strokeCount": 8,
+    "isSimplified": true,
+    "traditionalForm": "苟",
+    "notes": "The character '苟' is composed of the grass radical (艹) on top and '句' (jù) on the bottom. The grass radical suggests something related to plants or growth, while '句' can relate to a phrase or a hook. The meaning 'if' or 'in that case' often implies a conditional or hypothetical situation, perhaps like a fragile plant that might bend or change under certain conditions.",
+    "created": "2026-02-08T15:01:12.434Z",
+    "tones": [
+      "狗",
+      "垢",
+      "构",
+      "够"
+    ],
+    "examples": [],
+    "similars": [
+      "句",
+      "匂"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mldvfakgqx5j4rb1u",
+    "index": 3171,
+    "symbol": "苦",
+    "isRadical": false,
+    "pinyin": "kǔ",
+    "meaning": "bitter; hardship; suffering",
+    "radical": "艹 (grass radical)",
+    "category": "adjective, noun",
+    "strokeCount": 8,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts grass (艹) growing over a person (古) who is suffering. Imagine the hardship of being covered by grass.",
+    "created": "2026-02-08T15:01:21.088Z",
+    "tones": [
+      "苦",
+      "库",
+      "酷"
+    ],
+    "examples": [],
+    "similars": [
+      "古"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mldvfg35su94d2tad",
+    "index": 3172,
+    "symbol": "苫",
+    "isRadical": false,
+    "pinyin": "shān",
+    "meaning": "to cover, to hide, to conceal",
+    "radical": "艸 (grass)",
+    "category": "verb",
+    "strokeCount": 8,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts grass covering something, symbolizing hiding or covering.",
+    "created": "2026-02-08T15:01:28.241Z",
+    "tones": [
+      "山",
+      "删",
+      "煽"
+    ],
+    "examples": [],
+    "similars": [
+      "苗",
+      "药"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mldvfmofjf4s3n2rs",
+    "index": 3172,
+    "symbol": "英",
+    "isRadical": false,
+    "pinyin": "yīng",
+    "meaning": "heroic; outstanding; brave; hero; outstanding person; England",
+    "radical": "艸 (grass radical)",
+    "category": "noun, adjective",
+    "strokeCount": 12,
+    "isSimplified": true,
+    "traditionalForm": "英",
+    "notes": "The grass radical (艸) at the top suggests something growing or flourishing. Combined with the phonetic component '央' (yāng), it forms the character for 'heroic' or 'outstanding', often associated with flourishing talent.",
+    "created": "2026-02-08T15:01:36.783Z",
+    "tones": [
+      "鹰",
+      "应",
+      "因",
+      "音"
+    ],
+    "examples": [],
+    "similars": [
+      "央"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mldvg3h9ldq36sxya",
+    "index": 3173,
+    "symbol": "央",
+    "isRadical": false,
+    "pinyin": "yāng",
+    "meaning": "center, middle; to support, to bear",
+    "radical": "大 (dà) - big, great",
+    "category": "noun, verb",
+    "strokeCount": 5,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '央' depicts a person (人) standing with arms outstretched (大), symbolizing the center or middle from which everything extends. Think of it as the 'center' of a person's reach.",
+    "created": "2026-02-08T15:01:58.557Z",
+    "tones": [
+      "央",
+      "阳",
+      "扬",
+      "羊",
+      "洋"
+    ],
+    "examples": [],
+    "similars": [
+      "大"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mldvgbvouwdgsprql",
+    "index": 3173,
+    "symbol": "苴",
+    "isRadical": false,
+    "pinyin": "jū",
+    "meaning": "a type of hemp; surname",
+    "radical": "艸 (cǎo) - grass",
+    "category": "noun",
+    "strokeCount": 8,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The grass radical (艸) suggests a connection to plants. The character itself is less common in modern Mandarin, often appearing in specific contexts or as a surname.",
+    "created": "2026-02-08T15:02:09.444Z",
+    "tones": [
+      "居",
+      "疽",
+      "驹",
+      "狙"
+    ],
+    "examples": [],
+    "similars": [
+      "荼",
+      "芙"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mldvgho1020ogezio",
+    "index": 3174,
+    "symbol": "疽",
+    "isRadical": false,
+    "pinyin": "jū",
+    "meaning": "abscess, festering sore",
+    "radical": "疒 (chuáng - sickbed)",
+    "category": "noun",
+    "strokeCount": 10,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts a sickbed (疒) with a character that looks like a 'ju' (居) on top, suggesting a condition confined to a bed, like an abscess.",
+    "created": "2026-02-08T15:02:16.945Z",
+    "tones": [
+      "居",
+      "驹",
+      "拘",
+      "狙"
+    ],
+    "examples": [],
+    "similars": [
+      "疽"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mldvgnu8ip7yazbbr",
+    "index": 3174,
+    "symbol": "芙",
+    "isRadical": false,
+    "pinyin": "fú",
+    "meaning": "lotus; hibiscus",
+    "radical": "艹 (grass radical) - signifies plants or vegetation.",
+    "category": "noun",
+    "strokeCount": 7,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '芙' depicts a flower (often a lotus or hibiscus) growing from grass. Imagine a beautiful flower blooming from the earth.",
+    "created": "2026-02-08T15:02:24.944Z",
+    "tones": [
+      "福",
+      "符",
+      "扶",
+      "幅"
+    ],
+    "examples": [],
+    "similars": [
+      "芜"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mldvgwhnflee1krzk",
+    "index": 3175,
+    "symbol": "芜",
+    "isRadical": false,
+    "pinyin": "wú",
+    "meaning": "weeds; useless",
+    "radical": "艸 (grass)",
+    "category": "noun",
+    "strokeCount": 10,
+    "isSimplified": true,
+    "traditionalForm": "蕪",
+    "notes": "The grass radical (艸) at the top signifies its connection to plants, and the '无' (wú - not have) component hints at its meaning of 'useless' or 'nothingness' like overgrown weeds.",
+    "created": "2026-02-08T15:02:36.155Z",
+    "tones": [
+      "无",
+      "吾",
+      "巫",
+      "乌"
+    ],
+    "examples": [],
+    "similars": [
+      "无"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mldvhjgxhfjj06bxq",
+    "index": 3175,
+    "symbol": "苹",
+    "isRadical": false,
+    "pinyin": "píng",
+    "meaning": "apple",
+    "radical": "艹 (grass radical) - signifies plants or vegetation",
+    "category": "noun",
+    "strokeCount": 8,
+    "isSimplified": true,
+    "traditionalForm": "蘋果",
+    "notes": "The character '苹' is a simplified form. The grass radical '艹' at the top hints at its plant origin. Imagine a round fruit growing on a plant.",
+    "created": "2026-02-08T15:03:05.937Z",
+    "tones": [
+      "平",
+      "坪",
+      "瓶"
+    ],
+    "examples": [],
+    "similars": [
+      "草"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mldvi1da7tos35awk",
+    "index": 3176,
+    "symbol": "茁",
+    "isRadical": false,
+    "pinyin": "zhuó",
+    "meaning": "to grow luxuriantly; vigorous",
+    "radical": "艹 (grass radical) - signifies plants or vegetation",
+    "category": "verb",
+    "strokeCount": 8,
+    "isSimplified": true,
+    "traditionalForm": "茁",
+    "notes": "The 'grass' radical (艹) on top suggests growth, and the 'adult' (茁) component hints at something developing or maturing.",
+    "created": "2026-02-08T15:03:29.134Z",
+    "tones": [
+      "桌",
+      "捉",
+      "拙",
+      "浊",
+      "卓越"
+    ],
+    "examples": [],
+    "similars": [
+      "茁"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mldvi8dajihi6vudb",
+    "index": 3176,
+    "symbol": "茄",
+    "isRadical": false,
+    "pinyin": "qié",
+    "meaning": "eggplant",
+    "radical": "艹 (grass radical) - Represents plants and vegetation.",
+    "category": "noun",
+    "strokeCount": 10,
+    "isSimplified": true,
+    "traditionalForm": "茄",
+    "notes": "The grass radical on top signifies it's a plant. The '加' (jiā) part sounds like 'jia' and can be a mnemonic for 'add', as in adding eggplant to a dish.",
+    "created": "2026-02-08T15:03:38.206Z",
+    "tones": [
+      "切",
+      "怯",
+      "且"
+    ],
+    "examples": [],
+    "similars": [
+      "加"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mldvigqcb7ew1qi0x",
+    "index": 3177,
+    "symbol": "番",
+    "isRadical": false,
+    "pinyin": "fān",
+    "meaning": "foreign, strange, classifier for times or occurrences",
+    "radical": "田 (tián) - field",
+    "category": "adjective, noun, classifier",
+    "strokeCount": 12,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '番' depicts a field ('田') with a cross inside, originally representing a type of foreign land or a place where foreign goods were traded. It evolved to mean 'foreign' or 'strange'. The 'field' radical can also evoke a sense of cultivation or a specific area.",
+    "created": "2026-02-08T15:03:49.044Z",
+    "tones": [
+      "翻",
+      "烦",
+      "凡",
+      "帆"
+    ],
+    "examples": [],
+    "similars": [
+      "田"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mldviqtcs6zg10pvj",
+    "index": 3177,
+    "symbol": "茎",
+    "isRadical": false,
+    "pinyin": "jīng",
+    "meaning": "stem, stalk",
+    "radical": "艹 (grass radical) - Represents plants and vegetation.",
+    "category": "noun",
+    "strokeCount": 8,
+    "isSimplified": true,
+    "traditionalForm": "莖",
+    "notes": "The grass radical (艹) on top signifies it's related to plants. The 'jīng' sound is associated with the main structural part of a plant, its stem.",
+    "created": "2026-02-08T15:04:02.112Z",
+    "tones": [
+      "精",
+      "惊",
+      "睛",
+      "晶",
+      "荆"
+    ],
+    "examples": [],
+    "similars": [
+      "生"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mldviwfzbt29cs83f",
+    "index": 3178,
+    "symbol": "茫",
+    "isRadical": false,
+    "pinyin": "máng",
+    "meaning": "vast; boundless; ignorant",
+    "radical": "艸 (grass)",
+    "category": "adjective",
+    "strokeCount": 10,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The grass radical (艸) suggests something that grows and spreads, implying a vast or overwhelming quantity, like a boundless field of grass. The phonetic component '亡' (wáng - to die, escape) can be loosely associated with the feeling of being lost or overwhelmed in such a vastness.",
+    "created": "2026-02-08T15:04:09.407Z",
+    "tones": [
+      "忙",
+      "盲",
+      "亡"
+    ],
+    "examples": [],
+    "similars": [
+      "浪",
+      "茫"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mldvj64jku142iniu",
+    "index": 3178,
+    "symbol": "荊",
+    "isRadical": false,
+    "pinyin": "jīng",
+    "meaning": "thorn; thorny; to restrict",
+    "radical": "艹 (grass radical) - Represents plants, grass, or vegetation.",
+    "category": "noun, verb",
+    "strokeCount": 12,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '荊' depicts grass (艹) growing densely, suggesting a thorny or restrictive environment. Think of thick, thorny bushes that can 'restrict' your path.",
+    "created": "2026-02-08T15:04:21.955Z",
+    "tones": [
+      "精",
+      "驚",
+      "京",
+      "睛",
+      "粳"
+    ],
+    "examples": [],
+    "similars": [
+      "景",
+      "弶"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mldvjcn5e3xermr4l",
+    "index": 3179,
+    "symbol": "粳",
+    "isRadical": false,
+    "pinyin": "jīng",
+    "meaning": "uncooked rice; coarse rice",
+    "radical": "米 (mǐ) - rice",
+    "category": "noun",
+    "strokeCount": 11,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '粳' depicts grains of rice. The '工' (gōng) component suggests something 'worked' or 'crafted', hinting at the processed nature of rice grains.",
+    "created": "2026-02-08T15:04:30.401Z",
+    "tones": [
+      "精",
+      "睛",
+      "荆",
+      "惊",
+      "京",
+      "茎",
+      "晶",
+      "兢"
+    ],
+    "examples": [],
+    "similars": [
+      "精",
+      "请"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mldvjhqz0rigmxj3r",
+    "index": 3179,
+    "symbol": "荒",
+    "isRadical": false,
+    "pinyin": "huāng",
+    "meaning": "wasteland, desolate, wild, uncultivated",
+    "radical": "艹 (grass radical)",
+    "category": "adjective",
+    "strokeCount": 10,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The grass radical (艹) on top suggests something growing wild, and the bottom part (巟) visually represents a dense growth of grass, leading to the meaning of 'wasteland' or 'uncultivated'.",
+    "created": "2026-02-08T15:04:37.019Z",
+    "tones": [
+      "慌",
+      "皇",
+      "黄",
+      "恍"
+    ],
+    "examples": [],
+    "similars": [
+      "巟"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mldvjn5cps81du6ti",
+    "index": 3180,
+    "symbol": "巟",
+    "isRadical": false,
+    "pinyin": "chóng",
+    "meaning": "a flood; to overflow",
+    "radical": "山 (shān) - mountain",
+    "category": "noun",
+    "strokeCount": 10,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "This character depicts three mountains, suggesting a large, overwhelming quantity, like a flood. It's a traditional character.",
+    "created": "2026-02-08T15:04:44.016Z",
+    "tones": [
+      "崇",
+      "虫",
+      "宠"
+    ],
+    "examples": [],
+    "similars": [
+      "山",
+      "川"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mldvjtjcegzqn1635",
+    "index": 3180,
+    "symbol": "弶",
+    "isRadical": false,
+    "pinyin": "jiǎng",
+    "meaning": "a type of ancient banner or flag; a trap or snare",
+    "radical": "弓 (gōng) - bow",
+    "category": "noun",
+    "strokeCount": 11,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '弶' combines the 'bow' radical (弓) with '将' (jiāng), suggesting a trap or banner related to military or hunting activities. Think of a bow being used to set a trap or unfurl a banner.",
+    "created": "2026-02-08T15:04:52.296Z",
+    "tones": [
+      "奖",
+      "讲",
+      "酱"
+    ],
+    "examples": [],
+    "similars": [
+      "将"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mldvjzjhwrxm6afgz",
+    "index": 3181,
+    "symbol": "荚",
+    "isRadical": false,
+    "pinyin": "jiá",
+    "meaning": "pod; sheath",
+    "radical": "艸 (grass)",
+    "category": "noun",
+    "strokeCount": 10,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The grass radical (艸) suggests a connection to plants. The character depicts a pod or sheath, often associated with seeds or fruits.",
+    "created": "2026-02-08T15:05:00.078Z",
+    "tones": [
+      "夹",
+      "枷",
+      "岬"
+    ],
+    "examples": [],
+    "similars": [
+      "夹"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mldvk5y9w5dew0g7z",
+    "index": 3181,
+    "symbol": "荏",
+    "isRadical": false,
+    "pinyin": "rèn",
+    "meaning": "tender; soft; to bear; to endure",
+    "radical": "艸 (grass)",
+    "category": "adjective",
+    "strokeCount": 10,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The grass radical (艸) suggests tenderness or new growth. The character's meaning relates to something soft and yielding, like young plants.",
+    "created": "2026-02-08T15:05:08.385Z",
+    "tones": [
+      "任",
+      "认",
+      "韧"
+    ],
+    "examples": [],
+    "similars": [
+      "忍"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mldvkbemqfxb7p7ct",
+    "index": 3182,
+    "symbol": "荜",
+    "isRadical": false,
+    "pinyin": "bì",
+    "meaning": "firewood; shed; hut",
+    "radical": "艹 (grass)",
+    "category": "noun",
+    "strokeCount": 11,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The grass radical (艹) suggests a connection to plants or nature. The character visually resembles a small hut or shed made of natural materials.",
+    "created": "2026-02-08T15:05:15.454Z",
+    "tones": [
+      "壁",
+      "避",
+      "痹",
+      "泌"
+    ],
+    "examples": [],
+    "similars": [
+      "荄",
+      "荗"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mldvkh8c05z37dy58",
+    "index": 3182,
+    "symbol": "荄",
+    "isRadical": false,
+    "pinyin": "gāi",
+    "meaning": "roots of grass; to cover; to be",
+    "radical": "艸 (grass)",
+    "category": "noun, verb",
+    "strokeCount": 10,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The grass radical (艸) at the top signifies its connection to plants. The bottom part (豈) hints at the pronunciation.",
+    "created": "2026-02-08T15:05:23.004Z",
+    "tones": [
+      "该",
+      "盖"
+    ],
+    "examples": [],
+    "similars": [
+      "豈"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mldvkqggist9rn69f",
+    "index": 3183,
+    "symbol": "岬",
+    "isRadical": false,
+    "pinyin": "jiǎ",
+    "meaning": "cape, promontory",
+    "radical": "山 (shān) - mountain",
+    "category": "noun",
+    "strokeCount": 9,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '岬' depicts a mountain ('山') jutting out into the water, forming a cape or promontory.",
+    "created": "2026-02-08T15:05:34.961Z",
+    "tones": [
+      "甲",
+      "假",
+      "贾"
+    ],
+    "examples": [],
+    "similars": [
+      "卸"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mldvkwi9xfuaprb0b",
+    "index": 3183,
+    "symbol": "苒",
+    "isRadical": false,
+    "pinyin": "rǎn",
+    "meaning": "gradually; luxuriant; overgrown",
+    "radical": "艸 (grass)",
+    "category": "adverb",
+    "strokeCount": 9,
+    "isSimplified": true,
+    "traditionalForm": "",
+    "notes": "The grass radical (艸) suggests growth or lushness. The character depicts plants growing densely.",
+    "created": "2026-02-08T15:05:42.801Z",
+    "tones": [
+      "染",
+      "揽",
+      "坦",
+      "懒"
+    ],
+    "examples": [],
+    "similars": [
+      "若",
+      "草"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mldvl342tquh6d4gl",
+    "index": 3184,
+    "symbol": "荡",
+    "isRadical": false,
+    "pinyin": "dàng",
+    "meaning": "to swing; to rock; to wave; to荡漾 (ripples); to eliminate; to clear out; to disperse; to luxuriate; dissolute; extravagant",
+    "radical": "艹 (grass radical) - symbolizes plants, growth, and nature.",
+    "category": "verb",
+    "strokeCount": 9,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The grass radical (艹) on top suggests a connection to nature, perhaps swaying in the wind. The bottom part (当) sounds like 'dang' and can be remembered as 'when' something swings or is eliminated.",
+    "created": "2026-02-08T15:05:51.362Z",
+    "tones": [
+      "当",
+      "当",
+      "挡",
+      "宕"
+    ],
+    "examples": [],
+    "similars": [
+      "当"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mldvnj58me1gcytqc",
+    "index": 3184,
+    "symbol": "枷",
+    "isRadical": false,
+    "pinyin": "jiā",
+    "meaning": "yoke; to put a yoke on; to chain; to fetter",
+    "radical": "木 (mù) - tree, wood",
+    "category": "verb",
+    "strokeCount": 9,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts a wooden yoke used to restrain oxen, symbolizing restraint or being chained.",
+    "created": "2026-02-08T15:07:45.452Z",
+    "tones": [
+      "家",
+      "加",
+      "嘉",
+      "价"
+    ],
+    "examples": [],
+    "similars": [
+      "加"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mldvnpjq1ljmv5zub",
+    "index": 3185,
+    "symbol": "漾",
+    "isRadical": false,
+    "pinyin": "yàng",
+    "meaning": "to overflow; to ripple; to spread",
+    "radical": "氵 (water)",
+    "category": "verb",
+    "strokeCount": 14,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts water (氵) rippling outwards, suggesting overflow or spreading.",
+    "created": "2026-02-08T15:07:53.750Z",
+    "tones": [
+      "样",
+      "养",
+      "氧",
+      "嚷",
+      "让"
+    ],
+    "examples": [],
+    "similars": [
+      "泳",
+      "永"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mldvnvy4xeptjlcts",
+    "index": 3185,
+    "symbol": "荞",
+    "isRadical": false,
+    "pinyin": "qiáo",
+    "meaning": "buckwheat",
+    "radical": "麦 (mài) - wheat, grain",
+    "category": "noun",
+    "strokeCount": 11,
+    "isSimplified": true,
+    "traditionalForm": "蕎",
+    "notes": "The character '荞' is composed of the '麦' (wheat) radical on the left and '乔' (tall, lofty) on the right. Think of buckwheat as a tall grain.",
+    "created": "2026-02-08T15:08:02.044Z",
+    "tones": [
+      "桥",
+      "悄",
+      "敲",
+      "瞧"
+    ],
+    "examples": [],
+    "similars": [
+      "乔"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mldvo16w51ki9id28",
+    "index": 3186,
+    "symbol": "荗",
+    "isRadical": false,
+    "pinyin": "mào",
+    "meaning": "luxuriant; abundant; flourishing",
+    "radical": "艸 (grass)",
+    "category": "adjective",
+    "strokeCount": 13,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The grass radical (艸) at the top suggests growth and abundance. The character itself evokes a sense of lushness and thriving.",
+    "created": "2026-02-08T15:08:08.840Z",
+    "tones": [
+      "茂",
+      "冒",
+      "贸"
+    ],
+    "examples": [],
+    "similars": [
+      "草",
+      "莫"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mldvobtv2t62ka359",
+    "index": 3186,
+    "symbol": "茂",
+    "isRadical": false,
+    "pinyin": "mào",
+    "meaning": "luxuriant, flourishing, abundant",
+    "radical": "艸 (grass)",
+    "category": "adjective",
+    "strokeCount": 11,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '茂' depicts grass growing abundantly, symbolizing lushness and flourishing. Think of 'mow'ing a very lush lawn.",
+    "created": "2026-02-08T15:08:22.627Z",
+    "tones": [
+      "冒",
+      "帽",
+      "贸"
+    ],
+    "examples": [],
+    "similars": [
+      "苗"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mldvohwbvilwic6pm",
+    "index": 3187,
+    "symbol": "荫",
+    "isRadical": false,
+    "pinyin": "yīn",
+    "meaning": "shade, shelter, protect",
+    "radical": "艸 (grass)",
+    "category": "noun, verb",
+    "strokeCount": 10,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts grass growing, suggesting a natural covering that provides shade or shelter. Think of 'yin' as in 'yin and yang', where 'yin' represents the shady side.",
+    "created": "2026-02-08T15:08:30.491Z",
+    "tones": [
+      "音",
+      "因",
+      "姻",
+      "殷"
+    ],
+    "examples": [],
+    "similars": [
+      "阴"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mldvoo332gn52f8do",
+    "index": 3187,
+    "symbol": "莓",
+    "isRadical": false,
+    "pinyin": "méi",
+    "meaning": "berry",
+    "radical": "艸 (grass)",
+    "category": "noun",
+    "strokeCount": 11,
+    "isSimplified": true,
+    "traditionalForm": "莓",
+    "notes": "The grass radical (艸) on top signifies that berries grow from plants. The '每' component sounds like 'měi' (every) and can be a mnemonic for 'every berry'.",
+    "created": "2026-02-08T15:08:38.511Z",
+    "tones": [
+      "每",
+      "眉",
+      "媒",
+      "没"
+    ],
+    "examples": [],
+    "similars": [
+      "每"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mldvp0nueidjbvh2i",
+    "index": 3188,
+    "symbol": "荼",
+    "isRadical": false,
+    "pinyin": "tu2",
+    "meaning": "bitter herb; surname",
+    "radical": "艸 (grass)",
+    "category": "noun",
+    "strokeCount": 7,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts grass growing. It's often associated with bitterness, like a bitter herb.",
+    "created": "2026-02-08T15:08:54.810Z",
+    "tones": [
+      "图",
+      "途",
+      "屠"
+    ],
+    "examples": [],
+    "similars": [
+      "苏",
+      "苦"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mldvp6hf2h8t3bk2i",
+    "index": 3188,
+    "symbol": "莖",
+    "isRadical": false,
+    "pinyin": "jīng",
+    "meaning": "stem, stalk, trunk",
+    "radical": "艸 (grass)",
+    "category": "noun",
+    "strokeCount": 10,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts grass growing upwards, symbolizing a stem or stalk. Think of 'grass' (艸) reaching for the sky.",
+    "created": "2026-02-08T15:09:02.355Z",
+    "tones": [
+      "精",
+      "驚",
+      "睛",
+      "荊",
+      "晶"
+    ],
+    "examples": [],
+    "similars": [
+      "生"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mldvpezhrkqxk3imt",
+    "index": 3189,
+    "symbol": "荤",
+    "isRadical": false,
+    "pinyin": "hūn",
+    "meaning": "meat, animal food; to eat meat; to marry (of a woman); to defile",
+    "radical": "艸 (grass)",
+    "category": "noun, verb",
+    "strokeCount": 13,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '荤' is composed of the grass radical '艸' and '昏' (hūn), which originally meant 'dusk' or 'to be dizzy'. The association with meat comes from the idea of eating meat during the evening or when one is 'dizzy' with desire. It's often contrasted with '素' (sù), meaning vegetarian.",
+    "created": "2026-02-08T15:09:13.373Z",
+    "tones": [
+      "昏",
+      "婚",
+      "惛"
+    ],
+    "examples": [],
+    "similars": [
+      "昏",
+      "婚"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mldvpkq7v474mw61r",
+    "index": 3189,
+    "symbol": "惛",
+    "isRadical": false,
+    "pinyin": "hūn",
+    "meaning": "confused, muddled, stupid",
+    "radical": "心 (heart)",
+    "category": "adjective",
+    "strokeCount": 10,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The 'heart' radical (心) suggests that confusion or stupidity stems from the mind or heart. Imagine a heart that is 'clouded' (云) or 'dark' (昏), leading to a lack of clarity.",
+    "created": "2026-02-08T15:09:20.815Z",
+    "tones": [
+      "昏",
+      "婚",
+      "馄"
+    ],
+    "examples": [],
+    "similars": [
+      "昏",
+      "婚"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mldvppg0ip62uqn4x",
+    "index": 3190,
+    "symbol": "憃",
+    "isRadical": false,
+    "pinyin": "chuàng",
+    "meaning": "to feel ashamed; to be embarrassed",
+    "radical": "心 (xīn) - heart",
+    "category": "verb",
+    "strokeCount": 12,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The 'heart' radical (心) suggests that shame or embarrassment originates from within. The other part (倉) might be a phonetic component, but focus on the 'heart' for the meaning.",
+    "created": "2026-02-08T15:09:26.928Z",
+    "tones": [
+      "创",
+      "幢",
+      "床"
+    ],
+    "examples": [],
+    "similars": [
+      "仓",
+      "创"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mldvpurszu4vx14zo",
+    "index": 3190,
+    "symbol": "莒",
+    "isRadical": false,
+    "pinyin": "jǔ",
+    "meaning": "ancient state of Lu; surname",
+    "radical": "艸 (cǎo) - grass, herb",
+    "category": "noun",
+    "strokeCount": 10,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '莒' depicts grass growing, symbolizing ancient origins or a place. It's primarily known as the name of an ancient state and a surname.",
+    "created": "2026-02-08T15:09:33.832Z",
+    "tones": [
+      "举",
+      "矩",
+      "沮",
+      "伋"
+    ],
+    "examples": [],
+    "similars": [
+      "草",
+      "莫"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mldvq8u9mwq2geudp",
+    "index": 3191,
+    "symbol": "莛",
+    "isRadical": false,
+    "pinyin": "tíng",
+    "meaning": "stem of a plant, stalk",
+    "radical": "艸 (grass)",
+    "category": "noun",
+    "strokeCount": 10,
+    "isSimplified": true,
+    "traditionalForm": "莛",
+    "notes": "The character '莛' is composed of the 'grass' radical (艸) on top and '廷' (tíng) on the bottom. Imagine a tall grass stalk (艸) reaching up to the imperial court (廷).",
+    "created": "2026-02-08T15:09:52.065Z",
+    "tones": [
+      "庭",
+      "停",
+      "蜓"
+    ],
+    "examples": [],
+    "similars": [
+      "廷"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mldvqfzjjq6y0clgk",
+    "index": 3191,
+    "symbol": "莝",
+    "isRadical": false,
+    "pinyin": "zuǒ",
+    "meaning": "to weed; to clear away weeds",
+    "radical": "艹 (grass radical)",
+    "category": "verb",
+    "strokeCount": 10,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The grass radical (艹) at the top signifies its connection to plants. The bottom part (坐) sounds like 'zuò' and means 'to sit', perhaps suggesting the action of kneeling or sitting to weed.",
+    "created": "2026-02-08T15:10:01.327Z",
+    "tones": [
+      "坐",
+      "座",
+      "作"
+    ],
+    "examples": [],
+    "similars": [
+      "坐"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mldvqlpeshwrtdbfm",
+    "index": 3192,
+    "symbol": "莱",
+    "isRadical": false,
+    "pinyin": "lái",
+    "meaning": "to come",
+    "radical": "艹 (grass radical) - signifies plants or vegetation",
+    "category": "verb",
+    "strokeCount": 8,
+    "isSimplified": true,
+    "traditionalForm": "來",
+    "notes": "The grass radical (艹) on top suggests something growing, and '来' (to come) implies arrival, like plants arriving in spring.",
+    "created": "2026-02-08T15:10:08.738Z",
+    "tones": [
+      "来",
+      "徕",
+      "赖"
+    ],
+    "examples": [],
+    "similars": [
+      "麦"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mldvqw6rploecvcrd",
+    "index": 3192,
+    "symbol": "冑",
+    "isRadical": false,
+    "pinyin": "zhòu",
+    "meaning": "helmet, head protection",
+    "radical": "⺍ (yi)",
+    "category": "noun",
+    "strokeCount": 7,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '冑' depicts a helmet, with the top part representing the helmet's crest and the bottom part its protective covering. It's a traditional character, so you won't see it used much in modern simplified Chinese.",
+    "created": "2026-02-08T15:10:22.323Z",
+    "tones": [
+      "昼",
+      "咒",
+      "骤"
+    ],
+    "examples": [],
+    "similars": [
+      "胄"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mldvr1acfcui8cwd8",
+    "index": 3193,
+    "symbol": "莲",
+    "isRadical": false,
+    "pinyin": "lián",
+    "meaning": "lotus",
+    "radical": "艸 (grass)",
+    "category": "noun",
+    "strokeCount": 10,
+    "isSimplified": true,
+    "traditionalForm": "蓮",
+    "notes": "The character depicts grass growing, symbolizing the lotus emerging from water.",
+    "created": "2026-02-08T15:10:28.932Z",
+    "tones": [
+      "联",
+      "怜",
+      "涟"
+    ],
+    "examples": [],
+    "similars": [
+      "荐"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mldvr9azzwgvbfykt",
+    "index": 3193,
+    "symbol": "莹",
+    "isRadical": false,
+    "pinyin": "yíng",
+    "meaning": "bright, luminous, sparkling",
+    "radical": "玉 (yù) - jade",
+    "category": "adjective",
+    "strokeCount": 10,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '莹' is composed of the 'jade' radical (玉) and the phonetic component '匤'. It evokes the image of a lustrous gem, hence its meaning of 'bright' or 'luminous'.",
+    "created": "2026-02-08T15:10:39.323Z",
+    "tones": [
+      "营",
+      "迎",
+      "形",
+      "荧"
+    ],
+    "examples": [],
+    "similars": [
+      "匤"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mldvrfowobi4tj28z",
+    "index": 3194,
+    "symbol": "莦",
+    "isRadical": false,
+    "pinyin": "xuān",
+    "meaning": "a type of grass; surname",
+    "radical": "艸 (grass)",
+    "category": "noun",
+    "strokeCount": 10,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '莦' is composed of '艸' (grass) on top and '宣' (xuān - to declare, to announce) on the bottom. It refers to a type of grass, and is also used as a surname.",
+    "created": "2026-02-08T15:10:47.600Z",
+    "tones": [
+      "宣",
+      "萱"
+    ],
+    "examples": [],
+    "similars": [
+      "宣",
+      "萱"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mldvrlr6ppgjh9cax",
+    "index": 3194,
+    "symbol": "菌",
+    "isRadical": false,
+    "pinyin": "jūn",
+    "meaning": "fungus, mushroom, bacteria",
+    "radical": "艸 (grass, herb)",
+    "category": "noun",
+    "strokeCount": 11,
+    "isSimplified": true,
+    "traditionalForm": "菌",
+    "notes": "The character '菌' depicts grass (艸) growing on the ground, symbolizing something that sprouts from the earth. It's often associated with fungi and mushrooms.",
+    "created": "2026-02-08T15:10:55.458Z",
+    "tones": [
+      "军",
+      "君",
+      "俊",
+      "均"
+    ],
+    "examples": [],
+    "similars": [
+      "粪"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mldvruujotp96su1h",
+    "index": 3195,
+    "symbol": "菇",
+    "isRadical": false,
+    "pinyin": "gū",
+    "meaning": "mushroom",
+    "radical": "艹 (grass radical) - signifies plants or things growing from the ground.",
+    "category": "noun",
+    "strokeCount": 11,
+    "isSimplified": true,
+    "traditionalForm": "菇",
+    "notes": "The character '菇' is composed of the grass radical (艹) on top, indicating its plant nature, and the phonetic component '古' (gǔ), which sounds similar to 'gū'. Imagine an ancient (古) plant (艹) growing.",
+    "created": "2026-02-08T15:11:07.243Z",
+    "tones": [
+      "孤",
+      "辜"
+    ],
+    "examples": [],
+    "similars": [
+      "估"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mldvs0xbqnk1ky6y4",
+    "index": 3195,
+    "symbol": "菲",
+    "isRadical": false,
+    "pinyin": "fēi",
+    "meaning": "fragrant; abundant; Philippines",
+    "radical": "艹 (grass)",
+    "category": "adjective",
+    "strokeCount": 11,
+    "isSimplified": true,
+    "traditionalForm": "菲",
+    "notes": "The grass radical (艹) suggests a connection to plants or fragrance. The character often appears in names, like the country 'Philippines'.",
+    "created": "2026-02-08T15:11:15.119Z",
+    "tones": [
+      "非",
+      "飞",
+      "妃"
+    ],
+    "examples": [],
+    "similars": [
+      "非"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mldvs6ox565oe2q4w",
+    "index": 3196,
+    "symbol": "菴",
+    "isRadical": false,
+    "pinyin": "ān",
+    "meaning": "hermitage; hut; nunnery",
+    "radical": "艸 (grass)",
+    "category": "noun",
+    "strokeCount": 11,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The grass radical (艸) suggests a connection to plants or nature, often found in characters related to vegetation or simple dwellings. The character depicts a humble dwelling, like a hut or hermitage.",
+    "created": "2026-02-08T15:11:22.593Z",
+    "tones": [
+      "安",
+      "氨"
+    ],
+    "examples": [],
+    "similars": [
+      "庵"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mldvscfub9rz3giwo",
+    "index": 3196,
+    "symbol": "菊",
+    "isRadical": false,
+    "pinyin": "jú",
+    "meaning": "chrysanthemum",
+    "radical": "艹 (grass radical)",
+    "category": "noun",
+    "strokeCount": 11,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '菊' is composed of the grass radical '艹' on top and '米' (rice) on the bottom. Imagine a chrysanthemum flower growing from a field of rice.",
+    "created": "2026-02-08T15:11:30.042Z",
+    "tones": [
+      "居",
+      "狙",
+      "裾"
+    ],
+    "examples": [],
+    "similars": [
+      "米"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mldvslcp5v06cq1lu",
+    "index": 3197,
+    "symbol": "匤",
+    "isRadical": false,
+    "pinyin": "guó",
+    "meaning": "country, state, nation",
+    "radical": "囗 (wéi) - enclosure, surround",
+    "category": "noun",
+    "strokeCount": 9,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '国' (guó) is a simplified form. The traditional form '國' is not commonly used in mainland China but is seen in Taiwan and Hong Kong. The radical '囗' suggests a boundary or enclosure, representing the concept of a defined territory or state.",
+    "created": "2026-02-08T15:11:41.593Z",
+    "tones": [
+      "国",
+      "过",
+      "果",
+      "裹"
+    ],
+    "examples": [],
+    "similars": [
+      "囗"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mldvsr8xam0xf0jqr",
+    "index": 3197,
+    "symbol": "茅",
+    "isRadical": false,
+    "pinyin": "máo",
+    "meaning": "thatch;茅 grass; surname",
+    "radical": "艸 (grass radical)",
+    "category": "noun",
+    "strokeCount": 7,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character looks like grass growing. The top part resembles blades of grass.",
+    "created": "2026-02-08T15:11:49.233Z",
+    "tones": [
+      "毛",
+      "矛",
+      "帽"
+    ],
+    "examples": [],
+    "similars": [
+      "艸"
+    ],
+    "edited": true
   }
 ]

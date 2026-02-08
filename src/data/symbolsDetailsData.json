@@ -19690,5 +19690,533 @@
     "symbol": "弛",
     "pinyin": "chí",
     "meaning": "relax, loosen"
+  },
+  {
+    "id": "mlduk3dub4edl9oaj",
+    "symbol": "涅",
+    "pinyin": "niè",
+    "meaning": "to purify; to cleanse (often in Buddhist contexts)"
+  },
+  {
+    "id": "mldukglybe4biyajd",
+    "symbol": "聂",
+    "pinyin": "niè",
+    "meaning": "to singe; surname Nie"
+  },
+  {
+    "id": "mldupnrq5agd7ii7i",
+    "symbol": "涟漪",
+    "pinyin": "liányī",
+    "meaning": "ripple"
+  },
+  {
+    "id": "mlduptdhh7ys65rpf",
+    "symbol": "饶",
+    "pinyin": "ráo",
+    "meaning": "to forgive; to spare; abundant"
+  },
+  {
+    "id": "mlduq00eqkgltgqhi",
+    "symbol": "識",
+    "pinyin": "shí",
+    "meaning": "to know, to recognize (traditional form of 识)"
+  },
+  {
+    "id": "mlduqd5qd9x3khpx3",
+    "symbol": "胁",
+    "pinyin": "xié",
+    "meaning": "ribs; flank"
+  },
+  {
+    "id": "mlduqm4nck4724g5x",
+    "symbol": "迹",
+    "pinyin": "jì",
+    "meaning": "trace; footprint"
+  },
+  {
+    "id": "mldus2qirvp4i5kga",
+    "symbol": "菲",
+    "pinyin": "fēi",
+    "meaning": "fragrant; abundant"
+  },
+  {
+    "id": "mldus9efuz3a1aev7",
+    "symbol": "肮",
+    "pinyin": "ǎng",
+    "meaning": "dirty, filthy"
+  },
+  {
+    "id": "mldus9egk8dsgur7f",
+    "symbol": "盎",
+    "pinyin": "àng",
+    "meaning": "full, overflow; pot"
+  },
+  {
+    "id": "mlduu490668jfebq3",
+    "symbol": "狡",
+    "pinyin": "jiǎo",
+    "meaning": "cunning, sly"
+  },
+  {
+    "id": "mlduuga0nwegt74w1",
+    "symbol": "胀",
+    "pinyin": "zhàng",
+    "meaning": "to swell; to bloat; to expand"
+  },
+  {
+    "id": "mlduusrxb3xawo3wc",
+    "symbol": "胄",
+    "pinyin": "zhòu",
+    "meaning": "helmet; descendant"
+  },
+  {
+    "id": "mlduuykg6iflvi3ov",
+    "symbol": "冑",
+    "pinyin": "zhòu",
+    "meaning": "helmet; descendant"
+  },
+  {
+    "id": "mlduxu7xs69t97gxj",
+    "symbol": "翩",
+    "pinyin": "piān",
+    "meaning": "fluttering; dancing (in flight)"
+  },
+  {
+    "id": "mlduxu7xuuph63lbs",
+    "symbol": "辩",
+    "pinyin": "biàn",
+    "meaning": "to argue; to debate"
+  },
+  {
+    "id": "mlduyv79h8yfvhfnv",
+    "symbol": "锥",
+    "pinyin": "zhuī",
+    "meaning": "awl, drill"
+  },
+  {
+    "id": "mlduyv79y6ewspul3",
+    "symbol": "缀",
+    "pinyin": "zhuì",
+    "meaning": "to sew, to adorn, to append"
+  },
+  {
+    "id": "mlduz6jm22tkwrkkj",
+    "symbol": "脏",
+    "pinyin": "zāng",
+    "meaning": "dirty"
+  },
+  {
+    "id": "mlduz6jmzheaqsnn9",
+    "symbol": "藏",
+    "pinyin": "cáng",
+    "meaning": "to hide; to store"
+  },
+  {
+    "id": "mlduzj9930wn2kmun",
+    "symbol": "託",
+    "pinyin": "tuō",
+    "meaning": "to entrust, to rely on"
+  },
+  {
+    "id": "mlduzj99uxtbgfr98",
+    "symbol": "橢",
+    "pinyin": "tuǒ",
+    "meaning": "oval, elliptical"
+  },
+  {
+    "id": "mlduzj99heu2lx4ix",
+    "symbol": "脦",
+    "pinyin": "tuō",
+    "meaning": "cowardly"
+  },
+  {
+    "id": "mlduzp5ugzk397ili",
+    "symbol": "鸵",
+    "pinyin": "tuó",
+    "meaning": "ostrich"
+  },
+  {
+    "id": "mldv0cjob1sjjz9m5",
+    "symbol": "腥",
+    "pinyin": "xīng",
+    "meaning": "fishy smell"
+  },
+  {
+    "id": "mldv0huic8j9zlv89",
+    "symbol": "邀",
+    "pinyin": "yāo",
+    "meaning": "to invite"
+  },
+  {
+    "id": "mldv19d7t54e5iwpy",
+    "symbol": "蘑",
+    "pinyin": "mó",
+    "meaning": "mushroom (in compounds like 蘑菇)"
+  },
+  {
+    "id": "mldv487bowfq9jb6e",
+    "symbol": "雍",
+    "pinyin": "yōng",
+    "meaning": "harmonious; peaceful"
+  },
+  {
+    "id": "mldv4gadsy3eymtcq",
+    "symbol": "瞅",
+    "pinyin": "chǒu",
+    "meaning": "to look, to see"
+  },
+  {
+    "id": "mldv4t12gtu8fidx0",
+    "symbol": "舀",
+    "pinyin": "yǎo",
+    "meaning": "to ladle"
+  },
+  {
+    "id": "mldv4ygyv0f9jfulv",
+    "symbol": "腰",
+    "pinyin": "yāo",
+    "meaning": "waist"
+  },
+  {
+    "id": "mldv59plqoa6p2bc0",
+    "symbol": "贴",
+    "pinyin": "tiē",
+    "meaning": "to stick, to paste"
+  },
+  {
+    "id": "mldv5g3yud8bfupl5",
+    "symbol": "瞬",
+    "pinyin": "shùn",
+    "meaning": "blink; wink"
+  },
+  {
+    "id": "mldv5m5is1l1tn2v4",
+    "symbol": "杭",
+    "pinyin": "háng",
+    "meaning": "Hangzhou (city name)"
+  },
+  {
+    "id": "mldv5s95bp3k7rpsz",
+    "symbol": "航",
+    "pinyin": "háng",
+    "meaning": "to sail, to fly (aircraft)"
+  },
+  {
+    "id": "mldv64klgaoogskvv",
+    "symbol": "苍",
+    "pinyin": "cāng",
+    "meaning": "vast, grey, old"
+  },
+  {
+    "id": "mldv64kljgb4e6kke",
+    "symbol": "沧",
+    "pinyin": "cāng",
+    "meaning": "blue, green, vast"
+  },
+  {
+    "id": "mldv64klix0yevsx5",
+    "symbol": "戡",
+    "pinyin": "kān",
+    "meaning": "to quell, to suppress"
+  },
+  {
+    "id": "mldv8ou3b73955386",
+    "symbol": "舱",
+    "pinyin": "cāng",
+    "meaning": "cabin, compartment"
+  },
+  {
+    "id": "mldv9y88ogxybp16a",
+    "symbol": "蒼",
+    "pinyin": "cāng",
+    "meaning": "grey, blue, vast"
+  },
+  {
+    "id": "mldv9y88xpsad1w0s",
+    "symbol": "滄",
+    "pinyin": "cāng",
+    "meaning": "vast (water), blue"
+  },
+  {
+    "id": "mldva498t5o7igdor",
+    "symbol": "艙",
+    "pinyin": "cāng",
+    "meaning": "cabin, compartment (of a ship or aircraft)"
+  },
+  {
+    "id": "mldvaasgpnjw1im25",
+    "symbol": "姆",
+    "pinyin": "mǔ",
+    "meaning": "governess; nursemaid"
+  },
+  {
+    "id": "mldvan2t73uoj5cj5",
+    "symbol": "牡",
+    "pinyin": "mǔ",
+    "meaning": "male (animal); strong"
+  },
+  {
+    "id": "mldvb1n640vlk9cqc",
+    "symbol": "验",
+    "pinyin": "yàn",
+    "meaning": "to test, to examine"
+  },
+  {
+    "id": "mldvb7c7kyn4ttcz3",
+    "symbol": "嘞",
+    "pinyin": "lei",
+    "meaning": "particle indicating exclamation or command"
+  },
+  {
+    "id": "mldvbilqmk6nstzl1",
+    "symbol": "雰",
+    "pinyin": "fēn",
+    "meaning": "nebulous, misty"
+  },
+  {
+    "id": "mldvbvavifiq8liju",
+    "symbol": "苗",
+    "pinyin": "miáo",
+    "meaning": "seedling"
+  },
+  {
+    "id": "mldvc0wpwso9mlz5z",
+    "symbol": "葱",
+    "pinyin": "cōng",
+    "meaning": "scallion; green onion"
+  },
+  {
+    "id": "mldvebs9qf2kzdl4j",
+    "symbol": "酥",
+    "pinyin": "sū",
+    "meaning": "crispy; shortbread"
+  },
+  {
+    "id": "mldveipqrjqk12gto",
+    "symbol": "院",
+    "pinyin": "yuàn",
+    "meaning": "courtyard, institution (hospital, school)"
+  },
+  {
+    "id": "mldvextxc70m6gmrn",
+    "symbol": "谱",
+    "pinyin": "pǔ",
+    "meaning": "谱 (pǔ) - to compile; to arrange; genealogy; spectrum; musical score"
+  },
+  {
+    "id": "mldvfbmtls6acwu37",
+    "symbol": "苦",
+    "pinyin": "kǔ",
+    "meaning": "bitter; suffering"
+  },
+  {
+    "id": "mldvfbmt25pk006ud",
+    "symbol": "酷",
+    "pinyin": "kù",
+    "meaning": "cruel; fierce; cool (loanword)"
+  },
+  {
+    "id": "mldvfx4stcfw8rv63",
+    "symbol": "央",
+    "pinyin": "yāng",
+    "meaning": "center"
+  },
+  {
+    "id": "mldvgd7q3qysnbfno",
+    "symbol": "疽",
+    "pinyin": "jū",
+    "meaning": "carbuncle; abscess"
+  },
+  {
+    "id": "mldvgd7qtgtj51s40",
+    "symbol": "荼",
+    "pinyin": "tú",
+    "meaning": "bitter vegetable; tea (archaic)"
+  },
+  {
+    "id": "mldvgd7qadshp0n30",
+    "symbol": "芙",
+    "pinyin": "fú",
+    "meaning": "lotus"
+  },
+  {
+    "id": "mldvgpgc025i8sad1",
+    "symbol": "符",
+    "pinyin": "fú",
+    "meaning": "talisman; symbol; to accord with"
+  },
+  {
+    "id": "mldvgpgca7fbik4ru",
+    "symbol": "芜",
+    "pinyin": "wú",
+    "meaning": "weeds; overgrown"
+  },
+  {
+    "id": "mldvi2y9kuk38b8iv",
+    "symbol": "卓越",
+    "pinyin": "zhuó yuè",
+    "meaning": "outstanding; excellent"
+  },
+  {
+    "id": "mldvi2y9dvo4sfyjt",
+    "symbol": "茁",
+    "pinyin": "zhuó",
+    "meaning": "to grow luxuriantly; vigorous"
+  },
+  {
+    "id": "mldvixl9iin354862",
+    "symbol": "盲",
+    "pinyin": "máng",
+    "meaning": "blind"
+  },
+  {
+    "id": "mldvj7irxs6t5w7fo",
+    "symbol": "粳",
+    "pinyin": "jīng",
+    "meaning": "non-glutinous rice"
+  },
+  {
+    "id": "mldvj7irsdxekjl1q",
+    "symbol": "弶",
+    "pinyin": "jiàng",
+    "meaning": "a type of net"
+  },
+  {
+    "id": "mldvjdnkjq09mhfoa",
+    "symbol": "茎",
+    "pinyin": "jīng",
+    "meaning": "stem; stalk"
+  },
+  {
+    "id": "mldvjiwhuuzmv7crz",
+    "symbol": "巟",
+    "pinyin": "chuāng",
+    "meaning": "dense grass (archaic)"
+  },
+  {
+    "id": "mldvjuqzwy32hghih",
+    "symbol": "讲",
+    "pinyin": "jiǎng",
+    "meaning": "to speak, to explain, to discuss"
+  },
+  {
+    "id": "mldvjuqzbl31uv6hl",
+    "symbol": "酱",
+    "pinyin": "jiàng",
+    "meaning": "sauce, paste"
+  },
+  {
+    "id": "mldvk0mqxf0h1o5r6",
+    "symbol": "枷",
+    "pinyin": "jiā",
+    "meaning": "yoke; fetters"
+  },
+  {
+    "id": "mldvk0mqg2rujmzka",
+    "symbol": "岬",
+    "pinyin": "jiǎ",
+    "meaning": "cape; promontory"
+  },
+  {
+    "id": "mldvkcou7xtgakv1u",
+    "symbol": "荄",
+    "pinyin": "gāi",
+    "meaning": "grass roots; to cover"
+  },
+  {
+    "id": "mldvkcouc1ux79e9r",
+    "symbol": "荗",
+    "pinyin": "mào",
+    "meaning": "luxuriant; abundant"
+  },
+  {
+    "id": "mldvkl1ifatb6fk5y",
+    "symbol": "该",
+    "pinyin": "gāi",
+    "meaning": "this; that; the; should; ought to"
+  },
+  {
+    "id": "mldvkl1ioxies830u",
+    "symbol": "豈",
+    "pinyin": "qǐ",
+    "meaning": "how could... (interrogative particle)"
+  },
+  {
+    "id": "mldvnxeutw8g935i6",
+    "symbol": "瞧",
+    "pinyin": "qiáo",
+    "meaning": "to look, to see"
+  },
+  {
+    "id": "mldvo27cpdplh38i4",
+    "symbol": "茂",
+    "pinyin": "mào",
+    "meaning": "luxuriant; abundant; flourishing"
+  },
+  {
+    "id": "mldvo27c72211cm82",
+    "symbol": "贸",
+    "pinyin": "mào",
+    "meaning": "trade; commerce"
+  },
+  {
+    "id": "mldvpg76tf7wd7q1x",
+    "symbol": "惛",
+    "pinyin": "hūn",
+    "meaning": "muddled; confused"
+  },
+  {
+    "id": "mldvplrv2r2cek2ff",
+    "symbol": "馄",
+    "pinyin": "hún",
+    "meaning": "in 'húntun' (wonton)"
+  },
+  {
+    "id": "mldvpx4k1prvl4evi",
+    "symbol": "伋",
+    "pinyin": "jí",
+    "meaning": "a name"
+  },
+  {
+    "id": "mldvqa0soqoo7jbs3",
+    "symbol": "蜓",
+    "pinyin": "tíng",
+    "meaning": "dragonfly"
+  },
+  {
+    "id": "mldvqxbb1o4socdmx",
+    "symbol": "骤",
+    "pinyin": "zhòu",
+    "meaning": "sudden, rapid"
+  },
+  {
+    "id": "mldvrapaytnj7z1lp",
+    "symbol": "匤",
+    "pinyin": "kuāng",
+    "meaning": "variant of 匡 (kuāng) - to assist, to correct"
+  },
+  {
+    "id": "mldvrgt1xa0s1eoar",
+    "symbol": "萱",
+    "pinyin": "xuān",
+    "meaning": "daylily; forget-me-not"
+  },
+  {
+    "id": "mldvrmyvdv1tdbj0z",
+    "symbol": "粪",
+    "pinyin": "fèn",
+    "meaning": "dung, manure"
+  },
+  {
+    "id": "mldvrw4jptk9lzudc",
+    "symbol": "辜",
+    "pinyin": "gū",
+    "meaning": "guilt, wrong"
+  },
+  {
+    "id": "mldvsdvlutinjvoz9",
+    "symbol": "裾",
+    "pinyin": "jū",
+    "meaning": "hem of a garment; trousers"
   }
 ]
