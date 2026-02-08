@@ -87978,5 +87978,1021 @@
       "講"
     ],
     "edited": true
+  },
+  {
+    "id": "mld8wgerjhgrj9w4d",
+    "index": 3099,
+    "symbol": "繩",
+    "isRadical": false,
+    "pinyin": "shéng",
+    "meaning": "rope",
+    "radical": "糸 (mì) - silk, thread",
+    "category": "noun",
+    "strokeCount": 13,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '繩' depicts silk threads twisted together to form a rope. Imagine a silkworm spinning its thread to make a strong rope.",
+    "created": "2026-02-08T04:30:50.643Z",
+    "tones": [
+      "省",
+      "勝",
+      "盛"
+    ],
+    "examples": [],
+    "similars": [
+      "綉",
+      "紅"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mld8wraxezfhte3cn",
+    "index": 3099,
+    "symbol": "勝",
+    "isRadical": false,
+    "pinyin": "shèng",
+    "meaning": "victory, triumph, to defeat",
+    "radical": "力 (lì) - strength, power",
+    "category": "verb",
+    "strokeCount": 12,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts a person (匕) holding a weapon (刀) over a vanquished enemy (another person), signifying victory through strength and combat.",
+    "created": "2026-02-08T04:31:04.761Z",
+    "tones": [
+      "圣",
+      "盛",
+      "剩"
+    ],
+    "examples": [],
+    "similars": [
+      "劝"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mld8x0f5b0ok984lq",
+    "index": 3100,
+    "symbol": "綉",
+    "isRadical": false,
+    "pinyin": "xiù",
+    "meaning": "to embroider",
+    "radical": "糸 (mì) - silk thread",
+    "category": "verb",
+    "strokeCount": 11,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts silk threads being used to create patterns, representing embroidery.",
+    "created": "2026-02-08T04:31:16.577Z",
+    "tones": [
+      "绣",
+      "袖",
+      "秀"
+    ],
+    "examples": [],
+    "similars": [
+      "绣"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mld8x70x4zv4k597p",
+    "index": 3100,
+    "symbol": "缴",
+    "isRadical": false,
+    "pinyin": "jiǎo",
+    "meaning": "to pay (taxes, fees); to hand over; to turn in; to confiscate; classifier for birds",
+    "radical": "系 (xì) - thread, string, connect",
+    "category": "verb",
+    "strokeCount": 11,
+    "isSimplified": true,
+    "traditionalForm": "繳",
+    "notes": "The character '缴' is composed of the radical '系' (thread) on the left and '交' (to intersect, to exchange) on the right. Imagine threads being handed over or exchanged, representing the act of paying or turning something in.",
+    "created": "2026-02-08T04:31:25.137Z",
+    "tones": [
+      "交",
+      "叫",
+      "饺"
+    ],
+    "examples": [],
+    "similars": [
+      "交"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mld8xdqitj1afykcz",
+    "index": 3101,
+    "symbol": "缸",
+    "isRadical": false,
+    "pinyin": "gāng",
+    "meaning": "pot, jar, vat, tank",
+    "radical": "石 (shí) - stone, rock",
+    "category": "noun",
+    "strokeCount": 12,
+    "isSimplified": true,
+    "traditionalForm": "缸",
+    "notes": "The character '缸' is composed of the 'stone' radical (石) and the phonetic component '工' (gōng). Imagine a stone pot or vat.",
+    "created": "2026-02-08T04:31:33.834Z",
+    "tones": [
+      "岗",
+      "刚",
+      "钢"
+    ],
+    "examples": [],
+    "similars": [
+      "工"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mld8xjpv9pxr8jiel",
+    "index": 3101,
+    "symbol": "缺",
+    "isRadical": false,
+    "pinyin": "quē",
+    "meaning": "lack, shortage, absence, defect",
+    "radical": "阝 (mound, hill)",
+    "category": "verb, noun",
+    "strokeCount": 11,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts a gap or opening in a wall (the 'mound' radical), signifying something missing or incomplete.",
+    "created": "2026-02-08T04:31:41.587Z",
+    "tones": [
+      "缺",
+      "雀",
+      "却"
+    ],
+    "examples": [],
+    "similars": [
+      "陷"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mld8xqg9h6hrd9lzb",
+    "index": 3102,
+    "symbol": "罐",
+    "isRadical": false,
+    "pinyin": "guàn",
+    "meaning": "jar, pot, can",
+    "radical": "石 (shí) - stone, rock",
+    "category": "noun",
+    "strokeCount": 23,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character combines 'stone' (石) and 'tool' (罐, phonetic component). Imagine a stone pot or jar.",
+    "created": "2026-02-08T04:31:50.313Z",
+    "tones": [
+      "冠",
+      "贯",
+      "惯"
+    ],
+    "examples": [],
+    "similars": [
+      "罐"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mld8xwcypywbeg11r",
+    "index": 3102,
+    "symbol": "罔",
+    "isRadical": false,
+    "pinyin": "wǎng",
+    "meaning": "net; to catch; to obtain; not",
+    "radical": "网 (wǎng) - net",
+    "category": "verb",
+    "strokeCount": 6,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '罔' depicts a net. It's often used in classical Chinese to mean 'not' or 'without', and also relates to nets for catching things.",
+    "created": "2026-02-08T04:31:57.970Z",
+    "tones": [
+      "网",
+      "往",
+      "忘"
+    ],
+    "examples": [],
+    "similars": [
+      "网"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mld8y268w82oezmqm",
+    "index": 3103,
+    "symbol": "罚",
+    "isRadical": false,
+    "pinyin": "fá",
+    "meaning": "punishment, penalty, to punish",
+    "radical": "口 (mouth)",
+    "category": "verb, noun",
+    "strokeCount": 5,
+    "isSimplified": true,
+    "traditionalForm": "罰",
+    "notes": "The character depicts a mouth (口) issuing a decree or judgment, signifying punishment or a penalty.",
+    "created": "2026-02-08T04:32:05.504Z",
+    "tones": [
+      "发",
+      "法",
+      "乏"
+    ],
+    "examples": [],
+    "similars": [
+      "网"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mld8y7zgiawv2y2l7",
+    "index": 3103,
+    "symbol": "罢",
+    "isRadical": false,
+    "pinyin": "bà",
+    "meaning": "to cease, to stop, to end, to dismiss, to remove",
+    "radical": "网 (wǎng) - net",
+    "category": "verb",
+    "strokeCount": 10,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts a net (网) over a person (representing 'stop' or 'cease'). Think of a net stopping something in its tracks.",
+    "created": "2026-02-08T04:32:13.036Z",
+    "tones": [
+      "八",
+      "爸",
+      "吧"
+    ],
+    "examples": [],
+    "similars": [
+      "具"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mld8ykjnt485zj3lu",
+    "index": 3104,
+    "symbol": "罩",
+    "isRadical": false,
+    "pinyin": "zhào",
+    "meaning": "to cover; to shield; cover; shade; hood; net",
+    "radical": "巾 (jīn) - towel, cloth",
+    "category": "verb, noun",
+    "strokeCount": 13,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '罩' visually resembles a net or cover being placed over something. Think of a protective net covering food from insects.",
+    "created": "2026-02-08T04:32:29.315Z",
+    "tones": [
+      "照",
+      "兆",
+      "肇"
+    ],
+    "examples": [],
+    "similars": [
+      "幂"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mld8yu1k3v9fdjl9m",
+    "index": 3104,
+    "symbol": "幂",
+    "isRadical": false,
+    "pinyin": "mì",
+    "meaning": "power; great; large; exponent",
+    "radical": "巾 (jīn) - Turban, cloth",
+    "category": "noun",
+    "strokeCount": 11,
+    "isSimplified": true,
+    "traditionalForm": "冪",
+    "notes": "The character '幂' is often used in mathematics to denote powers (e.g., x²). The '巾' radical suggests a connection to covering or wrapping, which can be loosely associated with the idea of 'encompassing' or 'power'.",
+    "created": "2026-02-08T04:32:41.624Z",
+    "tones": [
+      "蜜",
+      "谧",
+      "imit"
+    ],
+    "examples": [],
+    "similars": [
+      "席"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mld8z0a1di3pnfre8",
+    "index": 3105,
+    "symbol": "罪",
+    "isRadical": false,
+    "pinyin": "zuì",
+    "meaning": "crime, guilt, sin, fault",
+    "radical": "网 (wǎng) - net, web",
+    "category": "noun",
+    "strokeCount": 12,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts a person (非) trapped within a net (网), symbolizing being caught or ensnared, leading to guilt or crime.",
+    "created": "2026-02-08T04:32:49.705Z",
+    "tones": [
+      "最",
+      "醉"
+    ],
+    "examples": [],
+    "similars": [
+      "非"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mld8z6aqi7llxpj2r",
+    "index": 3105,
+    "symbol": "署",
+    "isRadical": false,
+    "pinyin": "shǔ",
+    "meaning": "office; to sign; to authorize; bureau",
+    "radical": "罒 (net)",
+    "category": "noun, verb",
+    "strokeCount": 13,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts a net (罒) over a mouth (口), suggesting a place where official documents are kept or signed, hence 'office' or 'to sign'.",
+    "created": "2026-02-08T04:32:57.506Z",
+    "tones": [
+      "数",
+      "恕",
+      "暑",
+      "属"
+    ],
+    "examples": [],
+    "similars": [
+      "署"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mld8zdx5yxgmaq4qj",
+    "index": 3106,
+    "symbol": "罵",
+    "isRadical": false,
+    "pinyin": "mà",
+    "meaning": "to scold, to curse, to abuse",
+    "radical": "口 (mouth)",
+    "category": "verb",
+    "strokeCount": 11,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character combines 'mouth' (口) with 'horse' (馬), suggesting speaking harshly or loudly like a horse neighing.",
+    "created": "2026-02-08T04:33:07.385Z",
+    "tones": [
+      "馬",
+      "嗎"
+    ],
+    "examples": [],
+    "similars": [
+      "馬"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mld8zm0ivxu2v31zn",
+    "index": 3106,
+    "symbol": "羁",
+    "isRadical": false,
+    "pinyin": "jī",
+    "meaning": "to restrain, to tie up, to hold back",
+    "radical": "革 (gé) - leather, skin, to reform",
+    "category": "verb",
+    "strokeCount": 14,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts a horse (馬) being tied with reins (糸) to a leather strap (革), symbolizing restraint or being held back.",
+    "created": "2026-02-08T04:33:17.875Z",
+    "tones": [
+      "鸡",
+      "机",
+      "基",
+      "积",
+      "饥"
+    ],
+    "examples": [],
+    "similars": [
+      "繁",
+      "叠"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mld8zx8pseydjxjj4",
+    "index": 3107,
+    "symbol": "押",
+    "isRadical": false,
+    "pinyin": "yā",
+    "meaning": "to press, to push down, to escort, to guard, to pawn",
+    "radical": "手 (shǒu) - hand",
+    "category": "verb",
+    "strokeCount": 10,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '押' depicts a hand (手) pressing down on something, symbolizing the action of pressing or pushing. It's often used in contexts of control or security.",
+    "created": "2026-02-08T04:33:32.425Z",
+    "tones": [
+      "呀",
+      "鸦",
+      "压"
+    ],
+    "examples": [],
+    "similars": [
+      "印",
+      "却"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mld92cfmcseyarl5f",
+    "index": 3107,
+    "symbol": "羅",
+    "isRadical": false,
+    "pinyin": "luó",
+    "meaning": "net; to catch; to collect",
+    "radical": "糸 (mì - silk)",
+    "category": "noun, verb",
+    "strokeCount": 19,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts a net, with the silk radical (糸) emphasizing its woven nature. Think of a silken net used for catching.",
+    "created": "2026-02-08T04:35:25.426Z",
+    "tones": [
+      "萝",
+      "逻",
+      "螺"
+    ],
+    "examples": [],
+    "similars": [
+      "罷",
+      "罪"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mld92l8hd79mzp9yz",
+    "index": 3108,
+    "symbol": "羔",
+    "isRadical": false,
+    "pinyin": "gāo",
+    "meaning": "lamb",
+    "radical": "羊 (yáng) - sheep",
+    "category": "noun",
+    "strokeCount": 11,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character looks like a sheep with a crown on its head, representing a young or noble sheep (lamb).",
+    "created": "2026-02-08T04:35:36.833Z",
+    "tones": [
+      "高",
+      "膏",
+      "搞"
+    ],
+    "examples": [],
+    "similars": [
+      "祥"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mld92rvnr0ufbg3ey",
+    "index": 3108,
+    "symbol": "羞",
+    "isRadical": false,
+    "pinyin": "xiū",
+    "meaning": "shame, to be ashamed",
+    "radical": "羊 (yáng) - sheep",
+    "category": "verb/noun",
+    "strokeCount": 11,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character combines 'sheep' (羊) and 'self' (自). Imagine a sheep feeling embarrassed or shy, perhaps because it did something wrong. This can help remember the meaning of shame or being ashamed.",
+    "created": "2026-02-08T04:35:45.443Z",
+    "tones": [
+      "休",
+      "修",
+      "嗅"
+    ],
+    "examples": [],
+    "similars": [
+      "美",
+      "翔"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mld92xhqhpk7iq4z3",
+    "index": 3109,
+    "symbol": "群",
+    "isRadical": false,
+    "pinyin": "qún",
+    "meaning": "group, crowd, flock, herd",
+    "radical": "羊 (yáng) - sheep",
+    "category": "noun",
+    "strokeCount": 13,
+    "isSimplified": true,
+    "traditionalForm": "羣",
+    "notes": "The character '群' combines '羊' (sheep) with '君' (gentleman, ruler). Imagine a gentleman leading a flock of sheep, forming a group.",
+    "created": "2026-02-08T04:35:52.718Z",
+    "tones": [
+      "群",
+      "君",
+      "均",
+      "军"
+    ],
+    "examples": [],
+    "similars": [
+      "君"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mld93rknoux6z8zbv",
+    "index": 3109,
+    "symbol": "羧",
+    "isRadical": false,
+    "pinyin": "suō",
+    "meaning": "carboxyl",
+    "radical": "鱼 (yú) - fish",
+    "category": "noun",
+    "strokeCount": 11,
+    "isSimplified": true,
+    "traditionalForm": "羧",
+    "notes": "The character '羧' is composed of the radical '鱼' (fish) and the phonetic component '索' (suǒ). It's primarily used in scientific contexts, specifically in chemistry for the carboxyl group. The 'fish' radical might seem unrelated, but historically, some characters with this radical were associated with aquatic life or things found near water, and its inclusion here is more for phonetic or historical reasons within character composition rather than a direct semantic link to 'fish' in its modern chemical meaning.",
+    "created": "2026-02-08T04:36:31.703Z",
+    "tones": [
+      "嗦",
+      "蓑",
+      "蓑衣"
+    ],
+    "examples": [],
+    "similars": [
+      "索"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mld93z3zsutkim0tb",
+    "index": 3110,
+    "symbol": "羨",
+    "isRadical": false,
+    "pinyin": "xiàn",
+    "meaning": "to envy; to admire",
+    "radical": "羴 (shān) - flock of sheep",
+    "category": "verb",
+    "strokeCount": 11,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '羨' depicts a flock of sheep (羴) being surrounded by people (人), suggesting a desire or longing for something abundant or desirable, hence 'to envy'.",
+    "created": "2026-02-08T04:36:41.471Z",
+    "tones": [
+      "線",
+      "現",
+      "陷",
+      "憲"
+    ],
+    "examples": [],
+    "similars": [
+      "膳"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mld953fgoqtjn7do8",
+    "index": 3110,
+    "symbol": "羹",
+    "isRadical": false,
+    "pinyin": "gēng",
+    "meaning": "soup, broth",
+    "radical": "羊 (yáng) - sheep, ram",
+    "category": "noun",
+    "strokeCount": 13,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts a pot (represented by the top part) with meat (羊) inside, cooking into a soup.",
+    "created": "2026-02-08T04:37:33.724Z",
+    "tones": [
+      "耕",
+      "埂",
+      "赓"
+    ],
+    "examples": [],
+    "similars": [
+      "美"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mld95cb3zq18ovfby",
+    "index": 3111,
+    "symbol": "翁",
+    "isRadical": false,
+    "pinyin": "wēng",
+    "meaning": "old man; elder; grandfather",
+    "radical": "羽 (yǔ) - feather",
+    "category": "noun",
+    "strokeCount": 10,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts an old man with a long beard (the strokes on the right). The 'feather' radical might hint at lightness or perhaps a connection to ancient times.",
+    "created": "2026-02-08T04:37:45.231Z",
+    "tones": [
+      "嗡",
+      "蓊"
+    ],
+    "examples": [],
+    "similars": [
+      "公",
+      "羽"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mld95hqgb8016x0mi",
+    "index": 3111,
+    "symbol": "嗡",
+    "isRadical": false,
+    "pinyin": "wēng",
+    "meaning": "buzzing sound; hum",
+    "radical": "虫 (chóng) - insect",
+    "category": "onomatopoeia",
+    "strokeCount": 14,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character visually represents an insect (虫) making a buzzing sound. Imagine a bee buzzing around a flower.",
+    "created": "2026-02-08T04:37:52.264Z",
+    "tones": [
+      "翁",
+      "嗡"
+    ],
+    "examples": [],
+    "similars": [
+      "嗡"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mld95o39us1aqgky1",
+    "index": 3112,
+    "symbol": "翘",
+    "isRadical": false,
+    "pinyin": "qiào",
+    "meaning": "to turn up; to bend up; to curl up; to arch; to be cocky; to be arrogant",
+    "radical": "羽 (yǔ) - feather",
+    "category": "verb",
+    "strokeCount": 14,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts a feather (羽) with a curved top, suggesting something bent or turned up. Think of a feather curling upwards.",
+    "created": "2026-02-08T04:38:00.501Z",
+    "tones": [
+      "翘",
+      "悄",
+      "敲",
+      "桥",
+      "乔"
+    ],
+    "examples": [],
+    "similars": [
+      "羽"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mld95u4mh1ckg3zea",
+    "index": 3112,
+    "symbol": "習",
+    "isRadical": false,
+    "pinyin": "xí",
+    "meaning": "to practice, to study, custom, habit",
+    "radical": "羽 (yǔ) - feather",
+    "category": "verb, noun",
+    "strokeCount": 10,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts a bird (羽) practicing flying, symbolizing learning and habit formation. Think of a bird repeatedly flapping its wings to learn to fly.",
+    "created": "2026-02-08T04:38:08.326Z",
+    "tones": [
+      "席",
+      "媳",
+      "袭"
+    ],
+    "examples": [],
+    "similars": [
+      "葰"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mld962j0xunkp4fb4",
+    "index": 3113,
+    "symbol": "翠",
+    "isRadical": false,
+    "pinyin": "cuì",
+    "meaning": "emerald; jade green; kingfisher",
+    "radical": "羽 (yǔ) - feather",
+    "category": "noun",
+    "strokeCount": 14,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '翠' depicts feathers, often associated with the vibrant green color of a kingfisher's plumage. Think of 'emerald' feathers.",
+    "created": "2026-02-08T04:38:19.212Z",
+    "tones": [
+      "璀",
+      "璀璨"
+    ],
+    "examples": [],
+    "similars": [
+      "羽"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mld968cmo2m4tsf5k",
+    "index": 3113,
+    "symbol": "翩",
+    "isRadical": false,
+    "pinyin": "piān",
+    "meaning": "flutter; elegant; graceful",
+    "radical": "羽 (yǔ) - feather",
+    "category": "adjective",
+    "strokeCount": 10,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '翩' depicts feathers (羽) fluttering, suggesting elegance and grace. Imagine feathers gently drifting in the wind.",
+    "created": "2026-02-08T04:38:26.758Z",
+    "tones": [
+      "篇",
+      "偏",
+      "胼"
+    ],
+    "examples": [],
+    "similars": [
+      "篇",
+      "偏"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mld96erqy8pg528ns",
+    "index": 3114,
+    "symbol": "翱",
+    "isRadical": false,
+    "pinyin": "áo",
+    "meaning": "to soar; to fly",
+    "radical": "羽 (yǔ) - feather",
+    "category": "verb",
+    "strokeCount": 15,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts a bird with spread wings, suggesting flight and soaring. The '羽' radical emphasizes the connection to birds and feathers.",
+    "created": "2026-02-08T04:38:35.078Z",
+    "tones": [
+      "袄",
+      "拗",
+      "奥",
+      "澳"
+    ],
+    "examples": [],
+    "similars": [
+      "翱"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mld96laaqjcz0ub9l",
+    "index": 3114,
+    "symbol": "拗",
+    "isRadical": false,
+    "pinyin": "niù",
+    "meaning": "to bend; to break; to refuse; stubborn",
+    "radical": "弓 (gōng) - bow",
+    "category": "verb",
+    "strokeCount": 8,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '拗' depicts a bow (弓) being bent or twisted, suggesting the concepts of bending, breaking, or resisting. It's often associated with stubbornness or inflexibility.",
+    "created": "2026-02-08T04:38:43.522Z",
+    "tones": [
+      "拗",
+      "拗"
+    ],
+    "examples": [],
+    "similars": [
+      "约",
+      "劝"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mld96s4kr9csj0rhl",
+    "index": 3115,
+    "symbol": "者",
+    "isRadical": false,
+    "pinyin": "zhě",
+    "meaning": "person; one who...; -er (suffix)",
+    "radical": "耂 (lǎo) - old person",
+    "category": "noun, suffix",
+    "strokeCount": 10,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts an old person with a staff, symbolizing age and wisdom. It's often used as a suffix to denote a person who performs an action or belongs to a certain group.",
+    "created": "2026-02-08T04:38:52.388Z",
+    "tones": [
+      "者",
+      "蔗"
+    ],
+    "examples": [],
+    "similars": [
+      "老"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mld9701586ffiku7b",
+    "index": 3115,
+    "symbol": "耍",
+    "isRadical": false,
+    "pinyin": "shuǎ",
+    "meaning": "to play; to amuse oneself; to pretend",
+    "radical": "⺮ (bamboo), meaning 'bamboo' or 'to write'",
+    "category": "verb",
+    "strokeCount": 10,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts a performer juggling or playing with bamboo sticks, hence the meaning of 'to play'.",
+    "created": "2026-02-08T04:39:02.633Z",
+    "tones": [
+      "耍",
+      "摔"
+    ],
+    "examples": [],
+    "similars": [
+      "界",
+      "奠"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mld977lbum4m9pej8",
+    "index": 3116,
+    "symbol": "耑",
+    "isRadical": false,
+    "pinyin": "zhuān",
+    "meaning": "beginning, origin, to lead",
+    "radical": "山 (shān) - mountain",
+    "category": "verb",
+    "strokeCount": 12,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character 耑 visually combines 'mountain' (山) and 'ear' (耳), suggesting the idea of a prominent beginning or origin, like the peak of a mountain from which things emerge.",
+    "created": "2026-02-08T04:39:12.431Z",
+    "tones": [
+      "专",
+      "砖",
+      "传",
+      "传"
+    ],
+    "examples": [],
+    "similars": [
+      "端"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mld97e8z232mzhf3u",
+    "index": 3116,
+    "symbol": "耕",
+    "isRadical": false,
+    "pinyin": "gēng",
+    "meaning": "to plow, to till, to cultivate",
+    "radical": "耒 (lěi) - plow",
+    "category": "verb",
+    "strokeCount": 10,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts a plow, representing the act of tilling the soil to prepare for planting.",
+    "created": "2026-02-08T04:39:21.059Z",
+    "tones": [
+      "耕",
+      "庚",
+      "羹",
+      "埂",
+      "更"
+    ],
+    "examples": [],
+    "similars": [
+      "耒"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mld97jvoyy90g7sna",
+    "index": 3117,
+    "symbol": "耘",
+    "isRadical": false,
+    "pinyin": "yún",
+    "meaning": "to plow; to cultivate; to harrow",
+    "radical": "臣 (chén) - minister; official",
+    "category": "verb",
+    "strokeCount": 10,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts a person (the top part resembles a person kneeling) working in the field (the bottom part). It signifies the act of cultivating land.",
+    "created": "2026-02-08T04:39:28.356Z",
+    "tones": [
+      "云",
+      "匀",
+      "韵"
+    ],
+    "examples": [],
+    "similars": [
+      "臣"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mld97qi0ufojxudlx",
+    "index": 3117,
+    "symbol": "耸",
+    "isRadical": false,
+    "pinyin": "sǒng",
+    "meaning": "to erect; to raise; to聳; to startle; to alarm",
+    "radical": "U+5E73 (平) - level; flat",
+    "category": "verb",
+    "strokeCount": 6,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '耸' is composed of '耳' (ear) on top and '工' (work) on the bottom. Imagine ears perking up ('erect') when something startling happens, like hearing news of 'work' (工).",
+    "created": "2026-02-08T04:39:36.936Z",
+    "tones": [
+      "送",
+      "讼",
+      "诵"
+    ],
+    "examples": [],
+    "similars": [
+      "耳",
+      "工"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mld97xi43gd1wauev",
+    "index": 3118,
+    "symbol": "耻",
+    "isRadical": false,
+    "pinyin": "chǐ",
+    "meaning": "shame, disgrace, humiliation",
+    "radical": "耳 (ěr) - ear",
+    "category": "noun",
+    "strokeCount": 10,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '耻' combines '耳' (ear) and '止' (stop). Imagine someone covering their ears to stop hearing something shameful, or an ear being stopped up with shame.",
+    "created": "2026-02-08T04:39:46.012Z",
+    "tones": [
+      "齿",
+      "赤",
+      "翅",
+      "弛"
+    ],
+    "examples": [],
+    "similars": [
+      "耳",
+      "止"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mld9837xur9kr2a4z",
+    "index": 3118,
+    "symbol": "弛",
+    "isRadical": false,
+    "pinyin": "chí",
+    "meaning": "relax, loosen, ease",
+    "radical": "弓 (gōng) - bow: Represents a bow, often associated with tension, release, or drawing.",
+    "category": "verb",
+    "strokeCount": 6,
+    "isSimplified": true,
+    "traditionalForm": "弛",
+    "notes": "The character '弛' visually combines '弓' (bow) and '也' (also, but here it's a phonetic component). Imagine loosening the string of a bow to relax.",
+    "created": "2026-02-08T04:39:53.421Z",
+    "tones": [
+      "池",
+      "持",
+      "迟"
+    ],
+    "examples": [],
+    "similars": [
+      "张",
+      "弓"
+    ],
+    "edited": true
   }
 ]
