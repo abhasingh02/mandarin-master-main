@@ -93095,5 +93095,208 @@
       "艸"
     ],
     "edited": true
+  },
+  {
+    "id": "mlem847yj4d8by704",
+    "index": 3198,
+    "symbol": "伋",
+    "isRadical": false,
+    "pinyin": "jí",
+    "meaning": "to follow closely; to catch up",
+    "radical": "人 (rén) - person",
+    "category": "verb",
+    "strokeCount": 6,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '伋' depicts a person (人) with a curved back, suggesting the idea of following closely or catching up. Think of someone hunched over, trying to keep pace.",
+    "created": "2026-02-09T03:31:35.902Z",
+    "tones": [
+      "集",
+      "极",
+      "急",
+      "级",
+      "籍"
+    ],
+    "examples": [],
+    "similars": [
+      "及",
+      "汲"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlem8lbzdjnx8uz4t",
+    "index": 3198,
+    "symbol": "萄",
+    "isRadical": false,
+    "pinyin": "táo",
+    "meaning": "grape",
+    "radical": "艹 (grass radical) - signifies plants or vegetation",
+    "category": "noun",
+    "strokeCount": 11,
+    "isSimplified": true,
+    "traditionalForm": "葡",
+    "notes": "The grass radical (艹) on top hints at its plant nature. The 'táo' sound is often associated with the sweet taste of grapes.",
+    "created": "2026-02-09T03:31:58.079Z",
+    "tones": [
+      "桃",
+      "逃",
+      "淘"
+    ],
+    "examples": [],
+    "similars": [
+      "葡"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlem8y2u18ioe6loo",
+    "index": 3199,
+    "symbol": "萎",
+    "isRadical": false,
+    "pinyin": "wēi",
+    "meaning": "wither, wilt, droop",
+    "radical": "艹 (grass radical) - signifies plants or vegetation.",
+    "category": "verb",
+    "strokeCount": 11,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The grass radical (艹) on top suggests something related to plants. The '委' part hints at something being bent or entrusted, leading to the meaning of wilting or drooping.",
+    "created": "2026-02-09T03:32:14.598Z",
+    "tones": [
+      "危",
+      "微",
+      "威"
+    ],
+    "examples": [],
+    "similars": [
+      "委"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlem96fd4v1o1e2yp",
+    "index": 3199,
+    "symbol": "萌",
+    "isRadical": false,
+    "pinyin": "méng",
+    "meaning": "budding, sprouting, cute",
+    "radical": "艸 (grass)",
+    "category": "adjective",
+    "strokeCount": 11,
+    "isSimplified": true,
+    "traditionalForm": "萌",
+    "notes": "The character '萌' depicts grass sprouting, symbolizing new beginnings and growth. It has evolved to also mean 'cute' in modern internet slang.",
+    "created": "2026-02-09T03:32:25.417Z",
+    "tones": [
+      "蒙",
+      "氓",
+      "盟"
+    ],
+    "examples": [],
+    "similars": [
+      "冒"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlem9futiduawhgyy",
+    "index": 3200,
+    "symbol": "萝",
+    "isRadical": false,
+    "pinyin": "luó",
+    "meaning": "turnip; radish; cabbage",
+    "radical": "艹 (grass radical)",
+    "category": "noun",
+    "strokeCount": 7,
+    "isSimplified": true,
+    "traditionalForm": "蘿",
+    "notes": "The grass radical (艹) suggests a plant. Think of a radish (萝) growing from the ground.",
+    "created": "2026-02-09T03:32:37.637Z",
+    "tones": [
+      "罗",
+      "逻",
+      "螺"
+    ],
+    "examples": [],
+    "similars": [
+      "罗"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlem9nc5qqih2940b",
+    "index": 3200,
+    "symbol": "菠",
+    "isRadical": false,
+    "pinyin": "bō",
+    "meaning": "spinach",
+    "radical": "艹 (grass radical)",
+    "category": "noun",
+    "strokeCount": 12,
+    "isSimplified": true,
+    "traditionalForm": "萡",
+    "notes": "The grass radical (艹) on top suggests it's a plant. The 'bo' sound is unique and doesn't have a strong mnemonic connection, so focus on remembering it's the word for spinach.",
+    "created": "2026-02-09T03:32:47.333Z",
+    "tones": [
+      "播",
+      "啵"
+    ],
+    "examples": [],
+    "similars": [
+      "菔"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlem9x9dy5pwak7ky",
+    "index": 3201,
+    "symbol": "菔",
+    "isRadical": false,
+    "pinyin": "fú",
+    "meaning": "radish",
+    "radical": "艸 (grass)",
+    "category": "noun",
+    "strokeCount": 10,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The grass radical (艸) suggests a plant. The phonetic component (畐) sounds like 'full', perhaps hinting at a full-bodied radish.",
+    "created": "2026-02-09T03:33:00.193Z",
+    "tones": [
+      "福",
+      "服",
+      "幅",
+      "负"
+    ],
+    "examples": [],
+    "similars": [
+      "富",
+      "福"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlema6dwojr1jq2qv",
+    "index": 3201,
+    "symbol": "萨",
+    "isRadical": false,
+    "pinyin": "sà",
+    "meaning": "Sā (a transliteration for Sanskrit)",
+    "radical": "艸 (grass radical)",
+    "category": "noun",
+    "strokeCount": 12,
+    "isSimplified": true,
+    "traditionalForm": "",
+    "notes": "The grass radical (艸) at the top suggests a connection to plants or nature, but in this case, it's part of a phonetic component. '萨' is primarily used for transliterating foreign sounds, especially from Sanskrit.",
+    "created": "2026-02-09T03:33:12.020Z",
+    "tones": [
+      "撒",
+      "萨"
+    ],
+    "examples": [],
+    "similars": [
+      "蕻"
+    ],
+    "edited": true
   }
 ]

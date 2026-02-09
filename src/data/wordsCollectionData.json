@@ -196767,5 +196767,305 @@
         "clickable": true
       }
     ]
+  },
+  {
+    "id": "wc1770607898432_0",
+    "word": "追伋",
+    "pinyin": "zhuī jí",
+    "meaning": "to pursue and catch up",
+    "category": "verb",
+    "createdDate": "2026-02-09T03:31:38.432Z",
+    "symbols": [
+      {
+        "char": "追",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "伋",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770607922964_1",
+    "word": "葡萄干",
+    "pinyin": "pútao gān",
+    "meaning": "raisin",
+    "category": "noun",
+    "createdDate": "2026-02-09T03:32:02.964Z",
+    "symbols": [
+      {
+        "char": "葡",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "萄",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "干",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770607936959_0",
+    "word": "萎缩",
+    "pinyin": "wēisuō",
+    "meaning": "to wither, to atrophy",
+    "category": "verb",
+    "createdDate": "2026-02-09T03:32:16.959Z",
+    "symbols": [
+      {
+        "char": "萎",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "缩",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770607936960_1",
+    "word": "花儿都萎了",
+    "pinyin": "huār dōu wēi le",
+    "meaning": "The flowers have all wilted.",
+    "category": "verb",
+    "createdDate": "2026-02-09T03:32:16.960Z",
+    "symbols": [
+      {
+        "char": "花",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "儿",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "都",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "萎",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "了",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770607947301_0",
+    "word": "萌芽",
+    "pinyin": "méngyá",
+    "meaning": "bud, sprout; beginning",
+    "category": "adjective",
+    "createdDate": "2026-02-09T03:32:27.301Z",
+    "symbols": [
+      {
+        "char": "萌",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "芽",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770607947302_1",
+    "word": "可爱萌",
+    "pinyin": "kě'ài méng",
+    "meaning": "cute (slang)",
+    "category": "adjective",
+    "createdDate": "2026-02-09T03:32:27.302Z",
+    "symbols": [
+      {
+        "char": "可",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "爱",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "萌",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770607947302_2",
+    "word": "萌宠",
+    "pinyin": "méngchǒng",
+    "meaning": "cute pet (slang)",
+    "category": "adjective",
+    "createdDate": "2026-02-09T03:32:27.302Z",
+    "symbols": [
+      {
+        "char": "萌",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "宠",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770607959081_0",
+    "word": "萝卜",
+    "pinyin": "luóbo",
+    "meaning": "radish",
+    "category": "noun",
+    "createdDate": "2026-02-09T03:32:39.081Z",
+    "symbols": [
+      {
+        "char": "萝",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "卜",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770607959082_1",
+    "word": "菠萝",
+    "pinyin": "bōluó",
+    "meaning": "pineapple",
+    "category": "noun",
+    "createdDate": "2026-02-09T03:32:39.082Z",
+    "symbols": [
+      {
+        "char": "菠",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "萝",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770607969056_1",
+    "word": "菠菜",
+    "pinyin": "bō cài",
+    "meaning": "spinach",
+    "category": "noun",
+    "createdDate": "2026-02-09T03:32:49.056Z",
+    "symbols": [
+      {
+        "char": "菠",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "菜",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770607993412_0",
+    "word": "萨克斯",
+    "pinyin": "sà kè sī",
+    "meaning": "saxophone",
+    "category": "noun",
+    "createdDate": "2026-02-09T03:33:13.412Z",
+    "symbols": [
+      {
+        "char": "萨",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "克",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "斯",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770607993412_1",
+    "word": "萨摩亚",
+    "pinyin": "sà mó yà",
+    "meaning": "Samoa",
+    "category": "noun",
+    "createdDate": "2026-02-09T03:33:13.412Z",
+    "symbols": [
+      {
+        "char": "萨",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "摩",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "亚",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770607993413_2",
+    "word": "萨达姆",
+    "pinyin": "sà dá mǔ",
+    "meaning": "Saddam",
+    "category": "noun",
+    "createdDate": "2026-02-09T03:33:13.413Z",
+    "symbols": [
+      {
+        "char": "萨",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "达",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "姆",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
   }
 ]
