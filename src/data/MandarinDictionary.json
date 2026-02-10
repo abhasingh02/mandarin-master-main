@@ -96964,31 +96964,6 @@
     "edited": true
   },
   {
-    "id": "mlf6878aye09zygg7",
-    "index": 3630,
-    "symbol": "蝉",
-    "isRadical": false,
-    "pinyin": "chán",
-    "meaning": "cicada",
-    "radical": "虫 (chóng) - insect, worm",
-    "category": "noun",
-    "strokeCount": 13,
-    "isSimplified": false,
-    "traditionalForm": "",
-    "notes": "The character visually resembles a cicada with its wings and body. The top part can be seen as wings, and the bottom as the body.",
-    "created": "2026-02-09T12:51:32.122Z",
-    "tones": [
-      "禅",
-      "缠"
-    ],
-    "examples": [],
-    "similars": [
-      "单",
-      "伸"
-    ],
-    "edited": true
-  },
-  {
     "id": "mlf6h5x6u7egab9g9",
     "index": 3285,
     "symbol": "襁",
@@ -97010,6 +96985,334 @@
     "similars": [
       "将",
       "奖"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlfyleck0q79d9wlk",
+    "index": 3286,
+    "symbol": "羟",
+    "isRadical": false,
+    "pinyin": "qiǎng",
+    "meaning": "hydroxyl",
+    "radical": "石 (shí) - stone",
+    "category": "noun",
+    "strokeCount": 10,
+    "isSimplified": true,
+    "traditionalForm": "羥",
+    "notes": "The character '羟' is composed of '石' (stone) and '弓' (bow). While not directly related to the chemical term 'hydroxyl', the '石' radical hints at its use in chemistry, often referring to compounds derived from minerals or inorganic substances. The '弓' part might be a phonetic component or a visual element.",
+    "created": "2026-02-10T02:05:37.124Z",
+    "tones": [
+      "强",
+      "枪",
+      "抢",
+      "羟"
+    ],
+    "examples": [],
+    "similars": [
+      "强",
+      "弓"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlfym4zz6sqam26ue",
+    "index": 3287,
+    "symbol": "衘",
+    "isRadical": false,
+    "pinyin": "tián",
+    "meaning": "to fill; to stuff; to cram",
+    "radical": "衣 (yī) - clothing",
+    "category": "verb",
+    "strokeCount": 12,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts clothing (衣) being filled or stuffed, suggesting the meaning of 'to fill'.",
+    "created": "2026-02-10T02:06:11.663Z",
+    "tones": [
+      "填",
+      "田",
+      "舔"
+    ],
+    "examples": [],
+    "similars": [
+      "填"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlfymgf5hq41t7sxb",
+    "index": 3288,
+    "symbol": "補",
+    "isRadical": false,
+    "pinyin": "bǔ",
+    "meaning": "to mend, to repair, to patch up, to supplement, to make up for",
+    "radical": "衣 (yī) - clothing",
+    "category": "verb",
+    "strokeCount": 12,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts clothing (衣) being mended or supplemented (甫). Think of adding a patch to repair torn clothes.",
+    "created": "2026-02-10T02:06:26.465Z",
+    "tones": [
+      "不",
+      "布",
+      "步",
+      "谱"
+    ],
+    "examples": [],
+    "similars": [
+      "甫"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlfyo25fz0nbmepcz",
+    "index": 3289,
+    "symbol": "弥",
+    "isRadical": false,
+    "pinyin": "mí",
+    "meaning": "full; empty; vast; to fill; to spread",
+    "radical": "弓 (gōng) - bow",
+    "category": "adjective, verb",
+    "strokeCount": 9,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '弥' depicts a bow (弓) with a stroke indicating fullness or extension, suggesting the idea of 'filling' or 'spreading'. It can also imply 'vastness' or 'emptiness' depending on context.",
+    "created": "2026-02-10T02:07:41.283Z",
+    "tones": [
+      "迷",
+      "醾"
+    ],
+    "examples": [],
+    "similars": [
+      "弓"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlfyoce9asfchnh4e",
+    "index": 3290,
+    "symbol": "裤",
+    "isRadical": false,
+    "pinyin": "kù",
+    "meaning": "trousers, pants",
+    "radical": "衤 (yī) - \"clothing\"",
+    "category": "noun",
+    "strokeCount": 11,
+    "isSimplified": true,
+    "traditionalForm": "褲",
+    "notes": "The character '裤' is composed of the 'clothing' radical (衤) on the left and '库' (kù - storehouse, to equip) on the right. The 'storehouse' part hints at storing things, like legs in pants.",
+    "created": "2026-02-10T02:07:54.561Z",
+    "tones": [
+      "库",
+      "酷",
+      "袴"
+    ],
+    "examples": [],
+    "similars": [
+      "裕"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlfyoolofichumar9",
+    "index": 3291,
+    "symbol": "袴",
+    "isRadical": false,
+    "pinyin": "kù",
+    "meaning": "trousers, pants",
+    "radical": "衣 (yī) - clothing",
+    "category": "noun",
+    "strokeCount": 10,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts clothing with legs. Think of 'kù' sounding like 'cool' pants.",
+    "created": "2026-02-10T02:08:10.380Z",
+    "tones": [
+      "裤",
+      "酷"
+    ],
+    "examples": [],
+    "similars": [
+      "裕"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlfyowcg3bjiwxvb5",
+    "index": 3292,
+    "symbol": "裝",
+    "isRadical": false,
+    "pinyin": "zhuāng",
+    "meaning": "to装, to pack, to load, to dress, attire, outfit, to pretend",
+    "radical": "衣 (yī) - clothing",
+    "category": "verb",
+    "strokeCount": 10,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '裝' depicts clothing (衣) being put on or packed. Think of 'dressing up' or 'packing a suitcase' with clothes.",
+    "created": "2026-02-10T02:08:20.416Z",
+    "tones": [
+      "装",
+      "庄",
+      "桩",
+      "装"
+    ],
+    "examples": [],
+    "similars": [
+      "妆"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlfyp7vly3zkjg9z0",
+    "index": 3293,
+    "symbol": "褓",
+    "isRadical": false,
+    "pinyin": "bǎo",
+    "meaning": "swaddling clothes; to protect; to nurse",
+    "radical": "衣 (yī) - clothes",
+    "category": "noun, verb",
+    "strokeCount": 11,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts a baby wrapped in swaddling clothes, emphasizing its meaning of protection and care.",
+    "created": "2026-02-10T02:08:35.361Z",
+    "tones": [
+      "保",
+      "宝",
+      "饱"
+    ],
+    "examples": [],
+    "similars": [
+      "抱"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlfype9ojs72vkfk4",
+    "index": 3294,
+    "symbol": "裾",
+    "isRadical": false,
+    "pinyin": "jū",
+    "meaning": "hem (of a garment); skirt; tail (of a robe)",
+    "radical": "衣 (yī) - clothing",
+    "category": "noun",
+    "strokeCount": 11,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '裾' depicts clothing (衣) with a base (页, which can represent a head or a person). Imagine the hem of a robe extending downwards.",
+    "created": "2026-02-10T02:08:43.644Z",
+    "tones": [
+      "居",
+      "驹",
+      "拘",
+      "狙",
+      "鞠"
+    ],
+    "examples": [],
+    "similars": [
+      "裳"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlfypnicaqxo6ps25",
+    "index": 3295,
+    "symbol": "襕",
+    "isRadical": false,
+    "pinyin": "lán",
+    "meaning": "skirt; robe; to cover",
+    "radical": "衣 (yī) - clothing",
+    "category": "noun, verb",
+    "strokeCount": 17,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts a robe or skirt, with the '衣' radical emphasizing its connection to clothing. The top part resembles a decorative border or pattern.",
+    "created": "2026-02-10T02:08:55.620Z",
+    "tones": [
+      "蓝",
+      "栏",
+      "婪"
+    ],
+    "examples": [],
+    "similars": [
+      "襈"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlfyqcnevuhwtbmz3",
+    "index": 3296,
+    "symbol": "襂",
+    "isRadical": false,
+    "pinyin": "sēn",
+    "meaning": "dense; thick; luxuriant; numerous",
+    "radical": "衣 (yī) - clothing",
+    "category": "adjective",
+    "strokeCount": 14,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '衣' (clothing) at the top suggests that '襂' relates to something that covers or adorns, like thick, dense foliage or hair. Think of a thick coat of fur.",
+    "created": "2026-02-10T02:09:28.202Z",
+    "tones": [
+      "森",
+      "叁"
+    ],
+    "examples": [],
+    "similars": [
+      "森"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlfylvhevih9v48fs",
+    "index": 3655,
+    "symbol": "蝉",
+    "isRadical": false,
+    "pinyin": "chán",
+    "meaning": "cicada",
+    "radical": "虫 (chóng) - insect, worm",
+    "category": "noun",
+    "strokeCount": 13,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character visually resembles a cicada with its wings and body. The top part can be seen as wings, and the bottom as the body.",
+    "created": "2026-02-10T02:05:59.330Z",
+    "tones": [
+      "禅",
+      "缠"
+    ],
+    "examples": [],
+    "similars": [
+      "单",
+      "伸"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlfyqnxnv8r6k5dr4",
+    "index": 3297,
+    "symbol": "襖",
+    "isRadical": false,
+    "pinyin": "ǎo",
+    "meaning": "thick padded jacket",
+    "radical": "衣 (yī) - clothing",
+    "category": "noun",
+    "strokeCount": 13,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts clothing (衣) with a sound component (襖) that suggests a thick, warm garment, suitable for cold weather.",
+    "created": "2026-02-10T02:09:42.827Z",
+    "tones": [
+      "襖",
+      "拗",
+      "拗"
+    ],
+    "examples": [],
+    "similars": [
+      "袄"
     ],
     "edited": true
   }

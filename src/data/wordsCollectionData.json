@@ -202312,5 +202312,355 @@
         "clickable": true
       }
     ]
+  },
+  {
+    "id": "wc1770689146508_0",
+    "word": "羟基",
+    "pinyin": "qiǎng jī",
+    "meaning": "hydroxyl group",
+    "category": "noun",
+    "createdDate": "2026-02-10T02:05:46.508Z",
+    "symbols": [
+      {
+        "char": "羟",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "基",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770689146509_1",
+    "word": "羟乙酸",
+    "pinyin": "qiǎng yǐ suān",
+    "meaning": "hydroxyacetic acid",
+    "category": "noun",
+    "createdDate": "2026-02-10T02:05:46.509Z",
+    "symbols": [
+      {
+        "char": "羟",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "乙",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "酸",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770689173730_1",
+    "word": "填塞",
+    "pinyin": "tiánsè",
+    "meaning": "to fill up; to stuff; to block up",
+    "category": "verb",
+    "createdDate": "2026-02-10T02:06:13.730Z",
+    "symbols": [
+      {
+        "char": "填",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "塞",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770689189999_2",
+    "word": "弥补",
+    "pinyin": "míbǔ",
+    "meaning": "to make up for, to compensate",
+    "category": "verb",
+    "createdDate": "2026-02-10T02:06:29.999Z",
+    "symbols": [
+      {
+        "char": "弥",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "补",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770689262983_0",
+    "word": "弥漫",
+    "pinyin": "mímàn",
+    "meaning": "to spread all over; to fill the air; to pervade",
+    "category": "adjective, verb",
+    "createdDate": "2026-02-10T02:07:42.983Z",
+    "symbols": [
+      {
+        "char": "弥",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "漫",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770689262984_2",
+    "word": "弥月",
+    "pinyin": "míyuè",
+    "meaning": "full moon (celebration for a baby)",
+    "category": "adjective, verb",
+    "createdDate": "2026-02-10T02:07:42.984Z",
+    "symbols": [
+      {
+        "char": "弥",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "月",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770689277427_0",
+    "word": "裤子",
+    "pinyin": "kùzi",
+    "meaning": "pants, trousers",
+    "category": "noun",
+    "createdDate": "2026-02-10T02:07:57.427Z",
+    "symbols": [
+      {
+        "char": "裤",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "子",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770689277428_1",
+    "word": "牛仔裤",
+    "pinyin": "niúzǎikù",
+    "meaning": "jeans",
+    "category": "noun",
+    "createdDate": "2026-02-10T02:07:57.428Z",
+    "symbols": [
+      {
+        "char": "牛",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "仔",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "裤",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770689277429_3",
+    "word": "长裤",
+    "pinyin": "chángkù",
+    "meaning": "long trousers",
+    "category": "noun",
+    "createdDate": "2026-02-10T02:07:57.429Z",
+    "symbols": [
+      {
+        "char": "长",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "裤",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770689277429_4",
+    "word": "内裤",
+    "pinyin": "nèikù",
+    "meaning": "underwear (pants)",
+    "category": "noun",
+    "createdDate": "2026-02-10T02:07:57.429Z",
+    "symbols": [
+      {
+        "char": "内",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "裤",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770689302712_4",
+    "word": "时装",
+    "pinyin": "shízhuāng",
+    "meaning": "fashion, clothes",
+    "category": "verb",
+    "createdDate": "2026-02-10T02:08:22.712Z",
+    "symbols": [
+      {
+        "char": "时",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "装",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770689326132_0",
+    "word": "衣裾",
+    "pinyin": "yī jū",
+    "meaning": "hem of a garment",
+    "category": "noun",
+    "createdDate": "2026-02-10T02:08:46.132Z",
+    "symbols": [
+      {
+        "char": "衣",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "裾",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770689326133_1",
+    "word": "长裾",
+    "pinyin": "cháng jū",
+    "meaning": "long robe; long skirt",
+    "category": "noun",
+    "createdDate": "2026-02-10T02:08:46.133Z",
+    "symbols": [
+      {
+        "char": "长",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "裾",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770689337529_0",
+    "word": "襕衫",
+    "pinyin": "lánshān",
+    "meaning": "a type of ancient robe with decorative borders",
+    "category": "noun, verb",
+    "createdDate": "2026-02-10T02:08:57.529Z",
+    "symbols": [
+      {
+        "char": "襕",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "衫",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770689370408_0",
+    "word": "襂襂",
+    "pinyin": "sēnsēn",
+    "meaning": "dense and numerous (often used for hair or plants)",
+    "category": "adjective",
+    "createdDate": "2026-02-10T02:09:30.408Z",
+    "symbols": [
+      {
+        "char": "襂",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "襂",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770689385126_0",
+    "word": "棉襖",
+    "pinyin": "mián'ǎo",
+    "meaning": "cotton-padded jacket",
+    "category": "noun",
+    "createdDate": "2026-02-10T02:09:45.126Z",
+    "symbols": [
+      {
+        "char": "棉",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "襖",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770689385127_1",
+    "word": "皮襖",
+    "pinyin": "pí'ǎo",
+    "meaning": "fur-lined jacket",
+    "category": "noun",
+    "createdDate": "2026-02-10T02:09:45.127Z",
+    "symbols": [
+      {
+        "char": "皮",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "襖",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
   }
 ]
