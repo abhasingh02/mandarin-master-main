@@ -204997,5 +204997,1090 @@
         "clickable": true
       }
     ]
+  },
+  {
+    "id": "wc1770751321490_1",
+    "word": "購讀",
+    "pinyin": "gòudú",
+    "meaning": "to subscribe to (a publication)",
+    "category": "verb",
+    "createdDate": "2026-02-10T19:22:01.490Z",
+    "symbols": [
+      {
+        "char": "購",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "讀",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770751321491_2",
+    "word": "預購",
+    "pinyin": "yùgòu",
+    "meaning": "to pre-order",
+    "category": "verb",
+    "createdDate": "2026-02-10T19:22:01.491Z",
+    "symbols": [
+      {
+        "char": "預",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "購",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770751321492_3",
+    "word": "特價收購",
+    "pinyin": "tèjià shōugòu",
+    "meaning": "to buy at a special price; to acquire at a bargain",
+    "category": "verb",
+    "createdDate": "2026-02-10T19:22:01.492Z",
+    "symbols": [
+      {
+        "char": "特",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "價",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "收",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "購",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770751330415_0",
+    "word": "质量",
+    "pinyin": "zhìliàng",
+    "meaning": "quality",
+    "category": "noun, adjective",
+    "createdDate": "2026-02-10T19:22:10.415Z",
+    "symbols": [
+      {
+        "char": "质",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "量",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770751330416_1",
+    "word": "实质",
+    "pinyin": "shízhì",
+    "meaning": "substance; essence",
+    "category": "noun, adjective",
+    "createdDate": "2026-02-10T19:22:10.416Z",
+    "symbols": [
+      {
+        "char": "实",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "质",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770751330416_2",
+    "word": "性质",
+    "pinyin": "xìngzhì",
+    "meaning": "nature; character; disposition",
+    "category": "noun, adjective",
+    "createdDate": "2026-02-10T19:22:10.416Z",
+    "symbols": [
+      {
+        "char": "性",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "质",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770751330417_4",
+    "word": "质问",
+    "pinyin": "zhìwèn",
+    "meaning": "to question; to interrogate",
+    "category": "noun, adjective",
+    "createdDate": "2026-02-10T19:22:10.417Z",
+    "symbols": [
+      {
+        "char": "质",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "问",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770751343748_0",
+    "word": "贻误",
+    "pinyin": "yíwù",
+    "meaning": "to delay; to miss (an opportunity)",
+    "category": "verb",
+    "createdDate": "2026-02-10T19:22:23.748Z",
+    "symbols": [
+      {
+        "char": "贻",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "误",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770751343749_1",
+    "word": "贻害",
+    "pinyin": "yíhài",
+    "meaning": "to bring harm to; to be a scourge",
+    "category": "verb",
+    "createdDate": "2026-02-10T19:22:23.749Z",
+    "symbols": [
+      {
+        "char": "贻",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "害",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770751343750_2",
+    "word": "贻笑大方",
+    "pinyin": "yí xiào dà fāng",
+    "meaning": "to make a fool of oneself; to be laughed at by an expert",
+    "category": "verb",
+    "createdDate": "2026-02-10T19:22:23.750Z",
+    "symbols": [
+      {
+        "char": "贻",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "笑",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "大",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "方",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770751350686_0",
+    "word": "赌博",
+    "pinyin": "dǔbó",
+    "meaning": "gambling",
+    "category": "verb",
+    "createdDate": "2026-02-10T19:22:30.686Z",
+    "symbols": [
+      {
+        "char": "赌",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "博",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770751350687_1",
+    "word": "赌注",
+    "pinyin": "dǔzhù",
+    "meaning": "bet, stake",
+    "category": "verb",
+    "createdDate": "2026-02-10T19:22:30.687Z",
+    "symbols": [
+      {
+        "char": "赌",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "注",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770751350688_2",
+    "word": "打赌",
+    "pinyin": "dǎdǔ",
+    "meaning": "to bet, to make a bet",
+    "category": "verb",
+    "createdDate": "2026-02-10T19:22:30.688Z",
+    "symbols": [
+      {
+        "char": "打",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "赌",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770751377672_0",
+    "word": "赋予",
+    "pinyin": "fùyǔ",
+    "meaning": "to bestow, to grant",
+    "category": "verb, adjective, noun",
+    "createdDate": "2026-02-10T19:22:57.672Z",
+    "symbols": [
+      {
+        "char": "赋",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "予",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770751377673_2",
+    "word": "赋闲",
+    "pinyin": "fùxián",
+    "meaning": "to be idle, to be unemployed",
+    "category": "verb, adjective, noun",
+    "createdDate": "2026-02-10T19:22:57.673Z",
+    "symbols": [
+      {
+        "char": "赋",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "闲",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770751387730_0",
+    "word": "足夠",
+    "pinyin": "zúgòu",
+    "meaning": "enough, sufficient",
+    "category": "adjective",
+    "createdDate": "2026-02-10T19:23:07.730Z",
+    "symbols": [
+      {
+        "char": "足",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "夠",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770751387731_1",
+    "word": "夠了",
+    "pinyin": "gòu le",
+    "meaning": "enough!",
+    "category": "adjective",
+    "createdDate": "2026-02-10T19:23:07.731Z",
+    "symbols": [
+      {
+        "char": "夠",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "了",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770751387732_2",
+    "word": "不夠",
+    "pinyin": "búgòu",
+    "meaning": "not enough",
+    "category": "adjective",
+    "createdDate": "2026-02-10T19:23:07.732Z",
+    "symbols": [
+      {
+        "char": "不",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "夠",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770751387733_3",
+    "word": "夠朋友",
+    "pinyin": "gòu péngyou",
+    "meaning": "a true friend (lit. enough friend)",
+    "category": "adjective",
+    "createdDate": "2026-02-10T19:23:07.733Z",
+    "symbols": [
+      {
+        "char": "夠",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "朋",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "友",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770751453108_0",
+    "word": "幼稚",
+    "pinyin": "yòuzhì",
+    "meaning": "childish, immature",
+    "category": "adjective",
+    "createdDate": "2026-02-10T19:24:13.108Z",
+    "symbols": [
+      {
+        "char": "幼",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "稚",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770751453109_1",
+    "word": "稚嫩",
+    "pinyin": "zhìnèn",
+    "meaning": "tender and young",
+    "category": "adjective",
+    "createdDate": "2026-02-10T19:24:13.109Z",
+    "symbols": [
+      {
+        "char": "稚",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "嫩",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770751453110_2",
+    "word": "稚气",
+    "pinyin": "zhìqì",
+    "meaning": "childishness, naivety",
+    "category": "adjective",
+    "createdDate": "2026-02-10T19:24:13.110Z",
+    "symbols": [
+      {
+        "char": "稚",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "气",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770751524013_0",
+    "word": "依賴",
+    "pinyin": "yīlài",
+    "meaning": "to rely on, to depend on",
+    "category": "verb",
+    "createdDate": "2026-02-10T19:25:24.013Z",
+    "symbols": [
+      {
+        "char": "依",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "賴",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770751524014_1",
+    "word": "依賴性",
+    "pinyin": "yīlàixìng",
+    "meaning": "dependency",
+    "category": "verb",
+    "createdDate": "2026-02-10T19:25:24.014Z",
+    "symbols": [
+      {
+        "char": "依",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "賴",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "性",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770751524015_2",
+    "word": "推卸責任",
+    "pinyin": "tuīxiè zérèn",
+    "meaning": "to shirk responsibility",
+    "category": "verb",
+    "createdDate": "2026-02-10T19:25:24.015Z",
+    "symbols": [
+      {
+        "char": "推",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "卸",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "責",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "任",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770751537039_0",
+    "word": "費用",
+    "pinyin": "fèiyòng",
+    "meaning": "cost, expense, fee",
+    "category": "verb",
+    "createdDate": "2026-02-10T19:25:37.039Z",
+    "symbols": [
+      {
+        "char": "費",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "用",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770751537040_1",
+    "word": "浪費",
+    "pinyin": "làngfèi",
+    "meaning": "to waste",
+    "category": "verb",
+    "createdDate": "2026-02-10T19:25:37.040Z",
+    "symbols": [
+      {
+        "char": "浪",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "費",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770751537040_2",
+    "word": "收費",
+    "pinyin": "shōufèi",
+    "meaning": "to charge a fee, to collect fees",
+    "category": "verb",
+    "createdDate": "2026-02-10T19:25:37.040Z",
+    "symbols": [
+      {
+        "char": "收",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "費",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770751537041_3",
+    "word": "免費",
+    "pinyin": "miǎnfèi",
+    "meaning": "free of charge, gratis",
+    "category": "verb",
+    "createdDate": "2026-02-10T19:25:37.041Z",
+    "symbols": [
+      {
+        "char": "免",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "費",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770751537041_4",
+    "word": "消費",
+    "pinyin": "xiāofèi",
+    "meaning": "to consume, to spend",
+    "category": "verb",
+    "createdDate": "2026-02-10T19:25:37.041Z",
+    "symbols": [
+      {
+        "char": "消",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "費",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770751590164_0",
+    "word": "贡品",
+    "pinyin": "gòngpǐn",
+    "meaning": "tribute (goods)",
+    "category": "noun, verb",
+    "createdDate": "2026-02-10T19:26:30.164Z",
+    "symbols": [
+      {
+        "char": "贡",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "品",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770751590165_1",
+    "word": "进贡",
+    "pinyin": "jìngòng",
+    "meaning": "to pay tribute",
+    "category": "noun, verb",
+    "createdDate": "2026-02-10T19:26:30.165Z",
+    "symbols": [
+      {
+        "char": "进",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "贡",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770751590166_2",
+    "word": "岁贡",
+    "pinyin": "suìgòng",
+    "meaning": "annual tribute",
+    "category": "noun, verb",
+    "createdDate": "2026-02-10T19:26:30.166Z",
+    "symbols": [
+      {
+        "char": "岁",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "贡",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770751623905_0",
+    "word": "赐予",
+    "pinyin": "cìyǔ",
+    "meaning": "to bestow upon; to grant",
+    "category": "verb",
+    "createdDate": "2026-02-10T19:27:03.905Z",
+    "symbols": [
+      {
+        "char": "赐",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "予",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770751623906_1",
+    "word": "恩赐",
+    "pinyin": "ēncì",
+    "meaning": "boon; gift (from heaven or superior)",
+    "category": "verb",
+    "createdDate": "2026-02-10T19:27:03.906Z",
+    "symbols": [
+      {
+        "char": "恩",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "赐",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770751743014_0",
+    "word": "資本",
+    "pinyin": "zīběn",
+    "meaning": "capital",
+    "category": "noun, verb",
+    "createdDate": "2026-02-10T19:29:03.014Z",
+    "symbols": [
+      {
+        "char": "資",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "本",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770751743015_1",
+    "word": "資源",
+    "pinyin": "zīyuán",
+    "meaning": "resources",
+    "category": "noun, verb",
+    "createdDate": "2026-02-10T19:29:03.015Z",
+    "symbols": [
+      {
+        "char": "資",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "源",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770751743016_2",
+    "word": "投資",
+    "pinyin": "tóuzī",
+    "meaning": "to invest, investment",
+    "category": "noun, verb",
+    "createdDate": "2026-02-10T19:29:03.016Z",
+    "symbols": [
+      {
+        "char": "投",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "資",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770751743017_3",
+    "word": "工資",
+    "pinyin": "gōngzī",
+    "meaning": "wages, salary",
+    "category": "noun, verb",
+    "createdDate": "2026-02-10T19:29:03.017Z",
+    "symbols": [
+      {
+        "char": "工",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "資",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770751743017_4",
+    "word": "物資",
+    "pinyin": "wùzī",
+    "meaning": "goods, materials",
+    "category": "noun, verb",
+    "createdDate": "2026-02-10T19:29:03.017Z",
+    "symbols": [
+      {
+        "char": "物",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "資",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770751753092_1",
+    "word": "赚大钱",
+    "pinyin": "zhuàn dà qián",
+    "meaning": "to make a lot of money",
+    "category": "verb",
+    "createdDate": "2026-02-10T19:29:13.092Z",
+    "symbols": [
+      {
+        "char": "赚",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "大",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "钱",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770751753093_2",
+    "word": "辛苦钱",
+    "pinyin": "xīn kǔ qián",
+    "meaning": "hard-earned money",
+    "category": "verb",
+    "createdDate": "2026-02-10T19:29:13.093Z",
+    "symbols": [
+      {
+        "char": "辛",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "苦",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "钱",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770751761021_0",
+    "word": "貲財",
+    "pinyin": "zī cái",
+    "meaning": "assets, property, wealth",
+    "category": "noun",
+    "createdDate": "2026-02-10T19:29:21.021Z",
+    "symbols": [
+      {
+        "char": "貲",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "財",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770751761022_1",
+    "word": "貲本",
+    "pinyin": "zī běn",
+    "meaning": "capital, assets",
+    "category": "noun",
+    "createdDate": "2026-02-10T19:29:21.022Z",
+    "symbols": [
+      {
+        "char": "貲",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "本",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770751773713_0",
+    "word": "赔偿",
+    "pinyin": "péicháng",
+    "meaning": "to compensate, to pay damages",
+    "category": "verb",
+    "createdDate": "2026-02-10T19:29:33.713Z",
+    "symbols": [
+      {
+        "char": "赔",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "偿",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770751773714_1",
+    "word": "赔款",
+    "pinyin": "péikuǎn",
+    "meaning": "indemnity, reparation (money paid)",
+    "category": "verb",
+    "createdDate": "2026-02-10T19:29:33.714Z",
+    "symbols": [
+      {
+        "char": "赔",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "款",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770751773714_2",
+    "word": "自食其果",
+    "pinyin": "zì shí qí guǒ",
+    "meaning": "to eat one's own fruit (idiom); to suffer the consequences of one's own actions (often implies a loss or negative outcome)",
+    "category": "verb",
+    "createdDate": "2026-02-10T19:29:33.714Z",
+    "symbols": [
+      {
+        "char": "自",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "食",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "其",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "果",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770751773715_3",
+    "word": "打碎了花瓶要赔",
+    "pinyin": "dǎ suì le huāpíng yào péi",
+    "meaning": "If you break the vase, you have to pay for it.",
+    "category": "verb",
+    "createdDate": "2026-02-10T19:29:33.715Z",
+    "symbols": [
+      {
+        "char": "打",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "碎",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "了",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "花",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "瓶",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "要",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "赔",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770751784324_0",
+    "word": "偿还",
+    "pinyin": "chánghuán",
+    "meaning": "to repay (a debt)",
+    "category": "verb",
+    "createdDate": "2026-02-10T19:29:44.324Z",
+    "symbols": [
+      {
+        "char": "偿",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "还",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770751784324_1",
+    "word": "报偿",
+    "pinyin": "bàocháng",
+    "meaning": "to reward, to compensate",
+    "category": "verb",
+    "createdDate": "2026-02-10T19:29:44.324Z",
+    "symbols": [
+      {
+        "char": "报",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "偿",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
   }
 ]

@@ -101508,6 +101508,423 @@
     "edited": true
   },
   {
+    "id": "mlgppowyjnxrtitua",
+    "index": 3459,
+    "symbol": "贼",
+    "isRadical": false,
+    "pinyin": "zéi",
+    "meaning": "thief, pirate, traitor; to steal, to rob",
+    "radical": "走 (zǒu) - to walk, to go",
+    "category": "noun, verb",
+    "strokeCount": 11,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts a person (人) running away (走) with something, suggesting theft or escape.",
+    "created": "2026-02-10T14:44:47.074Z",
+    "tones": [
+      "则",
+      "责",
+      "宅",
+      "载"
+    ],
+    "examples": [],
+    "similars": [
+      "贷",
+      "走"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlgzlwejj7u0ia68l",
+    "index": 3460,
+    "symbol": "購",
+    "isRadical": false,
+    "pinyin": "gòu",
+    "meaning": "to buy; to purchase",
+    "radical": "言 (yán) - speech, words",
+    "category": "verb",
+    "strokeCount": 11,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '購' is composed of '言' (speech) and '冓' (a phonetic component suggesting interaction or exchange). Think of buying as an exchange that involves communication or agreement.",
+    "created": "2026-02-10T19:21:46.315Z",
+    "tones": [
+      "夠",
+      "垢",
+      "佝"
+    ],
+    "examples": [],
+    "similars": [
+      "賣"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlgzmdazvyksh0cu5",
+    "index": 3461,
+    "symbol": "质",
+    "isRadical": false,
+    "pinyin": "zhì",
+    "meaning": "quality; nature; substance; pure; true",
+    "radical": "斤 (jīn) - axe; weight",
+    "category": "noun, adjective",
+    "strokeCount": 9,
+    "isSimplified": true,
+    "traditionalForm": "質",
+    "notes": "The character '质' is composed of '斤' (axe) and '贝' (shell/money). Imagine an axe being used to break down something to its core substance or value, like checking the quality of goods. The '贝' also hints at value or purity.",
+    "created": "2026-02-10T19:22:08.219Z",
+    "tones": [
+      "志",
+      "制",
+      "治",
+      "智",
+      "致",
+      "置",
+      "窒",
+      "稚"
+    ],
+    "examples": [],
+    "similars": [
+      "到",
+      "价"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlgzmo0yvb05ikf62",
+    "index": 3462,
+    "symbol": "贻",
+    "isRadical": false,
+    "pinyin": "yí",
+    "meaning": "to leave (behind); to bequeath; to cause (sb. trouble, harm, etc.)",
+    "radical": "贝 (bèi) - shell, wealth",
+    "category": "verb",
+    "strokeCount": 9,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '贻' often appears in the context of leaving something behind, especially something negative like trouble or a bad impression. Think of it as 'leaving a legacy' of problems.",
+    "created": "2026-02-10T19:22:22.114Z",
+    "tones": [
+      "疑",
+      "姨",
+      "怡"
+    ],
+    "examples": [],
+    "similars": [
+      "贻"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlgzmtjy4hyz1u1lr",
+    "index": 3463,
+    "symbol": "赌",
+    "isRadical": false,
+    "pinyin": "dǔ",
+    "meaning": "to bet, to gamble",
+    "radical": "贝 (bèi) - shell, wealth",
+    "category": "verb",
+    "strokeCount": 12,
+    "isSimplified": true,
+    "traditionalForm": "賭",
+    "notes": "The character '赌' combines '贝' (shell, wealth) and '者' (person). Imagine a person holding shells, gambling them away.",
+    "created": "2026-02-10T19:22:29.278Z",
+    "tones": [
+      "堵",
+      "睹",
+      "肚"
+    ],
+    "examples": [],
+    "similars": [
+      "者"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlgzn2jny5qeeb2q7",
+    "index": 3464,
+    "symbol": "赋",
+    "isRadical": false,
+    "pinyin": "fù",
+    "meaning": "to bestow, to grant, to endow; to possess; rich, abundant; a type of poetry",
+    "radical": "Double Person (亻)",
+    "category": "verb, adjective, noun",
+    "strokeCount": 10,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '赋' combines '亻' (person) and '甫' (fǔ), suggesting a person being granted or possessing something. Think of it as a person being 'endowed' with abilities or wealth.",
+    "created": "2026-02-10T19:22:40.931Z",
+    "tones": [
+      "父",
+      "负",
+      "副",
+      "富"
+    ],
+    "examples": [],
+    "similars": [
+      "甫"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlgznldn7czl2efbd",
+    "index": 3465,
+    "symbol": "夠",
+    "isRadical": false,
+    "pinyin": "gòu",
+    "meaning": "enough, sufficient",
+    "radical": "夕 (evening)",
+    "category": "adjective",
+    "strokeCount": 7,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts a person (大) standing under a roof (宀) at dusk (夕), implying that the day's work is done and it's 'enough'.",
+    "created": "2026-02-10T19:23:05.339Z",
+    "tones": [
+      "购",
+      "垢",
+      "构"
+    ],
+    "examples": [],
+    "similars": [
+      "句"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlgzoztgr7yjc0lxn",
+    "index": 3466,
+    "symbol": "稚",
+    "isRadical": false,
+    "pinyin": "zhì",
+    "meaning": "young, immature, tender",
+    "radical": "禾 (hé) - grain, specifically rice plant",
+    "category": "adjective",
+    "strokeCount": 13,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character combines '禾' (grain) and '隹' (a bird, often representing something small or young). Together, they suggest the tenderness and immaturity of young grain or a young bird.",
+    "created": "2026-02-10T19:24:10.708Z",
+    "tones": [
+      "智",
+      "制",
+      "治",
+      "志",
+      "致"
+    ],
+    "examples": [],
+    "similars": [
+      "堆",
+      "推"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlgzpcrfparcy8m1l",
+    "index": 3467,
+    "symbol": "賴",
+    "isRadical": false,
+    "pinyin": "lài",
+    "meaning": "to rely on, to depend on; to blame",
+    "radical": "貝 (bèi) - shell, wealth, valuables",
+    "category": "verb",
+    "strokeCount": 16,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts a person (人) leaning on a bag of valuables (貝), suggesting reliance or dependence. The 'sun' (日) element can be seen as a reminder to be diligent and not solely rely on others.",
+    "created": "2026-02-10T19:24:27.483Z",
+    "tones": [
+      "賴",
+      "籟"
+    ],
+    "examples": [],
+    "similars": [
+      "賣",
+      "費"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlgzqq5822gmj1j8g",
+    "index": 3468,
+    "symbol": "費",
+    "isRadical": false,
+    "pinyin": "fèi",
+    "meaning": "to spend, to expense, cost, fee",
+    "radical": "貝 (bèi) - shell, wealth, precious",
+    "category": "verb",
+    "strokeCount": 12,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts a shell (貝) with something being added or taken away, symbolizing expenditure or cost.",
+    "created": "2026-02-10T19:25:31.484Z",
+    "tones": [
+      "費",
+      "肺",
+      "吠"
+    ],
+    "examples": [],
+    "similars": [
+      "費",
+      "貝"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlgzr53wfddlzhzo7",
+    "index": 3469,
+    "symbol": "贡",
+    "isRadical": false,
+    "pinyin": "gòng",
+    "meaning": "tribute, to pay tribute",
+    "radical": "工 (gōng) - work, labor",
+    "category": "noun, verb",
+    "strokeCount": 8,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts a worker (工) presenting something (贝 - shell/money) as tribute. Think of a worker offering their best work or earnings.",
+    "created": "2026-02-10T19:25:50.876Z",
+    "tones": [
+      "共",
+      "供",
+      "巩"
+    ],
+    "examples": [],
+    "similars": [
+      "工",
+      "贝"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlgzsnkrep1uc0i84",
+    "index": 3470,
+    "symbol": "赐",
+    "isRadical": false,
+    "pinyin": "cì",
+    "meaning": "to grant; to bestow; to confer",
+    "radical": "貝 (bèi) - shell, treasure, wealth",
+    "category": "verb",
+    "strokeCount": 14,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts a gift (貝) being given, emphasizing the act of bestowing something valuable.",
+    "created": "2026-02-10T19:27:01.467Z",
+    "tones": [
+      "次",
+      "刺",
+      "伺"
+    ],
+    "examples": [],
+    "similars": [
+      "貲"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlgzv894n6pty74nd",
+    "index": 3471,
+    "symbol": "資",
+    "isRadical": false,
+    "pinyin": "zī",
+    "meaning": "assets, resources, capital, to provide, to supply",
+    "radical": "貝 (bèi) - shell, wealth, valuable",
+    "category": "noun, verb",
+    "strokeCount": 11,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '資' combines '貝' (shell, representing wealth) and '次' (next, second, but here phonetically contributing to the sound). It signifies resources and capital, often related to wealth and provision.",
+    "created": "2026-02-10T19:29:01.576Z",
+    "tones": [
+      "資",
+      "兹",
+      "咨",
+      "髭"
+    ],
+    "examples": [],
+    "similars": [
+      "次"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlgzvg43uqh4vtvj8",
+    "index": 3472,
+    "symbol": "赚",
+    "isRadical": false,
+    "pinyin": "zhuàn",
+    "meaning": "to earn; to make money",
+    "radical": "贝 (bèi) - shell; wealth",
+    "category": "verb",
+    "strokeCount": 12,
+    "isSimplified": true,
+    "traditionalForm": "賺",
+    "notes": "The character combines '贝' (shell, representing wealth) and '兼' (jiān - to hold two or more jobs, to combine). Together, they suggest earning money by working or combining efforts.",
+    "created": "2026-02-10T19:29:11.763Z",
+    "tones": [
+      "传",
+      "专",
+      "转",
+      "转"
+    ],
+    "examples": [],
+    "similars": [
+      "兼"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlgzvlszut03izns1",
+    "index": 3473,
+    "symbol": "貲",
+    "isRadical": false,
+    "pinyin": "zī",
+    "meaning": "wealth, fortune, money, assets",
+    "radical": "貝 (bèi) - shell, wealth, precious",
+    "category": "noun",
+    "strokeCount": 12,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '貲' is composed of '貝' (shell, representing wealth) and '次' (next, second). It signifies accumulated wealth or assets.",
+    "created": "2026-02-10T19:29:19.139Z",
+    "tones": [
+      "資",
+      "疵",
+      "茨",
+      "諮"
+    ],
+    "examples": [],
+    "similars": [
+      "貧",
+      "貨"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlgzvvudrlg8bglq2",
+    "index": 3474,
+    "symbol": "赔",
+    "isRadical": false,
+    "pinyin": "péi",
+    "meaning": "to compensate, to pay for a loss, to suffer loss, to pay damages",
+    "radical": "贝 (bèi) - shell, wealth",
+    "category": "verb",
+    "strokeCount": 11,
+    "isSimplified": true,
+    "traditionalForm": "賠",
+    "notes": "The character '赔' is composed of '贝' (shell, representing wealth or money) and '咅' (a phonetic component). It visually suggests paying with shells or money to compensate for a loss.",
+    "created": "2026-02-10T19:29:32.149Z",
+    "tones": [
+      "陪",
+      "裴"
+    ],
+    "examples": [],
+    "similars": [
+      "陪"
+    ],
+    "edited": true
+  },
+  {
     "id": "mlgpnisz184oxrxx0",
     "index": 3816,
     "symbol": "蝉",
@@ -101532,29 +101949,27 @@
     "edited": true
   },
   {
-    "id": "mlgppowyjnxrtitua",
-    "index": 3459,
-    "symbol": "贼",
+    "id": "mlgzw31hmq5fawcep",
+    "index": 3475,
+    "symbol": "偿",
     "isRadical": false,
-    "pinyin": "zéi",
-    "meaning": "thief, pirate, traitor; to steal, to rob",
-    "radical": "走 (zǒu) - to walk, to go",
-    "category": "noun, verb",
+    "pinyin": "cháng",
+    "meaning": "to compensate, to pay back, to repay",
+    "radical": "亻 (person)",
+    "category": "verb",
     "strokeCount": 11,
     "isSimplified": false,
     "traditionalForm": "",
-    "notes": "The character depicts a person (人) running away (走) with something, suggesting theft or escape.",
-    "created": "2026-02-10T14:44:47.074Z",
+    "notes": "The character depicts a person (亻) standing next to a musical instrument (裳), suggesting a person performing music to compensate for something.",
+    "created": "2026-02-10T19:29:41.477Z",
     "tones": [
-      "则",
-      "责",
-      "宅",
-      "载"
+      "常",
+      "长",
+      "尝"
     ],
     "examples": [],
     "similars": [
-      "贷",
-      "走"
+      "尝"
     ],
     "edited": true
   }
