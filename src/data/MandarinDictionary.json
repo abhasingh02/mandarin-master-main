@@ -42940,7 +42940,7 @@
     "category": "verb"
   },
   {
-    "id": "mlgocy8jnl5bcsc0j",
+    "id": "mlgpli9xmkfcg0k93",
     "index": 1608,
     "symbol": "岂",
     "isRadical": false,
@@ -42952,7 +42952,7 @@
     "isSimplified": false,
     "traditionalForm": "",
     "notes": "This character often appears in rhetorical questions, implying a sense of disbelief or surprise. Think of it as 'How could this possibly be?'",
-    "created": "2026-02-10T14:06:53.011Z",
+    "created": "2026-02-10T14:41:31.845Z",
     "tones": [
       "起",
       "乞",
@@ -100631,30 +100631,6 @@
     "edited": true
   },
   {
-    "id": "mlgodpm2z00fj805s",
-    "index": 3787,
-    "symbol": "蝉",
-    "isRadical": false,
-    "pinyin": "chán",
-    "meaning": "cicada",
-    "radical": "虫 (chóng) - insect, worm",
-    "category": "noun",
-    "strokeCount": 13,
-    "isSimplified": false,
-    "traditionalForm": "",
-    "notes": "The character visually resembles a cicada with its wings and body. The top part can be seen as wings, and the bottom as the body.",
-    "created": "2026-02-10T14:07:28.490Z",
-    "tones": [
-      "禅",
-      "缠"
-    ],
-    "examples": [],
-    "similars": [
-      "单"
-    ],
-    "edited": true
-  },
-  {
     "id": "mlgoks1bux3l6ollb",
     "index": 3426,
     "symbol": "豬",
@@ -100677,6 +100653,908 @@
     "examples": [],
     "similars": [
       "家"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlgotr8mfn0crsqz9",
+    "index": 3427,
+    "symbol": "刍",
+    "isRadical": false,
+    "pinyin": "chú",
+    "meaning": "grass; straw; fodder",
+    "radical": " 刍 (chú) - grass, straw, fodder",
+    "category": "noun",
+    "strokeCount": 4,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character looks like a bundle of grass or straw. It's often used in compounds related to feeding animals or basic sustenance.",
+    "created": "2026-02-10T14:19:57.094Z",
+    "tones": [
+      "厨",
+      "雏",
+      "橱"
+    ],
+    "examples": [],
+    "similars": [
+      "父"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlgoty5vxs3wyq2q7",
+    "index": 3428,
+    "symbol": "秣",
+    "isRadical": false,
+    "pinyin": "mò",
+    "meaning": "to feed (livestock); fodder; straw",
+    "radical": "禾 (hé) - grain, specifically millet",
+    "category": "verb, noun",
+    "strokeCount": 8,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts grain (禾) being used as food for animals. Think of 'mò' as 'mow'ing down the grain for the livestock.",
+    "created": "2026-02-10T14:20:06.067Z",
+    "tones": [
+      "末",
+      "墨",
+      "陌",
+      "漠"
+    ],
+    "examples": [],
+    "similars": [
+      "未",
+      "末"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlgouinu1hzwtm579",
+    "index": 3429,
+    "symbol": "種",
+    "isRadical": false,
+    "pinyin": "zhǒng",
+    "meaning": "seed; type, kind; race; breed; to plant",
+    "radical": "禾 (hé) - grain",
+    "category": "noun, verb",
+    "strokeCount": 10,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '種' depicts grain (禾) growing from the ground, symbolizing planting and the origin of things. Think of 'grain' as the root of 'kind' or 'seed'.",
+    "created": "2026-02-10T14:20:32.634Z",
+    "tones": [
+      "种",
+      "重"
+    ],
+    "examples": [],
+    "similars": [
+      "重"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlgous8lkino7kdof",
+    "index": 3430,
+    "symbol": "窮",
+    "isRadical": false,
+    "pinyin": "qióng",
+    "meaning": "poor, destitute, exhausted, to the utmost",
+    "radical": "穴 (xuè) - cave, hole",
+    "category": "adjective, verb",
+    "strokeCount": 11,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts a cave (穴) with a 'top' (宀) and 'ear' (耳) or 'small' (小) element, suggesting a cramped or difficult situation, leading to the meaning of poverty or exhaustion.",
+    "created": "2026-02-10T14:20:45.045Z",
+    "tones": [
+      "穹",
+      "虹",
+      "宏",
+      "红",
+      "丛",
+      "从",
+      "崇"
+    ],
+    "examples": [],
+    "similars": [
+      "穴"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlgp2zgpre4qftzlj",
+    "index": 3431,
+    "symbol": "諸",
+    "isRadical": false,
+    "pinyin": "zhū",
+    "meaning": "all, various, numerous",
+    "radical": "言 (yán) - speech, word",
+    "category": "pronoun",
+    "strokeCount": 16,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '諸' is composed of the '言' radical (speech) and '者' (person who does something). It often implies a collection or multitude of things or people related to speech or a certain category.",
+    "created": "2026-02-10T14:27:07.657Z",
+    "tones": [
+      "朱",
+      "蛛",
+      "株",
+      "竹",
+      "逐",
+      "烛",
+      "嘱",
+      "煮",
+      "主",
+      "住",
+      "助",
+      "注"
+    ],
+    "examples": [],
+    "similars": [
+      "者"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlgp6h1uz7et3bl9d",
+    "index": 3432,
+    "symbol": "诿",
+    "isRadical": false,
+    "pinyin": "wěi",
+    "meaning": "to entrust; to request; to ask",
+    "radical": "言 (yán) - speech, words",
+    "category": "verb",
+    "strokeCount": 11,
+    "isSimplified": true,
+    "traditionalForm": "諉",
+    "notes": "The character '诿' is composed of '言' (speech) and '委' (to entrust, to bend). It suggests entrusting something through speech or making a request.",
+    "created": "2026-02-10T14:29:50.418Z",
+    "tones": [
+      "为",
+      "为",
+      "伪",
+      "伟",
+      "萎"
+    ],
+    "examples": [],
+    "similars": [
+      "委"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlgp7qj457oyxzt2t",
+    "index": 3433,
+    "symbol": "谜",
+    "isRadical": false,
+    "pinyin": "mí",
+    "meaning": "riddle, puzzle, mystery",
+    "radical": "言 (yán) - speech, words",
+    "category": "noun",
+    "strokeCount": 11,
+    "isSimplified": true,
+    "traditionalForm": "謎",
+    "notes": "The character '谜' is composed of '言' (speech) and '米' (rice). Imagine a riddle that is as puzzling as trying to count grains of rice, or a mystery that needs to be spoken about.",
+    "created": "2026-02-10T14:30:49.360Z",
+    "tones": [
+      "迷",
+      "弥",
+      "醾"
+    ],
+    "examples": [],
+    "similars": [
+      "迷"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlgp843ylqalwvpxd",
+    "index": 3434,
+    "symbol": "谦",
+    "isRadical": false,
+    "pinyin": "qiān",
+    "meaning": "modest, humble",
+    "radical": "讠 (yán) - speech, words",
+    "category": "adjective",
+    "strokeCount": 12,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character combines 'speech' (讠) with 'heaven' (天). Imagine someone speaking humbly, as if their words reach heaven, or a humble person is as vast as the heavens.",
+    "created": "2026-02-10T14:31:06.958Z",
+    "tones": [
+      "千",
+      "迁",
+      "签"
+    ],
+    "examples": [],
+    "similars": [
+      "天"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlgp8gyoqp96rrs8s",
+    "index": 3435,
+    "symbol": "豺",
+    "isRadical": false,
+    "pinyin": "chái",
+    "meaning": "jackal",
+    "radical": "犬 (dog)",
+    "category": "noun",
+    "strokeCount": 7,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts a dog (犬) with a head (头) on top, suggesting a wild dog or jackal.",
+    "created": "2026-02-10T14:31:23.616Z",
+    "tones": [
+      "柴",
+      "差",
+      "差",
+      "差"
+    ],
+    "examples": [],
+    "similars": [
+      "犬"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlgp93sd8l1ywvbvm",
+    "index": 3436,
+    "symbol": "貫",
+    "isRadical": false,
+    "pinyin": "guàn",
+    "meaning": "to pass through, to connect, to pierce, to wear (clothes), to carry out, to implement, to spend (money)",
+    "radical": "貝 (bèi) - shell, wealth",
+    "category": "verb",
+    "strokeCount": 11,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts a string of shells (貝) passing through a hole, symbolizing connection and continuity. Think of 'connecting' shells on a string.",
+    "created": "2026-02-10T14:31:53.197Z",
+    "tones": [
+      "贯",
+      "官",
+      "关",
+      "观",
+      "冠"
+    ],
+    "examples": [],
+    "similars": [
+      "省"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlgp9c1cuzrerocwb",
+    "index": 3437,
+    "symbol": "財",
+    "isRadical": false,
+    "pinyin": "cái",
+    "meaning": "wealth, riches, fortune",
+    "radical": "貝 (bèi) - shell, wealth",
+    "category": "noun",
+    "strokeCount": 10,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts a shell (貝), which was historically used as currency, symbolizing wealth and riches.",
+    "created": "2026-02-10T14:32:03.888Z",
+    "tones": [
+      "才",
+      "材"
+    ],
+    "examples": [],
+    "similars": [
+      "才",
+      "材"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlgp9kcz009mvdjnj",
+    "index": 3438,
+    "symbol": "豫",
+    "isRadical": false,
+    "pinyin": "yù",
+    "meaning": "plan; prepare; foresee; as in Henan province (abbreviation)",
+    "radical": "象 (xiàng) - elephant",
+    "category": "noun, verb",
+    "strokeCount": 15,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '豫' depicts an elephant (象) with a trunk (又) and legs (八). It originally meant 'to plan' or 'to prepare', likely stemming from the idea of preparing for a journey with an elephant. It's also the abbreviation for Henan province.",
+    "created": "2026-02-10T14:32:14.675Z",
+    "tones": [
+      "玉",
+      "遇",
+      "裕",
+      "喻"
+    ],
+    "examples": [],
+    "similars": [
+      "象"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlgpbnwdzrxsn8x0d",
+    "index": 3439,
+    "symbol": "貢",
+    "isRadical": false,
+    "pinyin": "gòng",
+    "meaning": "to contribute, to offer, to pay (tribute)",
+    "radical": "貝 (bèi) - shell, wealth, treasure",
+    "category": "verb",
+    "strokeCount": 10,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts a shell (貝) being offered or presented, signifying contribution or tribute.",
+    "created": "2026-02-10T14:33:52.573Z",
+    "tones": [
+      "供",
+      "共",
+      "工",
+      "公"
+    ],
+    "examples": [],
+    "similars": [
+      "賀"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlgplp9pcij3fk7ax",
+    "index": 3440,
+    "symbol": "貨",
+    "isRadical": false,
+    "pinyin": "huò",
+    "meaning": "goods, merchandise, wealth, money",
+    "radical": "貝 (bèi) - shell, wealth, money",
+    "category": "noun",
+    "strokeCount": 10,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts a bag or sack (represented by the top part) filled with shells (貝), which were ancient forms of currency. Think of 'goods' as being 'in the bag'.",
+    "created": "2026-02-10T14:41:40.909Z",
+    "tones": [
+      "貨",
+      "惑",
+      "獲",
+      "豁"
+    ],
+    "examples": [],
+    "similars": [
+      "貫",
+      "貿"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlgplxpwjei71ivln",
+    "index": 3441,
+    "symbol": "貿",
+    "isRadical": false,
+    "pinyin": "mào",
+    "meaning": "trade, commerce",
+    "radical": "貝 (bèi) - shell, wealth, valuables",
+    "category": "noun",
+    "strokeCount": 14,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '貿' depicts a bird (鳥) flying over shells (貝), symbolizing the exchange of goods and wealth, hence 'trade'.",
+    "created": "2026-02-10T14:41:51.860Z",
+    "tones": [
+      "帽",
+      "冒",
+      "瑁"
+    ],
+    "examples": [],
+    "similars": [
+      "貿"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlgpm3u0lwtsuwlqq",
+    "index": 3442,
+    "symbol": "賀",
+    "isRadical": false,
+    "pinyin": "hè",
+    "meaning": "to congratulate; to celebrate; to give good wishes",
+    "radical": "貝 (bèi) - shell, wealth, precious",
+    "category": "verb",
+    "strokeCount": 12,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts a gift (貝) being presented to celebrate an occasion. Think of 'giving a gift to celebrate'.",
+    "created": "2026-02-10T14:41:59.784Z",
+    "tones": [
+      "賀",
+      "赫",
+      "褐"
+    ],
+    "examples": [],
+    "similars": [
+      "員",
+      "貝"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlgpmmbu8tjicq2wd",
+    "index": 3443,
+    "symbol": "歲",
+    "isRadical": false,
+    "pinyin": "suì",
+    "meaning": "year; age",
+    "radical": "止 (zhǐ) - stop, halt, foot",
+    "category": "noun",
+    "strokeCount": 12,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts a person (夕) standing on a foot (止), signifying the passage of time and the concept of age or years.",
+    "created": "2026-02-10T14:42:23.754Z",
+    "tones": [
+      "岁",
+      "遂",
+      "祟"
+    ],
+    "examples": [],
+    "similars": [
+      "夕",
+      "止"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlgpmstyra0j70fwq",
+    "index": 3444,
+    "symbol": "獲",
+    "isRadical": false,
+    "pinyin": "huò",
+    "meaning": "to obtain, to get, to win",
+    "radical": "犬 (dog)",
+    "category": "verb",
+    "strokeCount": 17,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts a dog (犬) catching prey (a pig-like animal). It signifies obtaining something, often through effort or capture.",
+    "created": "2026-02-10T14:42:32.182Z",
+    "tones": [
+      "貨",
+      "惑",
+      "或",
+      "穫"
+    ],
+    "examples": [],
+    "similars": [
+      "穫"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlgpmyg4d8m5r94tb",
+    "index": 3445,
+    "symbol": "瑁",
+    "isRadical": false,
+    "pinyin": "mào",
+    "meaning": "to adorn (a coffin)",
+    "radical": "玉 (yù) - jade",
+    "category": "verb",
+    "strokeCount": 14,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character 瑁 depicts jade (玉) being used to adorn something, specifically a coffin in ancient rituals. The right side (冒) suggests a covering or a hat, reinforcing the idea of adornment.",
+    "created": "2026-02-10T14:42:39.460Z",
+    "tones": [
+      "冒",
+      "帽",
+      "贸"
+    ],
+    "examples": [],
+    "similars": [
+      "冒",
+      "帽",
+      "贸"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlgpn3iz7w72wb2fr",
+    "index": 3446,
+    "symbol": "穫",
+    "isRadical": false,
+    "pinyin": "huò",
+    "meaning": "to harvest; to reap",
+    "radical": "禾 (hé) - grain; rice plant",
+    "category": "verb",
+    "strokeCount": 17,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts grain (禾) being gathered or reaped. Think of 'harvest' as a 'hoard' of grain.",
+    "created": "2026-02-10T14:42:46.043Z",
+    "tones": [
+      "惑",
+      "或",
+      "獲"
+    ],
+    "examples": [],
+    "similars": [
+      "福"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlgpnc2t3ke0bjo3d",
+    "index": 3447,
+    "symbol": "慶",
+    "isRadical": false,
+    "pinyin": "qìng",
+    "meaning": "celebrate, congratulate, joy, happy occasion",
+    "radical": "广 (guǎng) - wide, spacious",
+    "category": "verb",
+    "strokeCount": 15,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts a building (广) with a celebratory banner or decoration (originally a flag or banner) inside, signifying a joyous event or celebration.",
+    "created": "2026-02-10T14:42:57.125Z",
+    "tones": [
+      "庆",
+      "请",
+      "情",
+      "晴",
+      "倾",
+      "轻"
+    ],
+    "examples": [],
+    "similars": [
+      "唐",
+      "府"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlgpnoqp483wwi6c8",
+    "index": 3448,
+    "symbol": "責",
+    "isRadical": false,
+    "pinyin": "zé",
+    "meaning": "duty, responsibility, blame, to blame",
+    "radical": "貝 (bèi) - shell, wealth, money",
+    "category": "verb, noun",
+    "strokeCount": 12,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '責' combines '貝' (shell/money) with '東' (east). Historically, it might relate to duties or payments associated with trade or resources represented by shells/money. Think of 'responsibility' as something you 'owe' or must 'pay' back, linking to the '貝' radical.",
+    "created": "2026-02-10T14:43:13.537Z",
+    "tones": [
+      "责",
+      "则",
+      "择"
+    ],
+    "examples": [],
+    "similars": [
+      "贷",
+      "财"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlgpnwpi0s9oqfar3",
+    "index": 3449,
+    "symbol": "賂",
+    "isRadical": false,
+    "pinyin": "lù",
+    "meaning": "to bribe, to give a present",
+    "radical": "貝 (bèi) - shell, wealth, money",
+    "category": "verb",
+    "strokeCount": 13,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '賂' combines '貝' (shell, representing money/wealth) with '路' (road). Imagine giving money or a gift to someone on the road, which is a form of bribery or a present.",
+    "created": "2026-02-10T14:43:23.862Z",
+    "tones": [
+      "路",
+      "錄",
+      "鹿",
+      "陸"
+    ],
+    "examples": [],
+    "similars": [
+      "路"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlgpo2pry1rqn7531",
+    "index": 3450,
+    "symbol": "豐",
+    "isRadical": false,
+    "pinyin": "fēng",
+    "meaning": "abundant, plentiful, rich",
+    "radical": "一 (yī) - one, horizontal stroke",
+    "category": "adjective",
+    "strokeCount": 18,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts a full granary or a plentiful harvest, symbolizing abundance. The top part resembles a roof, and the bottom part represents grain or a full vessel.",
+    "created": "2026-02-10T14:43:31.647Z",
+    "tones": [
+      "风",
+      "峰",
+      "封",
+      "枫"
+    ],
+    "examples": [],
+    "similars": [
+      "春"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlgpoa7joi5tahd8t",
+    "index": 3451,
+    "symbol": "質",
+    "isRadical": false,
+    "pinyin": "zhì",
+    "meaning": "quality; nature; substance; to pawn; to mortgage",
+    "radical": "貝 (bèi) - shell, wealth, precious",
+    "category": "noun, verb",
+    "strokeCount": 14,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '質' combines '貝' (shell/wealth) and '斤' (a unit of weight or an axe). It suggests the idea of substance or value, like weighing precious goods. It can also refer to the act of pawning something valuable.",
+    "created": "2026-02-10T14:43:41.359Z",
+    "tones": [
+      "志",
+      "治",
+      "智",
+      "制",
+      "窒",
+      "緻"
+    ],
+    "examples": [],
+    "similars": [
+      "貞",
+      "貨"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlgpoi3592uxxvwdp",
+    "index": 3452,
+    "symbol": "實",
+    "isRadical": false,
+    "pinyin": "shí",
+    "meaning": "real, actual, true, honest",
+    "radical": "宀 (mián) - roof",
+    "category": "adjective, adverb, noun",
+    "strokeCount": 10,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '實' depicts a house (宀) with a small object inside, symbolizing fullness or reality. Think of a full house as a 'real' or 'true' home.",
+    "created": "2026-02-10T14:43:51.569Z",
+    "tones": [
+      "石",
+      "食",
+      "十",
+      "时",
+      "识",
+      "室",
+      "是",
+      "事",
+      "视"
+    ],
+    "examples": [],
+    "similars": [
+      "官",
+      "审"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlgpopq86o2qx3g2r",
+    "index": 3453,
+    "symbol": "緻",
+    "isRadical": false,
+    "pinyin": "zhì",
+    "meaning": "fine; delicate; close; tight; meticulous",
+    "radical": "糸 (mì) - silk",
+    "category": "adjective",
+    "strokeCount": 14,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The 'silk' radical (糸) suggests something fine and interwoven, like threads. The right side (致) contributes to the meaning of 'to cause' or 'to lead to', implying a thorough or meticulous process.",
+    "created": "2026-02-10T14:44:01.472Z",
+    "tones": [
+      "致",
+      "制",
+      "治",
+      "智",
+      "志",
+      "窒",
+      "炽"
+    ],
+    "examples": [],
+    "similars": [
+      "致"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlgpoxewqx0hebvi7",
+    "index": 3454,
+    "symbol": "賽",
+    "isRadical": false,
+    "pinyin": "sài",
+    "meaning": "to compete, to race, to contend, to win a prize",
+    "radical": "貝 (bèi) - shell, wealth, treasure",
+    "category": "verb",
+    "strokeCount": 17,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '賽' depicts a treasure (貝) being offered or displayed, signifying a competition or contest where a prize (treasure) is at stake. Think of it as a 'treasure race'.",
+    "created": "2026-02-10T14:44:11.432Z",
+    "tones": [
+      "賽",
+      "塞",
+      "塞",
+      "塞"
+    ],
+    "examples": [],
+    "similars": [
+      "責"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlgpp34ppy3eql498",
+    "index": 3455,
+    "symbol": "账",
+    "isRadical": false,
+    "pinyin": "zhàng",
+    "meaning": "account; debt",
+    "radical": "贝 (bèi) - shell, wealth, money",
+    "category": "noun",
+    "strokeCount": 8,
+    "isSimplified": true,
+    "traditionalForm": "賬",
+    "notes": "The character '账' is composed of the radical '贝' (shell, representing money or wealth) and '长' (cháng - long, grow). Think of a long list of accounts or debts.",
+    "created": "2026-02-10T14:44:18.841Z",
+    "tones": [
+      "账",
+      "丈",
+      "杖"
+    ],
+    "examples": [],
+    "similars": [
+      "长"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlgpp8d3iajn20ywy",
+    "index": 3456,
+    "symbol": "购",
+    "isRadical": false,
+    "pinyin": "gòu",
+    "meaning": "to buy, to purchase",
+    "radical": "讠 (yán) - speech, words",
+    "category": "verb",
+    "strokeCount": 11,
+    "isSimplified": true,
+    "traditionalForm": "購",
+    "notes": "The character '购' is composed of '讠' (speech) and '区' (area/region). Imagine discussing or negotiating the purchase of something within a specific area.",
+    "created": "2026-02-10T14:44:25.623Z",
+    "tones": [
+      "够",
+      "垢"
+    ],
+    "examples": [],
+    "similars": [
+      "够"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlgppe3d6biimx7zt",
+    "index": 3457,
+    "symbol": "贴",
+    "isRadical": false,
+    "pinyin": "tiē",
+    "meaning": "to paste; to stick; to adhere",
+    "radical": "钅 (jīn) - Gold/Metal",
+    "category": "verb",
+    "strokeCount": 10,
+    "isSimplified": true,
+    "traditionalForm": "貼",
+    "notes": "The character '贴' (tiē) visually combines '钅' (gold/metal) and '页' (page/leaf). Imagine sticking a gold leaf onto a page. This helps remember its meaning of 'to paste' or 'to stick'.",
+    "created": "2026-02-10T14:44:33.049Z",
+    "tones": [
+      "铁",
+      "跌",
+      "帖"
+    ],
+    "examples": [],
+    "similars": [
+      "价",
+      "读"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlgppjh5p3mpa3554",
+    "index": 3458,
+    "symbol": "贸",
+    "isRadical": false,
+    "pinyin": "mào",
+    "meaning": "trade, commerce",
+    "radical": "阜 (fù) - mound, abundant",
+    "category": "noun",
+    "strokeCount": 12,
+    "isSimplified": true,
+    "traditionalForm": "貿",
+    "notes": "The character '贸' depicts a bird (the top part, 卯) flying over a mound (阜), symbolizing trade or exchange. Think of a bird carrying goods for trade.",
+    "created": "2026-02-10T14:44:40.025Z",
+    "tones": [
+      "冒",
+      "帽",
+      "茂"
+    ],
+    "examples": [],
+    "similars": [
+      "卯"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlgpnisz184oxrxx0",
+    "index": 3816,
+    "symbol": "蝉",
+    "isRadical": false,
+    "pinyin": "chán",
+    "meaning": "cicada",
+    "radical": "虫 (chóng) - insect, worm",
+    "category": "noun",
+    "strokeCount": 13,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character visually resembles a cicada with its wings and body. The top part can be seen as wings, and the bottom as the body.",
+    "created": "2026-02-10T14:43:05.843Z",
+    "tones": [
+      "禅",
+      "缠"
+    ],
+    "examples": [],
+    "similars": [
+      "单"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlgppowyjnxrtitua",
+    "index": 3459,
+    "symbol": "贼",
+    "isRadical": false,
+    "pinyin": "zéi",
+    "meaning": "thief, pirate, traitor; to steal, to rob",
+    "radical": "走 (zǒu) - to walk, to go",
+    "category": "noun, verb",
+    "strokeCount": 11,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts a person (人) running away (走) with something, suggesting theft or escape.",
+    "created": "2026-02-10T14:44:47.074Z",
+    "tones": [
+      "则",
+      "责",
+      "宅",
+      "载"
+    ],
+    "examples": [],
+    "similars": [
+      "贷",
+      "走"
     ],
     "edited": true
   }
