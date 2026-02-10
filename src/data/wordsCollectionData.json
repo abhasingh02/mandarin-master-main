@@ -202662,5 +202662,285 @@
         "clickable": true
       }
     ]
+  },
+  {
+    "id": "wc1770693579832_0",
+    "word": "操办",
+    "pinyin": "cāobàn",
+    "meaning": "to handle; to manage; to arrange",
+    "category": "verb",
+    "createdDate": "2026-02-10T03:19:39.832Z",
+    "symbols": [
+      {
+        "char": "操",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "办",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770693579833_1",
+    "word": "操劳",
+    "pinyin": "cāoláo",
+    "meaning": "to work hard; to toil",
+    "category": "verb",
+    "createdDate": "2026-02-10T03:19:39.833Z",
+    "symbols": [
+      {
+        "char": "操",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "劳",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770693579833_2",
+    "word": "操守",
+    "pinyin": "cāoshǒu",
+    "meaning": "integrity; moral principle",
+    "category": "verb",
+    "createdDate": "2026-02-10T03:19:39.833Z",
+    "symbols": [
+      {
+        "char": "操",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "守",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770693604087_0",
+    "word": "覃思",
+    "pinyin": "tán sī",
+    "meaning": "deep thought, contemplation",
+    "category": "adjective, verb",
+    "createdDate": "2026-02-10T03:20:04.087Z",
+    "symbols": [
+      {
+        "char": "覃",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "思",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770693604087_1",
+    "word": "覃研",
+    "pinyin": "tán yán",
+    "meaning": "to investigate deeply",
+    "category": "adjective, verb",
+    "createdDate": "2026-02-10T03:20:04.087Z",
+    "symbols": [
+      {
+        "char": "覃",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "研",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770693615210_0",
+    "word": "覄視",
+    "pinyin": "fú shì",
+    "meaning": "to observe; to inspect",
+    "category": "verb",
+    "createdDate": "2026-02-10T03:20:15.210Z",
+    "symbols": [
+      {
+        "char": "覄",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "視",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770693626813_0",
+    "word": "衅衅",
+    "pinyin": "xìn xìn",
+    "meaning": "quarrelsome; contentious",
+    "category": "verb",
+    "createdDate": "2026-02-10T03:20:26.813Z",
+    "symbols": [
+      {
+        "char": "衅",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "衅",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770693639404_0",
+    "word": "船舷",
+    "pinyin": "chuán xián",
+    "meaning": "ship's side; gunwale",
+    "category": "noun",
+    "createdDate": "2026-02-10T03:20:39.404Z",
+    "symbols": [
+      {
+        "char": "船",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "舷",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770693639405_1",
+    "word": "舷窗",
+    "pinyin": "xián chuāng",
+    "meaning": "porthole",
+    "category": "noun",
+    "createdDate": "2026-02-10T03:20:39.405Z",
+    "symbols": [
+      {
+        "char": "舷",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "窗",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770693639405_2",
+    "word": "舷梯",
+    "pinyin": "xián tī",
+    "meaning": "gangway; boarding ladder",
+    "category": "noun",
+    "createdDate": "2026-02-10T03:20:39.405Z",
+    "symbols": [
+      {
+        "char": "舷",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "梯",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770693651261_0",
+    "word": "抢劫",
+    "pinyin": "qiǎngjié",
+    "meaning": "to rob, to plunder",
+    "category": "verb",
+    "createdDate": "2026-02-10T03:20:51.261Z",
+    "symbols": [
+      {
+        "char": "抢",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "劫",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770693651262_1",
+    "word": "抢购",
+    "pinyin": "qiǎnggòu",
+    "meaning": "to rush to buy, to snap up",
+    "category": "verb",
+    "createdDate": "2026-02-10T03:20:51.262Z",
+    "symbols": [
+      {
+        "char": "抢",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "购",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770693651263_2",
+    "word": "抢先",
+    "pinyin": "qiǎngxiān",
+    "meaning": "to do something before others, to take the lead",
+    "category": "verb",
+    "createdDate": "2026-02-10T03:20:51.263Z",
+    "symbols": [
+      {
+        "char": "抢",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "先",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770693651263_3",
+    "word": "抢救",
+    "pinyin": "qiǎngjiù",
+    "meaning": "to rescue, to save (a life)",
+    "category": "verb",
+    "createdDate": "2026-02-10T03:20:51.263Z",
+    "symbols": [
+      {
+        "char": "抢",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "救",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
   }
 ]

@@ -97267,6 +97267,191 @@
     "edited": true
   },
   {
+    "id": "mlfyqnxnv8r6k5dr4",
+    "index": 3297,
+    "symbol": "襖",
+    "isRadical": false,
+    "pinyin": "ǎo",
+    "meaning": "thick padded jacket",
+    "radical": "衣 (yī) - clothing",
+    "category": "noun",
+    "strokeCount": 13,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts clothing (衣) with a sound component (襖) that suggests a thick, warm garment, suitable for cold weather.",
+    "created": "2026-02-10T02:09:42.827Z",
+    "tones": [
+      "襖",
+      "拗",
+      "拗"
+    ],
+    "examples": [],
+    "similars": [
+      "袄"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlg18klmimww10ya3",
+    "index": 3298,
+    "symbol": "襙",
+    "isRadical": false,
+    "pinyin": "cāo",
+    "meaning": "to handle, to manage, to do",
+    "radical": "衣 (yī) - clothing",
+    "category": "verb",
+    "strokeCount": 17,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The radical '衣' (clothing) hints at the character's original meaning related to garments. The character '襙' often appears in compound words related to managing or handling things, especially in a more formal or official context.",
+    "created": "2026-02-10T03:19:37.546Z",
+    "tones": [
+      "操",
+      "糙"
+    ],
+    "examples": [],
+    "similars": [
+      "操",
+      "糙"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlg18s68r41zftq7q",
+    "index": 3299,
+    "symbol": "覀",
+    "isRadical": false,
+    "pinyin": "xī",
+    "meaning": "west",
+    "radical": "巾 (jīn) - scarf, cloth",
+    "category": "noun",
+    "strokeCount": 7,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '覀' depicts a roof-like structure, symbolizing a dwelling or shelter. It is often associated with the direction west, possibly due to ancient dwellings facing east to greet the sun, making west the 'back' or less prominent direction.",
+    "created": "2026-02-10T03:19:47.360Z",
+    "tones": [
+      "西",
+      "息",
+      "惜",
+      "析",
+      "夕",
+      "稀",
+      "溪",
+      "袭"
+    ],
+    "examples": [],
+    "similars": [
+      "衣",
+      "酉"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlg193jplohrzzkp8",
+    "index": 3300,
+    "symbol": "覃",
+    "isRadical": false,
+    "pinyin": "tán",
+    "meaning": "vast; extensive; deep; to investigate; to inquire into",
+    "radical": "衣 (yī) - clothing",
+    "category": "adjective, verb",
+    "strokeCount": 12,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '覃' is composed of '衣' (clothing) and '早' (early). The '衣' radical suggests a connection to covering or encompassing, while '早' might hint at something that has been around for a long time or is fundamental. Together, they evoke a sense of depth and breadth, like a vast expanse that has been thoroughly explored.",
+    "created": "2026-02-10T03:20:02.101Z",
+    "tones": [
+      "谈",
+      "坛",
+      " 탄",
+      "贪"
+    ],
+    "examples": [],
+    "similars": [
+      "集",
+      "曾"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlg19cbxesezj9nq1",
+    "index": 3301,
+    "symbol": "覄",
+    "isRadical": false,
+    "pinyin": "fú",
+    "meaning": "to look at; to observe",
+    "radical": "見 (jiàn) - to see",
+    "category": "verb",
+    "strokeCount": 17,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character combines '見' (to see) with '畐' (fú), which phonetically suggests the sound and visually relates to a full container, perhaps implying a thorough or complete observation.",
+    "created": "2026-02-10T03:20:13.485Z",
+    "tones": [
+      "福",
+      "服",
+      "幅",
+      "浮"
+    ],
+    "examples": [],
+    "similars": [
+      "見",
+      "視"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlg19kypdfnb498zs",
+    "index": 3302,
+    "symbol": "衅",
+    "isRadical": false,
+    "pinyin": "xìn",
+    "meaning": "trouble; dispute; provoke; stir up",
+    "radical": "衅 (xìn) - meaning 'blood sacrifice' or 'to offer a sacrifice', often implying a solemn or serious occasion, which can be extended to mean serious trouble or dispute.",
+    "category": "verb",
+    "strokeCount": 13,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts a pig (豕) being sacrificed (衅, originally a blood offering). This imagery of sacrifice can be metaphorically linked to causing trouble or initiating a serious conflict, as if spilling blood.",
+    "created": "2026-02-10T03:20:24.673Z",
+    "tones": [
+      "信",
+      "衅"
+    ],
+    "examples": [],
+    "similars": [
+      "衅"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlg19v4ej4pxuc82i",
+    "index": 3303,
+    "symbol": "舷",
+    "isRadical": false,
+    "pinyin": "xián",
+    "meaning": "side of a ship or boat; gunwale",
+    "radical": "舟 (zhōu) - boat",
+    "category": "noun",
+    "strokeCount": 11,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character combines 'boat' (舟) with 'ear' (耳), perhaps suggesting the side of a boat where one might hear the water or wind.",
+    "created": "2026-02-10T03:20:37.838Z",
+    "tones": [
+      "闲",
+      "贤",
+      "涎",
+      "衔"
+    ],
+    "examples": [],
+    "similars": [
+      "舰"
+    ],
+    "edited": true
+  },
+  {
     "id": "mlfylvhevih9v48fs",
     "index": 3655,
     "symbol": "蝉",
@@ -97292,27 +97477,29 @@
     "edited": true
   },
   {
-    "id": "mlfyqnxnv8r6k5dr4",
-    "index": 3297,
-    "symbol": "襖",
+    "id": "mlg1a3z1is4qrk18m",
+    "index": 3304,
+    "symbol": "抢",
     "isRadical": false,
-    "pinyin": "ǎo",
-    "meaning": "thick padded jacket",
-    "radical": "衣 (yī) - clothing",
-    "category": "noun",
-    "strokeCount": 13,
-    "isSimplified": false,
-    "traditionalForm": "",
-    "notes": "The character depicts clothing (衣) with a sound component (襖) that suggests a thick, warm garment, suitable for cold weather.",
-    "created": "2026-02-10T02:09:42.827Z",
+    "pinyin": "qiǎng",
+    "meaning": "to snatch, to rob, to rush",
+    "radical": "扌 (hand)",
+    "category": "verb",
+    "strokeCount": 7,
+    "isSimplified": true,
+    "traditionalForm": "搶",
+    "notes": "The character depicts a hand (扌) reaching out to take something quickly, like snatching or robbing.",
+    "created": "2026-02-10T03:20:49.309Z",
     "tones": [
-      "襖",
-      "拗",
-      "拗"
+      "抢",
+      "羟",
+      "襁",
+      "艻"
     ],
     "examples": [],
     "similars": [
-      "袄"
+      "抱",
+      "打"
     ],
     "edited": true
   }
