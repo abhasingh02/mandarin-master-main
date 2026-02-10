@@ -97452,31 +97452,6 @@
     "edited": true
   },
   {
-    "id": "mlfylvhevih9v48fs",
-    "index": 3655,
-    "symbol": "蝉",
-    "isRadical": false,
-    "pinyin": "chán",
-    "meaning": "cicada",
-    "radical": "虫 (chóng) - insect, worm",
-    "category": "noun",
-    "strokeCount": 13,
-    "isSimplified": false,
-    "traditionalForm": "",
-    "notes": "The character visually resembles a cicada with its wings and body. The top part can be seen as wings, and the bottom as the body.",
-    "created": "2026-02-10T02:05:59.330Z",
-    "tones": [
-      "禅",
-      "缠"
-    ],
-    "examples": [],
-    "similars": [
-      "单",
-      "伸"
-    ],
-    "edited": true
-  },
-  {
     "id": "mlg1a3z1is4qrk18m",
     "index": 3304,
     "symbol": "抢",
@@ -97500,6 +97475,191 @@
     "similars": [
       "抱",
       "打"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlg4wbpv04emq65gu",
+    "index": 3305,
+    "symbol": "舰",
+    "isRadical": false,
+    "pinyin": "jiàn",
+    "meaning": "warship, large ship",
+    "radical": "舟 (zhōu) - boat, ship",
+    "category": "noun",
+    "strokeCount": 11,
+    "isSimplified": true,
+    "traditionalForm": "艦",
+    "notes": "The character '舰' is composed of the radical '舟' (boat) and the phonetic component '建' (jiàn). Imagine a large boat ('舟') that is being 'built' or established ('建') to become a powerful warship.",
+    "created": "2026-02-10T05:02:04.627Z",
+    "tones": [
+      "见",
+      "件",
+      "健",
+      "剑",
+      "荐"
+    ],
+    "examples": [],
+    "similars": [
+      "建"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlg4x1p88cwi05w1v",
+    "index": 3306,
+    "symbol": "覆",
+    "isRadical": false,
+    "pinyin": "fù",
+    "meaning": "to cover; to overturn; to overthrow; to repeat",
+    "radical": "西 (xī) - west; western",
+    "category": "verb",
+    "strokeCount": 15,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts a roof (西) covering something below, symbolizing covering or overturning.",
+    "created": "2026-02-10T05:02:38.300Z",
+    "tones": [
+      "负",
+      "父",
+      "富",
+      "付",
+      "副"
+    ],
+    "examples": [],
+    "similars": [
+      "复"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlg4xaac5qyn974v5",
+    "index": 3307,
+    "symbol": "視",
+    "isRadical": false,
+    "pinyin": "shì",
+    "meaning": "to see, to look at, to regard, appearance",
+    "radical": "見 (jiàn) - to see",
+    "category": "verb",
+    "strokeCount": 12,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '視' is composed of '見' (to see) and '示' (to show). It emphasizes the act of looking carefully or observing.",
+    "created": "2026-02-10T05:02:49.429Z",
+    "tones": [
+      "室",
+      "试",
+      "世",
+      "是",
+      "示",
+      "适",
+      "视"
+    ],
+    "examples": [],
+    "similars": [
+      "见",
+      "示"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlg4xila84m7kvm17",
+    "index": 3308,
+    "symbol": "襈",
+    "isRadical": false,
+    "pinyin": "zhuó",
+    "meaning": "to mend; to patch; to darn",
+    "radical": "衣 (yī) - clothing",
+    "category": "verb",
+    "strokeCount": 16,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts clothing (衣) being mended with thread (related to the component 𧘍). Think of 'darning' as 'doing' something to clothes.",
+    "created": "2026-02-10T05:03:00.190Z",
+    "tones": [
+      "卓",
+      "灼",
+      "捉",
+      "拙"
+    ],
+    "examples": [],
+    "similars": [
+      "複",
+      "裰"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlg4xqyzk6asqvby1",
+    "index": 3309,
+    "symbol": "覽",
+    "isRadical": false,
+    "pinyin": "lǎn",
+    "meaning": "to view, to look at, to examine",
+    "radical": "見 (jiàn) - to see",
+    "category": "verb",
+    "strokeCount": 21,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts a person looking into a window or opening, emphasizing the act of observation and examination.",
+    "created": "2026-02-10T05:03:11.051Z",
+    "tones": [
+      "懶",
+      "欖"
+    ],
+    "examples": [],
+    "similars": [
+      "觀",
+      "視"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlg4wrylrnrf8u5vc",
+    "index": 3674,
+    "symbol": "蝉",
+    "isRadical": false,
+    "pinyin": "chán",
+    "meaning": "cicada",
+    "radical": "虫 (chóng) - insect, worm",
+    "category": "noun",
+    "strokeCount": 13,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character visually represents a cicada with its wings and body. The top part resembles wings, and the bottom part suggests the body.",
+    "created": "2026-02-10T05:02:25.677Z",
+    "tones": [
+      "禅",
+      "缠"
+    ],
+    "examples": [],
+    "similars": [
+      "单"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlg4y1d1r5bug7c56",
+    "index": 3310,
+    "symbol": "欖",
+    "isRadical": false,
+    "pinyin": "lǎn",
+    "meaning": "olive; olive tree",
+    "radical": "木 (mù) - tree, wood",
+    "category": "noun",
+    "strokeCount": 22,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '欖' depicts a tree (木) with many branches, suggesting a full, laden tree, like an olive tree. The phonetic component '覽' (lǎn) also contributes to the sound.",
+    "created": "2026-02-10T05:03:24.517Z",
+    "tones": [
+      "覽",
+      "懶",
+      "襠"
+    ],
+    "examples": [],
+    "similars": [
+      "覽"
     ],
     "edited": true
   }

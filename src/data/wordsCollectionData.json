@@ -202942,5 +202942,285 @@
         "clickable": true
       }
     ]
+  },
+  {
+    "id": "wc1770699726583_0",
+    "word": "军舰",
+    "pinyin": "jūnjiàn",
+    "meaning": "warship",
+    "category": "noun",
+    "createdDate": "2026-02-10T05:02:06.583Z",
+    "symbols": [
+      {
+        "char": "军",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "舰",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770699726586_2",
+    "word": "航空母舰",
+    "pinyin": "hángkōngmǔjiàn",
+    "meaning": "aircraft carrier",
+    "category": "noun",
+    "createdDate": "2026-02-10T05:02:06.586Z",
+    "symbols": [
+      {
+        "char": "航",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "空",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "母",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "舰",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770699760148_1",
+    "word": "颠覆",
+    "pinyin": "diānfù",
+    "meaning": "to subvert; to overthrow",
+    "category": "verb",
+    "createdDate": "2026-02-10T05:02:40.148Z",
+    "symbols": [
+      {
+        "char": "颠",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "覆",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770699760149_2",
+    "word": "反覆",
+    "pinyin": "fǎnfù",
+    "meaning": "repeatedly; again and again; to turn over",
+    "category": "verb",
+    "createdDate": "2026-02-10T05:02:40.149Z",
+    "symbols": [
+      {
+        "char": "反",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "覆",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770699771298_3",
+    "word": "视角",
+    "pinyin": "shìjiǎo",
+    "meaning": "viewpoint, perspective",
+    "category": "verb",
+    "createdDate": "2026-02-10T05:02:51.298Z",
+    "symbols": [
+      {
+        "char": "视",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "角",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770699781913_0",
+    "word": "缝襈",
+    "pinyin": "féng zhuó",
+    "meaning": "to mend clothes",
+    "category": "verb",
+    "createdDate": "2026-02-10T05:03:01.913Z",
+    "symbols": [
+      {
+        "char": "缝",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "襈",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770699792876_0",
+    "word": "瀏覽",
+    "pinyin": "liúlǎn",
+    "meaning": "to browse",
+    "category": "verb",
+    "createdDate": "2026-02-10T05:03:12.876Z",
+    "symbols": [
+      {
+        "char": "瀏",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "覽",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770699792877_1",
+    "word": "展覽",
+    "pinyin": "zhǎnlǎn",
+    "meaning": "exhibition",
+    "category": "verb",
+    "createdDate": "2026-02-10T05:03:12.877Z",
+    "symbols": [
+      {
+        "char": "展",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "覽",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770699792878_2",
+    "word": "遊覽",
+    "pinyin": "yóulǎn",
+    "meaning": "to tour, to visit",
+    "category": "verb",
+    "createdDate": "2026-02-10T05:03:12.878Z",
+    "symbols": [
+      {
+        "char": "遊",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "覽",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770699792879_3",
+    "word": "檢覽",
+    "pinyin": "jiǎnlǎn",
+    "meaning": "to inspect, to examine",
+    "category": "verb",
+    "createdDate": "2026-02-10T05:03:12.879Z",
+    "symbols": [
+      {
+        "char": "檢",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "覽",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770699806208_0",
+    "word": "橄欖",
+    "pinyin": "gǎnlǎn",
+    "meaning": "olive",
+    "category": "noun",
+    "createdDate": "2026-02-10T05:03:26.208Z",
+    "symbols": [
+      {
+        "char": "橄",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "欖",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770699806210_1",
+    "word": "橄欖球",
+    "pinyin": "gǎnlǎnqiú",
+    "meaning": "American football (literally 'olive ball')",
+    "category": "noun",
+    "createdDate": "2026-02-10T05:03:26.210Z",
+    "symbols": [
+      {
+        "char": "橄",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "欖",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "球",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770699806211_2",
+    "word": "橄欖綠",
+    "pinyin": "gǎnlǎnlǜ",
+    "meaning": "olive green",
+    "category": "noun",
+    "createdDate": "2026-02-10T05:03:26.211Z",
+    "symbols": [
+      {
+        "char": "橄",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "欖",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "綠",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
   }
 ]
