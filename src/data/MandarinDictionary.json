@@ -42940,30 +42940,29 @@
     "category": "verb"
   },
   {
-    "id": "mkxvp3oyxvzgi8lqy",
-    "index": 1609,
+    "id": "mlgocy8jnl5bcsc0j",
+    "index": 1608,
     "symbol": "岂",
     "isRadical": false,
     "pinyin": "qǐ",
     "meaning": "how can it be that; why; could it be that",
     "radical": "山 (shān) - mountain",
-    "notes": "The character '岂' (qǐ) is composed of '山' (mountain) and '几' (jǐ - how many/few). Imagine asking 'How many mountains are there?' when you can clearly see them, implying a rhetorical question: 'How can it be that there are so many?'",
-    "created": "2026-01-28T10:24:39.922Z",
+    "category": "adverb",
+    "strokeCount": 5,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "This character often appears in rhetorical questions, implying a sense of disbelief or surprise. Think of it as 'How could this possibly be?'",
+    "created": "2026-02-10T14:06:53.011Z",
     "tones": [
-      "岂",
       "起",
       "乞",
       "企"
     ],
     "examples": [],
     "similars": [
-      "几"
+      "凯"
     ],
-    "edited": true,
-    "strokeCount": 8,
-    "isSimplified": false,
-    "traditionalForm": "岂",
-    "category": "verb"
+    "edited": true
   },
   {
     "id": "mkxvpyo7slnh62tg2",
@@ -97615,30 +97614,6 @@
     "edited": true
   },
   {
-    "id": "mlg4wrylrnrf8u5vc",
-    "index": 3674,
-    "symbol": "蝉",
-    "isRadical": false,
-    "pinyin": "chán",
-    "meaning": "cicada",
-    "radical": "虫 (chóng) - insect, worm",
-    "category": "noun",
-    "strokeCount": 13,
-    "isSimplified": false,
-    "traditionalForm": "",
-    "notes": "The character visually represents a cicada with its wings and body. The top part resembles wings, and the bottom part suggests the body.",
-    "created": "2026-02-10T05:02:25.677Z",
-    "tones": [
-      "禅",
-      "缠"
-    ],
-    "examples": [],
-    "similars": [
-      "单"
-    ],
-    "edited": true
-  },
-  {
     "id": "mlg4y1d1r5bug7c56",
     "index": 3310,
     "symbol": "欖",
@@ -97660,6 +97635,3048 @@
     "examples": [],
     "similars": [
       "覽"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlgnhxra5voi3onr3",
+    "index": 3311,
+    "symbol": "懶",
+    "isRadical": false,
+    "pinyin": "lǎn",
+    "meaning": "lazy, slothful",
+    "radical": " ⺼ (肉) - flesh, meat",
+    "category": "adjective",
+    "strokeCount": 16,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character combines 'flesh' (肉) and 'heart' (心), suggesting a lack of energy or motivation stemming from the body/heart. Think of 'flesh' being too tired to move.",
+    "created": "2026-02-10T13:42:46.054Z",
+    "tones": [
+      "懶",
+      "覽",
+      "纜",
+      "襴"
+    ],
+    "examples": [],
+    "similars": [
+      "賴"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlgnjnhaizdt923as",
+    "index": 3312,
+    "symbol": "橄",
+    "isRadical": false,
+    "pinyin": "gǎn",
+    "meaning": "olive; to feel; to sense; to move (emotionally)",
+    "radical": "木 (mù) - tree, wood",
+    "category": "noun, verb",
+    "strokeCount": 14,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '橄' is composed of '木' (tree) on the left and '感' (feel, sense) on the right. Think of feeling the texture of wood or being moved by a tree.",
+    "created": "2026-02-10T13:44:06.046Z",
+    "tones": [
+      "感",
+      "敢",
+      "赶",
+      "杆",
+      "干",
+      "甘"
+    ],
+    "examples": [],
+    "similars": [
+      "感"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlgnjtmm31btj62vb",
+    "index": 3313,
+    "symbol": "榄",
+    "isRadical": false,
+    "pinyin": "lǎn",
+    "meaning": "olive; olive tree",
+    "radical": "木 (mù) - tree, wood",
+    "category": "noun",
+    "strokeCount": 14,
+    "isSimplified": true,
+    "traditionalForm": "欖",
+    "notes": "The character '榄' depicts a tree (木) with many branches, suggesting a fruit-bearing tree like an olive tree. The '览' component hints at 'looking at' or 'observing' the olives.",
+    "created": "2026-02-10T13:44:14.014Z",
+    "tones": [
+      "懒",
+      "览",
+      "缆"
+    ],
+    "examples": [],
+    "similars": [
+      "览"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlgnjzkh2vmtsf66n",
+    "index": 3314,
+    "symbol": "瀏",
+    "isRadical": false,
+    "pinyin": "liú",
+    "meaning": "flow, stream",
+    "radical": "水 (water)",
+    "category": "verb",
+    "strokeCount": 14,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts water (水) flowing. The right side (罙) suggests a spreading or deep quality, like a flowing stream.",
+    "created": "2026-02-10T13:44:21.713Z",
+    "tones": [
+      "流",
+      "留",
+      "瘤"
+    ],
+    "examples": [],
+    "similars": [
+      "流"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlgnk693x1o45hbm1",
+    "index": 3315,
+    "symbol": "綠",
+    "isRadical": false,
+    "pinyin": "lǜ",
+    "meaning": "green",
+    "radical": "糸 (mì) - silk, thread",
+    "category": "adjective",
+    "strokeCount": 11,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '綠' is composed of the 'silk' radical (糸) on the left and the phonetic component '录' (lù) on the right. Imagine green silk threads.",
+    "created": "2026-02-10T13:44:30.375Z",
+    "tones": [
+      "律",
+      "戮",
+      "鹿",
+      "路",
+      "露"
+    ],
+    "examples": [],
+    "similars": [
+      "录"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlgnkcr7vvn2h1hxh",
+    "index": 3316,
+    "symbol": "燈",
+    "isRadical": false,
+    "pinyin": "dēng",
+    "meaning": "lamp, light",
+    "radical": "火 (huǒ) - fire",
+    "category": "noun",
+    "strokeCount": 16,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '燈' depicts fire (火) on top of a stand (彐, a variant of ⺍, meaning 'stand' or 'foot'). It visually represents a lamp.",
+    "created": "2026-02-10T13:44:38.803Z",
+    "tones": [
+      "灯",
+      "邓",
+      "等"
+    ],
+    "examples": [],
+    "similars": [
+      "腾"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlgnkikm0kzxfgu8g",
+    "index": 3317,
+    "symbol": "纜",
+    "isRadical": false,
+    "pinyin": "lǎn",
+    "meaning": "cable; rope",
+    "radical": "糸 (mì) - silk thread",
+    "category": "noun",
+    "strokeCount": 21,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '纜' is composed of the 'silk' radical (糸) on the left and the phonetic component '覽' on the right. Think of silk threads being woven together to form a strong cable.",
+    "created": "2026-02-10T13:44:46.342Z",
+    "tones": [
+      "覽",
+      "懶",
+      "襕"
+    ],
+    "examples": [],
+    "similars": [
+      "覽"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlgnl734iyj57iazz",
+    "index": 3318,
+    "symbol": "裰",
+    "isRadical": false,
+    "pinyin": "duō",
+    "meaning": "long gown, robe",
+    "radical": "衣 (yī) - clothing",
+    "category": "noun",
+    "strokeCount": 14,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '裰' is composed of the radical '衣' (clothing) and the phonetic component 'ด้อ' (duō). It refers to a type of long robe, often associated with historical or formal attire.",
+    "created": "2026-02-10T13:45:18.112Z",
+    "tones": [
+      "多",
+      "咄",
+      "掇"
+    ],
+    "examples": [],
+    "similars": [
+      "裸",
+      "腹"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlgnlf7ln98yyjabf",
+    "index": 3319,
+    "symbol": "咄",
+    "isRadical": false,
+    "pinyin": "duō",
+    "meaning": "interjection expressing surprise or annoyance; to snort",
+    "radical": "口 (mouth)",
+    "category": "interjection",
+    "strokeCount": 9,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '咄' visually resembles a mouth ('口') with something inside, suggesting an exclamation or sound coming from the mouth. It's often used to express a sudden, sharp sound or feeling.",
+    "created": "2026-02-10T13:45:28.641Z",
+    "tones": [
+      "多",
+      "夺",
+      "朵"
+    ],
+    "examples": [],
+    "similars": [
+      "叫",
+      "咄"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlgnlq4v0zrksw0yk",
+    "index": 3320,
+    "symbol": "襠",
+    "isRadical": false,
+    "pinyin": "dāng",
+    "meaning": "crotch, inseam",
+    "radical": "衣 (yī) - clothing",
+    "category": "noun",
+    "strokeCount": 14,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts clothing (衣) with a component suggesting a fold or enclosure, relating to the crotch area of garments.",
+    "created": "2026-02-10T13:45:42.799Z",
+    "tones": [
+      "当",
+      "挡",
+      "党",
+      "荡"
+    ],
+    "examples": [],
+    "similars": [
+      "当"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlgnm1evayg9g9p8g",
+    "index": 3321,
+    "symbol": "觀",
+    "isRadical": false,
+    "pinyin": "guān",
+    "meaning": "to view, to look at, to observe, perspective, outlook",
+    "radical": "見 (jiàn) - to see",
+    "category": "verb",
+    "strokeCount": 20,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts a person looking out from a window or a structure, emphasizing the act of observation and perspective.",
+    "created": "2026-02-10T13:45:57.415Z",
+    "tones": [
+      "官",
+      "关",
+      "冠",
+      "棺",
+      "贯",
+      "馆"
+    ],
+    "examples": [],
+    "similars": [
+      "见"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlgnm7d3jv1zzmbuc",
+    "index": 3322,
+    "symbol": "觅",
+    "isRadical": false,
+    "pinyin": "mì",
+    "meaning": "to seek, to look for, to find",
+    "radical": "足 (zú) - foot",
+    "category": "verb",
+    "strokeCount": 11,
+    "isSimplified": true,
+    "traditionalForm": "覓",
+    "notes": "The character '觅' visually resembles someone with feet ('足') looking around. Think of 'seeking' with your feet!",
+    "created": "2026-02-10T13:46:05.127Z",
+    "tones": [
+      "蜜",
+      "imit"
+    ],
+    "examples": [],
+    "similars": [
+      "足"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlgnmdy9rs192x2bs",
+    "index": 3323,
+    "symbol": "觗",
+    "isRadical": false,
+    "pinyin": "tián",
+    "meaning": "to spy on; to peep",
+    "radical": "虍 (hǔ) - tiger",
+    "category": "verb",
+    "strokeCount": 12,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts a tiger (虍) looking sideways, suggesting the idea of spying or peeping.",
+    "created": "2026-02-10T13:46:13.665Z",
+    "tones": [
+      "田",
+      "填",
+      "舔"
+    ],
+    "examples": [],
+    "similars": [
+      "虎",
+      "虍"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlgnmj4k38vrz3ea4",
+    "index": 3324,
+    "symbol": "襴",
+    "isRadical": false,
+    "pinyin": "lán",
+    "meaning": "ribbon; sash; border; skirt",
+    "radical": "衣 (yī) - clothing",
+    "category": "noun",
+    "strokeCount": 17,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '襴' depicts clothing (衣) with a decorative border or sash (襴). Imagine a flowing ribbon attached to a garment.",
+    "created": "2026-02-10T13:46:20.372Z",
+    "tones": [
+      "蓝",
+      "栏",
+      "篮",
+      "婪"
+    ],
+    "examples": [],
+    "similars": [
+      "繁",
+      "缠"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlgnmo76lw7zx6fir",
+    "index": 3325,
+    "symbol": "裙",
+    "isRadical": false,
+    "pinyin": "qún",
+    "meaning": "skirt",
+    "radical": "衣 (yī) - clothing",
+    "category": "noun",
+    "strokeCount": 10,
+    "isSimplified": true,
+    "traditionalForm": "裙",
+    "notes": "The character '裙' is composed of the 'clothing' radical (衣) on the left and the phonetic component '君' (jūn) on the right. Imagine a skirt (裙) made of clothing (衣) that is fit for a ruler (君).",
+    "created": "2026-02-10T13:46:26.946Z",
+    "tones": [
+      "群",
+      "淳",
+      "逡"
+    ],
+    "examples": [],
+    "similars": [
+      "君"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlgnmua0yzl5wf598",
+    "index": 3326,
+    "symbol": "裆",
+    "isRadical": false,
+    "pinyin": "dāng",
+    "meaning": "crotch (of pants); groin",
+    "radical": "衣 (yī) - clothing",
+    "category": "noun",
+    "strokeCount": 11,
+    "isSimplified": true,
+    "traditionalForm": "襠",
+    "notes": "The character '裆' is composed of the '衣' (clothing) radical and '当' (dāng). Think of the '当' part as 'when' or 'at the time', referring to the part of clothing that is 'when' you wear pants, i.e., the crotch.",
+    "created": "2026-02-10T13:46:34.824Z",
+    "tones": [
+      "当",
+      "当",
+      "挡",
+      "党"
+    ],
+    "examples": [],
+    "similars": [
+      "当"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlgnn0mkw16v4j9mi",
+    "index": 3327,
+    "symbol": "計",
+    "isRadical": false,
+    "pinyin": "jì",
+    "meaning": "to calculate, to plan, to count",
+    "radical": "言 (yán) - speech, words",
+    "category": "verb",
+    "strokeCount": 5,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '計' is composed of '言' (speech) and '十' (ten). Imagine counting or planning using spoken words and a tally of ten.",
+    "created": "2026-02-10T13:46:43.052Z",
+    "tones": [
+      "計",
+      "季",
+      "記",
+      "妓",
+      "忌",
+      "劑"
+    ],
+    "examples": [],
+    "similars": [
+      "訂",
+      "訂"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlgnncxcp1w8snkol",
+    "index": 3328,
+    "symbol": "訂",
+    "isRadical": false,
+    "pinyin": "dìng",
+    "meaning": "to book, to order, to subscribe to, to訂",
+    "radical": "言 (yán) - speech, words",
+    "category": "verb",
+    "strokeCount": 7,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '訂' visually combines '言' (speech) and '丁' (a nail or a sound). Think of 'nailing down' an agreement or booking through speech.",
+    "created": "2026-02-10T13:46:58.992Z",
+    "tones": [
+      "定",
+      "钉",
+      "顶"
+    ],
+    "examples": [],
+    "similars": [
+      "訂"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlgnnsbla8y3uqdoz",
+    "index": 3329,
+    "symbol": "討",
+    "isRadical": false,
+    "pinyin": "tǎo",
+    "meaning": "to discuss, to deliberate, to investigate, to seek, to ask for, to demand, to attack, to scold",
+    "radical": "言 (yán) - speech, words",
+    "category": "verb",
+    "strokeCount": 12,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '討' visually combines '言' (speech) with '寸' (inch, representing a small measure or detail). It suggests a careful examination or discussion of something, often with a critical or demanding tone, leading to meanings like 'to investigate' or 'to demand'.",
+    "created": "2026-02-10T13:47:18.945Z",
+    "tones": [
+      "討",
+      "套",
+      "躺",
+      "塔"
+    ],
+    "examples": [],
+    "similars": [
+      "訪",
+      "討"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlgnnyiglnmtew5rc",
+    "index": 3330,
+    "symbol": "託",
+    "isRadical": false,
+    "pinyin": "tuō",
+    "meaning": "to entrust; to託; to rely on; to hope",
+    "radical": "言 (yán) - speech, words",
+    "category": "verb",
+    "strokeCount": 15,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character 託 depicts a person (亻) speaking (言) to entrust something. Think of 'speaking' to 'entrust' a task.",
+    "created": "2026-02-10T13:47:26.968Z",
+    "tones": [
+      "拖",
+      "脱",
+      "坨"
+    ],
+    "examples": [],
+    "similars": [
+      "他",
+      "作"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlgno4eyudiq0svp7",
+    "index": 3331,
+    "symbol": "訪",
+    "isRadical": false,
+    "pinyin": "fǎng",
+    "meaning": "to visit; to inquire",
+    "radical": "言 (yán) - speech, words",
+    "category": "verb",
+    "strokeCount": 10,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts a person (人) entering a gate (門) to speak (言), signifying a visit or inquiry.",
+    "created": "2026-02-10T13:47:34.618Z",
+    "tones": [
+      "仿",
+      "纺",
+      "访"
+    ],
+    "examples": [],
+    "similars": [
+      "房"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlgnoaoc5fnn7r3kr",
+    "index": 3332,
+    "symbol": "記",
+    "isRadical": false,
+    "pinyin": "jì",
+    "meaning": "to record, to write down, to remember",
+    "radical": "言 (yán) - speech, words",
+    "category": "verb",
+    "strokeCount": 12,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '記' visually combines '言' (speech/words) with '己' (oneself), suggesting the act of recording one's own thoughts or experiences. Think of it as 'writing down what's on your mind'.",
+    "created": "2026-02-10T13:47:42.732Z",
+    "tones": [
+      "計",
+      "妓",
+      "季",
+      "祭",
+      "忌"
+    ],
+    "examples": [],
+    "similars": [
+      "己",
+      "已"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlgnog3cffenfj9ch",
+    "index": 3333,
+    "symbol": "註",
+    "isRadical": false,
+    "pinyin": "zhù",
+    "meaning": "to annotate, to comment, to note",
+    "radical": "言 (yán) - speech, word",
+    "category": "verb",
+    "strokeCount": 10,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character combines '言' (speech) and '主' (master/main), suggesting the main points or comments about speech.",
+    "created": "2026-02-10T13:47:49.752Z",
+    "tones": [
+      "住",
+      "助",
+      "祝",
+      "铸",
+      "注"
+    ],
+    "examples": [],
+    "similars": [
+      "注"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlgnomq0oz4j63aex",
+    "index": 3334,
+    "symbol": "詒",
+    "isRadical": false,
+    "pinyin": "yí",
+    "meaning": "to give (to someone); to bestow; to leave (a legacy)",
+    "radical": "言 (yán) - speech, words",
+    "category": "verb",
+    "strokeCount": 9,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '詒' is composed of '言' (speech) and '吾' (I, me). It suggests giving or bestowing something through speech or as a legacy.",
+    "created": "2026-02-10T13:47:58.344Z",
+    "tones": [
+      "贻",
+      "怡",
+      "疑"
+    ],
+    "examples": [],
+    "similars": [
+      "贻"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlgnot0fhnhen5nlt",
+    "index": 3335,
+    "symbol": "話",
+    "isRadical": false,
+    "pinyin": "huà",
+    "meaning": "speech, words, to speak",
+    "radical": "言 (yán) - speech, words",
+    "category": "noun, verb",
+    "strokeCount": 11,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '話' is composed of the '言' radical (speech) and '舌' (tongue). Imagine speaking words with your tongue.",
+    "created": "2026-02-10T13:48:06.495Z",
+    "tones": [
+      "畫",
+      "化",
+      "壞"
+    ],
+    "examples": [],
+    "similars": [
+      "讀"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlgnoyt6bl09v6dnj",
+    "index": 3336,
+    "symbol": "設",
+    "isRadical": false,
+    "pinyin": "shè",
+    "meaning": "to set up, to establish, to found, to install, to arrange, to prepare",
+    "radical": "言 (yán) - speech, words",
+    "category": "verb",
+    "strokeCount": 11,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character combines '言' (speech) and '屮' (grass, sprout, growing). Imagine setting up a plan or speech that grows from an idea.",
+    "created": "2026-02-10T13:48:14.010Z",
+    "tones": [
+      "社",
+      "射",
+      "慑"
+    ],
+    "examples": [],
+    "similars": [
+      "塑"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlgnp45aw9rc6tvae",
+    "index": 3337,
+    "symbol": "該",
+    "isRadical": false,
+    "pinyin": "gāi",
+    "meaning": "should, ought to, must, this",
+    "radical": "言 (yán) - speech, words",
+    "category": "modal verb, pronoun",
+    "strokeCount": 11,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '該' is composed of '言' (speech) and '咼' (a phonetic component). It often implies something that is due or expected, like a debt or a responsibility.",
+    "created": "2026-02-10T13:48:20.926Z",
+    "tones": [
+      "該",
+      "改",
+      "蓋",
+      "溉"
+    ],
+    "examples": [],
+    "similars": [
+      "懷",
+      "免"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlgnpb0hkv36po8g1",
+    "index": 3338,
+    "symbol": "厭",
+    "isRadical": false,
+    "pinyin": "yàn",
+    "meaning": "to dislike; to hate; to be tired of; to loathe; to refuse",
+    "radical": "厂 (chǎng) - cliff, factory",
+    "category": "verb",
+    "strokeCount": 12,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '厭' depicts a mouth (口) inside a building (厂), suggesting a feeling of being confined or trapped, leading to dislike or aversion.",
+    "created": "2026-02-10T13:48:29.825Z",
+    "tones": [
+      "宴",
+      "验",
+      "彦",
+      "谚"
+    ],
+    "examples": [],
+    "similars": [
+      "厂"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlgnppcko6v21s7s4",
+    "index": 3339,
+    "symbol": "詹",
+    "isRadical": false,
+    "pinyin": "zhān",
+    "meaning": "to speak; to say; to predict; to divine",
+    "radical": "言 (yán) - speech, words",
+    "category": "verb",
+    "strokeCount": 12,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '詹' is composed of '言' (speech) and '爿' (a bed or plank, here possibly representing a place for speaking or a platform). It relates to the act of speaking or making pronouncements.",
+    "created": "2026-02-10T13:48:48.404Z",
+    "tones": [
+      "瞻",
+      "粘",
+      "毡"
+    ],
+    "examples": [],
+    "similars": [
+      "瞻"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlgnpvzerittiayrq",
+    "index": 3340,
+    "symbol": "誓",
+    "isRadical": false,
+    "pinyin": "shì",
+    "meaning": "oath, vow, pledge",
+    "radical": "言 (yán) - speech, word",
+    "category": "noun",
+    "strokeCount": 12,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character combines '言' (speech) and ' ' (a phonetic component, possibly related to 'shi' meaning 'this' or 'is'), suggesting a solemn declaration or promise made with words.",
+    "created": "2026-02-10T13:48:57.002Z",
+    "tones": [
+      "试",
+      "视",
+      "室",
+      "世",
+      "适",
+      "示",
+      "士",
+      "势"
+    ],
+    "examples": [],
+    "similars": [
+      "敬"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlgnq5nho3hrelp0n",
+    "index": 3341,
+    "symbol": "說",
+    "isRadical": false,
+    "pinyin": "shuō",
+    "meaning": "to speak, to say, to explain",
+    "radical": "言 (yán) - speech, words",
+    "category": "verb",
+    "strokeCount": 12,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '說' is composed of '言' (speech) and '兌' (to exchange, to pay). Imagine exchanging words or ideas when you speak.",
+    "created": "2026-02-10T13:49:09.533Z",
+    "tones": [
+      "說",
+      "稅"
+    ],
+    "examples": [],
+    "similars": [
+      "讀",
+      "賣"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlgnqcfukb33571n9",
+    "index": 3342,
+    "symbol": "調",
+    "isRadical": false,
+    "pinyin": "tiáo",
+    "meaning": "to adjust; to regulate; to harmonize; to transfer",
+    "radical": "言 (yán) - speech, words",
+    "category": "verb",
+    "strokeCount": 15,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '調' combines '言' (speech) with '周' (complete, thorough). Imagine adjusting your speech to be thorough and clear, or harmonizing your words to create a complete message.",
+    "created": "2026-02-10T13:49:18.330Z",
+    "tones": [
+      "調",
+      "條",
+      "調",
+      "釣"
+    ],
+    "examples": [],
+    "similars": [
+      "周"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlgnqhqtbmwk95i6q",
+    "index": 3343,
+    "symbol": "談",
+    "isRadical": false,
+    "pinyin": "tán",
+    "meaning": "to talk, to chat, to discuss",
+    "radical": "言 (yán) - speech, words",
+    "category": "verb",
+    "strokeCount": 11,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts a mouth (口) speaking words (言), emphasizing the act of conversation.",
+    "created": "2026-02-10T13:49:25.205Z",
+    "tones": [
+      "坛",
+      "弹",
+      "坦",
+      "叹"
+    ],
+    "examples": [],
+    "similars": [
+      "颜"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlgnqo3787tyfbrit",
+    "index": 3344,
+    "symbol": "請",
+    "isRadical": false,
+    "pinyin": "qǐng",
+    "meaning": "to request, to ask, please",
+    "radical": "言 (yán) - speech, words",
+    "category": "verb",
+    "strokeCount": 13,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '請' is composed of '言' (speech) and '青' (blue/green). It visually suggests asking for something with words, often in a polite manner.",
+    "created": "2026-02-10T13:49:33.427Z",
+    "tones": [
+      "请",
+      "请",
+      "请",
+      "请"
+    ],
+    "examples": [],
+    "similars": [
+      "清"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlgnqum0wis5mg6th",
+    "index": 3345,
+    "symbol": "論",
+    "isRadical": false,
+    "pinyin": "lùn",
+    "meaning": "to discuss; to debate; to discourse; theory; opinion",
+    "radical": "言 (yán) - speech, words",
+    "category": "verb, noun",
+    "strokeCount": 15,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '論' is composed of '言' (speech) and '侖' (to arrange, to organize). It signifies arranging one's thoughts or words to discuss or debate a topic.",
+    "created": "2026-02-10T13:49:41.880Z",
+    "tones": [
+      "论",
+      "沦",
+      "仑"
+    ],
+    "examples": [],
+    "similars": [
+      "仑"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlgnr0xvt4owgkoqr",
+    "index": 3346,
+    "symbol": "諜",
+    "isRadical": false,
+    "pinyin": "dié",
+    "meaning": "to spy, to reconnoiter, secret report",
+    "radical": "革 (gé) - leather, skin",
+    "category": "verb",
+    "strokeCount": 15,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character 諜 depicts a person (人) hiding behind a shield (屮) and looking out, suggesting the act of spying or gathering secret information. The 'leather' radical (革) might allude to the materials used for secret messages or disguises.",
+    "created": "2026-02-10T13:49:50.083Z",
+    "tones": [
+      "蝶",
+      "跌"
+    ],
+    "examples": [],
+    "similars": [
+      "蝶"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlgnr6iy53kfmtdrh",
+    "index": 3347,
+    "symbol": "諱",
+    "isRadical": false,
+    "pinyin": "huì",
+    "meaning": "to avoid (mentioning a taboo subject); to conceal; to hide; to shun",
+    "radical": "言 (yán) - speech, word",
+    "category": "verb",
+    "strokeCount": 12,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character combines '言' (speech) and '鬼' (ghost), suggesting speaking about something that is as taboo or frightening as a ghost, hence the meaning of avoiding or concealing.",
+    "created": "2026-02-10T13:49:57.322Z",
+    "tones": [
+      "會",
+      "匯",
+      "繪",
+      "惠",
+      "穢"
+    ],
+    "examples": [],
+    "similars": [
+      "鬼"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlgnrc7vu2nxukytw",
+    "index": 3348,
+    "symbol": "諪",
+    "isRadical": false,
+    "pinyin": "tíng",
+    "meaning": "praise; commend",
+    "radical": "言 (yán) - speech, words",
+    "category": "verb",
+    "strokeCount": 13,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The '言' radical signifies speech or words, and the '廷' component (meaning court or hall) suggests speaking in an official setting, hence 'praise' or 'commendation'.",
+    "created": "2026-02-10T13:50:04.699Z",
+    "tones": [
+      "庭",
+      "廷",
+      "蜓"
+    ],
+    "examples": [],
+    "similars": [
+      "廷"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlgnrhkihl0n2k9th",
+    "index": 3349,
+    "symbol": "謊",
+    "isRadical": false,
+    "pinyin": "huǎng",
+    "meaning": "lie, falsehood",
+    "radical": "言 (yán) - speech, words",
+    "category": "noun, verb",
+    "strokeCount": 14,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character combines '言' (speech) with '荒' (wasteland, barren), suggesting that lies are like barren speech or words that lead to a wasteland of trust.",
+    "created": "2026-02-10T13:50:11.634Z",
+    "tones": [
+      "謊",
+      "晃",
+      "恍"
+    ],
+    "examples": [],
+    "similars": [
+      "荒"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlgnrmyi4274vqga1",
+    "index": 3350,
+    "symbol": "謀",
+    "isRadical": false,
+    "pinyin": "móu",
+    "meaning": "to plan, to scheme, to plot, strategy, plan",
+    "radical": "言 (yán) - speech, words",
+    "category": "verb, noun",
+    "strokeCount": 16,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The '言' radical signifies speech or words, and the '謀' character relates to planning or strategizing, often involving discussion or communication.",
+    "created": "2026-02-10T13:50:18.618Z",
+    "tones": [
+      "毛",
+      "矛",
+      "謀",
+      "牟"
+    ],
+    "examples": [],
+    "similars": [
+      "劓"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlgnrtcsuwal3kmus",
+    "index": 3351,
+    "symbol": "蓋",
+    "isRadical": false,
+    "pinyin": "gài",
+    "meaning": "to cover; to build; lid; cover",
+    "radical": "艸 (grass)",
+    "category": "verb",
+    "strokeCount": 17,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character looks like grass growing over a lid or cover. Think of a lid covered in grass.",
+    "created": "2026-02-10T13:50:26.908Z",
+    "tones": [
+      "蓋",
+      "溉",
+      "慨"
+    ],
+    "examples": [],
+    "similars": [
+      "盒"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlgnrz2b5n463lq6t",
+    "index": 3352,
+    "symbol": "謗",
+    "isRadical": false,
+    "pinyin": "bàng",
+    "meaning": "to slander, to defame, to libel",
+    "radical": "言 (yán) - speech, words",
+    "category": "verb",
+    "strokeCount": 13,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '謗' combines '言' (speech) and '旁' (páng - side, near). Imagine someone speaking negatively about you from the side, or spreading rumors nearby.",
+    "created": "2026-02-10T13:50:34.307Z",
+    "tones": [
+      "棒",
+      "榜"
+    ],
+    "examples": [],
+    "similars": [
+      "旁"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlgns4pnewkedewhz",
+    "index": 3353,
+    "symbol": "講",
+    "isRadical": false,
+    "pinyin": "jiǎng",
+    "meaning": "to speak; to say; to explain; to discuss",
+    "radical": "言 (yán) - speech, words",
+    "category": "verb",
+    "strokeCount": 17,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '講' is composed of '言' (speech) and '冓' (a phonetic component suggesting coming together or interaction). Think of it as 'coming together to speak'.",
+    "created": "2026-02-10T13:50:41.627Z",
+    "tones": [
+      "獎",
+      "獎勵",
+      "醬",
+      "降",
+      "降"
+    ],
+    "examples": [],
+    "similars": [
+      "購",
+      "讀"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlgns9vtqqr6laq0n",
+    "index": 3354,
+    "symbol": "謝",
+    "isRadical": false,
+    "pinyin": "xiè",
+    "meaning": "to thank; to apologize",
+    "radical": "言 (yán) - speech, words",
+    "category": "verb",
+    "strokeCount": 12,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts a speech radical (言) over a shield (射), suggesting a formal or perhaps defensive way of speaking, like offering thanks or an apology.",
+    "created": "2026-02-10T13:50:48.329Z",
+    "tones": [
+      "謝",
+      "械",
+      "泄",
+      "瀉"
+    ],
+    "examples": [],
+    "similars": [
+      "射"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlgnsg0f7wz00keel",
+    "index": 3355,
+    "symbol": "謾",
+    "isRadical": false,
+    "pinyin": "màn",
+    "meaning": "to deceive, to cheat, to cover, to conceal",
+    "radical": "艸 (grass)",
+    "category": "verb",
+    "strokeCount": 13,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The grass radical (艸) at the top suggests something that grows or covers. Combined with the phonetic component (曼), it evokes the idea of something spreading out to conceal or deceive.",
+    "created": "2026-02-10T13:50:56.271Z",
+    "tones": [
+      "慢",
+      "漫",
+      "曼"
+    ],
+    "examples": [],
+    "similars": [
+      "漫",
+      "曼"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlgnsmtgb00n3s2az",
+    "index": 3356,
+    "symbol": "識",
+    "isRadical": false,
+    "pinyin": "shí",
+    "meaning": "to know, to recognize, to understand, knowledge",
+    "radical": "言 (yán) - speech, words",
+    "category": "verb, noun",
+    "strokeCount": 12,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '識' combines '言' (speech) and '戠' (to record/know). Think of knowing something as being able to speak about it or record it.",
+    "created": "2026-02-10T13:51:05.092Z",
+    "tones": [
+      "食",
+      "时",
+      "石",
+      "十",
+      "实",
+      "识"
+    ],
+    "examples": [],
+    "similars": [
+      "只",
+      "只"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlgnssaka8t9fxhzx",
+    "index": 3357,
+    "symbol": "議",
+    "isRadical": false,
+    "pinyin": "yì",
+    "meaning": "to discuss; to deliberate; to consult; to debate; opinion; view",
+    "radical": "言 (yán) - speech, words",
+    "category": "verb",
+    "strokeCount": 22,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '議' is composed of the '言' (speech) radical and '義' (justice, righteousness). It visually suggests discussing or debating matters of justice or importance.",
+    "created": "2026-02-10T13:51:12.188Z",
+    "tones": [
+      "意",
+      "义",
+      "艺",
+      "亿"
+    ],
+    "examples": [],
+    "similars": [
+      "義"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlgnsyamyi886ysbc",
+    "index": 3358,
+    "symbol": "讀",
+    "isRadical": false,
+    "pinyin": "dú",
+    "meaning": "to read; to study",
+    "radical": "言 (yán) - speech, words",
+    "category": "verb",
+    "strokeCount": 14,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts a person (士) inside a room (宀) with words (言) flowing out, signifying reading or studying.",
+    "created": "2026-02-10T13:51:19.966Z",
+    "tones": [
+      "独",
+      "毒",
+      "渎",
+      "肚",
+      "渡"
+    ],
+    "examples": [],
+    "similars": [
+      "卖",
+      "卖"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlgnt511yxsjq8cnb",
+    "index": 3359,
+    "symbol": "劓",
+    "isRadical": false,
+    "pinyin": "yì",
+    "meaning": "to cut off the nose",
+    "radical": "刀 (dāo) - knife, sword",
+    "category": "verb",
+    "strokeCount": 11,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts a knife (刀) cutting something, symbolizing the act of cutting off a nose. It's a graphic representation of a punishment from ancient China.",
+    "created": "2026-02-10T13:51:28.693Z",
+    "tones": [
+      "义",
+      "艺",
+      "易",
+      "亿"
+    ],
+    "examples": [],
+    "similars": [
+      "刈"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlgnte8mqcv8t8w62",
+    "index": 3360,
+    "symbol": "憶",
+    "isRadical": false,
+    "pinyin": "yì",
+    "meaning": "to recall, to remember, to recollect",
+    "radical": "⺍ (Hand)",
+    "category": "verb",
+    "strokeCount": 11,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '憶' combines the 'heart' radical (忄) on the left, signifying emotion or thought, with the phonetic component '意' on the right. The '意' itself contains '心' (heart) and '音' (sound), suggesting that remembering involves the heart and what is heard or thought.",
+    "created": "2026-02-10T13:51:40.630Z",
+    "tones": [
+      "意",
+      "义",
+      "艺",
+      "易",
+      "亿"
+    ],
+    "examples": [],
+    "similars": [
+      "意"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlgntjpqa1yzf9kgm",
+    "index": 3361,
+    "symbol": "刈",
+    "isRadical": false,
+    "pinyin": "yì",
+    "meaning": "to cut; to reap; to mow",
+    "radical": "刀 (dāo) - knife",
+    "category": "verb",
+    "strokeCount": 4,
+    "isSimplified": true,
+    "traditionalForm": "刈",
+    "notes": "The character depicts a knife cutting through something. Think of a knife 'yì'ing grass.",
+    "created": "2026-02-10T13:51:47.726Z",
+    "tones": [
+      "义",
+      "意",
+      "艺",
+      "易"
+    ],
+    "examples": [],
+    "similars": [
+      "剓",
+      "剕"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlgnwfvkeuc470tis",
+    "index": 3362,
+    "symbol": "剓",
+    "isRadical": false,
+    "pinyin": "pī",
+    "meaning": "to cut; to cleave",
+    "radical": "刀 (dāo) - knife",
+    "category": "verb",
+    "strokeCount": 11,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts a knife (刀) cutting something. The right side (卑) contributes to the sound.",
+    "created": "2026-02-10T13:54:02.720Z",
+    "tones": [
+      "劈",
+      "披",
+      "批"
+    ],
+    "examples": [],
+    "similars": [
+      "劈"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlgnwm1xlf2x2mnuh",
+    "index": 3363,
+    "symbol": "剕",
+    "isRadical": false,
+    "pinyin": "fèi",
+    "meaning": "to cut off (a person's feet)",
+    "radical": "刀 (dāo) - knife, blade",
+    "category": "verb",
+    "strokeCount": 12,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts a knife (刀) cutting off feet (representing the lower part of the character). It signifies a brutal punishment.",
+    "created": "2026-02-10T13:54:10.725Z",
+    "tones": [
+      "费",
+      "肺",
+      "吠"
+    ],
+    "examples": [],
+    "similars": [
+      "父",
+      "文"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlgnwt121c9qexvgl",
+    "index": 3364,
+    "symbol": "牟",
+    "isRadical": false,
+    "pinyin": "móu",
+    "meaning": "moo (sound of cattle); surname",
+    "radical": "牛 (niú) - ox, cow, bull",
+    "category": "noun",
+    "strokeCount": 6,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '牟' visually resembles a cow ('牛') with something added, hinting at its meaning related to cattle sounds or cattle itself. It's often used as a surname.",
+    "created": "2026-02-10T13:54:19.766Z",
+    "tones": [
+      "谋",
+      "眸"
+    ],
+    "examples": [],
+    "similars": [
+      "物",
+      "牛"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlgnx2lp7o5nlmzbs",
+    "index": 3365,
+    "symbol": "掇",
+    "isRadical": false,
+    "pinyin": "duō",
+    "meaning": "to gather; to collect; to pick up",
+    "radical": "手 (shǒu) - hand",
+    "category": "verb",
+    "strokeCount": 11,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '掇' visually combines '手' (hand) and '耳' (ear). Imagine using your hand to pick up something that's near your ear, or gathering things with your hands.",
+    "created": "2026-02-10T13:54:32.173Z",
+    "tones": [
+      "多",
+      "夺",
+      "咄"
+    ],
+    "examples": [],
+    "similars": [
+      "都",
+      "那"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlgnx9z94m89181u0",
+    "index": 3366,
+    "symbol": "眸",
+    "isRadical": false,
+    "pinyin": "móu",
+    "meaning": "Eye (especially of a beautiful woman)",
+    "radical": "大 (dà) - big, great",
+    "category": "noun",
+    "strokeCount": 11,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '眸' combines '目' (eye) on the left with '毋' (wú - do not) on the right. The '毋' part here is phonetic and doesn't contribute to the meaning. Think of the 'big' radical (大) as emphasizing the 'eye' aspect, perhaps a large, expressive eye.",
+    "created": "2026-02-10T13:54:41.733Z",
+    "tones": [
+      "谋",
+      "牟"
+    ],
+    "examples": [],
+    "similars": [
+      "眉",
+      "目"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlgnxiffwz96ugj7s",
+    "index": 3367,
+    "symbol": "穢",
+    "isRadical": false,
+    "pinyin": "huì",
+    "meaning": "filth, dirt, foul, obscene",
+    "radical": "艸 (grass)",
+    "category": "adjective, noun",
+    "strokeCount": 14,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The grass radical (艸) at the top suggests something growing or spreading, while the rest of the character (惠) implies a negative or overwhelming aspect, leading to the meaning of 'filth' or 'dirt'.",
+    "created": "2026-02-10T13:54:52.683Z",
+    "tones": [
+      "穢",
+      "繪",
+      "匯",
+      "會",
+      "賄",
+      "諱"
+    ],
+    "examples": [],
+    "similars": [
+      "惠"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlgnxojbhnyo0yg1o",
+    "index": 3368,
+    "symbol": "籌",
+    "isRadical": false,
+    "pinyin": "chóu",
+    "meaning": "to plan, to deliberate, to count, bamboo slip for recording tallies",
+    "radical": "竹 (zhú) - bamboo",
+    "category": "verb, noun",
+    "strokeCount": 14,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The bamboo radical (竹) at the top signifies its origin related to ancient counting or planning tools made of bamboo. The bottom part (廴) suggests movement or a process, hinting at deliberation or planning.",
+    "created": "2026-02-10T13:55:00.599Z",
+    "tones": [
+      "抽",
+      "酬",
+      "畴",
+      "愁",
+      "儔"
+    ],
+    "examples": [],
+    "similars": [
+      "廴"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlgnxuh8nydp0966b",
+    "index": 3369,
+    "symbol": "劃",
+    "isRadical": false,
+    "pinyin": "huà",
+    "meaning": "to draw (a line); to mark; to score; to delineate; to plan; to design",
+    "radical": "劃 (huà - to divide, to distinguish)",
+    "category": "verb",
+    "strokeCount": 15,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts a knife (刂) cutting through something, suggesting the act of drawing a line or marking.",
+    "created": "2026-02-10T13:55:08.300Z",
+    "tones": [
+      "畫",
+      "話",
+      "化"
+    ],
+    "examples": [],
+    "similars": [
+      "畫"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlgny73rp92g3jnv5",
+    "index": 3370,
+    "symbol": "規",
+    "isRadical": false,
+    "pinyin": "guī",
+    "meaning": "rule, regulation, custom, standard, to abide by, to guard against",
+    "radical": "夫 (fū) - man, husband",
+    "category": "noun, verb",
+    "strokeCount": 11,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '規' combines '夫' (man) and '見' (to see). Imagine a man looking at a compass or a measuring tool, representing the idea of standards and rules.",
+    "created": "2026-02-10T13:55:24.663Z",
+    "tones": [
+      "龟",
+      "闺",
+      "皈"
+    ],
+    "examples": [],
+    "similars": [
+      "窥"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlgnycla3j5do8rrw",
+    "index": 3371,
+    "symbol": "譬",
+    "isRadical": false,
+    "pinyin": "pì",
+    "meaning": "to compare, to liken, to illustrate, for example",
+    "radical": "言 (yán) - speech, words",
+    "category": "verb",
+    "strokeCount": 14,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '譬' is composed of the '言' radical (speech) on the left and '畀' (bì - to give) on the right. It signifies using speech to give an example or comparison.",
+    "created": "2026-02-10T13:55:31.774Z",
+    "tones": [
+      "匹",
+      "痞",
+      "屁",
+      "癖"
+    ],
+    "examples": [],
+    "similars": [
+      "必"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlgnyitrya5gjzwib",
+    "index": 3372,
+    "symbol": "订",
+    "isRadical": false,
+    "pinyin": "dìng",
+    "meaning": "to book, to reserve, to order, to subscribe",
+    "radical": "讠 (Speech radical)",
+    "category": "verb",
+    "strokeCount": 7,
+    "isSimplified": true,
+    "traditionalForm": "訂",
+    "notes": "The speech radical (讠) suggests that this character is related to communication or making arrangements. The other part (丁) sounds like 'ding' and can be thought of as 'confirming' the arrangement.",
+    "created": "2026-02-10T13:55:39.855Z",
+    "tones": [
+      "定",
+      "钉",
+      "顶"
+    ],
+    "examples": [],
+    "similars": [
+      "钉",
+      "顶"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlgnyp572t7vwq1ja",
+    "index": 3373,
+    "symbol": "讪",
+    "isRadical": false,
+    "pinyin": "shàn",
+    "meaning": "to taunt; to mock; to jeer",
+    "radical": "言 (yán) - speech, words",
+    "category": "verb",
+    "strokeCount": 7,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character combines '言' (speech) with '山' (mountain), suggesting speaking from a high or distant place, perhaps implying a taunting or mocking tone.",
+    "created": "2026-02-10T13:55:48.043Z",
+    "tones": [
+      "善",
+      "扇",
+      "膳"
+    ],
+    "examples": [],
+    "similars": [
+      "山"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlgnyvoes1tfhhilq",
+    "index": 3374,
+    "symbol": "记",
+    "isRadical": false,
+    "pinyin": "jì",
+    "meaning": "to remember, to record, to write down",
+    "radical": "讠(言) - speech, words",
+    "category": "verb",
+    "strokeCount": 4,
+    "isSimplified": true,
+    "traditionalForm": "記",
+    "notes": "The 'speech' radical (讠) suggests that this character is related to communication or recording information. Think of '记' as 'writing down words' to remember them.",
+    "created": "2026-02-10T13:55:56.510Z",
+    "tones": [
+      "记",
+      "计",
+      "季",
+      "济"
+    ],
+    "examples": [],
+    "similars": [
+      "己",
+      "已"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlgnz4ubrb9qmztdw",
+    "index": 3375,
+    "symbol": "讳",
+    "isRadical": false,
+    "pinyin": "huì",
+    "meaning": "to avoid (mentioning); to shun; taboo",
+    "radical": "言 (yán) - speech, words",
+    "category": "verb",
+    "strokeCount": 7,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '讳' depicts speech (言) being hidden or concealed, suggesting the act of avoiding or not speaking about something, often due to taboo or shame.",
+    "created": "2026-02-10T13:56:08.387Z",
+    "tones": [
+      "会",
+      "汇",
+      "绘",
+      "贿"
+    ],
+    "examples": [],
+    "similars": [
+      "迷",
+      "违"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlgnzaybcbuymkpvp",
+    "index": 3376,
+    "symbol": "讶",
+    "isRadical": false,
+    "pinyin": "yà",
+    "meaning": "to surprise; to astonish",
+    "radical": "马 (mǎ) - horse",
+    "category": "verb",
+    "strokeCount": 7,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '讶' depicts a horse (马) looking surprised. Imagine a horse being startled by something unexpected.",
+    "created": "2026-02-10T13:56:16.307Z",
+    "tones": [
+      "亚",
+      "呀"
+    ],
+    "examples": [],
+    "similars": [
+      "马"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlgnzgciv7h4h0wu6",
+    "index": 3377,
+    "symbol": "讼",
+    "isRadical": false,
+    "pinyin": "sòng",
+    "meaning": "to sue, to litigate, to plead",
+    "radical": "言 (yán) - speech, words",
+    "category": "verb",
+    "strokeCount": 7,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '讼' depicts a mouth (口) speaking (言) about a dispute, visually representing the act of litigation or pleading.",
+    "created": "2026-02-10T13:56:23.298Z",
+    "tones": [
+      "送",
+      "颂"
+    ],
+    "examples": [],
+    "similars": [
+      "公",
+      "共"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlgo06rvp5yrbi0ha",
+    "index": 3378,
+    "symbol": "讲",
+    "isRadical": false,
+    "pinyin": "jiǎng",
+    "meaning": "to speak; to say; to explain; to discuss",
+    "radical": "言 (yán) - speech, words",
+    "category": "verb",
+    "strokeCount": 10,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '讲' depicts a speech or lecture. The '言' radical (speech) is prominent, signifying its connection to communication. The other part, '工' (gōng), can be thought of as 'work' or 'skill', suggesting the skillful or deliberate act of speaking.",
+    "created": "2026-02-10T13:56:57.547Z",
+    "tones": [
+      "奖",
+      "酱"
+    ],
+    "examples": [],
+    "similars": [
+      "语",
+      "诉"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlgo0bueghow82pwo",
+    "index": 3379,
+    "symbol": "讷",
+    "isRadical": false,
+    "pinyin": "nè",
+    "meaning": "slow of speech, taciturn",
+    "radical": "言 (yán) - speech, words",
+    "category": "adjective",
+    "strokeCount": 7,
+    "isSimplified": true,
+    "traditionalForm": "訥",
+    "notes": "The '言' radical signifies speech. The character depicts someone whose speech is slow or hesitant, hence 'taciturn' or 'slow of speech'.",
+    "created": "2026-02-10T13:57:04.118Z",
+    "tones": [
+      "那",
+      "哪",
+      "呐"
+    ],
+    "examples": [],
+    "similars": [
+      "巨"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlgo0hzg1urr4huzh",
+    "index": 3380,
+    "symbol": "讽",
+    "isRadical": false,
+    "pinyin": "fěng",
+    "meaning": "to satirize, to mock, to ridicule",
+    "radical": "言 (yán) - speech, words",
+    "category": "verb",
+    "strokeCount": 9,
+    "isSimplified": true,
+    "traditionalForm": "諷",
+    "notes": "The character '讽' combines '言' (speech) and '工' (work). Imagine 'working' with words to create satire or mockery.",
+    "created": "2026-02-10T13:57:12.076Z",
+    "tones": [
+      "风",
+      "峰",
+      "枫",
+      "缝"
+    ],
+    "examples": [],
+    "similars": [
+      "工"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlgo0x4bg0pr6akp5",
+    "index": 3381,
+    "symbol": "译",
+    "isRadical": false,
+    "pinyin": "yì",
+    "meaning": "to translate, to interpret",
+    "radical": "讠 (Speech)",
+    "category": "verb",
+    "strokeCount": 8,
+    "isSimplified": true,
+    "traditionalForm": "譯",
+    "notes": "The speech radical (讠) on the left suggests communication, and the right part (睪) hints at a complex process, like deciphering or interpreting.",
+    "created": "2026-02-10T13:57:31.691Z",
+    "tones": [
+      "意",
+      "亿",
+      "艺",
+      "易",
+      "议"
+    ],
+    "examples": [],
+    "similars": [
+      "诚",
+      "课"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlgo15lpq4l2asz3m",
+    "index": 3382,
+    "symbol": "诅",
+    "isRadical": false,
+    "pinyin": "zǔ",
+    "meaning": "curse, hex, imprecate",
+    "radical": "礻 (shì) - altar, spirit",
+    "category": "verb",
+    "strokeCount": 10,
+    "isSimplified": true,
+    "traditionalForm": "詛",
+    "notes": "The character combines '礻' (altar/spirit) and '且' (a phonetic component, also meaning 'and' or 'to be'). It suggests invoking spirits or deities to bring misfortune upon someone.",
+    "created": "2026-02-10T13:57:42.685Z",
+    "tones": [
+      "组",
+      "阻",
+      "租"
+    ],
+    "examples": [],
+    "similars": [
+      "阻"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlgo1b7m7755da0ke",
+    "index": 3383,
+    "symbol": "诙",
+    "isRadical": false,
+    "pinyin": "huī",
+    "meaning": "humorous, witty, jocular",
+    "radical": "人 (rén) - person",
+    "category": "adjective",
+    "strokeCount": 11,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '诙' combines '人' (person) and '几' (a variant of 几, which can imply 'several' or 'a few'). Imagine a person telling a few witty jokes, creating a humorous scene.",
+    "created": "2026-02-10T13:57:49.954Z",
+    "tones": [
+      "灰",
+      "挥",
+      "辉"
+    ],
+    "examples": [],
+    "similars": [
+      "陪",
+      "陪"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlgo1gp9fa1e3mj9g",
+    "index": 3384,
+    "symbol": "诀",
+    "isRadical": false,
+    "pinyin": "jué",
+    "meaning": "secret formula;诀窍 (juéqiào) - knack, secret, trick; 诀别 (juébié) - to bid farewell",
+    "radical": "言 (yán) - speech, word",
+    "category": "noun",
+    "strokeCount": 11,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '诀' combines '言' (speech) and '区' (area, region). Imagine a secret formula being spoken within a specific area or to a select group.",
+    "created": "2026-02-10T13:57:57.069Z",
+    "tones": [
+      "绝",
+      "掘",
+      "觉"
+    ],
+    "examples": [],
+    "similars": [
+      "区"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlgo1mhgl2c95dk35",
+    "index": 3385,
+    "symbol": "许",
+    "isRadical": false,
+    "pinyin": "xǔ",
+    "meaning": "to allow, to permit; to promise; to grant; to approve",
+    "radical": "言 (yán) - speech, word",
+    "category": "verb",
+    "strokeCount": 6,
+    "isSimplified": true,
+    "traditionalForm": "許",
+    "notes": "The character '许' is composed of '言' (speech) and '午' (noon). Imagine promising something at noon after speaking about it.",
+    "created": "2026-02-10T13:58:04.564Z",
+    "tones": [
+      "许",
+      "许",
+      "许",
+      "许",
+      "许",
+      "许",
+      "许"
+    ],
+    "examples": [],
+    "similars": [
+      "午"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlgo1tnc9s93tiv73",
+    "index": 3386,
+    "symbol": "讨",
+    "isRadical": false,
+    "pinyin": "tǎo",
+    "meaning": "to discuss; to consult; to seek; to demand; to ask for; to provoke; to attack",
+    "radical": "言 (yán) - speech, words",
+    "category": "verb",
+    "strokeCount": 5,
+    "isSimplified": true,
+    "traditionalForm": "討",
+    "notes": "The character '讨' combines '言' (speech) with '寸' (inch, representing a small measure or effort). Imagine discussing or demanding something with a small, persistent effort, like measuring out an inch of time or words.",
+    "created": "2026-02-10T13:58:13.848Z",
+    "tones": [
+      "他",
+      "她",
+      "它",
+      "脱",
+      "土",
+      "吐",
+      "腿",
+      "团",
+      "推",
+      "退",
+      "听",
+      "题",
+      "踢",
+      "体",
+      "挺"
+    ],
+    "examples": [],
+    "similars": [
+      "寸"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlgo1yvago5ov3vbd",
+    "index": 3387,
+    "symbol": "诡",
+    "isRadical": false,
+    "pinyin": "guǐ",
+    "meaning": "deceitful; strange; cunning; tricky",
+    "radical": "言 (yán) - speech, words",
+    "category": "adjective",
+    "strokeCount": 11,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '诡' combines '言' (speech) with '鬼' (ghost). Imagine a ghost speaking deceitfully, creating a sense of trickery and strangeness.",
+    "created": "2026-02-10T13:58:20.614Z",
+    "tones": [
+      "鬼",
+      "癸"
+    ],
+    "examples": [],
+    "similars": [
+      "鬼"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlgo24g7e4mhju0ku",
+    "index": 3388,
+    "symbol": "该",
+    "isRadical": false,
+    "pinyin": "gāi",
+    "meaning": "should, ought to, must, this, that",
+    "radical": "言 (yán) - speech, words",
+    "category": "adjective, adverb, modal verb",
+    "strokeCount": 10,
+    "isSimplified": true,
+    "traditionalForm": "該",
+    "notes": "The character '该' is composed of '言' (speech) and '卤' (a phonetic component that also relates to 'storehouse' or 'salt'). The 'speech' radical suggests that what 'should' be done is often related to what is said or decreed. Think of it as 'what is spoken should be done'.",
+    "created": "2026-02-10T13:58:27.847Z",
+    "tones": [
+      "该",
+      "改",
+      "盖"
+    ],
+    "examples": [],
+    "similars": [
+      "荄"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlgo29ucmyydbgs43",
+    "index": 3389,
+    "symbol": "询",
+    "isRadical": false,
+    "pinyin": "xún",
+    "meaning": "to inquire; to ask",
+    "radical": "讠 (Speech)",
+    "category": "verb",
+    "strokeCount": 12,
+    "isSimplified": true,
+    "traditionalForm": "詢",
+    "notes": "The character '询' is composed of the 'speech' radical (讠) on the left and '旬' (xún, meaning 'ten days' or 'period') on the right. It suggests asking or inquiring about something within a certain period or context.",
+    "created": "2026-02-10T13:58:34.836Z",
+    "tones": [
+      "寻",
+      "巡"
+    ],
+    "examples": [],
+    "similars": [
+      "访"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlgo2lwst6q9vcg65",
+    "index": 3390,
+    "symbol": "详",
+    "isRadical": false,
+    "pinyin": "xiáng",
+    "meaning": "detailed; elaborate; explain in detail",
+    "radical": "言 (yán) - speech, words",
+    "category": "adjective, verb",
+    "strokeCount": 12,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The '言' radical signifies speech or words. The right side, '羊' (yáng - sheep), can be remembered as 'sheep speaking' to signify detailed explanation.",
+    "created": "2026-02-10T13:58:50.476Z",
+    "tones": [
+      "祥",
+      "翔",
+      "香"
+    ],
+    "examples": [],
+    "similars": [
+      "洋",
+      "祥"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlgo2sk0z5xw6dajg",
+    "index": 3391,
+    "symbol": "诧",
+    "isRadical": false,
+    "pinyin": "chà",
+    "meaning": "astonished; surprised; to surprise",
+    "radical": "言 (yán) - speech, words",
+    "category": "adjective, verb",
+    "strokeCount": 7,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The '言' radical on the left signifies speech or words, relating to the expression of surprise. The right side, '且' (qiě), can be a phonetic component and also suggests 'and' or 'moreover', perhaps implying a growing sense of astonishment.",
+    "created": "2026-02-10T13:58:59.088Z",
+    "tones": [
+      "差",
+      "差",
+      "茶",
+      "查"
+    ],
+    "examples": [],
+    "similars": [
+      "且"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlgo2yp7sc21pzlao",
+    "index": 3392,
+    "symbol": "误",
+    "isRadical": false,
+    "pinyin": "wù",
+    "meaning": "mistake, error, wrong, mislead",
+    "radical": "言 (yán) - speech, word",
+    "category": "verb",
+    "strokeCount": 11,
+    "isSimplified": true,
+    "traditionalForm": "誤",
+    "notes": "The character '误' is composed of '言' (speech) and '午' (noon). Imagine speaking incorrectly at noon, leading to a mistake.",
+    "created": "2026-02-10T13:59:07.051Z",
+    "tones": [
+      "物",
+      "务",
+      "悟",
+      "勿"
+    ],
+    "examples": [],
+    "similars": [
+      "悟"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlgo36e3mah5ysfy1",
+    "index": 3393,
+    "symbol": "诱",
+    "isRadical": false,
+    "pinyin": "yòu",
+    "meaning": "to lure, to entice, to seduce, to tempt",
+    "radical": "犭 (quǎn) - dog",
+    "category": "verb",
+    "strokeCount": 7,
+    "isSimplified": true,
+    "traditionalForm": "誘",
+    "notes": "The 'dog' radical (犭) suggests a connection to hunting or leading astray, like a dog being lured. The phonetic component 卬 (áng) contributes to the sound.",
+    "created": "2026-02-10T13:59:17.019Z",
+    "tones": [
+      "又",
+      "右",
+      "幼"
+    ],
+    "examples": [],
+    "similars": [
+      "仍"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlgo3c7kbxs44fkpa",
+    "index": 3394,
+    "symbol": "诺",
+    "isRadical": false,
+    "pinyin": "nuò",
+    "meaning": "promise, to promise",
+    "radical": "言 (yán) - speech, words",
+    "category": "verb",
+    "strokeCount": 12,
+    "isSimplified": true,
+    "traditionalForm": "諾",
+    "notes": "The '言' radical on the left signifies speech or words, and the '者' component on the right (which is a phonetic component here, pronounced 'zhě' in Mandarin but contributing to the 'nuò' sound) suggests a person or thing involved in that speech, leading to the meaning of a promise.",
+    "created": "2026-02-10T13:59:24.560Z",
+    "tones": [
+      "那",
+      "哪",
+      "呐",
+      "喏"
+    ],
+    "examples": [],
+    "similars": [
+      "者"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlgo3hvddmw21c94a",
+    "index": 3395,
+    "symbol": "诞",
+    "isRadical": false,
+    "pinyin": "dàn",
+    "meaning": "to be born; to give birth; birthday; festival",
+    "radical": "言 (yán) - speech, word",
+    "category": "verb",
+    "strokeCount": 7,
+    "isSimplified": true,
+    "traditionalForm": "誕",
+    "notes": "The character '诞' is composed of '言' (speech) and '延' (to extend, to delay). It relates to the idea of announcing or celebrating something that extends over time, like a birth or a festival.",
+    "created": "2026-02-10T13:59:31.897Z",
+    "tones": [
+      "旦",
+      "担",
+      "淡"
+    ],
+    "examples": [],
+    "similars": [
+      "延"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlgo3qxdnyw1ddo97",
+    "index": 3396,
+    "symbol": "诵",
+    "isRadical": false,
+    "pinyin": "sòng",
+    "meaning": "to recite, to chant, to read aloud",
+    "radical": "言 (yán) - speech, word",
+    "category": "verb",
+    "strokeCount": 11,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '诵' combines '言' (speech) and '公' (public). Imagine speaking publicly, or reciting something for others to hear.",
+    "created": "2026-02-10T13:59:43.633Z",
+    "tones": [
+      "送",
+      "讼"
+    ],
+    "examples": [],
+    "similars": [
+      "公"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlgo3wm7acikx0tp4",
+    "index": 3397,
+    "symbol": "诫",
+    "isRadical": false,
+    "pinyin": "jiè",
+    "meaning": "to admonish; to warn; to exhort",
+    "radical": "言 (yán) - speech, words",
+    "category": "verb",
+    "strokeCount": 13,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '诫' combines '言' (speech) and '戎' (military, weapon). Imagine a general giving a stern warning (speech) to soldiers before battle (military). This helps remember its meaning of admonishing or warning.",
+    "created": "2026-02-10T13:59:51.007Z",
+    "tones": [
+      "界",
+      "借",
+      "届",
+      "械"
+    ],
+    "examples": [],
+    "similars": [
+      "戒"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlgo41t2lofps3tus",
+    "index": 3398,
+    "symbol": "诽",
+    "isRadical": false,
+    "pinyin": "fěi",
+    "meaning": "slander, defame",
+    "radical": "言 (yán) - speech, words",
+    "category": "verb",
+    "strokeCount": 11,
+    "isSimplified": true,
+    "traditionalForm": "誹",
+    "notes": "The '言' radical on the left signifies speech or words. The right side, '非' (fēi), means 'not' or 'wrong', suggesting speaking wrongly or falsely, hence slander.",
+    "created": "2026-02-10T13:59:57.734Z",
+    "tones": [
+      "非",
+      "飞",
+      "妃"
+    ],
+    "examples": [],
+    "similars": [
+      "非"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlgo4afxm0nwzkkyf",
+    "index": 3399,
+    "symbol": "诸",
+    "isRadical": false,
+    "pinyin": "zhū",
+    "meaning": "all, various, numerous",
+    "radical": "讠 (yán) - speech, words",
+    "category": "pronoun",
+    "strokeCount": 11,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The radical 'speech' suggests that '诸' relates to communication or a collection of things being spoken about. Think of it as 'all the words' or 'various topics'.",
+    "created": "2026-02-10T14:00:08.925Z",
+    "tones": [
+      "朱",
+      "蛛",
+      "竹",
+      "逐",
+      "珠"
+    ],
+    "examples": [],
+    "similars": [
+      "张",
+      "持"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlgo4gehkq15kzrti",
+    "index": 3400,
+    "symbol": "谊",
+    "isRadical": false,
+    "pinyin": "yì",
+    "meaning": "friendship, friendly relations",
+    "radical": "辵 (chuò) - to walk, to move",
+    "category": "noun",
+    "strokeCount": 11,
+    "isSimplified": true,
+    "traditionalForm": "誼",
+    "notes": "The character combines '辵' (walk) and '句' (sentence/phrase), suggesting that friendship is built through communication and shared experiences over time.",
+    "created": "2026-02-10T14:00:16.649Z",
+    "tones": [
+      "义",
+      "艺",
+      "易",
+      "意",
+      "亿"
+    ],
+    "examples": [],
+    "similars": [
+      "谊"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlgo4lpe573out9gc",
+    "index": 3401,
+    "symbol": "课",
+    "isRadical": false,
+    "pinyin": "kè",
+    "meaning": "lesson, class, course",
+    "radical": "讠 (speech radical)",
+    "category": "noun",
+    "strokeCount": 10,
+    "isSimplified": true,
+    "traditionalForm": "課",
+    "notes": "The speech radical (讠) suggests that a lesson involves speaking or instruction. The right side (叚) can be thought of as a phonetic component, though its original meaning is 'to borrow'. Together, they form the idea of a spoken lesson.",
+    "created": "2026-02-10T14:00:23.522Z",
+    "tones": [
+      "刻",
+      "客",
+      "克",
+      "咳"
+    ],
+    "examples": [],
+    "similars": [
+      "却"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlgo4rro41f49k62q",
+    "index": 3402,
+    "symbol": "谅",
+    "isRadical": false,
+    "pinyin": "liàng",
+    "meaning": "to understand, to forgive, to excuse",
+    "radical": "言 (yán) - speech, words",
+    "category": "verb",
+    "strokeCount": 11,
+    "isSimplified": true,
+    "traditionalForm": "諒",
+    "notes": "The character '谅' combines '言' (speech) and '京' (capital, high place). Imagine speaking from a high place to convey understanding or forgiveness.",
+    "created": "2026-02-10T14:00:31.380Z",
+    "tones": [
+      "亮",
+      "两",
+      "浪"
+    ],
+    "examples": [],
+    "similars": [
+      "京"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlgo4xwktb138z25p",
+    "index": 3403,
+    "symbol": "谍",
+    "isRadical": false,
+    "pinyin": "dié",
+    "meaning": "spy, secret agent, espionage",
+    "radical": "革 (gé - leather, skin)",
+    "category": "noun",
+    "strokeCount": 12,
+    "isSimplified": true,
+    "traditionalForm": "諜",
+    "notes": "The character '谍' is composed of '革' (leather) and '屮' (grass/sprout). Imagine a spy hiding in the grass, wearing leather boots, to gather information.",
+    "created": "2026-02-10T14:00:39.332Z",
+    "tones": [
+      "蝶",
+      "叠",
+      "喋"
+    ],
+    "examples": [],
+    "similars": [
+      "谍"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlgo53lkbj04cjs0i",
+    "index": 3404,
+    "symbol": "谋",
+    "isRadical": false,
+    "pinyin": "móu",
+    "meaning": "to plan, to plot, to scheme, strategy",
+    "radical": "言 (yán) - speech, words",
+    "category": "verb",
+    "strokeCount": 12,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character combines '言' (speech) and '谋' (a phonetic component that also suggests deliberation). It signifies planning or strategizing, often involving discussion or communication.",
+    "created": "2026-02-10T14:00:46.712Z",
+    "tones": [
+      "谋",
+      "牟",
+      "嗞"
+    ],
+    "examples": [],
+    "similars": [
+      "谋"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlgo59rv8o7f3s7xl",
+    "index": 3405,
+    "symbol": "谎",
+    "isRadical": false,
+    "pinyin": "huǎng",
+    "meaning": "lie, falsehood",
+    "radical": "言 (yán) - speech, words",
+    "category": "verb",
+    "strokeCount": 11,
+    "isSimplified": true,
+    "traditionalForm": "謊",
+    "notes": "The '言' radical on the left signifies speech, and the right part '荒' (huāng) can mean desolate or vast, suggesting speaking empty or baseless words.",
+    "created": "2026-02-10T14:00:54.715Z",
+    "tones": [
+      "晃",
+      "恍",
+      "恍惚"
+    ],
+    "examples": [],
+    "similars": [
+      "荒"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlgo5ezngkn0pr0vo",
+    "index": 3406,
+    "symbol": "谐",
+    "isRadical": false,
+    "pinyin": "xié",
+    "meaning": "harmonious, gentle, to harmonize, to rhyme",
+    "radical": "言 (yán) - speech, words",
+    "category": "adjective, verb",
+    "strokeCount": 15,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The '言' radical signifies speech or words, and the right side '皆' (jiē) means 'all' or 'together'. Together, they suggest words coming together harmoniously.",
+    "created": "2026-02-10T14:01:01.475Z",
+    "tones": [
+      "鞋",
+      "携",
+      "邪",
+      "解",
+      "姐"
+    ],
+    "examples": [],
+    "similars": [
+      "皆"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlgo5lalqeirrpc8m",
+    "index": 3407,
+    "symbol": "谓",
+    "isRadical": false,
+    "pinyin": "wèi",
+    "meaning": "to say, to speak, to call, to be called",
+    "radical": "言 (yán) - speech, words",
+    "category": "verb",
+    "strokeCount": 12,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '谓' is composed of the '言' radical (speech) and '胃' (stomach). Imagine 'speaking from your stomach' or 'saying something that fills your stomach' to remember its meaning of 'to say' or 'to be called'.",
+    "created": "2026-02-10T14:01:09.645Z",
+    "tones": [
+      "喂",
+      "未",
+      "卫",
+      "喂"
+    ],
+    "examples": [],
+    "similars": [
+      "谓"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlgo5qh2auq20hhqp",
+    "index": 3408,
+    "symbol": "谔",
+    "isRadical": false,
+    "pinyin": "è",
+    "meaning": "to speak, to talk, to express",
+    "radical": "言 (yán) - speech, words",
+    "category": "verb",
+    "strokeCount": 12,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The radical '言' (speech) clearly indicates this character relates to speaking. The right side '噩' (è) can be remembered as a grim or startled face, perhaps implying speaking with surprise or alarm.",
+    "created": "2026-02-10T14:01:16.358Z",
+    "tones": [
+      "恶",
+      "饿",
+      "哦"
+    ],
+    "examples": [],
+    "similars": [
+      "噩"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlgo5w752wnrnu26w",
+    "index": 3409,
+    "symbol": "谚",
+    "isRadical": false,
+    "pinyin": "yàn",
+    "meaning": "proverb, saying",
+    "radical": "言 (yán) - speech, word",
+    "category": "noun",
+    "strokeCount": 11,
+    "isSimplified": true,
+    "traditionalForm": "諺",
+    "notes": "The character combines '言' (speech) and '厂' (a cliff or factory, here suggesting something established or solid), implying a well-established saying.",
+    "created": "2026-02-10T14:01:23.777Z",
+    "tones": [
+      "宴",
+      "验",
+      "艳",
+      "彦"
+    ],
+    "examples": [],
+    "similars": [
+      "感",
+      "愚"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlgo8fi03spsds220",
+    "index": 3410,
+    "symbol": "喏",
+    "isRadical": false,
+    "pinyin": "nuò",
+    "meaning": "to nod; to assent",
+    "radical": "言 (yán) - speech, words",
+    "category": "verb",
+    "strokeCount": 10,
+    "isSimplified": true,
+    "traditionalForm": "諾",
+    "notes": "The character '喏' is composed of '言' (speech) and '若' (resemble, as if). It visually suggests nodding in agreement as if to say 'yes'.",
+    "created": "2026-02-10T14:03:22.104Z",
+    "tones": [
+      "诺",
+      "懦",
+      "耰"
+    ],
+    "examples": [],
+    "similars": [
+      "诺"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlgo8nik6cu0g9a2f",
+    "index": 3411,
+    "symbol": "嗞",
+    "isRadical": false,
+    "pinyin": "zī",
+    "meaning": "sound of chewing; to chirp; to warble",
+    "radical": "口 (mouth)",
+    "category": "onomatopoeia",
+    "strokeCount": 11,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '嗞' is onomatopoeic, representing a sound. The '口' radical emphasizes its connection to speech or sound.",
+    "created": "2026-02-10T14:03:32.492Z",
+    "tones": [
+      "兹",
+      "咨",
+      "姿",
+      "髭"
+    ],
+    "examples": [],
+    "similars": [
+      "滋"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlgo90bf98sbety6s",
+    "index": 3412,
+    "symbol": "癖",
+    "isRadical": false,
+    "pinyin": "pǐ",
+    "meaning": "habit, addiction, obsession",
+    "radical": "疒 (illness, sickness)",
+    "category": "noun",
+    "strokeCount": 13,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The radical '疒' suggests a connection to illness or a bad habit, implying an unhealthy or compulsive nature. Think of it as a 'sickness' of the mind or behavior.",
+    "created": "2026-02-10T14:03:49.083Z",
+    "tones": [
+      "匹",
+      "痞"
+    ],
+    "examples": [],
+    "similars": [
+      "病"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlgo98ivkvt3mj0xi",
+    "index": 3413,
+    "symbol": "谟",
+    "isRadical": false,
+    "pinyin": "mó",
+    "meaning": "to plan; to scheme; to plot",
+    "radical": "言 (yán) - speech, words",
+    "category": "verb",
+    "strokeCount": 12,
+    "isSimplified": true,
+    "traditionalForm": "謀",
+    "notes": "The '言' radical on the left signifies speech or words, relating to the character's meaning of planning or plotting. The right side, '莫' (mò), contributes phonetically and visually, suggesting something hidden or not yet revealed, fitting for a plan.",
+    "created": "2026-02-10T14:03:59.719Z",
+    "tones": [
+      "模",
+      "摩",
+      "魔"
+    ],
+    "examples": [],
+    "similars": [
+      "谋"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlgobc4yr2kzuy8sd",
+    "index": 3414,
+    "symbol": "谤",
+    "isRadical": false,
+    "pinyin": "bàng",
+    "meaning": "to slander, to defame, to insult",
+    "radical": "言 (yán) - speech, words",
+    "category": "verb",
+    "strokeCount": 13,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '谤' combines '言' (speech) with '旁' (páng - side, near). Imagine someone speaking negatively from the side, spreading rumors or slandering others.",
+    "created": "2026-02-10T14:05:37.714Z",
+    "tones": [
+      "棒",
+      "磅"
+    ],
+    "examples": [],
+    "similars": [
+      "旁"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlgobhje5t25e28ig",
+    "index": 3415,
+    "symbol": "谨",
+    "isRadical": false,
+    "pinyin": "jǐn",
+    "meaning": "cautious, prudent, careful, respectful",
+    "radical": "言 (yán) - speech, words",
+    "category": "adjective",
+    "strokeCount": 14,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character combines '言' (speech) with '菫' (to weed, to exhaust), suggesting careful speech or diligent effort in speaking/acting.",
+    "created": "2026-02-10T14:05:44.714Z",
+    "tones": [
+      "锦",
+      "仅",
+      "锦衣",
+      "仅此"
+    ],
+    "examples": [],
+    "similars": [
+      "锦",
+      "仅"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlgobvhraug2dgunz",
+    "index": 3416,
+    "symbol": "谫",
+    "isRadical": false,
+    "pinyin": "jiǎn",
+    "meaning": "shallow; superficial; ignorant; to understand",
+    "radical": "言 (yán) - speech, words",
+    "category": "adjective",
+    "strokeCount": 15,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The '言' radical suggests a connection to speech or words. The character '谫' often describes a lack of depth in understanding or knowledge, like shallow words.",
+    "created": "2026-02-10T14:06:02.799Z",
+    "tones": [
+      "减",
+      "检",
+      "捡",
+      "溅"
+    ],
+    "examples": [],
+    "similars": [
+      "残",
+      "减"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlgoc47s3baa3p6lg",
+    "index": 3417,
+    "symbol": "谱",
+    "isRadical": false,
+    "pinyin": "pǔ",
+    "meaning": "musical score, spectrum, list, genealogy",
+    "radical": "言 (yán) - speech, words",
+    "category": "noun",
+    "strokeCount": 13,
+    "isSimplified": true,
+    "traditionalForm": "譜",
+    "notes": "The character '谱' combines '言' (speech/words) and '甫' (fǔ), which can represent 'completing' or 'all'. Think of a musical score or a list as a complete record of words or information.",
+    "created": "2026-02-10T14:06:14.104Z",
+    "tones": [
+      "普",
+      "浦",
+      "圃"
+    ],
+    "examples": [],
+    "similars": [
+      "甫"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlgocbztxdbzeugsi",
+    "index": 3418,
+    "symbol": "谴",
+    "isRadical": false,
+    "pinyin": "qiǎn",
+    "meaning": "to condemn, to reproach, to blame",
+    "radical": "言 (yán) - speech, words",
+    "category": "verb",
+    "strokeCount": 14,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character combines '言' (speech) with '先' (first, before). Imagine speaking out first to condemn someone. This character is often used in formal contexts to express strong disapproval.",
+    "created": "2026-02-10T14:06:24.185Z",
+    "tones": [
+      "浅",
+      "铣",
+      "铣"
+    ],
+    "examples": [],
+    "similars": [
+      "感",
+      "愚"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlgogac504g3se0c5",
+    "index": 3419,
+    "symbol": "負",
+    "isRadical": false,
+    "pinyin": "fù",
+    "meaning": "to bear, to carry, to owe, to be indebted to, to lose, to lose a game/match",
+    "radical": "人 (rén) - person",
+    "category": "verb",
+    "strokeCount": 12,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts a person (人) carrying something on their back. Think of a person burdened or carrying a responsibility.",
+    "created": "2026-02-10T14:09:28.661Z",
+    "tones": [
+      "父",
+      "复",
+      "富",
+      "副",
+      "腹"
+    ],
+    "examples": [],
+    "similars": [
+      "贝"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlgoixkqm93j2l8vt",
+    "index": 3420,
+    "symbol": "豸",
+    "isRadical": false,
+    "pinyin": "zhì",
+    "meaning": "wild beast; insect",
+    "radical": "豸 (zhì - wild beast, insect)",
+    "category": "noun",
+    "strokeCount": 7,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "This character depicts a wild beast. It's often used in compounds related to animals or insects.",
+    "created": "2026-02-10T14:11:32.090Z",
+    "tones": [
+      "制",
+      "治",
+      "智",
+      "致",
+      "窒",
+      "觗"
+    ],
+    "examples": [],
+    "similars": [
+      "貙",
+      "豭"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlgoj2xe8pbaxxq9d",
+    "index": 3421,
+    "symbol": "豭",
+    "isRadical": false,
+    "pinyin": "jiā",
+    "meaning": "female pig",
+    "radical": "豕 (shǐ) - pig",
+    "category": "noun",
+    "strokeCount": 13,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '豭' depicts a pig. The '豕' radical clearly indicates its association with pigs. It specifically refers to a female pig.",
+    "created": "2026-02-10T14:11:39.026Z",
+    "tones": [
+      "家",
+      "加",
+      "嘉"
+    ],
+    "examples": [],
+    "similars": [
+      "家"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlgojh4ungmtop0w6",
+    "index": 3422,
+    "symbol": "豚",
+    "isRadical": false,
+    "pinyin": "tún",
+    "meaning": "pig",
+    "radical": "豕 (shǐ) - pig",
+    "category": "noun",
+    "strokeCount": 12,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '豚' depicts a pig. The top part resembles a pig's head, and the bottom part represents its body. It's a traditional character, so you won't see a simplified version.",
+    "created": "2026-02-10T14:11:57.438Z",
+    "tones": [
+      "屯",
+      "臀"
+    ],
+    "examples": [],
+    "similars": [
+      "家"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlgok2zwcpj8jvouo",
+    "index": 3423,
+    "symbol": "貧",
+    "isRadical": false,
+    "pinyin": "pín",
+    "meaning": "poor, poverty",
+    "radical": "貝 (bèi) - shell, wealth, precious",
+    "category": "adjective",
+    "strokeCount": 11,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character combines '貝' (shell, representing wealth) with '分' (divide, separate). Imagine wealth being divided or separated, leading to poverty.",
+    "created": "2026-02-10T14:12:25.772Z",
+    "tones": [
+      "品",
+      "品",
+      "品"
+    ],
+    "examples": [],
+    "similars": [
+      "員",
+      "貝"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlgok9h9919tbmsr2",
+    "index": 3424,
+    "symbol": "貙",
+    "isRadical": false,
+    "pinyin": "chū",
+    "meaning": "a type of wild cat; to deceive",
+    "radical": "豸 (zhì) - wild beast",
+    "category": "noun, verb",
+    "strokeCount": 13,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The radical '豸' signifies a wild beast, hinting at the character's original meaning related to a wild cat. The other part, '刍' (chú), meaning 'to cut grass' or 'fodder', might be a phonetic component or add a layer of complexity to its meaning, possibly related to the animal's habitat or actions.",
+    "created": "2026-02-10T14:12:34.173Z",
+    "tones": [
+      "初",
+      "厨",
+      "雏",
+      "滁"
+    ],
+    "examples": [],
+    "similars": [
+      "刍"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlgoklehj88mws0h2",
+    "index": 3425,
+    "symbol": "豊",
+    "isRadical": false,
+    "pinyin": "fēng",
+    "meaning": "abundant, rich, plentiful",
+    "radical": "豆 (dòu) - bean, pea",
+    "category": "adjective",
+    "strokeCount": 13,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character 豊 visually resembles a full vessel or a plant with abundant fruit, symbolizing richness and plenty. It's often associated with good harvests and prosperity.",
+    "created": "2026-02-10T14:12:49.625Z",
+    "tones": [
+      "峰",
+      "疯",
+      "封",
+      "风",
+      "枫"
+    ],
+    "examples": [],
+    "similars": [
+      "礼",
+      "曲"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlgodpm2z00fj805s",
+    "index": 3787,
+    "symbol": "蝉",
+    "isRadical": false,
+    "pinyin": "chán",
+    "meaning": "cicada",
+    "radical": "虫 (chóng) - insect, worm",
+    "category": "noun",
+    "strokeCount": 13,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character visually resembles a cicada with its wings and body. The top part can be seen as wings, and the bottom as the body.",
+    "created": "2026-02-10T14:07:28.490Z",
+    "tones": [
+      "禅",
+      "缠"
+    ],
+    "examples": [],
+    "similars": [
+      "单"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlgoks1bux3l6ollb",
+    "index": 3426,
+    "symbol": "豬",
+    "isRadical": false,
+    "pinyin": "zhū",
+    "meaning": "pig",
+    "radical": "豕 (shǐ) - pig, hog",
+    "category": "noun",
+    "strokeCount": 11,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character visually resembles a pig with its snout and body. The top part can be seen as the head and snout, and the bottom part as the body and legs.",
+    "created": "2026-02-10T14:12:58.223Z",
+    "tones": [
+      "朱",
+      "蛛",
+      "株",
+      "諸"
+    ],
+    "examples": [],
+    "similars": [
+      "家"
     ],
     "edited": true
   }
