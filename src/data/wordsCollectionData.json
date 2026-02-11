@@ -206402,5 +206402,230 @@
         "clickable": true
       }
     ]
+  },
+  {
+    "id": "wc1770785899857_0",
+    "word": "趁早",
+    "pinyin": "chèn zǎo",
+    "meaning": "to do something as early as possible",
+    "category": "verb",
+    "createdDate": "2026-02-11T04:58:19.857Z",
+    "symbols": [
+      {
+        "char": "趁",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "早",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770785899861_1",
+    "word": "趁机",
+    "pinyin": "chèn jī",
+    "meaning": "to seize an opportunity",
+    "category": "verb",
+    "createdDate": "2026-02-11T04:58:19.861Z",
+    "symbols": [
+      {
+        "char": "趁",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "机",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770785899864_2",
+    "word": "趁热",
+    "pinyin": "chèn rè",
+    "meaning": "while it's hot",
+    "category": "verb",
+    "createdDate": "2026-02-11T04:58:19.864Z",
+    "symbols": [
+      {
+        "char": "趁",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "热",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770785899866_3",
+    "word": "趁火打劫",
+    "pinyin": "chèn huǒ dǎ jié",
+    "meaning": "to add insult to injury; to make a profit out of somebody's misfortune",
+    "category": "verb",
+    "createdDate": "2026-02-11T04:58:19.866Z",
+    "symbols": [
+      {
+        "char": "趁",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "火",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "打",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "劫",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770785914406_2",
+    "word": "走神",
+    "pinyin": "zǒu shén",
+    "meaning": "to daydream; to be distracted",
+    "category": "verb",
+    "createdDate": "2026-02-11T04:58:34.406Z",
+    "symbols": [
+      {
+        "char": "走",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "神",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770785925405_0",
+    "word": "趆趆",
+    "pinyin": "xiè xiè",
+    "meaning": "walking quickly",
+    "category": "verb",
+    "createdDate": "2026-02-11T04:58:45.405Z",
+    "symbols": [
+      {
+        "char": "趆",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "趆",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770785938839_1",
+    "word": "趋向",
+    "pinyin": "qūxiàng",
+    "meaning": "to tend towards; trend",
+    "category": "verb",
+    "createdDate": "2026-02-11T04:58:58.839Z",
+    "symbols": [
+      {
+        "char": "趋",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "向",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770785938842_2",
+    "word": "趋之若鹜",
+    "pinyin": "qū zhī ruò wù",
+    "meaning": "to flock to; to rush into (often for profit)",
+    "category": "verb",
+    "createdDate": "2026-02-11T04:58:58.842Z",
+    "symbols": [
+      {
+        "char": "趋",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "之",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "若",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "鹜",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770785950647_0",
+    "word": "越过",
+    "pinyin": "yuèguò",
+    "meaning": "to cross; to surmount",
+    "category": "verb",
+    "createdDate": "2026-02-11T04:59:10.647Z",
+    "symbols": [
+      {
+        "char": "越",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "过",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770785950649_2",
+    "word": "越来越",
+    "pinyin": "yuèláiyuè",
+    "meaning": "more and more",
+    "category": "verb",
+    "createdDate": "2026-02-11T04:59:10.649Z",
+    "symbols": [
+      {
+        "char": "越",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "来",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "越",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
   }
 ]
