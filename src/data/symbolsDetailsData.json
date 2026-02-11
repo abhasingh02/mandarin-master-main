@@ -21382,5 +21382,509 @@
     "symbol": "赠",
     "pinyin": "zèng",
     "meaning": "to give (as a gift)"
+  },
+  {
+    "id": "mlhtbrro2nxajo5z9",
+    "symbol": "赱",
+    "pinyin": "zǒu",
+    "meaning": "an archaic variant of 走"
+  },
+  {
+    "id": "mlhtcjee9vkjp96wr",
+    "symbol": "越",
+    "pinyin": "yuè",
+    "meaning": "to cross; to exceed"
+  },
+  {
+    "id": "mlhtcjee7x4yienb5",
+    "symbol": "趋",
+    "pinyin": "qū",
+    "meaning": "to hasten; to hurry"
+  },
+  {
+    "id": "mlhtd7xba0yb00wfk",
+    "symbol": "趕",
+    "pinyin": "gǎn",
+    "meaning": "to rush; to hurry"
+  },
+  {
+    "id": "mlhtdk81t7lvqkrhe",
+    "symbol": "跋",
+    "pinyin": "bá",
+    "meaning": "to step; to tread; postscript"
+  },
+  {
+    "id": "mlhteo6v7b1jomeod",
+    "symbol": "粑",
+    "pinyin": "bā",
+    "meaning": "cake; pastry"
+  },
+  {
+    "id": "mlhtetyemyabq0935",
+    "symbol": "罢",
+    "pinyin": "bà",
+    "meaning": "to cease; to stop; to dismiss"
+  },
+  {
+    "id": "mlhtf0qnxf0rh1o5o",
+    "symbol": "迭",
+    "pinyin": "dié",
+    "meaning": "to alternate, to take turns"
+  },
+  {
+    "id": "mlhtf6j98v2kg6l7z",
+    "symbol": "簸",
+    "pinyin": "bò",
+    "meaning": "to toss, to winnow"
+  },
+  {
+    "id": "mlhtf6j9uwpvds0ns",
+    "symbol": "迫",
+    "pinyin": "pò",
+    "meaning": "to force, to compel"
+  },
+  {
+    "id": "mlhtfkemoe3mc030e",
+    "symbol": "Gēn",
+    "pinyin": "gēn",
+    "meaning": "with"
+  },
+  {
+    "id": "mlhtj1horl8k254sp",
+    "symbol": "筷",
+    "pinyin": "kuài",
+    "meaning": "chopsticks"
+  },
+  {
+    "id": "mlhtjowdo7r5p9vrl",
+    "symbol": "陋",
+    "pinyin": "lòu",
+    "meaning": "humble; crude"
+  },
+  {
+    "id": "mlhtjowdob0qwxagp",
+    "symbol": "褥",
+    "pinyin": "rù",
+    "meaning": "bedding; mattress"
+  },
+  {
+    "id": "mlhtk0mv5rih7v9pn",
+    "symbol": "踏",
+    "pinyin": "tà",
+    "meaning": "to step on; to tread"
+  },
+  {
+    "id": "mlhtkjjvwkvrg83xt",
+    "symbol": "钝",
+    "pinyin": "dùn",
+    "meaning": "blunt; dull"
+  },
+  {
+    "id": "mlhtl0tj38wyhl73w",
+    "symbol": "麟",
+    "pinyin": "lín",
+    "meaning": "qilin (mythical Chinese creature)"
+  },
+  {
+    "id": "mlhtl0tj8yfx8jc2l",
+    "symbol": "躏",
+    "pinyin": "lìn",
+    "meaning": "to trample; to tread on; to oppress"
+  },
+  {
+    "id": "mlhtmqnkl0r3hy8j1",
+    "symbol": "跛",
+    "pinyin": "bò",
+    "meaning": "lame; to limp"
+  },
+  {
+    "id": "mlhtp8o9gogyudgjj",
+    "symbol": "較",
+    "pinyin": "jiào",
+    "meaning": "to compare; relatively"
+  },
+  {
+    "id": "mlhtq988f0ob8sbv0",
+    "symbol": "軟",
+    "pinyin": "ruǎn",
+    "meaning": "soft"
+  },
+  {
+    "id": "mlhtq98894x7k4js8",
+    "symbol": "阮",
+    "pinyin": "ruǎn",
+    "meaning": "a surname; a musical instrument"
+  },
+  {
+    "id": "mlhtq988ormmcf973",
+    "symbol": "輕",
+    "pinyin": "qīng",
+    "meaning": "light (weight)"
+  },
+  {
+    "id": "mlhtqf1lq8k39jnwi",
+    "symbol": "請",
+    "pinyin": "qǐng",
+    "meaning": "please, to invite"
+  },
+  {
+    "id": "mlhtqki2mda6ben04",
+    "symbol": "輻",
+    "pinyin": "fú",
+    "meaning": "spoke of a wheel"
+  },
+  {
+    "id": "mlhtqki2l97u0hszg",
+    "symbol": "輦",
+    "pinyin": "niǎn",
+    "meaning": "imperial carriage"
+  },
+  {
+    "id": "mlhtr8ll4a0dsteph",
+    "symbol": "抒",
+    "pinyin": "shū",
+    "meaning": "to express; to vent"
+  },
+  {
+    "id": "mlhtr8ll60bq6pt7e",
+    "symbol": "輪",
+    "pinyin": "lún",
+    "meaning": "wheel; to take turns"
+  },
+  {
+    "id": "mlhtrk993nz98mbyr",
+    "symbol": "轉",
+    "pinyin": "zhuǎn",
+    "meaning": "to turn, revolve"
+  },
+  {
+    "id": "mlhts4trfuqyefj7b",
+    "symbol": "變",
+    "pinyin": "biàn",
+    "meaning": "to change"
+  },
+  {
+    "id": "mlhts4trk1j32au6g",
+    "symbol": "遍",
+    "pinyin": "biàn",
+    "meaning": "all over, everywhere"
+  },
+  {
+    "id": "mlhts4trrbvzhzui2",
+    "symbol": "惦",
+    "pinyin": "diàn",
+    "meaning": "to think of, to remember"
+  },
+  {
+    "id": "mlhtsccjcgbl8rplm",
+    "symbol": "碗",
+    "pinyin": "wǎn",
+    "meaning": "bowl"
+  },
+  {
+    "id": "mlhtsu6h59itj5yja",
+    "symbol": "编",
+    "pinyin": "biān",
+    "meaning": "to compile, to edit, to organize, to weave (simplified)"
+  },
+  {
+    "id": "mlhtvaggah4fgq8x5",
+    "symbol": "荎",
+    "pinyin": "ruì",
+    "meaning": "luxuriant growth of grass"
+  },
+  {
+    "id": "mlhtvgqsy8a4zolv5",
+    "symbol": "谅",
+    "pinyin": "liàng",
+    "meaning": "to forgive; to understand; to guess"
+  },
+  {
+    "id": "mlhtwz21ej4m50w2w",
+    "symbol": "辫",
+    "pinyin": "biàn",
+    "meaning": "braid, pigtail"
+  },
+  {
+    "id": "mlhtx7ikl2nk872zd",
+    "symbol": "遥",
+    "pinyin": "yáo",
+    "meaning": "distant, remote"
+  },
+  {
+    "id": "mlhtxmvl5pmkwzq3m",
+    "symbol": "辡",
+    "pinyin": "biàn",
+    "meaning": "to transport (archaic)"
+  },
+  {
+    "id": "mlhu0tm0yglu3hc31",
+    "symbol": "震",
+    "pinyin": "zhèn",
+    "meaning": "shake, shock"
+  },
+  {
+    "id": "mlhu11hkcwvj1xu7k",
+    "symbol": "牵",
+    "pinyin": "qiān",
+    "meaning": "to lead, to pull, to involve"
+  },
+  {
+    "id": "mlhu173e5twwdmcrr",
+    "symbol": "迂",
+    "pinyin": "yū",
+    "meaning": "circuitous, indirect"
+  },
+  {
+    "id": "mlhu173f5dffw1d70",
+    "symbol": "鱼",
+    "pinyin": "yú",
+    "meaning": "fish"
+  },
+  {
+    "id": "mlhu1e85z95nqpw4x",
+    "symbol": "运",
+    "pinyin": "yùn",
+    "meaning": "to move, to transport"
+  },
+  {
+    "id": "mlhu1vt92ptktw5sm",
+    "symbol": "碟",
+    "pinyin": "dié",
+    "meaning": "dish; small plate"
+  },
+  {
+    "id": "mlhu2ajcch64gnod4",
+    "symbol": "蛔",
+    "pinyin": "huí",
+    "meaning": "roundworm"
+  },
+  {
+    "id": "mlhu2srhg3vjnt44b",
+    "symbol": "萄",
+    "pinyin": "táo",
+    "meaning": "grape (in萄葡)"
+  },
+  {
+    "id": "mlhu34j54wvcfwe36",
+    "symbol": "筑",
+    "pinyin": "zhù",
+    "meaning": "to build; to construct"
+  },
+  {
+    "id": "mlhu3rejm2zv493d3",
+    "symbol": "這",
+    "pinyin": "zhè",
+    "meaning": "this"
+  },
+  {
+    "id": "mlhu423vlmrer4mll",
+    "symbol": "逞",
+    "pinyin": "chěng",
+    "meaning": "to flaunt, to show off"
+  },
+  {
+    "id": "mlhu5tzfcenrgsmhp",
+    "symbol": "烬",
+    "pinyin": "jìn",
+    "meaning": "embers, ashes"
+  },
+  {
+    "id": "mlhu6h2ju1waszzaq",
+    "symbol": "诱",
+    "pinyin": "yòu",
+    "meaning": "to attract; to entice"
+  },
+  {
+    "id": "mlhu6sk8m53rtuj9k",
+    "symbol": "維",
+    "pinyin": "wéi",
+    "meaning": "to tie, to connect, dimension"
+  },
+  {
+    "id": "mlhu6zaz3oyu1rf2g",
+    "symbol": "腘",
+    "pinyin": "guó",
+    "meaning": "popliteal region (back of knee)"
+  },
+  {
+    "id": "mlhu6zazawp2xtyp6",
+    "symbol": "呙",
+    "pinyin": "guō",
+    "meaning": "a surname; to talk indistinctly"
+  },
+  {
+    "id": "mlhu80qa181fj97w7",
+    "symbol": "過",
+    "pinyin": "guò",
+    "meaning": "to pass; to cross"
+  },
+  {
+    "id": "mlhu87qqnhuvymzzb",
+    "symbol": "谴",
+    "pinyin": "qiǎn",
+    "meaning": "to condemn; to denounce"
+  },
+  {
+    "id": "mlhu87qq3yw3h7k29",
+    "symbol": "遗",
+    "pinyin": "yí",
+    "meaning": "to leave behind; to bequeath;遺"
+  },
+  {
+    "id": "mlhu8t2xshcco04r3",
+    "symbol": "夽",
+    "pinyin": "guǐ",
+    "meaning": "a type of jade ornament"
+  },
+  {
+    "id": "mlhu8zjr8n0dgn0bg",
+    "symbol": "锅",
+    "pinyin": "guō",
+    "meaning": "pot, wok, pan"
+  },
+  {
+    "id": "mlhualzmuvorfmb2w",
+    "symbol": "咨询",
+    "pinyin": "zīxún",
+    "meaning": "to consult; consultation"
+  },
+  {
+    "id": "mlhualzm99vsvosz7",
+    "symbol": "遵从",
+    "pinyin": "zūncóng",
+    "meaning": "to obey; to comply with"
+  },
+  {
+    "id": "mlhuaruw7d2xjcvdw",
+    "symbol": "選",
+    "pinyin": "xuǎn",
+    "meaning": "to choose, to select"
+  },
+  {
+    "id": "mlhuaruwt5ig0t70d",
+    "symbol": "炫",
+    "pinyin": "xuàn",
+    "meaning": "to dazzle, to show off"
+  },
+  {
+    "id": "mlhuaruwqvewx2vu4",
+    "symbol": "巽",
+    "pinyin": "xùn",
+    "meaning": "to follow, to be humble (component of 選)"
+  },
+  {
+    "id": "mlhuaxlq9d0jn555j",
+    "symbol": "儀",
+    "pinyin": "yí",
+    "meaning": "ceremony, rite, gift"
+  },
+  {
+    "id": "mlhuaxlq6w896aabs",
+    "symbol": "遵",
+    "pinyin": "zūn",
+    "meaning": "to obey, to follow"
+  },
+  {
+    "id": "mlhub7zoxgy40pq0l",
+    "symbol": "迓",
+    "pinyin": "yà",
+    "meaning": "to meet; to welcome"
+  },
+  {
+    "id": "mlhubjure22jwcayj",
+    "symbol": "達",
+    "pinyin": "dá",
+    "meaning": "to reach, to arrive"
+  },
+  {
+    "id": "mlhuc8se2phh3nv8g",
+    "symbol": "碎",
+    "pinyin": "suì",
+    "meaning": "to break; to smash; small"
+  },
+  {
+    "id": "mlhudaiwegnn3rv64",
+    "symbol": "郁",
+    "pinyin": "yù",
+    "meaning": "luxuriant, dense, abundant"
+  },
+  {
+    "id": "mlhudg778qv9loqjv",
+    "symbol": "绍",
+    "pinyin": "shào",
+    "meaning": "to inherit, to connect"
+  },
+  {
+    "id": "mlhuduexxu2g2cb93",
+    "symbol": "狼",
+    "pinyin": "láng",
+    "meaning": "wolf"
+  },
+  {
+    "id": "mlhue5opwsz1byov6",
+    "symbol": "菌",
+    "pinyin": "jūn",
+    "meaning": "fungus; bacteria"
+  },
+  {
+    "id": "mlhueguzgtande6ey",
+    "symbol": "皱",
+    "pinyin": "zhòu",
+    "meaning": "wrinkle; fold"
+  },
+  {
+    "id": "mlhueuwhmghvsgcmm",
+    "symbol": "纷",
+    "pinyin": "fēn",
+    "meaning": "numerous, disorderly"
+  },
+  {
+    "id": "mlhuferjs5qo3ytuc",
+    "symbol": "佬",
+    "pinyin": "lǎo",
+    "meaning": "fellow, chap (often used in Cantonese)"
+  },
+  {
+    "id": "mlhufv7wekoc0eds8",
+    "symbol": "丞",
+    "pinyin": "chéng",
+    "meaning": "to assist; prime minister"
+  },
+  {
+    "id": "mlhug79ng289vlk92",
+    "symbol": "栓",
+    "pinyin": "shuān",
+    "meaning": "to plug; to stop up; bolt (door)"
+  },
+  {
+    "id": "mlhug79n7yq4ms7xr",
+    "symbol": "夋",
+    "pinyin": "qùn",
+    "meaning": "to walk slowly (archaic)"
+  },
+  {
+    "id": "mlhuge2dc8gj1wxb3",
+    "symbol": "曩",
+    "pinyin": "nàng",
+    "meaning": "to carry on the back (archaic)"
+  },
+  {
+    "id": "mlhuge2dc3htbhzqa",
+    "symbol": "醡",
+    "pinyin": "zhà",
+    "meaning": "wine press; to press wine"
+  },
+  {
+    "id": "mlhuhfqpe7njruh0u",
+    "symbol": "郡",
+    "pinyin": "jùn",
+    "meaning": "county; prefecture"
+  },
+  {
+    "id": "mlhuhrxs42ulz4906",
+    "symbol": "讷",
+    "pinyin": "nè",
+    "meaning": "slow of speech"
   }
 ]
