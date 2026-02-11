@@ -106422,5 +106422,158 @@
       "单"
     ],
     "edited": true
+  },
+  {
+    "id": "mlictx87q9pvb8zbo",
+    "index": 3930,
+    "symbol": "毙",
+    "isRadical": false,
+    "pinyin": "bì",
+    "meaning": "to die, to kill, to exhaust",
+    "radical": "革 (gé) - leather, skin, to reform",
+    "category": "verb",
+    "strokeCount": 14,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts a dead animal with its legs tied, signifying death or the end of something. The radical '革' (leather) hints at animal hides, reinforcing the theme of death.",
+    "created": "2026-02-11T18:19:41.815Z",
+    "tones": [
+      "必",
+      "碧",
+      "避",
+      "弊"
+    ],
+    "examples": [],
+    "similars": [
+      "弊"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlicur2jihkirass0",
+    "index": 3931,
+    "symbol": "醉",
+    "isRadical": false,
+    "pinyin": "zuì",
+    "meaning": "to get drunk; intoxicating",
+    "radical": "酉 (yǒu) - wine vessel, alcohol",
+    "category": "verb",
+    "strokeCount": 10,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character combines '酉' (alcohol) and '才' (talent/ability), suggesting that one's talent or ability is affected by alcohol.",
+    "created": "2026-02-11T18:20:20.491Z",
+    "tones": [
+      "罪",
+      "最"
+    ],
+    "examples": [],
+    "similars": [
+      "酢"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlicv2j9r84vh8cxb",
+    "index": 3931,
+    "symbol": "酢",
+    "isRadical": false,
+    "pinyin": "cù",
+    "meaning": "vinegar",
+    "radical": "酉 (yǒu) - wine vessel, alcohol",
+    "category": "noun",
+    "strokeCount": 12,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character combines 'alcohol' (酉) and 'yesterday' (夕). Think of it as alcohol that has aged or 'gone bad' over time, turning into vinegar.",
+    "created": "2026-02-11T18:20:35.349Z",
+    "tones": [
+      "醋",
+      "蹴",
+      "促",
+      "簇"
+    ],
+    "examples": [],
+    "similars": [
+      "酵"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlicvd6h7zqarnbp4",
+    "index": 3932,
+    "symbol": "蹴",
+    "isRadical": false,
+    "pinyin": "cù",
+    "meaning": "to kick",
+    "radical": "足 (zú) - foot, leg",
+    "category": "verb",
+    "strokeCount": 14,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts a foot (足) kicking something. The top part resembles a person's head and body, emphasizing the action of kicking with the foot.",
+    "created": "2026-02-11T18:20:49.145Z",
+    "tones": [
+      "促",
+      "цу",
+      "цу"
+    ],
+    "examples": [],
+    "similars": [
+      "踢"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlicvngkxk5ptc38g",
+    "index": 3932,
+    "symbol": "酵",
+    "isRadical": false,
+    "pinyin": "jiào",
+    "meaning": "ferment; yeast",
+    "radical": "酉 (yǒu) - wine vessel, alcohol",
+    "category": "noun",
+    "strokeCount": 17,
+    "isSimplified": true,
+    "traditionalForm": "酵",
+    "notes": "The character combines '酉' (alcohol/wine vessel) and '肖' (resembling). Think of yeast as something that 'resembles' alcohol in its fermenting properties, often used in making alcoholic beverages or leavened foods.",
+    "created": "2026-02-11T18:21:02.468Z",
+    "tones": [
+      "叫",
+      "校",
+      "轿",
+      "峭"
+    ],
+    "examples": [],
+    "similars": [
+      "敲",
+      "削"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mlicvwxsrw03rhmnr",
+    "index": 3933,
+    "symbol": "酶",
+    "isRadical": false,
+    "pinyin": "méi",
+    "meaning": "enzyme",
+    "radical": "酉 (yǒu) - wine vessel, alcohol",
+    "category": "noun",
+    "strokeCount": 12,
+    "isSimplified": true,
+    "traditionalForm": "酶",
+    "notes": "The character combines '酉' (alcohol/fermentation) and '每' (every/each). This hints at the biological process of enzymes, which are often involved in chemical reactions, similar to fermentation.",
+    "created": "2026-02-11T18:21:14.752Z",
+    "tones": [
+      "每",
+      "美",
+      "妹"
+    ],
+    "examples": [],
+    "similars": [
+      "每"
+    ],
+    "edited": true
   }
 ]

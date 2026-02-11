@@ -214337,5 +214337,385 @@
         "clickable": true
       }
     ]
+  },
+  {
+    "id": "wc1770833984997_0",
+    "word": "毙命",
+    "pinyin": "bì mìng",
+    "meaning": "to lose one's life, to die",
+    "category": "verb",
+    "createdDate": "2026-02-11T18:19:44.997Z",
+    "symbols": [
+      {
+        "char": "毙",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "命",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770833984998_1",
+    "word": "自毙",
+    "pinyin": "zì bì",
+    "meaning": "to bring about one's own destruction",
+    "category": "verb",
+    "createdDate": "2026-02-11T18:19:44.998Z",
+    "symbols": [
+      {
+        "char": "自",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "毙",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770833984999_2",
+    "word": "枪毙",
+    "pinyin": "qiāng bì",
+    "meaning": "to execute by shooting",
+    "category": "verb",
+    "createdDate": "2026-02-11T18:19:44.999Z",
+    "symbols": [
+      {
+        "char": "枪",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "毙",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770833984999_3",
+    "word": "力不能毙",
+    "pinyin": "lì bù néng bì",
+    "meaning": "unable to do any more, exhausted",
+    "category": "verb",
+    "createdDate": "2026-02-11T18:19:44.999Z",
+    "symbols": [
+      {
+        "char": "力",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "不",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "能",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "毙",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770834024920_0",
+    "word": "喝醉",
+    "pinyin": "hē zuì",
+    "meaning": "to get drunk",
+    "category": "verb",
+    "createdDate": "2026-02-11T18:20:24.920Z",
+    "symbols": [
+      {
+        "char": "喝",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "醉",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770834024921_1",
+    "word": "醉酒",
+    "pinyin": "zuì jiǔ",
+    "meaning": "drunkenness, to be drunk",
+    "category": "verb",
+    "createdDate": "2026-02-11T18:20:24.921Z",
+    "symbols": [
+      {
+        "char": "醉",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "酒",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770834024922_2",
+    "word": "陶醉",
+    "pinyin": "táo zuì",
+    "meaning": "to be enchanted, to revel in",
+    "category": "verb",
+    "createdDate": "2026-02-11T18:20:24.922Z",
+    "symbols": [
+      {
+        "char": "陶",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "醉",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770834024923_3",
+    "word": "醉人",
+    "pinyin": "zuì rén",
+    "meaning": "intoxicating, charming",
+    "category": "verb",
+    "createdDate": "2026-02-11T18:20:24.923Z",
+    "symbols": [
+      {
+        "char": "醉",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "人",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770834037918_0",
+    "word": "醋溜白菜",
+    "pinyin": "cù liū bái cài",
+    "meaning": "vinegar-braised cabbage",
+    "category": "noun",
+    "createdDate": "2026-02-11T18:20:37.918Z",
+    "symbols": [
+      {
+        "char": "醋",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "溜",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "白",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "菜",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770834037919_1",
+    "word": "陈醋",
+    "pinyin": "chén cù",
+    "meaning": "aged vinegar",
+    "category": "noun",
+    "createdDate": "2026-02-11T18:20:37.919Z",
+    "symbols": [
+      {
+        "char": "陈",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "醋",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770834037920_2",
+    "word": "香醋",
+    "pinyin": "xiāng cù",
+    "meaning": "fragrant vinegar",
+    "category": "noun",
+    "createdDate": "2026-02-11T18:20:37.920Z",
+    "symbols": [
+      {
+        "char": "香",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "醋",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770834051644_0",
+    "word": "踢蹴",
+    "pinyin": "tī cù",
+    "meaning": "to kick",
+    "category": "verb",
+    "createdDate": "2026-02-11T18:20:51.644Z",
+    "symbols": [
+      {
+        "char": "踢",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "蹴",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770834051644_1",
+    "word": "蹴鞠",
+    "pinyin": "cù jū",
+    "meaning": "to play cuju (an ancient Chinese football game)",
+    "category": "verb",
+    "createdDate": "2026-02-11T18:20:51.644Z",
+    "symbols": [
+      {
+        "char": "蹴",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "鞠",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770834064632_1",
+    "word": "酵母",
+    "pinyin": "jiàomǔ",
+    "meaning": "yeast",
+    "category": "noun",
+    "createdDate": "2026-02-11T18:21:04.632Z",
+    "symbols": [
+      {
+        "char": "酵",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "母",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770834064633_2",
+    "word": "酶",
+    "pinyin": "méi",
+    "meaning": "enzyme (often related to fermentation)",
+    "category": "noun",
+    "createdDate": "2026-02-11T18:21:04.633Z",
+    "symbols": [
+      {
+        "char": "酶",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770834076399_0",
+    "word": "酶素",
+    "pinyin": "méisù",
+    "meaning": "enzyme",
+    "category": "noun",
+    "createdDate": "2026-02-11T18:21:16.399Z",
+    "symbols": [
+      {
+        "char": "酶",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "素",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770834076400_1",
+    "word": "酶解",
+    "pinyin": "méijiě",
+    "meaning": "enzymolysis",
+    "category": "noun",
+    "createdDate": "2026-02-11T18:21:16.400Z",
+    "symbols": [
+      {
+        "char": "酶",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "解",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770834076401_2",
+    "word": "消化酶",
+    "pinyin": "xiāohuà méi",
+    "meaning": "digestive enzyme",
+    "category": "noun",
+    "createdDate": "2026-02-11T18:21:16.401Z",
+    "symbols": [
+      {
+        "char": "消",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "化",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "酶",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
   }
 ]

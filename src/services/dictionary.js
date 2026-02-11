@@ -13,7 +13,9 @@ const apiKeyArray = [
 ]
 let ai
 function rotateApiKey() {
+  // characterStore.apiKeySelect = 7
   const apiKeySelected = characterStore.apiKeySelect
+  console.log('apiKeySelected', apiKeySelected, apiKeyArray[apiKeySelected])
   ai = new GoogleGenAI({ apiKey: apiKeyArray[apiKeySelected] })
 }
 
