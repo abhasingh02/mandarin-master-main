@@ -206082,5 +206082,325 @@
         "clickable": true
       }
     ]
+  },
+  {
+    "id": "wc1770781300237_0",
+    "word": "籁语",
+    "pinyin": "làiyǔ",
+    "meaning": "whispering; murmuring",
+    "category": "noun",
+    "createdDate": "2026-02-11T03:41:40.237Z",
+    "symbols": [
+      {
+        "char": "籁",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "语",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770781300238_1",
+    "word": "风籁",
+    "pinyin": "fēnglài",
+    "meaning": "sound of the wind",
+    "category": "noun",
+    "createdDate": "2026-02-11T03:41:40.238Z",
+    "symbols": [
+      {
+        "char": "风",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "籁",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770781738598_0",
+    "word": "諮詢",
+    "pinyin": "zīxún",
+    "meaning": "to consult; to seek advice",
+    "category": "verb",
+    "createdDate": "2026-02-11T03:48:58.598Z",
+    "symbols": [
+      {
+        "char": "諮",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "詢",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770781738599_1",
+    "word": "諮議",
+    "pinyin": "zīyì",
+    "meaning": "to consult; to discuss",
+    "category": "verb",
+    "createdDate": "2026-02-11T03:48:58.599Z",
+    "symbols": [
+      {
+        "char": "諮",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "議",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770781748893_0",
+    "word": "裴矩",
+    "pinyin": "Péi Jǔ",
+    "meaning": "a historical figure",
+    "category": "surname",
+    "createdDate": "2026-02-11T03:49:08.893Z",
+    "symbols": [
+      {
+        "char": "裴",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "矩",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770781763014_0",
+    "word": "赞成",
+    "pinyin": "zànchéng",
+    "meaning": "to approve; to agree",
+    "category": "verb",
+    "createdDate": "2026-02-11T03:49:23.014Z",
+    "symbols": [
+      {
+        "char": "赞",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "成",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770781763015_1",
+    "word": "赞美",
+    "pinyin": "zànměi",
+    "meaning": "to praise; to eulogize",
+    "category": "verb",
+    "createdDate": "2026-02-11T03:49:23.015Z",
+    "symbols": [
+      {
+        "char": "赞",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "美",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770781763016_3",
+    "word": "点赞",
+    "pinyin": "diǎnzàn",
+    "meaning": "to like (on social media)",
+    "category": "verb",
+    "createdDate": "2026-02-11T03:49:23.016Z",
+    "symbols": [
+      {
+        "char": "点",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "赞",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770781773689_0",
+    "word": "赓续",
+    "pinyin": "gēngxù",
+    "meaning": "to continue; to carry on",
+    "category": "verb",
+    "createdDate": "2026-02-11T03:49:33.689Z",
+    "symbols": [
+      {
+        "char": "赓",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "续",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770781773690_1",
+    "word": "赓旧",
+    "pinyin": "gēngjiù",
+    "meaning": "to continue the old ways",
+    "category": "verb",
+    "createdDate": "2026-02-11T03:49:33.690Z",
+    "symbols": [
+      {
+        "char": "赓",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "旧",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770781785077_0",
+    "word": "赘婿",
+    "pinyin": "zhuìxù",
+    "meaning": "son-in-law who lives with his wife's family",
+    "category": "adjective, noun",
+    "createdDate": "2026-02-11T03:49:45.077Z",
+    "symbols": [
+      {
+        "char": "赘",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "婿",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770781785078_1",
+    "word": "赘述",
+    "pinyin": "zhuìshù",
+    "meaning": "to reiterate, to repeat unnecessarily",
+    "category": "adjective, noun",
+    "createdDate": "2026-02-11T03:49:45.078Z",
+    "symbols": [
+      {
+        "char": "赘",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "述",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770781785078_2",
+    "word": "赘瘤",
+    "pinyin": "zhuìliú",
+    "meaning": "tumor, growth (medical)",
+    "category": "adjective, noun",
+    "createdDate": "2026-02-11T03:49:45.078Z",
+    "symbols": [
+      {
+        "char": "赘",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "瘤",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770781797749_0",
+    "word": "赠送",
+    "pinyin": "zèngsòng",
+    "meaning": "to give as a gift; to present",
+    "category": "verb",
+    "createdDate": "2026-02-11T03:49:57.749Z",
+    "symbols": [
+      {
+        "char": "赠",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "送",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770781797751_2",
+    "word": "赠品",
+    "pinyin": "zènpǐn",
+    "meaning": "free gift; complimentary item",
+    "category": "verb",
+    "createdDate": "2026-02-11T03:49:57.751Z",
+    "symbols": [
+      {
+        "char": "赠",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "品",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1770781797751_3",
+    "word": "赠言",
+    "pinyin": "zèngyán",
+    "meaning": "words of encouragement; parting words",
+    "category": "verb",
+    "createdDate": "2026-02-11T03:49:57.751Z",
+    "symbols": [
+      {
+        "char": "赠",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "言",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
   }
 ]

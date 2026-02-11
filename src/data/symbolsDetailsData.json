@@ -19188,12 +19188,6 @@
     "meaning": "to wind around, to entangle, to involve"
   },
   {
-    "id": "mlcc7gkh2mhgggx7f",
-    "symbol": "蟬",
-    "pinyin": "chán",
-    "meaning": "cicada"
-  },
-  {
     "id": "mlcc7gkhm0yezh3ck",
     "symbol": "殘",
     "pinyin": "cán",
@@ -21376,5 +21370,17 @@
     "symbol": "裴",
     "pinyin": "péi",
     "meaning": "a surname; tall and dignified"
+  },
+  {
+    "id": "mlhhqe2cdci9z42ug",
+    "symbol": "赔",
+    "pinyin": "péi",
+    "meaning": "to compensate, to pay for"
+  },
+  {
+    "id": "mlhhqoyp42l4tj871",
+    "symbol": "赠",
+    "pinyin": "zèng",
+    "meaning": "to give (as a gift)"
   }
 ]
