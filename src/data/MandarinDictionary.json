@@ -106575,5 +106575,2407 @@
       "每"
     ],
     "edited": true
+  },
+  {
+    "id": "mljb2pk3iiff85u12",
+    "index": 3933,
+    "symbol": "醋",
+    "isRadical": false,
+    "pinyin": "cù",
+    "meaning": "vinegar",
+    "radical": "酉 (yǒu) - wine vessel, alcohol",
+    "category": "noun",
+    "strokeCount": 15,
+    "isSimplified": true,
+    "traditionalForm": "醋",
+    "notes": "The character '醋' combines '酉' (alcohol/wine) and '昔' (past). Imagine the sourness of vinegar reminding you of past unpleasantness, or the fermentation process of alcohol turning sour over time.",
+    "created": "2026-02-12T10:18:18.723Z",
+    "tones": [
+      "促",
+      "蹴",
+      "猝"
+    ],
+    "examples": [],
+    "similars": [
+      "昔"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mljb2vww8w6zb4lkr",
+    "index": 3934,
+    "symbol": "醍",
+    "isRadical": false,
+    "pinyin": "tí",
+    "meaning": "fermented bean curd; strong wine",
+    "radical": "酉 (yǒu) - wine vessel, alcohol",
+    "category": "noun",
+    "strokeCount": 14,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '醍' is composed of '酉' (alcohol) and '旨' (purpose, decree). It relates to fermented products often associated with alcohol or strong flavors.",
+    "created": "2026-02-12T10:18:26.960Z",
+    "tones": [
+      "题",
+      "啼",
+      "踢",
+      "堤"
+    ],
+    "examples": [],
+    "similars": [
+      "旨"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mljb33wh9easlfzz9",
+    "index": 3934,
+    "symbol": "醡",
+    "isRadical": false,
+    "pinyin": "zhà",
+    "meaning": "wine press; to press wine",
+    "radical": "酉 (yǒu) - wine vessel, alcohol",
+    "category": "noun, verb",
+    "strokeCount": 15,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts a wine vessel (酉) with a tool pressing down on it, symbolizing the pressing of wine.",
+    "created": "2026-02-12T10:18:37.313Z",
+    "tones": [
+      "榨",
+      "诈"
+    ],
+    "examples": [],
+    "similars": [
+      "酥",
+      "醉"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mljb3bhbo626itzbg",
+    "index": 3935,
+    "symbol": "醬",
+    "isRadical": false,
+    "pinyin": "jiàng",
+    "meaning": "sauce, paste, thick liquid",
+    "radical": "酉 (yǒu) - wine vessel, alcohol",
+    "category": "noun",
+    "strokeCount": 17,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '醬' is composed of the '酉' radical (related to alcohol or fermented things) and the phonetic component '將' (jiāng). Think of it as a fermented paste, like soy sauce, often associated with ancient food preservation methods.",
+    "created": "2026-02-12T10:18:47.135Z",
+    "tones": [
+      "將",
+      "獎",
+      "降",
+      "匠"
+    ],
+    "examples": [],
+    "similars": [
+      "將",
+      "匠"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mljb3isftjk8hi4rh",
+    "index": 3935,
+    "symbol": "醾",
+    "isRadical": false,
+    "pinyin": "mí",
+    "meaning": "a type of wine; to drink wine",
+    "radical": "酉 (yǒu) - wine vessel, alcohol",
+    "category": "noun, verb",
+    "strokeCount": 17,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts a wine vessel (酉) and suggests the act of drinking or the product itself. It's often associated with fermented drinks.",
+    "created": "2026-02-12T10:18:56.607Z",
+    "tones": [
+      "迷",
+      "弥",
+      "苿"
+    ],
+    "examples": [],
+    "similars": [
+      "酉"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mljb3q0irxgbx8unz",
+    "index": 3936,
+    "symbol": "榨",
+    "isRadical": false,
+    "pinyin": "zhà",
+    "meaning": "to press, to squeeze, to wring",
+    "radical": "木 (mù) - tree, wood",
+    "category": "verb",
+    "strokeCount": 11,
+    "isSimplified": true,
+    "traditionalForm": "榨",
+    "notes": "The character '榨' visually combines '木' (tree/wood) on the left and '宰' (to slaughter/butcher) on the right. Imagine pressing juice from fruit (wood/tree) using a tool, perhaps related to the '宰' component's idea of cutting or processing.",
+    "created": "2026-02-12T10:19:05.970Z",
+    "tones": [
+      "炸",
+      "诈"
+    ],
+    "examples": [],
+    "similars": [
+      "炸",
+      "诈"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mljb3zq2qzbh40bu2",
+    "index": 3936,
+    "symbol": "簇",
+    "isRadical": false,
+    "pinyin": "cù",
+    "meaning": "bunch, cluster, classifier for things that grow in clusters",
+    "radical": "竹 (zhú) - bamboo",
+    "category": "noun",
+    "strokeCount": 10,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The bamboo radical (竹) on top suggests things related to bamboo or things bundled together like bamboo. The bottom part (卒) can be a phonetic component and also relates to 'end' or 'soldier', but here it contributes to the meaning of 'gathering' or 'clustering'.",
+    "created": "2026-02-12T10:19:18.554Z",
+    "tones": [
+      "促",
+      "蹴"
+    ],
+    "examples": [],
+    "similars": [
+      "族"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mljb46itqvw6c8pvl",
+    "index": 3937,
+    "symbol": "苿",
+    "isRadical": false,
+    "pinyin": "chá",
+    "meaning": "tea",
+    "radical": "艹 (grass radical)",
+    "category": "noun",
+    "strokeCount": 9,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The grass radical (艹) on top signifies that this character relates to plants, specifically tea leaves. The bottom part (早) hints at the morning, perhaps when tea is traditionally enjoyed.",
+    "created": "2026-02-12T10:19:27.365Z",
+    "tones": [
+      "茶",
+      "查",
+      "岔",
+      "刹"
+    ],
+    "examples": [],
+    "similars": [
+      "早"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mljb4gfw4a1gqmslu",
+    "index": 3937,
+    "symbol": "莩",
+    "isRadical": false,
+    "pinyin": "piǎo",
+    "meaning": "thin layer; membrane; to cover",
+    "radical": "艹 (grass radical) - signifies plants or things growing from the ground.",
+    "category": "verb",
+    "strokeCount": 9,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The grass radical (艹) on top suggests a connection to plants. The bottom part (票) hints at something thin or covering, like a leaf or membrane.",
+    "created": "2026-02-12T10:19:40.220Z",
+    "tones": [
+      "票",
+      "漂",
+      "撇"
+    ],
+    "examples": [],
+    "similars": [
+      "票",
+      "漂"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mljb4o3a7z57icw12",
+    "index": 3938,
+    "symbol": "释",
+    "isRadical": false,
+    "pinyin": "shì",
+    "meaning": "to explain, to release, to liberate, to absolve",
+    "radical": "釆 (cǎi) - to pick, to select",
+    "category": "verb",
+    "strokeCount": 11,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts a hand (又) selecting or picking something (采), suggesting the act of choosing or discerning, which can extend to explaining or releasing.",
+    "created": "2026-02-12T10:19:50.134Z",
+    "tones": [
+      "室",
+      "视",
+      "试",
+      "世",
+      "是",
+      "示",
+      "适",
+      "饰"
+    ],
+    "examples": [],
+    "similars": [
+      "率"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mljb6f0gsobl45dwf",
+    "index": 3938,
+    "symbol": "釣",
+    "isRadical": false,
+    "pinyin": "diào",
+    "meaning": "to fish; to catch",
+    "radical": "金 (jīn) - gold, metal",
+    "category": "verb",
+    "strokeCount": 11,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character combines 'gold' (金) and 'hook' (勺), suggesting a fishing hook made of metal, used for catching fish.",
+    "created": "2026-02-12T10:21:11.680Z",
+    "tones": [
+      "吊",
+      "掉"
+    ],
+    "examples": [],
+    "similars": [
+      "釘"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mljb6l9coiriznw3u",
+    "index": 3939,
+    "symbol": "釘",
+    "isRadical": false,
+    "pinyin": "dīng",
+    "meaning": "nail, tack, spike",
+    "radical": "金 (jīn) - gold, metal",
+    "category": "noun",
+    "strokeCount": 10,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '釘' visually combines '金' (metal) with '丁' (a phonetic component that also suggests a small, square shape, like a nail head). Think of a metal nail.",
+    "created": "2026-02-12T10:21:19.776Z",
+    "tones": [
+      "丁",
+      "盯",
+      "叮"
+    ],
+    "examples": [],
+    "similars": [
+      "訂",
+      "盯"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mljb6twd2r8z2m2s8",
+    "index": 3939,
+    "symbol": "鈴",
+    "isRadical": false,
+    "pinyin": "líng",
+    "meaning": "bell",
+    "radical": "金 (metal)",
+    "category": "noun",
+    "strokeCount": 13,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '鈴' depicts a bell, often made of metal. The '金' radical signifies its metallic composition.",
+    "created": "2026-02-12T10:21:30.973Z",
+    "tones": [
+      "零",
+      "灵",
+      "龄",
+      "聆"
+    ],
+    "examples": [],
+    "similars": [
+      "金"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mljb71uk0ksdb0per",
+    "index": 3940,
+    "symbol": "銅",
+    "isRadical": false,
+    "pinyin": "tóng",
+    "meaning": "copper",
+    "radical": "金 (jīn) - metal, gold",
+    "category": "noun",
+    "strokeCount": 14,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '銅' is composed of the 'metal' radical (金) on the left and the phonetic component '同' (tóng) on the right. Think of '同' sounding like 'tongue', and imagine a tongue tasting or interacting with metal to remember copper.",
+    "created": "2026-02-12T10:21:41.276Z",
+    "tones": [
+      "童",
+      "筒",
+      "同",
+      "瞳"
+    ],
+    "examples": [],
+    "similars": [
+      "銅"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mljb78iy79mqky7vt",
+    "index": 3940,
+    "symbol": "銷",
+    "isRadical": false,
+    "pinyin": "xiāo",
+    "meaning": "to melt; to sell; to use up; to fade",
+    "radical": "金 (jīn) - gold, metal",
+    "category": "verb",
+    "strokeCount": 13,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '銷' is composed of the 'metal' radical (金) and the phonetic component '肖' (xiāo). Imagine metal melting away or being sold, hence the meanings of melting and selling.",
+    "created": "2026-02-12T10:21:49.930Z",
+    "tones": [
+      "消",
+      "宵",
+      "硝"
+    ],
+    "examples": [],
+    "similars": [
+      "消",
+      "肖"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mljb7hn042utndhhy",
+    "index": 3941,
+    "symbol": "鋋",
+    "isRadical": false,
+    "pinyin": "chán",
+    "meaning": "ancient type of spear or lance",
+    "radical": "金 (jīn) - metal, gold",
+    "category": "noun",
+    "strokeCount": 15,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '鋋' is composed of the 'metal' radical (金) and the phonetic component '单' (dān). It refers to an ancient weapon, suggesting a metal spear.",
+    "created": "2026-02-12T10:22:01.740Z",
+    "tones": [
+      "禅",
+      "蝉",
+      "缠"
+    ],
+    "examples": [],
+    "similars": [
+      "单"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mljb7ssrq9u3inpuc",
+    "index": 3941,
+    "symbol": "鋒",
+    "isRadical": false,
+    "pinyin": "fēng",
+    "meaning": "sharp edge, point, vanguard, talent",
+    "radical": "金 (jīn) - gold, metal",
+    "category": "noun",
+    "strokeCount": 15,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '鋒' is composed of the radical '金' (metal) and '夆' (fēng). The '金' radical signifies its connection to metal, often implying sharpness or a metallic edge. The '夆' part contributes to the sound and can be thought of as representing a pointed or sharp aspect, like the tip of a spear.",
+    "created": "2026-02-12T10:22:16.203Z",
+    "tones": [
+      "峰",
+      "封",
+      "豐",
+      "風"
+    ],
+    "examples": [],
+    "similars": [
+      "峰"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mljb7yntxeq86y2co",
+    "index": 3942,
+    "symbol": "鉴",
+    "isRadical": false,
+    "pinyin": "jiàn",
+    "meaning": "to mirror; to reflect; to view; to examine; to inspect; to look upon; to regard",
+    "radical": "金 (jīn) - gold, metal",
+    "category": "verb",
+    "strokeCount": 12,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '鉴' depicts a vessel (皿) used to hold water, which can act as a mirror. The '金' radical signifies that ancient mirrors were often made of polished metal.",
+    "created": "2026-02-12T10:22:23.801Z",
+    "tones": [
+      "见",
+      "件",
+      "建",
+      "剑",
+      "荐"
+    ],
+    "examples": [],
+    "similars": [
+      "咸",
+      "监"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mljb87ndb2tg3hid9",
+    "index": 3942,
+    "symbol": "銳",
+    "isRadical": false,
+    "pinyin": "ruì",
+    "meaning": "sharp, acute, keen",
+    "radical": "金 (metal)",
+    "category": "adjective",
+    "strokeCount": 12,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts a metal object (金) with a sharp point, symbolizing sharpness or keenness.",
+    "created": "2026-02-12T10:22:35.449Z",
+    "tones": [
+      "瑞",
+      "蕊"
+    ],
+    "examples": [],
+    "similars": [
+      "堆"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mljb8dd7itnbmhxs6",
+    "index": 3943,
+    "symbol": "鋼",
+    "isRadical": false,
+    "pinyin": "gāng",
+    "meaning": "steel",
+    "radical": "金 (jīn) - metal, gold",
+    "category": "noun",
+    "strokeCount": 16,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '鋼' is composed of the 'metal' radical (金) and the phonetic component '岡' (gāng). Think of '岡' as a mountain range, implying strength and resilience, like metal forged in a strong, unyielding structure.",
+    "created": "2026-02-12T10:22:42.859Z",
+    "tones": [
+      "剛",
+      "崗",
+      "肛"
+    ],
+    "examples": [],
+    "similars": [
+      "岡"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mljb8jhnzcln2ak40",
+    "index": 3943,
+    "symbol": "銹",
+    "isRadical": false,
+    "pinyin": "xiù",
+    "meaning": "rust",
+    "radical": "金 (jīn) - gold, metal",
+    "category": "noun",
+    "strokeCount": 11,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '銹' is composed of the 'gold' radical (金) on the left and '秀' (xiù - beautiful, elegant) on the right. The 'gold' radical signifies that rust is a process that affects metal. The '秀' component might be a phonetic indicator or suggest the way rust can sometimes appear in patterns.",
+    "created": "2026-02-12T10:22:50.795Z",
+    "tones": [
+      "秀",
+      "袖",
+      "羞",
+      "修"
+    ],
+    "examples": [],
+    "similars": [
+      "誘",
+      "透"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mljb8q10mzl6p1hho",
+    "index": 3944,
+    "symbol": "錄",
+    "isRadical": false,
+    "pinyin": "lù",
+    "meaning": "to record, to write down, record (noun)",
+    "radical": "金 (jīn) - gold, metal",
+    "category": "verb, noun",
+    "strokeCount": 17,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '錄' depicts metal (金) being used to record information, perhaps on metal plates or as a symbol of value for important records. Think of 'recording' something as valuable as gold.",
+    "created": "2026-02-12T10:22:59.268Z",
+    "tones": [
+      "路",
+      "鹿",
+      "露",
+      "陸",
+      "律",
+      "綠"
+    ],
+    "examples": [],
+    "similars": [
+      "彔"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mljb8wjz5qo30up9o",
+    "index": 3944,
+    "symbol": "錢",
+    "isRadical": false,
+    "pinyin": "qián",
+    "meaning": "money, wealth, currency",
+    "radical": "金 (jīn) - gold, metal",
+    "category": "noun",
+    "strokeCount": 15,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts a coin with a square hole in the middle, representing ancient Chinese currency. The 'gold' radical emphasizes its value.",
+    "created": "2026-02-12T10:23:07.727Z",
+    "tones": [
+      "前",
+      "潜",
+      "钳",
+      "虔"
+    ],
+    "examples": [],
+    "similars": [
+      "金",
+      "貝"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mljb9c230l53slkxt",
+    "index": 3945,
+    "symbol": "礦",
+    "isRadical": false,
+    "pinyin": "kuàng",
+    "meaning": "ore, mine",
+    "radical": "石 (shí) - stone, rock",
+    "category": "noun",
+    "strokeCount": 17,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character combines 'stone' (石) with 'valley' (壙, a phonetic component), suggesting something valuable found within the earth's rocky layers.",
+    "created": "2026-02-12T10:23:27.819Z",
+    "tones": [
+      "礦",
+      "况",
+      "筐",
+      "旷"
+    ],
+    "examples": [],
+    "similars": [
+      "廣"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mljb9izt3qrlutfb6",
+    "index": 3945,
+    "symbol": "筆",
+    "isRadical": false,
+    "pinyin": "bǐ",
+    "meaning": "pen, writing brush, writing",
+    "radical": "竹 (bamboo)",
+    "category": "noun",
+    "strokeCount": 12,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '筆' is composed of '竹' (bamboo) on top, representing the material of ancient writing brushes, and '毛' (hair) below, signifying the bristles. It evokes the image of a brush made of bamboo and hair.",
+    "created": "2026-02-12T10:23:36.809Z",
+    "tones": [
+      "比",
+      "彼",
+      "鄙",
+      "俾"
+    ],
+    "examples": [],
+    "similars": [
+      "第"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mljb9p3z9mx1wbvr9",
+    "index": 3946,
+    "symbol": "俾",
+    "isRadical": false,
+    "pinyin": "bǐ",
+    "meaning": "to give; to let; to enable; to cause",
+    "radical": "人 (rén) - person",
+    "category": "verb",
+    "strokeCount": 8,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '俾' is often used in formal or literary contexts. Think of it as 'to cause' or 'to enable' someone to do something.",
+    "created": "2026-02-12T10:23:44.735Z",
+    "tones": [
+      "比",
+      "彼",
+      "鄙"
+    ],
+    "examples": [],
+    "similars": [
+      "比",
+      "北"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mljb9v5ivrir4en5n",
+    "index": 3946,
+    "symbol": "執",
+    "isRadical": false,
+    "pinyin": "zhí",
+    "meaning": "to grasp, to hold, to seize, to carry out, to execute",
+    "radical": "Circle (廴)",
+    "category": "verb",
+    "strokeCount": 12,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts a hand (又) grasping something, possibly a tool or object, within a boundary (like a courtyard or enclosure). Think of 'holding' something firmly within a defined space.",
+    "created": "2026-02-12T10:23:52.566Z",
+    "tones": [
+      "職",
+      "植",
+      "直",
+      "值",
+      "埴"
+    ],
+    "examples": [],
+    "similars": [
+      "卷",
+      "廴"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mljba1rn1ntoo2dyf",
+    "index": 3947,
+    "symbol": "肛",
+    "isRadical": false,
+    "pinyin": "gāng",
+    "meaning": "anus",
+    "radical": "月 (meat)",
+    "category": "noun",
+    "strokeCount": 7,
+    "isSimplified": true,
+    "traditionalForm": "肛",
+    "notes": "The character depicts meat (月) on the left and a mouth/opening (口) on the right, symbolizing an opening related to the body.",
+    "created": "2026-02-12T10:24:01.139Z",
+    "tones": [
+      "岗",
+      "刚",
+      "钢",
+      "纲"
+    ],
+    "examples": [],
+    "similars": [
+      "工",
+      "巨"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mljbk92ismxif0kqv",
+    "index": 3947,
+    "symbol": "瘘",
+    "isRadical": false,
+    "pinyin": "lòu",
+    "meaning": "leak; escape; reveal",
+    "radical": "穴 (cave, hole)",
+    "category": "verb",
+    "strokeCount": 7,
+    "isSimplified": true,
+    "traditionalForm": "漏",
+    "notes": "The character depicts a cave (穴) with something escaping from it, symbolizing a leak or an escape.",
+    "created": "2026-02-12T10:31:57.162Z",
+    "tones": [
+      "漏",
+      "楼",
+      "陋"
+    ],
+    "examples": [],
+    "similars": [
+      "穴"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mljbkge9loc7c4uxg",
+    "index": 3948,
+    "symbol": "芒",
+    "isRadical": false,
+    "pinyin": "máng",
+    "meaning": "awn; beard (of grain); ray (of light); sharp; pointed",
+    "radical": "艹 (grass radical) - Symbolizes plants, vegetation, or things growing from the ground.",
+    "category": "noun",
+    "strokeCount": 10,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '芒' depicts grass ('艹') with sharp points, representing the awns or rays of light. Think of the sharp tips of grass or the sharp points of light from the sun.",
+    "created": "2026-02-12T10:32:06.657Z",
+    "tones": [
+      "忙",
+      "盲",
+      "茫"
+    ],
+    "examples": [],
+    "similars": [
+      "芳",
+      "旁"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mljbknh4hpxaoovqa",
+    "index": 3948,
+    "symbol": "賺",
+    "isRadical": false,
+    "pinyin": "zhuàn",
+    "meaning": "to earn, to make a profit",
+    "radical": "貝 (bèi) - shell, wealth, money",
+    "category": "verb",
+    "strokeCount": 14,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character combines '貝' (shell, representing wealth) and '專' (zhuān - expert, specialized), suggesting that earning money requires specialized skill or effort.",
+    "created": "2026-02-12T10:32:15.832Z",
+    "tones": [
+      "專",
+      "轉",
+      "轉"
+    ],
+    "examples": [],
+    "similars": [
+      "專",
+      "轉"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mljbkt272thewjmke",
+    "index": 3949,
+    "symbol": "鉛",
+    "isRadical": false,
+    "pinyin": "qiān",
+    "meaning": "lead (metal)",
+    "radical": "金 (jīn) - metal",
+    "category": "noun",
+    "strokeCount": 11,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '鉛' is composed of the 'metal' radical (金) and the phonetic component '皿' (mǐn). The 'metal' radical clearly indicates its nature as a metal. Think of 'lead' as a heavy 'metal'.",
+    "created": "2026-02-12T10:32:23.071Z",
+    "tones": [
+      "千",
+      "迁",
+      "签",
+      "浅",
+      "茜"
+    ],
+    "examples": [],
+    "similars": [
+      "铜",
+      "银"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mljbkz1nl1teit5mq",
+    "index": 3949,
+    "symbol": "錦",
+    "isRadical": false,
+    "pinyin": "jǐn",
+    "meaning": "brocade, fine, colorful, beautiful",
+    "radical": "帛 (bó) - silk cloth",
+    "category": "noun",
+    "strokeCount": 16,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '錦' depicts a silken fabric with intricate patterns, symbolizing richness and beauty. Think of 'gem' in 'gem-like' for its colorful and precious quality.",
+    "created": "2026-02-12T10:32:30.827Z",
+    "tones": [
+      "錦",
+      "緊",
+      "僅"
+    ],
+    "examples": [],
+    "similars": [
+      "帛"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mljbl4mszkixvnhmv",
+    "index": 3950,
+    "symbol": "錫",
+    "isRadical": false,
+    "pinyin": "xī",
+    "meaning": "tin; lead (archaic)",
+    "radical": "金 (jīn) - gold, metal",
+    "category": "noun",
+    "strokeCount": 13,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '錫' is composed of the 'gold' radical (金) on the left and '易' (yì - easy) on the right. Historically, tin was considered a valuable metal, hence its association with gold. The 'easy' component might serve as a mnemonic, perhaps suggesting that tin is an 'easy' or common metal to work with.",
+    "created": "2026-02-12T10:32:38.068Z",
+    "tones": [
+      "西",
+      "息",
+      "析",
+      "稀",
+      "溪",
+      "襲"
+    ],
+    "examples": [],
+    "similars": [
+      "易"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mljbl9uz4zonidyng",
+    "index": 3950,
+    "symbol": "鍛",
+    "isRadical": false,
+    "pinyin": "duàn",
+    "meaning": "to forge, to temper (metal)",
+    "radical": "金 (jīn) - gold, metal",
+    "category": "verb",
+    "strokeCount": 15,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character combines 'metal' (金) with 'short' (耑), suggesting the process of shortening or shaping metal through forging.",
+    "created": "2026-02-12T10:32:44.843Z",
+    "tones": [
+      "斷",
+      "段"
+    ],
+    "examples": [],
+    "similars": [
+      "斷",
+      "段"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mljblhcijai3xblf4",
+    "index": 3951,
+    "symbol": "鍬",
+    "isRadical": false,
+    "pinyin": "qiāo",
+    "meaning": "hoe, shovel",
+    "radical": "钅 (jīn) - gold, metal",
+    "category": "noun",
+    "strokeCount": 14,
+    "isSimplified": true,
+    "traditionalForm": "鍬",
+    "notes": "The character combines 'gold/metal' (钅) with 'quiet' (乔). Imagine a metal tool that helps you quietly tend to your garden.",
+    "created": "2026-02-12T10:32:54.546Z",
+    "tones": [
+      "敲",
+      "悄",
+      "峭"
+    ],
+    "examples": [],
+    "similars": [
+      "桥"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mljblnxgr20fgejwt",
+    "index": 3951,
+    "symbol": "鎖",
+    "isRadical": false,
+    "pinyin": "suǒ",
+    "meaning": "lock; chain",
+    "radical": "金 (metal)",
+    "category": "noun, verb",
+    "strokeCount": 17,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts metal (金) used to create a lock, often with a component that 'binds' or 'ties' (a phonetic component).",
+    "created": "2026-02-12T10:33:03.076Z",
+    "tones": [
+      "所",
+      "羧"
+    ],
+    "examples": [],
+    "similars": [
+      "題",
+      "錯"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mljblt2lrwnh11ukf",
+    "index": 3952,
+    "symbol": "錯",
+    "isRadical": false,
+    "pinyin": "cuò",
+    "meaning": "wrong, mistaken, incorrect, error",
+    "radical": "金 (jīn) - gold, metal",
+    "category": "adjective",
+    "strokeCount": 14,
+    "isSimplified": true,
+    "traditionalForm": "錯",
+    "notes": "The character '錯' is composed of the radical '金' (gold) and '昔' (xī - past). A mnemonic could be that in the past, mistakes were often associated with losing valuable things like gold, or that gold can be tarnished (mistaken).",
+    "created": "2026-02-12T10:33:09.741Z",
+    "tones": [
+      "錯",
+      "措",
+      "痤",
+      "搓"
+    ],
+    "examples": [],
+    "similars": [
+      "昔"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mljbv4jpg5z9vatvq",
+    "index": 3952,
+    "symbol": "搓",
+    "isRadical": false,
+    "pinyin": "cuō",
+    "meaning": "to rub; to roll (dough); to chafe",
+    "radical": "扌 (hand)",
+    "category": "verb",
+    "strokeCount": 11,
+    "isSimplified": true,
+    "traditionalForm": "搓",
+    "notes": "The 'hand' radical (扌) on the left suggests the action of rubbing or manipulating something with the hand. The right side, '祖' (zǔ), phonetically hints at the sound 'cuo' and can be loosely associated with ancestors or origins, perhaps implying a repetitive, traditional action.",
+    "created": "2026-02-12T10:40:24.517Z",
+    "tones": [
+      "搓",
+      "磋",
+      "莦",
+      "戳",
+      "啜"
+    ],
+    "examples": [],
+    "similars": [
+      "他",
+      "作"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mljbvbxknr3mx4y5t",
+    "index": 3953,
+    "symbol": "標",
+    "isRadical": false,
+    "pinyin": "biāo",
+    "meaning": "mark, sign, target, to mark, to aim, to set (a standard)",
+    "radical": "木 (mù) - tree, wood",
+    "category": "noun, verb",
+    "strokeCount": 14,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '標' depicts a tree ('木') with a flag or banner ('票') attached, signifying a marker or a target.",
+    "created": "2026-02-12T10:40:34.088Z",
+    "tones": [
+      "表",
+      "票",
+      "彪"
+    ],
+    "examples": [],
+    "similars": [
+      "票"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mljbvk74847158y97",
+    "index": 3953,
+    "symbol": "詢",
+    "isRadical": false,
+    "pinyin": "xún",
+    "meaning": "to inquire; to ask; to consult",
+    "radical": "言 (yán) - speech, words",
+    "category": "verb",
+    "strokeCount": 13,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '詢' is composed of the '言' radical (speech) and '旬' (xún), which originally meant a ten-day period but here contributes to the sound. Imagine asking for advice during a ten-day period.",
+    "created": "2026-02-12T10:40:44.800Z",
+    "tones": [
+      "旬",
+      "循",
+      "馴"
+    ],
+    "examples": [],
+    "similars": [
+      "詢",
+      "旬"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mljbx0xjam8rvmsq8",
+    "index": 3954,
+    "symbol": "戳",
+    "isRadical": false,
+    "pinyin": "chuō",
+    "meaning": "to stab, to prick, to poke; to pierce; to sting",
+    "radical": "戈 (gē) - dagger-axe, represents a weapon or action of striking",
+    "category": "verb",
+    "strokeCount": 13,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '戳' visually combines '石' (shí - stone) and '戈' (gē - dagger-axe). Imagine using a stone-tipped dagger-axe to poke or stab something.",
+    "created": "2026-02-12T10:41:53.143Z",
+    "tones": [
+      "戳",
+      "拙",
+      "捉",
+      "桌",
+      "浊"
+    ],
+    "examples": [],
+    "similars": [
+      "惑",
+      "戒"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mljbx70pq7b9y0cn8",
+    "index": 3954,
+    "symbol": "煉",
+    "isRadical": false,
+    "pinyin": "liàn",
+    "meaning": "to refine; to smelt; to temper",
+    "radical": "火 (huǒ) - fire",
+    "category": "verb",
+    "strokeCount": 10,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts fire (火) acting upon metal (金), symbolizing the process of refining or smelting.",
+    "created": "2026-02-12T10:42:01.033Z",
+    "tones": [
+      "练",
+      "恋",
+      "链"
+    ],
+    "examples": [],
+    "similars": [
+      "炼"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mljbxdj57cdsgltxw",
+    "index": 3955,
+    "symbol": "痤",
+    "isRadical": false,
+    "pinyin": "cuó",
+    "meaning": "pimple, acne",
+    "radical": "石 (shí) - stone, rock",
+    "category": "noun",
+    "strokeCount": 11,
+    "isSimplified": true,
+    "traditionalForm": "痤",
+    "notes": "The character combines 'stone' (石) and 'grass' (艹), suggesting something rough or bumpy like a stone, or perhaps a growth that appears on the skin.",
+    "created": "2026-02-12T10:42:09.473Z",
+    "tones": [
+      "搓",
+      "脞",
+      "撮"
+    ],
+    "examples": [],
+    "similars": [
+      "座"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mljbxjsbzrq6hgmn2",
+    "index": 3955,
+    "symbol": "撮",
+    "isRadical": false,
+    "pinyin": "cuō",
+    "meaning": "to grasp, to gather, to collect, to take (a photo)",
+    "radical": "手 (shǒu) - hand",
+    "category": "verb",
+    "strokeCount": 14,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '撮' depicts a hand (手) gathering or grasping something. Imagine a hand forming a fist to scoop something up.",
+    "created": "2026-02-12T10:42:17.579Z",
+    "tones": [
+      "搓",
+      "蹉",
+      "脞"
+    ],
+    "examples": [],
+    "similars": [
+      "最",
+      "取"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mljbxr1wtb505l0ds",
+    "index": 3956,
+    "symbol": "碼",
+    "isRadical": false,
+    "pinyin": "mǎ",
+    "meaning": "code, number, mark, ordinal indicator",
+    "radical": "石 (shí) - stone",
+    "category": "noun",
+    "strokeCount": 13,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '碼' is composed of '石' (stone) and '馬' (horse). Historically, stones were used as tallies or markers. The 'horse' component might relate to the speed or quantity associated with codes or numbers.",
+    "created": "2026-02-12T10:42:26.996Z",
+    "tones": [
+      "馬",
+      "瑪",
+      "媽",
+      "麻",
+      "馬",
+      "罵"
+    ],
+    "examples": [],
+    "similars": [
+      "馬"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mljbxykhy1afltbv5",
+    "index": 3956,
+    "symbol": "誤",
+    "isRadical": false,
+    "pinyin": "wù",
+    "meaning": "error, mistake, wrong",
+    "radical": "言 (yán) - speech, word",
+    "category": "verb",
+    "strokeCount": 13,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '誤' is composed of '言' (speech) and '吾' (I, me). It suggests a mistake made in speaking or expressing oneself.",
+    "created": "2026-02-12T10:42:36.737Z",
+    "tones": [
+      "物",
+      "务",
+      "雾",
+      "悟"
+    ],
+    "examples": [],
+    "similars": [
+      "悟"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mljby524xq9lrdfo6",
+    "index": 3957,
+    "symbol": "誘",
+    "isRadical": false,
+    "pinyin": "yòu",
+    "meaning": "to induce, to lead, to tempt, to seduce",
+    "radical": "言 (yán) - speech, words",
+    "category": "verb",
+    "strokeCount": 13,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '誘' combines '言' (speech) and '屮' (grass, sprout, growing). Imagine speech sprouting or growing to lead or tempt someone.",
+    "created": "2026-02-12T10:42:45.148Z",
+    "tones": [
+      "又",
+      "右",
+      "柚"
+    ],
+    "examples": [],
+    "similars": [
+      "屮"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mljbyymuqqfhlx1yq",
+    "index": 3957,
+    "symbol": "柚",
+    "isRadical": false,
+    "pinyin": "yòu",
+    "meaning": "pomelo, grapefruit",
+    "radical": "木 (mù) - tree, wood",
+    "category": "noun",
+    "strokeCount": 9,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '柚' depicts a tree (木) with a mouth (口) inside, perhaps suggesting the fruit hanging from a branch.",
+    "created": "2026-02-12T10:43:23.478Z",
+    "tones": [
+      "右",
+      "又",
+      "酉"
+    ],
+    "examples": [],
+    "similars": [
+      "由"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mljbz4br0nbcv3asn",
+    "index": 3958,
+    "symbol": "瑪",
+    "isRadical": false,
+    "pinyin": "mǎ",
+    "meaning": "horse",
+    "radical": "馬 (horse)",
+    "category": "noun",
+    "strokeCount": 13,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "This character is a traditional form. The radical '馬' clearly depicts a horse, making it easy to remember its meaning.",
+    "created": "2026-02-12T10:43:30.855Z",
+    "tones": [
+      "馬",
+      "碼",
+      "嗎"
+    ],
+    "examples": [],
+    "similars": [
+      "馬"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mljbzaolf5c22l7uc",
+    "index": 3958,
+    "symbol": "磋",
+    "isRadical": false,
+    "pinyin": "cuō",
+    "meaning": "to rub; to chafe; to polish; to discuss; to consult",
+    "radical": "石 (shí) - stone",
+    "category": "verb",
+    "strokeCount": 13,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '磋' is composed of the radical '石' (stone) and '喿' (sound of birds chirping, or to gather). Imagine polishing a stone until it shines, which requires rubbing and consulting with others on the best method.",
+    "created": "2026-02-12T10:43:39.093Z",
+    "tones": [
+      "搓",
+      "撮",
+      "脞"
+    ],
+    "examples": [],
+    "similars": [
+      "作",
+      "森"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mljbzgcv0hm9ozho4",
+    "index": 3959,
+    "symbol": "脞",
+    "isRadical": false,
+    "pinyin": "zuǒ",
+    "meaning": "small piece of meat; to mince; to cut into small pieces",
+    "radical": "肉 (ròu) - flesh, meat",
+    "category": "verb",
+    "strokeCount": 11,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '脞' is composed of '肉' (meat) and '左' (left). Imagine cutting meat to the left, creating small pieces.",
+    "created": "2026-02-12T10:43:46.447Z",
+    "tones": [
+      "左",
+      "坐",
+      "作",
+      "佐"
+    ],
+    "examples": [],
+    "similars": [
+      "左"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mljbzls3a6ed8rim9",
+    "index": 3959,
+    "symbol": "號",
+    "isRadical": false,
+    "pinyin": "hào",
+    "meaning": "number; sign; mark; to be called; to order",
+    "radical": "戶 (door, household)",
+    "category": "noun, verb",
+    "strokeCount": 12,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts a door (戶) with a mouth (口) inside, suggesting a way to identify or call out to someone within a household. It's often used for numbers or identifying marks.",
+    "created": "2026-02-12T10:43:53.475Z",
+    "tones": [
+      "好",
+      "耗",
+      "浩",
+      "厚"
+    ],
+    "examples": [],
+    "similars": [
+      "叫"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mljbzw7olr928rh9x",
+    "index": 3960,
+    "symbol": "鏟",
+    "isRadical": false,
+    "pinyin": "chǎn",
+    "meaning": "to shovel; to dig; to clear away",
+    "radical": "革 (gé) - leather; skin; to reform",
+    "category": "verb",
+    "strokeCount": 14,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts a tool used for digging or clearing, often associated with removing something (like dirt or snow). Think of 'shoveling' away problems.",
+    "created": "2026-02-12T10:44:06.996Z",
+    "tones": [
+      "產",
+      "闡"
+    ],
+    "examples": [],
+    "similars": [
+      "感",
+      "感"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mljc01v5ko96ybmdd",
+    "index": 3960,
+    "symbol": "鏡",
+    "isRadical": false,
+    "pinyin": "jìng",
+    "meaning": "mirror; reflection",
+    "radical": "金 (jīn) - gold, metal",
+    "category": "noun",
+    "strokeCount": 15,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts a metal object (金) with a reflective surface, like a mirror.",
+    "created": "2026-02-12T10:44:14.321Z",
+    "tones": [
+      "敬",
+      "竟",
+      "竞"
+    ],
+    "examples": [],
+    "similars": [
+      "竟"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mljc06yb8tho4mw40",
+    "index": 3961,
+    "symbol": "鏖",
+    "isRadical": false,
+    "pinyin": "áo",
+    "meaning": "to fight a protracted battle; to exhaust",
+    "radical": "龸 (xiè - to tie, bind)",
+    "category": "verb",
+    "strokeCount": 16,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts a battle (represented by the '戈' radical, though not explicitly present here but implied by context) that is long and drawn out, leading to exhaustion. Think of a long, arduous fight that wears you out.",
+    "created": "2026-02-12T10:44:20.915Z",
+    "tones": [
+      "熬",
+      "翱"
+    ],
+    "examples": [],
+    "similars": [
+      "熬"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mljc0c7jfwqjj4hvh",
+    "index": 3961,
+    "symbol": "鏈",
+    "isRadical": false,
+    "pinyin": "liàn",
+    "meaning": "chain, link",
+    "radical": "金 (jīn) - gold, metal",
+    "category": "noun",
+    "strokeCount": 13,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '鏈' is composed of the radical '金' (gold/metal) and the phonetic component '柬' (jiǎn). Imagine a metal chain made of gold.",
+    "created": "2026-02-12T10:44:27.727Z",
+    "tones": [
+      "練",
+      "煉",
+      "戀"
+    ],
+    "examples": [],
+    "similars": [
+      "柬"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mljcrftrq97jj16tq",
+    "index": 3962,
+    "symbol": "戀",
+    "isRadical": false,
+    "pinyin": "liàn",
+    "meaning": "to love; to be in love; to like; to be fond of",
+    "radical": "爪 (zhuǎ) - claw, talon",
+    "category": "verb",
+    "strokeCount": 11,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts a heart (心) being embraced or held by claws (爪), symbolizing a strong, perhaps overwhelming, feeling of love or affection.",
+    "created": "2026-02-12T11:05:32.127Z",
+    "tones": [
+      "練",
+      "煉",
+      "戀"
+    ],
+    "examples": [],
+    "similars": [
+      "憲",
+      "遷"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mljcuaqizogj6ug66",
+    "index": 3962,
+    "symbol": "練",
+    "isRadical": false,
+    "pinyin": "liàn",
+    "meaning": "to practice, to train, to drill",
+    "radical": "糸 (mì) - silk",
+    "category": "verb",
+    "strokeCount": 19,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '練' combines the silk radical (糸) with the phonetic component 柬 (jiān). The silk radical suggests the idea of weaving or refining, while 柬 contributes to the sound and meaning of diligent effort, like carefully selecting or arranging threads. Together, they evoke the image of meticulous practice and training.",
+    "created": "2026-02-12T11:07:45.498Z",
+    "tones": [
+      "煉",
+      "戀",
+      " Lent"
+    ],
+    "examples": [],
+    "similars": [
+      "柬"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mljcxo628ebcu9d5i",
+    "index": 3963,
+    "symbol": "鑠",
+    "isRadical": false,
+    "pinyin": "shuò",
+    "meaning": "to melt; to fuse; brilliant; shining",
+    "radical": "金 (jīn) - gold, metal",
+    "category": "verb, adjective",
+    "strokeCount": 17,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The radical '金' (gold) suggests a connection to metal and its properties, like melting or shining. The character visually evokes the idea of metal being worked or transformed.",
+    "created": "2026-02-12T11:10:22.874Z",
+    "tones": [
+      "铄",
+      "烁",
+      "朔"
+    ],
+    "examples": [],
+    "similars": [
+      "铄",
+      "烁"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mljczdy7lriheo4io",
+    "index": 3963,
+    "symbol": "朔",
+    "isRadical": false,
+    "pinyin": "shuò",
+    "meaning": "new moon; first day of the lunar month; north",
+    "radical": "工 (gōng) - work, construction",
+    "category": "noun",
+    "strokeCount": 10,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts a crescent moon, representing the new moon. The '工' radical here is part of the phonetic component, not directly related to the meaning of 'work'. Think of the 'new moon' as a 'work in progress' in the sky.",
+    "created": "2026-02-12T11:11:42.943Z",
+    "tones": [
+      "说",
+      "税"
+    ],
+    "examples": [],
+    "similars": [
+      "衣",
+      "袁"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mljczk0hr89kr6hbl",
+    "index": 3964,
+    "symbol": "烁",
+    "isRadical": false,
+    "pinyin": "shuò",
+    "meaning": "to shine; to glitter; to burn",
+    "radical": "火 (huǒ) - fire",
+    "category": "verb",
+    "strokeCount": 9,
+    "isSimplified": true,
+    "traditionalForm": "爍",
+    "notes": "The character '烁' depicts fire (火) burning brightly, suggesting shining or glittering.",
+    "created": "2026-02-12T11:11:50.801Z",
+    "tones": [
+      "说",
+      "硕",
+      "蒴"
+    ],
+    "examples": [],
+    "similars": [
+      "惑",
+      "火"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mljczp7siblgxc9ra",
+    "index": 3964,
+    "symbol": "鏘",
+    "isRadical": false,
+    "pinyin": "qiāng",
+    "meaning": "clang, clank, sound of metal striking",
+    "radical": "金 (jīn) - gold, metal",
+    "category": "onomatopoeia",
+    "strokeCount": 11,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '鏘' visually combines '金' (metal) with '爿' (a mat or a piece of wood, here suggesting a flat surface). Together, they evoke the sound of metal striking a surface.",
+    "created": "2026-02-12T11:11:57.544Z",
+    "tones": [
+      "枪",
+      "腔",
+      " च्यांग"
+    ],
+    "examples": [],
+    "similars": [
+      "张",
+      "常"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mljczuso7m1d0aeao",
+    "index": 3965,
+    "symbol": "遷",
+    "isRadical": false,
+    "pinyin": "qiān",
+    "meaning": "to move, to migrate, to change",
+    "radical": "舛 (chuǎn) - to stride, to walk; often related to movement or direction",
+    "category": "verb",
+    "strokeCount": 15,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character depicts a person walking away from a place, signifying movement or relocation. Think of 'qian' as 'changing' your location.",
+    "created": "2026-02-12T11:12:04.776Z",
+    "tones": [
+      "千",
+      "签",
+      "浅",
+      "钱",
+      "牵"
+    ],
+    "examples": [],
+    "similars": [
+      "选"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mljd00r4frto03dpm",
+    "index": 3965,
+    "symbol": "蹉",
+    "isRadical": false,
+    "pinyin": "cuō",
+    "meaning": "to slip; to trip; to make a mistake; to miscalculate",
+    "radical": "足 (zú) - foot",
+    "category": "verb",
+    "strokeCount": 12,
+    "isSimplified": true,
+    "traditionalForm": "蹉",
+    "notes": "The 'foot' radical (足) hints at the meaning of slipping or tripping. The right side (左 zuǒ) can be a phonetic component, though the pronunciation differs.",
+    "created": "2026-02-12T11:12:12.496Z",
+    "tones": [
+      "搓",
+      "脞"
+    ],
+    "examples": [],
+    "similars": [
+      "左"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mljd06ys8c9zpzqhy",
+    "index": 3966,
+    "symbol": "跎",
+    "isRadical": false,
+    "pinyin": "tuó",
+    "meaning": "to stumble; to trip; to stagger",
+    "radical": "足 (zú) - foot",
+    "category": "verb",
+    "strokeCount": 11,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '跎' visually combines '足' (foot) with '石' (stone). Imagine a foot stumbling over a stone, leading to a stagger.",
+    "created": "2026-02-12T11:12:20.548Z",
+    "tones": [
+      "驼",
+      "脱",
+      "妥"
+    ],
+    "examples": [],
+    "similars": [
+      "陀"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mljd0eysi1fpb1nk2",
+    "index": 3966,
+    "symbol": "鑫",
+    "isRadical": false,
+    "pinyin": "xīn",
+    "meaning": "prosperous; flourishing; abundant wealth",
+    "radical": "金 (jīn) - gold, metal",
+    "category": "adjective",
+    "strokeCount": 24,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "This character is composed of three 'gold' radicals (金), emphasizing wealth and prosperity. Think of it as 'gold, gold, gold' signifying immense riches.",
+    "created": "2026-02-12T11:12:30.916Z",
+    "tones": [
+      "心",
+      "新",
+      "信"
+    ],
+    "examples": [],
+    "similars": [
+      "品"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mljd0n8gqots1nen1",
+    "index": 3967,
+    "symbol": "鑰",
+    "isRadical": false,
+    "pinyin": "yào",
+    "meaning": "key",
+    "radical": "金 (metal)",
+    "category": "noun",
+    "strokeCount": 12,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '鑰' depicts a metal object (金) used to open something, symbolizing a key.",
+    "created": "2026-02-12T11:12:41.632Z",
+    "tones": [
+      "藥",
+      "要",
+      "躍"
+    ],
+    "examples": [],
+    "similars": [
+      "學"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mljd2qm4g2uwi7eqh",
+    "index": 3967,
+    "symbol": "硕",
+    "isRadical": false,
+    "pinyin": "shuò",
+    "meaning": "large, great, abundant",
+    "radical": "石 (shí) - stone, rock",
+    "category": "adjective",
+    "strokeCount": 12,
+    "isSimplified": true,
+    "traditionalForm": "碩",
+    "notes": "The character '硕' is composed of '石' (stone) and '頁' (head). Imagine a large stone on top of a head, signifying something great or abundant.",
+    "created": "2026-02-12T11:14:19.324Z",
+    "tones": [
+      "说",
+      "税",
+      "睡"
+    ],
+    "examples": [],
+    "similars": [
+      "页"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mljd2wuqsudpe6tel",
+    "index": 3968,
+    "symbol": "腔",
+    "isRadical": false,
+    "pinyin": "qiāng",
+    "meaning": "cavity; tune; tone; accent; space",
+    "radical": "月 (moon, flesh)",
+    "category": "noun",
+    "strokeCount": 13,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character combines 'ear' (耳) and 'heavy' (重), suggesting the sound heard in a large space or cavity. Think of a heavy echo in a hollow space.",
+    "created": "2026-02-12T11:14:27.410Z",
+    "tones": [
+      "枪",
+      "强",
+      "墙",
+      "香"
+    ],
+    "examples": [],
+    "similars": [
+      "嫱"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mljd327xiqmfyfjnt",
+    "index": 3968,
+    "symbol": "蒴",
+    "isRadical": false,
+    "pinyin": "shuò",
+    "meaning": "to tell, to speak, to explain",
+    "radical": "言 (yán) - speech, words",
+    "category": "verb",
+    "strokeCount": 12,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The '言' radical on the left signifies speech. The right side, '叔' (shū), is a phonetic component, though its original meaning is unrelated. Think of '叔' as a sound cue for 'shuò', and '言' tells you it's about speaking.",
+    "created": "2026-02-12T11:14:34.365Z",
+    "tones": [
+      "烁",
+      "硕",
+      "蒴"
+    ],
+    "examples": [],
+    "similars": [
+      "叔"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mljd370wp1sr5pzio",
+    "index": 3969,
+    "symbol": "钙",
+    "isRadical": false,
+    "pinyin": "gài",
+    "meaning": "calcium",
+    "radical": "金 (jīn) - gold, metal",
+    "category": "noun",
+    "strokeCount": 14,
+    "isSimplified": true,
+    "traditionalForm": "鈣",
+    "notes": "The character '钙' is composed of the 'metal' radical (金) and the phonetic component '盖' (gài). This combination suggests that calcium is a metal.",
+    "created": "2026-02-12T11:14:40.592Z",
+    "tones": [
+      "盖",
+      "概",
+      "溉"
+    ],
+    "examples": [],
+    "similars": [
+      "盖"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mljd3cnl3emlzw0fz",
+    "index": 3969,
+    "symbol": "钝",
+    "isRadical": false,
+    "pinyin": "dùn",
+    "meaning": "blunt, dull, slow (witted)",
+    "radical": "金 (jīn) - gold, metal",
+    "category": "adjective",
+    "strokeCount": 11,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '钝' combines the radical '金' (metal) with the phonetic component '屯' (tún). Imagine metal that has been used so much it becomes dull and slow to cut, hence 'blunt' or 'dull'.",
+    "created": "2026-02-12T11:14:47.889Z",
+    "tones": [
+      "顿",
+      "盾"
+    ],
+    "examples": [],
+    "similars": [
+      "屯"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mljd3hiu0uy1cx41x",
+    "index": 3970,
+    "symbol": "钟",
+    "isRadical": false,
+    "pinyin": "zhōng",
+    "meaning": "clock, time, bell",
+    "radical": "钅 (jīn) - metal",
+    "category": "noun",
+    "strokeCount": 7,
+    "isSimplified": true,
+    "traditionalForm": "鐘",
+    "notes": "The character '钟' is composed of the 'metal' radical (钅) and the phonetic component '中' (zhōng). Think of an old metal bell or clock.",
+    "created": "2026-02-12T11:14:54.198Z",
+    "tones": [
+      "忠",
+      "中",
+      "虫"
+    ],
+    "examples": [],
+    "similars": [
+      "中"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mljd3mffwhjlcohig",
+    "index": 3970,
+    "symbol": "钢",
+    "isRadical": false,
+    "pinyin": "gāng",
+    "meaning": "steel",
+    "radical": "钅 (jīn) - gold/metal",
+    "category": "noun",
+    "strokeCount": 11,
+    "isSimplified": true,
+    "traditionalForm": "鋼",
+    "notes": "The character '钢' is composed of the 'gold/metal' radical (钅) and the phonetic component '冈' (gāng). Think of steel as a strong, valuable metal.",
+    "created": "2026-02-12T11:15:00.555Z",
+    "tones": [
+      "刚",
+      "岗",
+      "扛",
+      " gang"
+    ],
+    "examples": [],
+    "similars": [
+      "冈"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mljd3rxhph961n5rk",
+    "index": 3971,
+    "symbol": "钓",
+    "isRadical": false,
+    "pinyin": "diào",
+    "meaning": "to fish",
+    "radical": "钅 (jīn) - gold/metal",
+    "category": "verb",
+    "strokeCount": 7,
+    "isSimplified": true,
+    "traditionalForm": "釣",
+    "notes": "The character '钓' is composed of the 'gold' radical (钅) and the phonetic component '勺' (sháo). Imagine using a metal hook (钅) to scoop (勺) up a fish.",
+    "created": "2026-02-12T11:15:07.685Z",
+    "tones": [
+      "掉",
+      "调",
+      "吊"
+    ],
+    "examples": [],
+    "similars": [
+      "勺"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mljd3yfeagxnd8hyt",
+    "index": 3971,
+    "symbol": "钉",
+    "isRadical": false,
+    "pinyin": "dīng",
+    "meaning": "nail; to nail",
+    "radical": "金 (jīn) - gold, metal",
+    "category": "noun, verb",
+    "strokeCount": 5,
+    "isSimplified": true,
+    "traditionalForm": "釘",
+    "notes": "The character '钉' is composed of the radical '金' (gold/metal) on the left and '丁' (a phonetic component, also meaning 'nail' or 'fourth') on the right. It visually represents a metal object used for fastening.",
+    "created": "2026-02-12T11:15:16.106Z",
+    "tones": [
+      "丁",
+      "盯",
+      "叮"
+    ],
+    "examples": [],
+    "similars": [
+      "订",
+      "顶"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mljd44rd0qpidm7yl",
+    "index": 3972,
+    "symbol": "钣",
+    "isRadical": false,
+    "pinyin": "bǎn",
+    "meaning": "sheet metal; tin plate; to plate (with metal)",
+    "radical": "钅 (jīn) - Gold/Metal",
+    "category": "noun, verb",
+    "strokeCount": 7,
+    "isSimplified": true,
+    "traditionalForm": "鈑",
+    "notes": "The character '钣' is composed of the 'metal' radical (钅) and '反' (fǎn), suggesting something related to metal that is 'reversed' or 'plated'. It's often used in compounds related to sheet metal.",
+    "created": "2026-02-12T11:15:24.313Z",
+    "tones": [
+      "板",
+      "办",
+      "返",
+      "反"
+    ],
+    "examples": [],
+    "similars": [
+      "板",
+      "反"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mljd49pxgagm3b6zj",
+    "index": 3972,
+    "symbol": "钥",
+    "isRadical": false,
+    "pinyin": "yào",
+    "meaning": "key",
+    "radical": "钅 (jīn) - gold/metal",
+    "category": "noun",
+    "strokeCount": 9,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '钥' depicts a metal key, combining the 'gold' radical (钅) with a phonetic component. Think of a valuable metal key.",
+    "created": "2026-02-12T11:15:30.741Z",
+    "tones": [
+      "要",
+      "药",
+      "跃"
+    ],
+    "examples": [],
+    "similars": [
+      "约"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mljd5dn4o3voyb0b5",
+    "index": 3973,
+    "symbol": "钮",
+    "isRadical": false,
+    "pinyin": "niǔ",
+    "meaning": "button; knob",
+    "radical": "山 (mountain)",
+    "category": "noun",
+    "strokeCount": 7,
+    "isSimplified": true,
+    "traditionalForm": "鈕",
+    "notes": "The character '钮' is composed of '山' (mountain) and '儿' (person). Imagine a person climbing a mountain to reach for a button or knob.",
+    "created": "2026-02-12T11:16:22.480Z",
+    "tones": [
+      "扭",
+      "牛",
+      "柳"
+    ],
+    "examples": [],
+    "similars": [
+      "丑"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mljd5szh3t9nhmsim",
+    "index": 3973,
+    "symbol": "鐵",
+    "isRadical": false,
+    "pinyin": "tiě",
+    "meaning": "iron",
+    "radical": "金 (jīn) - metal, gold",
+    "category": "noun",
+    "strokeCount": 15,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '鐵' is composed of the 'metal' radical (金) on the left and the phonetic component '屎' (shǐ) on the right. Think of the metal radical signifying its material and the phonetic component helping with pronunciation.",
+    "created": "2026-02-12T11:16:42.365Z",
+    "tones": [
+      "帖",
+      "諜",
+      "碟",
+      "碟"
+    ],
+    "examples": [],
+    "similars": [
+      "失",
+      "屎"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mljd60kcr4avxdjhj",
+    "index": 3974,
+    "symbol": "钧",
+    "isRadical": false,
+    "pinyin": "jūn",
+    "meaning": "heavy (120 catties)",
+    "radical": "钅 (metal)",
+    "category": "noun",
+    "strokeCount": 9,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '钧' is composed of the 'metal' radical (钅) and the phonetic component '匀' (yún). It historically represented a unit of weight, specifically 30 catties, and later evolved to mean 120 catties. The '匀' component suggests an even distribution or balance, relating to the idea of weighing.",
+    "created": "2026-02-12T11:16:52.188Z",
+    "tones": [
+      "均",
+      "军",
+      "君"
+    ],
+    "examples": [],
+    "similars": [
+      "匀"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mljd6d2a6udb7ejji",
+    "index": 3974,
+    "symbol": "钩",
+    "isRadical": false,
+    "pinyin": "gōu",
+    "meaning": "hook, to hook",
+    "radical": "金 (gold, metal)",
+    "category": "noun, verb",
+    "strokeCount": 7,
+    "isSimplified": true,
+    "traditionalForm": "鉤",
+    "notes": "The character '钩' depicts a metal hook. Imagine a metal hook used for fishing or hanging things.",
+    "created": "2026-02-12T11:17:08.386Z",
+    "tones": [
+      "勾",
+      "沟",
+      "佝"
+    ],
+    "examples": [],
+    "similars": [
+      "句"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mljd6idl83kzzczie",
+    "index": 3975,
+    "symbol": "钶",
+    "isRadical": false,
+    "pinyin": "kē",
+    "meaning": "cobalt",
+    "radical": "金 (jīn) - gold, metal",
+    "category": "noun",
+    "strokeCount": 12,
+    "isSimplified": true,
+    "traditionalForm": "钶",
+    "notes": "The character '钶' is composed of the '金' (metal) radical and the phonetic component '可' (kě). It specifically refers to the metal cobalt.",
+    "created": "2026-02-12T11:17:15.273Z",
+    "tones": [
+      "科",
+      "咳",
+      "刻"
+    ],
+    "examples": [],
+    "similars": [
+      "钴"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mljd6nn4u6buf41tb",
+    "index": 3975,
+    "symbol": "钳",
+    "isRadical": false,
+    "pinyin": "qián",
+    "meaning": "to grasp, to hold, to pliers, tongs",
+    "radical": "金 (jīn) - gold, metal",
+    "category": "verb, noun",
+    "strokeCount": 11,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '钳' is composed of the 'gold' radical (金) and the phonetic component '扦' (qiān). It often relates to metal tools used for gripping or holding.",
+    "created": "2026-02-12T11:17:22.096Z",
+    "tones": [
+      "钱",
+      "潜",
+      "虔"
+    ],
+    "examples": [],
+    "similars": [
+      "扦"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mljd6wges5d0dajkb",
+    "index": 3976,
+    "symbol": "铀",
+    "isRadical": false,
+    "pinyin": "yóu",
+    "meaning": "uranium",
+    "radical": "门 (mén) - door",
+    "category": "noun",
+    "strokeCount": 7,
+    "isSimplified": true,
+    "traditionalForm": "鈾",
+    "notes": "The character '铀' is composed of the radical '门' (door) and '由' (yóu - by, from). It's a phonetic loan character for the element Uranium, often associated with scientific or industrial contexts.",
+    "created": "2026-02-12T11:17:33.518Z",
+    "tones": [
+      "油",
+      "游",
+      "优",
+      "右"
+    ],
+    "examples": [],
+    "similars": [
+      "由"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mljd71h9q5id6rmgu",
+    "index": 3976,
+    "symbol": "钴",
+    "isRadical": false,
+    "pinyin": "gǔ",
+    "meaning": "cobalt",
+    "radical": "钅 (jīn) - metal",
+    "category": "noun",
+    "strokeCount": 11,
+    "isSimplified": true,
+    "traditionalForm": "鈷",
+    "notes": "The character '钴' is composed of the 'metal' radical (钅) and the phonetic component '古' (gǔ). It refers to the element cobalt, a metal.",
+    "created": "2026-02-12T11:17:40.029Z",
+    "tones": [
+      "古",
+      "股",
+      "鼓",
+      "骨",
+      "贾"
+    ],
+    "examples": [],
+    "similars": [
+      "古",
+      "估"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mljd76ogyzwu1wu62",
+    "index": 3977,
+    "symbol": "铄",
+    "isRadical": false,
+    "pinyin": "shuò",
+    "meaning": "to melt; to smelt; to shine; bright",
+    "radical": "金 (jīn) - gold, metal",
+    "category": "verb",
+    "strokeCount": 11,
+    "isSimplified": false,
+    "traditionalForm": "",
+    "notes": "The character '铄' depicts metal (金) being melted (as suggested by the '乐' component, which can relate to sound or music, but here implies a process or transformation). It evokes the image of metal glowing or being worked.",
+    "created": "2026-02-12T11:17:46.768Z",
+    "tones": [
+      "烁",
+      "说",
+      "税",
+      "睡"
+    ],
+    "examples": [],
+    "similars": [
+      "烁"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mljd7c72jixput2yh",
+    "index": 3977,
+    "symbol": "铅",
+    "isRadical": false,
+    "pinyin": "qiān",
+    "meaning": "lead (metal)",
+    "radical": "钅 (jīn) - gold/metal",
+    "category": "noun",
+    "strokeCount": 11,
+    "isSimplified": true,
+    "traditionalForm": "鉛",
+    "notes": "The character combines '钅' (metal) with '天' (sky/heaven). Imagine lead as a heavy metal that falls from the sky, or a metal that is as fundamental as the sky.",
+    "created": "2026-02-12T11:17:53.918Z",
+    "tones": [
+      "千",
+      "迁",
+      "浅",
+      "茜"
+    ],
+    "examples": [],
+    "similars": [
+      "银",
+      "铜"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mljd7h38nesipvnl5",
+    "index": 3978,
+    "symbol": "铌",
+    "isRadical": false,
+    "pinyin": "ní bǐ",
+    "meaning": "niobium",
+    "radical": "走 (zǒu) - to walk, to go",
+    "category": "noun",
+    "strokeCount": 11,
+    "isSimplified": true,
+    "traditionalForm": "鈮",
+    "notes": "The character '铌' is a phonetic loan character used for the element niobium. It doesn't have a direct semantic connection to 'walking' or 'going', but was chosen for its sound.",
+    "created": "2026-02-12T11:18:00.260Z",
+    "tones": [
+      "泥",
+      "尼",
+      "鼻",
+      "比"
+    ],
+    "examples": [],
+    "similars": [
+      "走",
+      "已"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mljd7mblllsimaldt",
+    "index": 3978,
+    "symbol": "铝",
+    "isRadical": false,
+    "pinyin": "lǚ",
+    "meaning": "aluminum",
+    "radical": "钅 (jīn) - gold/metal",
+    "category": "noun",
+    "strokeCount": 11,
+    "isSimplified": true,
+    "traditionalForm": "鋁",
+    "notes": "The character '铝' is composed of the metal radical '钅' and the phonetic component '吕' (lǚ). Think of it as a type of metal.",
+    "created": "2026-02-12T11:18:07.041Z",
+    "tones": [
+      "旅",
+      "吕",
+      "屡"
+    ],
+    "examples": [],
+    "similars": [
+      "钮"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mljd7r7oo7nkl98q8",
+    "index": 3979,
+    "symbol": "铁",
+    "isRadical": false,
+    "pinyin": "tiě",
+    "meaning": "iron",
+    "radical": "钅 (gold)",
+    "category": "noun",
+    "strokeCount": 11,
+    "isSimplified": true,
+    "traditionalForm": "鐵",
+    "notes": "The radical 'gold' (钅) hints at the metallic nature of iron. The right side (也 yě) sounds similar to the pinyin for iron (tiě), acting as a phonetic component.",
+    "created": "2026-02-12T11:18:13.380Z",
+    "tones": [
+      "铁",
+      "帖",
+      "贴",
+      "跌",
+      "谍"
+    ],
+    "examples": [],
+    "similars": [
+      "失",
+      "旦"
+    ],
+    "edited": true
+  },
+  {
+    "id": "mljd7xl43xkov7exw",
+    "index": 3979,
+    "symbol": "铬",
+    "isRadical": false,
+    "pinyin": "gè",
+    "meaning": "chromium",
+    "radical": "钅 (jīn) - gold/metal",
+    "category": "noun",
+    "strokeCount": 11,
+    "isSimplified": true,
+    "traditionalForm": "鉻",
+    "notes": "The character '铬' is composed of the 'gold/metal' radical (钅) and the phonetic component '各' (gè). It refers to the metal chromium, often used in alloys and plating.",
+    "created": "2026-02-12T11:18:21.640Z",
+    "tones": [
+      "各",
+      "格",
+      "蛤"
+    ],
+    "examples": [],
+    "similars": [
+      "各",
+      "格"
+    ],
+    "edited": true
   }
 ]
