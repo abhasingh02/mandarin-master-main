@@ -7,6 +7,9 @@ import baseCharacters from 'src/data/MandarinDictionary.json'
 import baseWords from 'src/data/wordsCollectionData.json'
 import baseSymbols from 'src/data/symbolsDetailsData.json'
 
+/* --------------------------------
+  RADICALS
+--------------------------------- */
 export function showRadicals() {
   return radicals
 }
@@ -21,94 +24,113 @@ export function normalizeCharacter(char) {
     ...char,
     tones: (char.tones || []).map(pick).filter(Boolean),
     similars: (char.similars || []).map(pick).filter(Boolean),
-    examples: [], // ❌ derived, never stored
+    examples: [], // derived only
   }
 }
 
 /* --------------------------------
-  LOADERS (BASE → LOCAL)
+  LOADERS (BASE + NEW ONLY)
 --------------------------------- */
+
 export function loadCharacters() {
-  const local = baseCharacters || JSON.parse(localStorage.getItem(STORAGE_KEY)) || []
-  if (Array.isArray(local)) return local
-  return baseCharacters.map(normalizeCharacter)
+  const newChars = JSON.parse(localStorage.getItem(STORAGE_KEY)) || []
+  console.log('baseCharacters', baseCharacters)
+  if (baseCharacters.length) {
+    return baseCharacters
+  }
+  const normalizedBase = baseCharacters.map(normalizeCharacter)
+
+  // merge base + new
+  const map = new Map()
+
+  normalizedBase.forEach((c) => map.set(c.symbol, c))
+  newChars.forEach((c) => map.set(c.symbol, normalizeCharacter(c)))
+
+  return [...map.values()]
 }
 
 export function loadWordsCollection() {
-  const local = baseWords || JSON.parse(localStorage.getItem(WORDS_KEY)) || []
-  if (Array.isArray(local)) return local
-  return [...baseWords]
+  const newWords = JSON.parse(localStorage.getItem(WORDS_KEY)) || []
+
+  return [...baseWords, ...newWords]
 }
 
 export function loadSymbolsIndex() {
-  const local = baseSymbols || JSON.parse(localStorage.getItem(SYMBOLS_INDEX_KEY)) || []
-  if (Array.isArray(local)) return local
+  const newIndex = JSON.parse(localStorage.getItem(SYMBOLS_INDEX_KEY)) || []
 
-  // fallback to bundled index
-  localStorage.setItem(SYMBOLS_INDEX_KEY, JSON.stringify(baseSymbols))
-  return [...baseSymbols]
+  return [...baseSymbols, ...newIndex]
 }
 
 /* --------------------------------
-  SAVERS
+  SAVE ONLY NEW DATA
 --------------------------------- */
-export function saveCharacters(list) {
-  const normalized = list.map(normalizeCharacter)
-  localStorage.setItem(STORAGE_KEY, JSON.stringify(normalized))
-  console.log('characters', normalized)
 
-  syncSymbolsIndex(normalized)
+export function saveCharacters(newList) {
+  localStorage.setItem(STORAGE_KEY, JSON.stringify(newList))
+  syncSymbolsIndex(newList)
 }
 
-export function saveWordsCollection(words) {
-  localStorage.setItem(WORDS_KEY, JSON.stringify(words))
+export function saveWordsCollection(newWords) {
+  localStorage.setItem(WORDS_KEY, JSON.stringify(newWords))
 }
 
-export function saveSymbolsIndex(index) {
-  localStorage.setItem(SYMBOLS_INDEX_KEY, JSON.stringify(index))
+export function saveSymbolsIndex(newIndex) {
+  localStorage.setItem(SYMBOLS_INDEX_KEY, JSON.stringify(newIndex))
 }
 
 /* --------------------------------
   SYMBOL INDEX
 --------------------------------- */
-export function syncSymbolsIndex(characters = loadCharacters()) {
-  const index = characters.map((c) => ({
+
+export function syncSymbolsIndex(newCharacters) {
+  const index = newCharacters.map((c) => ({
     id: c.id,
     symbol: c.symbol,
     pinyin: c.pinyin,
     meaning: c.meaning,
   }))
+
   saveSymbolsIndex(index)
 }
 
 export function symbolExists(symbol) {
-  return loadSymbolsIndex().some((s) => s.symbol === symbol)
+  return loadCharacters().some((c) => c.symbol === symbol)
 }
 
 /* --------------------------------
-  CRUD
+  CRUD (ONLY SAVE NEW)
 --------------------------------- */
+
 export function addCharacter(char) {
-  const all = loadCharacters()
+  const existing = loadCharacters()
 
-  if (all.some((c) => c.symbol === char.symbol)) return
+  if (existing.some((c) => c.symbol === char.symbol)) return
 
-  all.push(normalizeCharacter(char))
-  saveCharacters(all)
+  const newChars = JSON.parse(localStorage.getItem(STORAGE_KEY)) || []
+
+  newChars.push(normalizeCharacter(char))
+
+  saveCharacters(newChars)
 }
 
 export function updateCharacter(char) {
-  const all = loadCharacters()
-  const idx = all.findIndex((c) => c.symbol === char.symbol)
+  const newChars = JSON.parse(localStorage.getItem(STORAGE_KEY)) || []
 
-  idx === -1 ? all.push(normalizeCharacter(char)) : (all[idx] = normalizeCharacter(char))
+  const idx = newChars.findIndex((c) => c.symbol === char.symbol)
 
-  saveCharacters(all)
+  if (idx === -1) {
+    newChars.push(normalizeCharacter(char))
+  } else {
+    newChars[idx] = normalizeCharacter(char)
+  }
+
+  saveCharacters(newChars)
 }
 
 /* --------------------------------
   LOOKUPS
 --------------------------------- */
+
 export function getCharDetails(symbol) {
   return loadCharacters().find((c) => c.symbol === symbol) || null
 }
@@ -116,6 +138,7 @@ export function getCharDetails(symbol) {
 export function getRadDetails(symbol) {
   return radicals.find((r) => r.symbol === symbol) || null
 }
+
 export function allCharacters() {
   const map = new Map()
   ;[...radicals, ...loadCharacters()].forEach((c) => map.set(c.symbol, c))

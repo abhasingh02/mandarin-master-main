@@ -606,7 +606,8 @@ const searchSymbol = async () => {
   } else if (numberOfChars.length === 1) {
     const match =
       characters.value.find((c) => c.symbol === trimmed) ||
-      radicals.value.find((r) => r.symbol === trimmed)
+      radicals.value.find((r) => r.symbol === trimmed) ||
+      characters.value.find((c) => c.variant === trimmed)
 
     if (match) {
       goToDetail(trimmed)

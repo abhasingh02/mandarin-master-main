@@ -472,9 +472,6 @@ async function addExamplesToWordsCollection(charData) {
 
     // Save updated collection to localStorage
     if (addedCount > 0) {
-      console.log('existingWords', loadWordsCollection())
-
-      localStorage.setItem('wordsCollection', JSON.stringify(existingWords))
       $q.notify({
         message: `✅ Added ${addedCount} of ${validExamples.length} example(s) to Words Collection!`,
         color: 'positive',

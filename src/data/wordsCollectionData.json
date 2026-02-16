@@ -232405,6 +232405,7 @@
     ]
   },
   {
+    "id": "wc1871256214137_1",
     "word": "品尝",
     "pinyin": "pǐn cháng",
     "meaning": "to taste; to savor",
@@ -232424,6 +232425,7 @@
     ]
   },
   {
+    "id": "wc1771256214137_2",
     "word": "尝试",
     "pinyin": "cháng shì",
     "meaning": "to try; to attempt",
@@ -232443,6 +232445,7 @@
     ]
   },
   {
+    "id": "wc1771256214137_3",
     "word": "未尝",
     "pinyin": "wèi cháng",
     "meaning": "has never; not necessarily (classical usage)",
@@ -232462,6 +232465,7 @@
     ]
   },
   {
+    "id": "wc1771254214137_1",
     "word": "愷樂",
     "pinyin": "kǎi lè",
     "meaning": "joyful; cheerful (classical usage)",
@@ -232481,6 +232485,7 @@
     ]
   },
   {
+    "id": "wc1771256214135_1",
     "word": "愷悌",
     "pinyin": "kǎi tì",
     "meaning": "kind and gentle",
@@ -232494,6 +232499,151 @@
       },
       {
         "char": "愷",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1771256214137_1",
+    "word": "欢乐恺",
+    "pinyin": "huān lè kǎi",
+    "meaning": "joyful and happy",
+    "category": "adjective",
+    "createdDate": "2026-02-16T15:36:54.137Z",
+    "symbols": [
+      {
+        "char": "欢",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "乐",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "恺",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1771256214136_0",
+    "word": "恺歌",
+    "pinyin": "kǎi gē",
+    "meaning": "song of joy",
+    "category": "adjective",
+    "createdDate": "2026-02-16T15:36:54.136Z",
+    "symbols": [
+      {
+        "char": "恺",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "歌",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "word": "恺歌",
+    "pinyin": "kǎi gē",
+    "meaning": "song of joy"
+  },
+  {
+    "word": "欢乐恺",
+    "pinyin": "huān lè kǎi",
+    "meaning": "joyful and happy"
+  },
+  {
+    "id": "wc1771256738739_1",
+    "word": "兄友弟恭",
+    "pinyin": "xiōng yǒu dì gōng",
+    "meaning": "brotherly love and respect (idiom)",
+    "category": "noun",
+    "createdDate": "2026-02-16T15:45:38.739Z",
+    "symbols": [
+      {
+        "char": "兄",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "友",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "弟",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "恭",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1771256738738_0",
+    "word": "悌道",
+    "pinyin": "tìdào",
+    "meaning": "the way of fraternal affection",
+    "category": "noun",
+    "createdDate": "2026-02-16T15:45:38.738Z",
+    "symbols": [
+      {
+        "char": "悌",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "道",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1771256920932_2",
+    "word": "开花",
+    "pinyin": "kāihuā",
+    "meaning": "to bloom; to blossom",
+    "category": "verb",
+    "createdDate": "2026-02-16T15:48:40.932Z",
+    "symbols": [
+      {
+        "char": "开",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "花",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "id": "wc1771259294905_0",
+    "word": "皑皑",
+    "pinyin": "ái'ái",
+    "meaning": "white and pure (of snow)",
+    "category": "adjective",
+    "createdDate": "2026-02-16T16:28:14.905Z",
+    "symbols": [
+      {
+        "char": "皑",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "皑",
         "pinyin": "",
         "clickable": true
       }

@@ -34,6 +34,7 @@
             @click="$router.push({ name: 'writing', params: { symbol: details.symbol } })"
           />
         </div>
+
         <div class="text-left q-pa-md">
           <div class="text-body1 q-mb-md" v-html="details.meaning"></div>
           <q-separator class="q-my-md" />
@@ -44,6 +45,10 @@
               v-html="formatRadical(details.radical)"
               @click="onRadicalClick"
             ></div>
+          </div>
+          <div v-if="details.variant">
+            <span class="text-bold"> Variant: </span>
+            <div class="text-body1 q-mb-md" v-html="details.variant"></div>
           </div>
 
           <q-separator class="q-my-md" />
@@ -147,7 +152,7 @@ import { useRoute, useRouter } from 'vue-router'
 import {
   getCharDetails,
   getRadDetails,
-  allCharacters,
+  loadCharacters,
   saveCharacters,
   loadWordsCollection,
   loadSymbolsIndex,
@@ -171,7 +176,7 @@ const pendingChar = ref('')
 const confirmEdit = ref(false)
 
 const store = useCharacterStore()
-const allChars = allCharacters()
+const allChars = loadCharacters()
 
 /* --------------------------------
   INITIAL LOAD
@@ -268,7 +273,15 @@ function loadCharacter(symbol) {
   OPEN CHARACTER (UNCHANGED)
 --------------------------------- */
 function openChar(char) {
-  const found = allChars.find((c) => c.symbol === char)
+  console.log('char=', char, allChars)
+
+  const found = allChars.find((c) => {
+    if (c.variant && c.variant === char) {
+      char = c.symbol
+      return c
+    }
+    return c.traditionalForm === char || c.symbol === char
+  })
 
   if (found) {
     store.push(route.params.symbol)
