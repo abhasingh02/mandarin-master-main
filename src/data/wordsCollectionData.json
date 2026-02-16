@@ -232403,5 +232403,100 @@
         "clickable": true
       }
     ]
+  },
+  {
+    "word": "品尝",
+    "pinyin": "pǐn cháng",
+    "meaning": "to taste; to savor",
+    "category": "noun, verb",
+    "createdDate": "2026-02-15T13:23:45.981Z",
+    "symbols": [
+      {
+        "char": "重",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "點",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "word": "尝试",
+    "pinyin": "cháng shì",
+    "meaning": "to try; to attempt",
+    "category": "verb",
+    "createdDate": "2026-02-16T13:23:45.981Z",
+    "symbols": [
+      {
+        "char": "试",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "尝",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "word": "未尝",
+    "pinyin": "wèi cháng",
+    "meaning": "has never; not necessarily (classical usage)",
+    "category": "verb",
+    "createdDate": "2026-02-16T13:23:45.981Z",
+    "symbols": [
+      {
+        "char": "未",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "尝",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "word": "愷樂",
+    "pinyin": "kǎi lè",
+    "meaning": "joyful; cheerful (classical usage)",
+    "category": "adjective",
+    "createdDate": "2026-02-16T13:23:45.981Z",
+    "symbols": [
+      {
+        "char": "樂",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "愷",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
+  },
+  {
+    "word": "愷悌",
+    "pinyin": "kǎi tì",
+    "meaning": "kind and gentle",
+    "category": "adjective",
+    "createdDate": "2026-02-16T13:23:45.981Z",
+    "symbols": [
+      {
+        "char": "悌",
+        "pinyin": "",
+        "clickable": true
+      },
+      {
+        "char": "愷",
+        "pinyin": "",
+        "clickable": true
+      }
+    ]
   }
 ]
