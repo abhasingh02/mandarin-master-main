@@ -98,6 +98,16 @@
                 ( <span class="text-primary" @click="speakText(ex.word)"> {{ ex.pinyin }} </span>) —
                 {{ ex.meaning }}
               </span>
+              <span>
+                <q-btn
+                  flat
+                  dense
+                  round
+                  icon="arrow_forward"
+                  color="primary"
+                  @click="goToWord(ex.word)"
+                ></q-btn>
+              </span>
             </div>
           </div>
           <q-separator class="q-my-md" />
@@ -387,6 +397,14 @@ function deleteSymbol() {
       router.push('/home')
       $q.notify({ type: 'positive', message: 'Symbol deleted successfully' })
     }
+  })
+}
+
+function goToWord(word) {
+  if (!word) return
+  router.push({
+    path: '/words',
+    query: { q: word, symbol: details.value.symbol, from: 'char' },
   })
 }
 </script>

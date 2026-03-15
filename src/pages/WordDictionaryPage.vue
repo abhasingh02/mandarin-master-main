@@ -84,6 +84,7 @@
         class="col-12 col-sm-6 col-md-4 word-card"
       >
         <q-card-section>
+          <q-btn flat icon="arrow_back" label="Back" @click="goBack()" class="q-mb-md" />
           <!-- Mandarin Word (Large) -->
           <div class="text-center q-mb-md">
             <div class="text-h4 text-weight-bold text-primary">
@@ -141,12 +142,13 @@
 
 <script setup>
 import { ref, computed, onMounted } from 'vue'
-import { useRouter } from 'vue-router'
+import { useRoute, useRouter } from 'vue-router'
 // import { useCharacterStore } from 'src/stores/characterStore'
 import wordsCollection from 'src/data/wordsCollectionData.json'
 import { useQuasar } from 'quasar'
 
 const $q = useQuasar()
+const route = useRoute()
 const router = useRouter()
 // const store = useCharacterStore()
 
@@ -154,9 +156,16 @@ const allWords = ref([])
 const searchQuery = ref('')
 const currentPage = ref(1)
 const itemsPerPage = ref(6)
-
+const prev = ref(null)
 onMounted(() => {
   allWords.value = wordsCollection
+  console.log('route', route)
+  prev.value = route.query.from === 'char' ? route.query.symbol : null
+  const initialQuery = (route.query.q || '').toString().trim()
+  if (initialQuery) {
+    searchQuery.value = initialQuery
+    performSearch()
+  }
 })
 
 const filteredWords = computed(() => {
@@ -167,10 +176,9 @@ const filteredWords = computed(() => {
   const query = searchQuery.value.toLowerCase().trim()
 
   return allWords.value.filter((word) => {
-    const matchWord = word.word.includes(searchQuery.value)
+    const matchWord = word.word?.toLowerCase().includes(searchQuery.value?.toLowerCase())
     const matchPinyin = word.pinyin.toLowerCase().includes(query)
     const matchMeaning = word.meaning.toLowerCase().includes(query)
-
     return matchWord || matchPinyin || matchMeaning
   })
 })
@@ -205,6 +213,9 @@ const paginatedWords = computed(() => {
 
 const performSearch = () => {
   currentPage.value = 1
+}
+const goBack = () => {
+  prev.value ? router.push(`/char/${prev.value}`) : router.back()
 }
 
 const clearSearch = () => {
