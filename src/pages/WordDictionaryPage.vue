@@ -224,13 +224,10 @@ const clearSearch = () => {
 }
 
 function speakWord(symbol) {
-  const match = symbol.match(/[\u4e00-\u9fff]/)
-  const textToSpeak = match ? match[0] : symbol
-
   if (window.cordova && window.TTS) {
     window.TTS.speak(
       {
-        text: textToSpeak,
+        text: symbol,
         locale: 'zh-CN',
         rate: 0.5,
         pitch: 1.0,
@@ -238,13 +235,13 @@ function speakWord(symbol) {
       () => console.log('Native TTS Success'),
       (err) => $q.notify({ type: 'negative', message: 'TTS Error: ' + err }),
     )
-    $q.notify({ type: 'positive', message: 'Speaking ' + textToSpeak })
+    $q.notify({ type: 'positive', message: 'Speaking ' + symbol })
   }
   // 2. Electron / Web / Localhost Fallback
   else if (window.speechSynthesis) {
     // Stop any existing speech
     window.speechSynthesis.cancel()
-    const utterance = new SpeechSynthesisUtterance(textToSpeak)
+    const utterance = new SpeechSynthesisUtterance(symbol)
     utterance.lang = 'zh-CN'
     utterance.pitch = 1
     utterance.rate = 0.5
