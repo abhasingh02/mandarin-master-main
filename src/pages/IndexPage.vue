@@ -358,13 +358,36 @@ const paginatedSentences = computed(() => {
 // 🔹 Navigation and actions
 const addNew = () => router.push('/add')
 const goToDetail = (symbol) => router.push(`/char/${symbol}`)
-const speakCharacter = (text) => {
-  const utterance = new SpeechSynthesisUtterance(search.value || text)
-  utterance.lang = 'zh-CN'
-  utterance.pitch = 1
-  utterance.rate = 0.3
-  speechSynthesis.speak(utterance)
-  $q.notify('Speaking...', { color: 'blue', position: 'top' })
+
+function speakCharacter(symbol) {
+  const match = symbol.match(/[\u4e00-\u9fff]/)
+  const textToSpeak = match ? match[0] : symbol
+
+  if (window.cordova && window.TTS) {
+    window.TTS.speak(
+      {
+        text: textToSpeak,
+        locale: 'zh-CN',
+        rate: 0.5,
+        pitch: 1.0,
+      },
+      () => console.log('Native TTS Success'),
+      (err) => $q.notify({ type: 'negative', message: 'TTS Error: ' + err }),
+    )
+    $q.notify({ type: 'positive', message: 'Speaking ' + textToSpeak })
+  }
+  // 2. Electron / Web / Localhost Fallback
+  else if (window.speechSynthesis) {
+    // Stop any existing speech
+    window.speechSynthesis.cancel()
+    const utterance = new SpeechSynthesisUtterance(textToSpeak)
+    utterance.lang = 'zh-CN'
+    utterance.pitch = 1
+    utterance.rate = 0.5
+    window.speechSynthesis.speak(utterance)
+  } else {
+    $q.notify({ type: 'warning', message: 'TTS not supported on this device' })
+  }
 }
 const showAddButtons = (newSymbols, existed) => {
   $q.dialog({

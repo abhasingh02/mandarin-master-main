@@ -9,4 +9,5 @@
     <allow-intent href="http://*/*" />
     <allow-intent href="https://*/*" />
     <allow-navigation href="about:*" />
+    <plugin name="cordova-plugin-tts-advanced" spec="~1.1.0" />
 </widget>

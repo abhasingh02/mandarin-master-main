@@ -147,7 +147,7 @@
 </template>
 
 <script setup>
-import { ref, watch } from 'vue'
+import { ref, watch, onMounted } from 'vue' // Added onMounted
 import { useRoute, useRouter } from 'vue-router'
 import {
   getCharDetails,
@@ -167,21 +167,28 @@ const $q = useQuasar()
 const route = useRoute()
 const router = useRouter()
 
-/* --------------------------------
-  REACTIVE STATE (unchanged)
---------------------------------- */
 const details = ref(null)
 const showDialog = ref(false)
 const pendingChar = ref('')
 const confirmEdit = ref(false)
+const isCordovaReady = ref(false) // Track Cordova state
 
 const store = useCharacterStore()
 const allChars = loadCharacters()
 
-/* --------------------------------
-  INITIAL LOAD
---------------------------------- */
 loadCharacter(route.params.symbol)
+
+onMounted(() => {
+  // Listen for the Cordova "Ready" event
+  document.addEventListener(
+    'deviceready',
+    () => {
+      isCordovaReady.value = true
+      console.log('Cordova Native Bridge Ready')
+    },
+    false,
+  )
+})
 
 /* --------------------------------
   WATCH ROUTE CHANGE
@@ -214,12 +221,10 @@ function loadCharacter(symbol) {
   const char = getCharDetails(symbol)
 
   if (!char) {
-    // fallback to radical (UNCHANGED behavior)
     details.value = getRadDetails(symbol)
     return
   }
 
-  // 🔑 build examples from wordsCollectionData.json
   const examples = loadWordsCollection()
     .filter((word) => word.symbols?.some((s) => s.char === symbol))
     .map((word) => ({
@@ -230,10 +235,6 @@ function loadCharacter(symbol) {
 
   details.value = {
     ...char,
-
-    /* ----------------------------
-    TONES (string → full object)
-  ----------------------------- */
     tones: (char.tones || []).map((tn) => {
       if (typeof tn === 'object') {
         return {
@@ -241,7 +242,6 @@ function loadCharacter(symbol) {
           toneType: getToneType(tn.pinyin),
         }
       }
-
       const meta = lookupSymbol(tn)
       return {
         word: tn,
@@ -250,10 +250,6 @@ function loadCharacter(symbol) {
         toneType: getToneType(meta?.pinyin),
       }
     }),
-
-    /* ----------------------------
-    SIMILARS (string → full object)
-  ----------------------------- */
     similars: (char.similars || []).map((sm) => {
       if (typeof sm === 'object') return sm
 
@@ -264,17 +260,11 @@ function loadCharacter(symbol) {
         meaning: meta?.meaning || '',
       }
     }),
-
     examples,
   }
 }
 
-/* --------------------------------
-  OPEN CHARACTER (UNCHANGED)
---------------------------------- */
 function openChar(char) {
-  console.log('char=', char, allChars)
-
   const found = allChars.find((c) => {
     if (c.variant && c.variant === char) {
       char = c.symbol
@@ -293,17 +283,11 @@ function openChar(char) {
   }
 }
 
-/* --------------------------------
-  RADICAL FORMAT (UNCHANGED)
---------------------------------- */
 function formatRadical(radical) {
   if (!radical) return ''
-
   const match = radical.match(/^[\u4e00-\u9fff]/)
   if (!match) return radical
-
   const char = match[0]
-
   return radical.replace(
     char,
     `<span class="clickable-item text-primary" data-char="${char}">${char}</span>`,
@@ -317,33 +301,6 @@ function onRadicalClick(event) {
   }
 }
 
-/* --------------------------------
-  TONE HELPERS (UNCHANGED)
---------------------------------- */
-// function toneLabel(pinyin) {
-//   const tone = getTone(pinyin)
-//   return (
-//     {
-//       1: 'High & Flat',
-//       2: 'Rising',
-//       3: 'Falling–Rising',
-//       4: 'Falling',
-//     }[tone] || ''
-//   )
-// }
-
-// function getTone(pinyin) {
-//   if (!pinyin) return null
-//   if (/[āēīōūǖ]/.test(pinyin)) return 1
-//   if (/[áéíóúǘ]/.test(pinyin)) return 2
-//   if (/[ǎěǐǒǔǚ]/.test(pinyin)) return 3
-//   if (/[àèìòùǜ]/.test(pinyin)) return 4
-//   return null
-// }
-
-/* --------------------------------
-  ADD MISSING SYMBOL (UNCHANGED)
---------------------------------- */
 function addSymbol() {
   showDialog.value = false
   SaveDetails(pendingChar.value)
@@ -368,9 +325,6 @@ async function SaveDetails(char) {
   }
 }
 
-/* --------------------------------
-  EDIT / SPEAK / NAVIGATION (UNCHANGED)
---------------------------------- */
 function goToEditPage() {
   store.setEditCharacter(details.value)
   confirmEdit.value = false
@@ -381,13 +335,35 @@ function goToEditPage() {
 }
 
 function speakText(symbol) {
-  const match = symbol.match(/[\u4e00-\u9fff]/)
-  const firstChinese = match ? match[0] : symbol
-  const utterance = new SpeechSynthesisUtterance(firstChinese)
-  utterance.lang = 'zh-CN'
-  utterance.pitch = 1
-  utterance.rate = 0.5
-  speechSynthesis.speak(utterance)
+  if (!symbol) return
+  // const match = symbol.match(/[\u4e00-\u9fff]/)
+  // const textToSpeak = match ? match[0] : symbol
+
+  if (window.cordova && window.TTS) {
+    window.TTS.speak(
+      {
+        text: symbol,
+        locale: 'zh-CN',
+        rate: 0.5,
+        pitch: 1.0,
+      },
+      () => console.log('Native TTS Success'),
+      (err) => $q.notify({ type: 'negative', message: 'TTS Error: ' + err }),
+    )
+    $q.notify({ type: 'positive', message: 'Speaking ' + symbol })
+  }
+  // 2. Electron / Web / Localhost Fallback
+  else if (window.speechSynthesis) {
+    // Stop any existing speech
+    window.speechSynthesis.cancel()
+    const utterance = new SpeechSynthesisUtterance(symbol)
+    utterance.lang = 'zh-CN'
+    utterance.pitch = 1
+    utterance.rate = 0.5
+    window.speechSynthesis.speak(utterance)
+  } else {
+    $q.notify({ type: 'warning', message: 'TTS not supported on this device' })
+  }
 }
 
 const goBack = () => {
@@ -395,9 +371,6 @@ const goBack = () => {
   prev ? router.push(`/char/${prev}`) : router.back()
 }
 
-/* --------------------------------
-  DELETE (UNCHANGED)
---------------------------------- */
 function deleteSymbol() {
   $q.dialog({
     title: 'Delete Symbol',
@@ -405,20 +378,16 @@ function deleteSymbol() {
     persistent: true,
     ok: { label: 'Yes', color: 'negative' },
     cancel: { label: 'No', color: 'primary' },
-  })
-    .onOk(() => {
-      const index = allChars.findIndex((item) => item.symbol === details.value?.symbol)
+  }).onOk(() => {
+    const index = allChars.findIndex((item) => item.symbol === details.value?.symbol)
 
-      if (index !== -1) {
-        allChars.splice(index, 1)
-        saveCharacters(allChars)
-        router.push('/home')
-        $q.notify({ type: 'positive', message: 'Symbol deleted successfully' })
-      }
-    })
-    .onCancel(() => {
-      $q.notify({ type: 'info', message: 'Delete cancelled' })
-    })
+    if (index !== -1) {
+      allChars.splice(index, 1)
+      saveCharacters(allChars)
+      router.push('/home')
+      $q.notify({ type: 'positive', message: 'Symbol deleted successfully' })
+    }
+  })
 }
 </script>
 

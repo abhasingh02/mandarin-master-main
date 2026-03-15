@@ -351,11 +351,35 @@ function copySentence(text) {
     })
 }
 
-function speakText(text, lang = 'en-US') {
-  const utter = new SpeechSynthesisUtterance(text)
-  utter.lang = lang
-  utter.rate = 0.9
-  speechSynthesis.speak(utter)
+function speakText(symbol, lang = 'en-US') {
+  const match = symbol.match(/[\u4e00-\u9fff]/)
+  const textToSpeak = match ? match[0] : symbol
+
+  if (window.cordova && window.TTS) {
+    window.TTS.speak(
+      {
+        text: textToSpeak,
+        locale: 'zh-CN',
+        rate: 0.5,
+        pitch: 1.0,
+      },
+      () => console.log('Native TTS Success'),
+      (err) => $q.notify({ type: 'negative', message: 'TTS Error: ' + err }),
+    )
+    $q.notify({ type: 'positive', message: 'Speaking ' + textToSpeak })
+  }
+  // 2. Electron / Web / Localhost Fallback
+  else if (window.speechSynthesis) {
+    // Stop any existing speech
+    window.speechSynthesis.cancel()
+    const utterance = new SpeechSynthesisUtterance(textToSpeak)
+    utterance.lang = lang
+    utterance.pitch = 1
+    utterance.rate = 0.5
+    window.speechSynthesis.speak(utterance)
+  } else {
+    $q.notify({ type: 'warning', message: 'TTS not supported on this device' })
+  }
 }
 
 function onSearch() {
