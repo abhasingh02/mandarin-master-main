@@ -4,7 +4,10 @@
       <section class="welcome-banner">
         <div class="welcome-copy">
           <div class="eyebrow">YOUR DAILY PRACTICE</div>
-          <h1>Make a little progress<br class="gt-xs" /> every day.</h1>
+          <h1>
+            Make a little progress<br class="gt-xs" />
+            every day.
+          </h1>
           <p>Find a character, explore its meaning, and grow your Mandarin one step at a time.</p>
         </div>
         <div class="welcome-art" aria-hidden="true">
@@ -82,14 +85,14 @@
             </q-card>
           </div>
           <div class="col-12 col-sm-6 col-lg-3">
-            <q-card class="action-card action-purple" flat clickable @click="router.push('/flashcard')">
+            <q-card
+              class="action-card action-purple"
+              flat
+              clickable
+              @click="router.push('/flashcard')"
+            >
               <q-card-section>
-                <q-avatar
-                  class="action-icon"
-                  color="purple-1"
-                  text-color="purple-8"
-                  icon="style"
-                />
+                <q-avatar class="action-icon" color="purple-1" text-color="purple-8" icon="style" />
                 <div class="action-title">Flashcards</div>
                 <div class="action-copy">Review words at your pace</div>
                 <q-icon name="arrow_forward" class="action-arrow" />
@@ -278,9 +281,7 @@
                 </div>
               </div>
               <div v-if="highlightedChars?.length" class="q-mt-md">
-                <div class="text-caption text-grey-7 q-mb-sm">
-                  Tap a character to explore it
-                </div>
+                <div class="text-caption text-grey-7 q-mb-sm">Tap a character to explore it</div>
                 <q-chip
                   v-for="c in highlightedChars"
                   :key="c.char"
@@ -306,7 +307,11 @@
           <div class="col-12 col-md-auto row q-gutter-sm">
             <q-btn-dropdown color="white" text-color="dark" outline no-caps label="Export data">
               <q-list>
-                <q-item clickable v-close-popup @click="exportFile(symbolsIndex, 'symbolsDetailsData')">
+                <q-item
+                  clickable
+                  v-close-popup
+                  @click="exportFile(symbolsIndex, 'symbolsDetailsData')"
+                >
                   <q-item-section avatar><q-icon name="download" /></q-item-section>
                   <q-item-section>Symbols</q-item-section>
                 </q-item>
@@ -318,7 +323,11 @@
                   <q-item-section avatar><q-icon name="download" /></q-item-section>
                   <q-item-section>Words</q-item-section>
                 </q-item>
-                <q-item clickable v-close-popup @click="exportFile(characters, 'MandarinDictionary')">
+                <q-item
+                  clickable
+                  v-close-popup
+                  @click="exportFile(characters, 'MandarinDictionary')"
+                >
                   <q-item-section avatar><q-icon name="download" /></q-item-section>
                   <q-item-section>Dictionary</q-item-section>
                 </q-item>
@@ -326,7 +335,11 @@
             </q-btn-dropdown>
             <q-btn-dropdown color="primary" unelevated no-caps label="Create Excel">
               <q-list>
-                <q-item clickable v-close-popup @click="exportExcel(symbolsIndex, 'symbolsDetailsData')">
+                <q-item
+                  clickable
+                  v-close-popup
+                  @click="exportExcel(symbolsIndex, 'symbolsDetailsData')"
+                >
                   <q-item-section avatar><q-icon name="table_view" /></q-item-section>
                   <q-item-section>Symbols</q-item-section>
                 </q-item>
@@ -385,6 +398,31 @@ import ImportExportMixin from 'src/mixins/import-export-mixin.js'
 
 import sentence from 'src/data/sentence.json'
 const { exportFile, exportExcel } = ImportExportMixin()
+
+const geminiModels = ['gemini-2.5-flash-lite', 'gemini-2.5-flash']
+
+async function generateGeminiContent(genAI, prompt) {
+  let lastError
+
+  for (const modelName of geminiModels) {
+    try {
+      return await genAI.getGenerativeModel({ model: modelName }).generateContent(prompt)
+    } catch (error) {
+      lastError = error
+      const status = error?.status
+      const canTryFallback =
+        status === 404 || status === 429 || (Number.isFinite(status) && status >= 500)
+
+      if (!canTryFallback) throw error
+    }
+  }
+
+  throw lastError
+}
+
+function isGeminiTemporarilyUnavailable(error) {
+  return error?.status === 429 || error?.status === 503 || error?.status >= 500
+}
 
 const store = useCharacterStore()
 
@@ -481,13 +519,17 @@ const addNew = () => router.push('/add')
 const goToDetail = (symbol) => router.push(`/char/${symbol}`)
 
 function speakCharacter(symbol) {
-  const match = symbol.match(/[\u4e00-\u9fff]/)
+  const match = symbol?.match(/[\u4e00-\u9fff]/)
   const textToSpeak = match ? match[0] : symbol
+  speakMandarinText(textToSpeak)
+}
 
+function speakMandarinText(text) {
+  if (!text) return
   if (window.cordova && window.TTS) {
     window.TTS.speak(
       {
-        text: textToSpeak,
+        text,
         locale: 'zh-CN',
         rate: 0.5,
         pitch: 1.0,
@@ -495,13 +537,14 @@ function speakCharacter(symbol) {
       () => console.log('Native TTS Success'),
       (err) => $q.notify({ type: 'negative', message: 'TTS Error: ' + err }),
     )
-    $q.notify({ type: 'positive', message: 'Speaking ' + textToSpeak })
+    $q.notify({
+      type: 'positive',
+      message: text.length > 1 ? 'Speaking Mandarin text' : 'Speaking ' + text,
+    })
   }
-  // 2. Electron / Web / Localhost Fallback
   else if (window.speechSynthesis) {
-    // Stop any existing speech
     window.speechSynthesis.cancel()
-    const utterance = new SpeechSynthesisUtterance(textToSpeak)
+    const utterance = new SpeechSynthesisUtterance(text)
     utterance.lang = 'zh-CN'
     utterance.pitch = 1
     utterance.rate = 0.5
@@ -557,8 +600,7 @@ const translateSentence = async () => {
   isTranslating.value = true
 
   try {
-    const genAI = new GoogleGenerativeAI('AIzaSyCjCMY6zFDRHaqHF5Di9x71HD69NL31bAM')
-    const model = genAI.getGenerativeModel({ model: 'gemini-2.5-flash' })
+    const genAI = new GoogleGenerativeAI('AIzaSyA9Nb_htPdCgp3Y21a2Bq2meinCn2UvIvw')
 
     const prompt =
       sourceLang.value === 'en'
@@ -586,7 +628,7 @@ Sentence:
 ${sourceText.value}
 `
 
-    const result = await model.generateContent(prompt)
+    const result = await generateGeminiContent(genAI, prompt)
 
     let output = result.response.text().trim()
 
@@ -610,7 +652,12 @@ ${sourceText.value}
     }
   } catch (e) {
     console.error(e)
-    $q.notify({ color: 'negative', message: 'Translation failed' })
+    $q.notify({
+      color: 'negative',
+      message: isGeminiTemporarilyUnavailable(e)
+        ? 'Gemini is busy right now. Please try again shortly.'
+        : 'Translation failed',
+    })
   } finally {
     isTranslating.value = false
   }
@@ -636,37 +683,38 @@ const analyzeCharacters = (text) => {
 const speakText = (text, lang) => {
   if (!text) return
   if (lang === 'zh') {
-    speakCharacter(text)
+    speakMandarinText(text)
+    return
+  }
+
+  if (!window.speechSynthesis) return
+
+  speechSynthesis.cancel()
+
+  const utter = new SpeechSynthesisUtterance(text)
+  utter.lang = lang
+  utter.pitch = 1 // neutral
+  utter.rate = 0.9 // clear & natural
+  utter.volume = 0.6
+
+  const setVoice = () => {
+    const voices = speechSynthesis.getVoices()
+
+    // Prefer high-quality, clear voices
+    const clearVoice =
+      voices.find((v) => v.lang === lang && /google/i.test(v.name)) ||
+      voices.find((v) => v.lang === lang && /natural|enhanced/i.test(v.name)) ||
+      voices.find((v) => v.lang === lang)
+
+    if (clearVoice) utter.voice = clearVoice
+
+    speechSynthesis.speak(utter)
+  }
+
+  if (speechSynthesis.getVoices().length) {
+    setVoice()
   } else {
-    if (!window.speechSynthesis) return
-
-    speechSynthesis.cancel()
-
-    const utter = new SpeechSynthesisUtterance(text)
-    utter.lang = lang
-    utter.pitch = 1 // neutral
-    utter.rate = 0.9 // clear & natural
-    utter.volume = 0.6
-
-    const setVoice = () => {
-      const voices = speechSynthesis.getVoices()
-
-      // Prefer high-quality, clear voices
-      const clearVoice =
-        voices.find((v) => v.lang === lang && /google/i.test(v.name)) ||
-        voices.find((v) => v.lang === lang && /natural|enhanced/i.test(v.name)) ||
-        voices.find((v) => v.lang === lang)
-
-      if (clearVoice) utter.voice = clearVoice
-
-      speechSynthesis.speak(utter)
-    }
-
-    if (speechSynthesis.getVoices().length) {
-      setVoice()
-    } else {
-      speechSynthesis.onvoiceschanged = setVoice
-    }
+    speechSynthesis.onvoiceschanged = setVoice
   }
 }
 
@@ -680,12 +728,10 @@ const searchSymbol = async () => {
   if (isEnglish) {
     isTranslating.value = true
     try {
-      // Setup Gemini (Replace with your actual API key)
       const genAI = new GoogleGenerativeAI('AIzaSyCjCMY6zFDRHaqHF5Di9x71HD69NL31bAM')
-      const model = genAI.getGenerativeModel({ model: 'gemini-2.5-flash' })
 
       const prompt = `Translate the English word "${trimmed}" into a single Chinese Hanzi character. Output ONLY the character, no pinyin, no explanation.`
-      const result = await model.generateContent(prompt)
+      const result = await generateGeminiContent(genAI, prompt)
       const translatedChar = result.response.text().trim()
 
       if (translatedChar) {
@@ -695,25 +741,13 @@ const searchSymbol = async () => {
       }
     } catch (error) {
       console.log('error', error)
-      ;async (text) => {
-        try {
-          // Check if the browser supports the native translator
-          const canTranslate = await window.ai.translator.capabilities()
-
-          if (canTranslate.available !== 'no') {
-            const translator = await window.ai.translator.create({
-              sourceLanguage: 'en',
-              targetLanguage: 'zh', // Mandarin
-            })
-            return await translator.translate(text)
-          }
-        } catch (err) {
-          console.error('Native AI failed, falling back to Gemini...', err)
-          $q.notify({ color: 'negative', message: 'Translation failed' })
-
-          return null
-        }
-      }
+      $q.notify({
+        color: 'negative',
+        message: isGeminiTemporarilyUnavailable(error)
+          ? 'Gemini is busy right now. Please try again shortly.'
+          : 'Character translation failed',
+      })
+      return
     } finally {
       isTranslating.value = false
     }
