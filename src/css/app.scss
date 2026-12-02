@@ -1,8 +1,32 @@
-// app global css in SCSS form
-// src/css/app.scss
 @import 'quasar/src/css/index.sass';
 
+:root {
+  color-scheme: light;
+  --brand-green: #58cc02;
+  --brand-green-dark: #46a302;
+  --brand-blue: #1cb0f6;
+  --brand-orange: #ff9600;
+  --brand-purple: #ce82ff;
+  --page-background: #f7f8fa;
+  --ink: #3c3c3c;
+  --muted-ink: #777f87;
+  --line: #e5e7eb;
+}
+
+html,
+body,
+#q-app {
+  min-height: 100%;
+}
+
 body {
-  background: #f5f5f5;
-  font-family: 'Noto Sans SC', sans-serif;
+  background: var(--page-background);
+  color: var(--ink);
+  font-family: 'Nunito', 'Noto Sans SC', 'Roboto', sans-serif;
+}
+
+button,
+input,
+textarea {
+  font: inherit;
 }

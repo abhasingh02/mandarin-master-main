@@ -1,0 +1,137 @@
+// ==========================================================================
+// 1. GLOBAL VARIABLES & UTILITIES
+// ==========================================================================
+$primary-light: #eef4ff;
+$border-color: #e2e8f0;
+$border-radius-md: 12px;
+$border-radius-sm: 8px;
+$transition-smooth: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+
+// Smooth background transitions for tracking classes
+.transition-color {
+  transition: $transition-smooth;
+}
+
+// ==========================================================================
+// 2. CARD & GRID ENHANCEMENTS
+// ==========================================================================
+.grid-wrapper {
+  min-height: 70vh;
+  overflow: hidden;
+}
+
+// Custom vocabulary and word display cards
+.word-card {
+  border-radius: $border-radius-md !important;
+  border: 1px solid $border-color !important;
+  box-shadow:
+    0 4px 6px -1px rgba(0, 0, 0, 0.05),
+    0 2px 4px -1px rgba(0, 0, 0, 0.03) !important;
+  transition: $transition-smooth !important;
+
+  &:hover {
+    transform: translateY(-4px);
+    box-shadow:
+      0 12px 20px -3px rgba(0, 0, 0, 0.08),
+      0 4px 12px -2px rgba(0, 0, 0, 0.03) !important;
+    border-color: rgba(var(--q-primary), 0.3) !important;
+  }
+}
+
+// Simple hover shadow utility
+.hover-shadow {
+  border-radius: $border-radius-sm;
+  transition: $transition-smooth;
+
+  &:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1) !important;
+  }
+}
+
+// ==========================================================================
+// 3. TYPOGRAPHY & INTERACTIVE ELEMENTS
+// ==========================================================================
+.clickable-item {
+  cursor: pointer;
+  font-weight: 600;
+  padding: 4px 8px;
+  border-radius: 4px;
+  transition: $transition-smooth;
+
+  &:hover {
+    background: $primary-light;
+    color: var(--q-primary);
+  }
+}
+
+// Language Character buttons (Hanzi grid displays)
+.character-chip {
+  display: inline-block;
+  margin: 2px;
+}
+
+.char-btn {
+  font-size: 1.25rem !important;
+  font-weight: 700 !important;
+  color: var(--q-primary) !important;
+  border: 1px solid rgba(#1976d2, 0.2) !important;
+  border-radius: $border-radius-sm !important;
+  padding: 8px 12px !important;
+  min-width: 52px;
+  background-color: #fff;
+  transition: $transition-smooth !important;
+
+  &:hover {
+    background-color: var(--q-primary) !important;
+    color: white !important;
+    border-color: var(--q-primary) !important;
+    transform: scale(1.08);
+  }
+}
+
+// Custom input for vocabulary jumper configuration
+.jump-input {
+  .q-field__native {
+    text-align: right;
+    font-weight: 700;
+    color: #455a64;
+  }
+}
+
+// ==========================================================================
+// 4. DATA TABLES
+// ==========================================================================
+.normal-header {
+  th {
+    font-weight: 700 !important;
+    font-style: normal !important;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    font-size: 0.75rem;
+    color: #64748b;
+  }
+}
+
+// ==========================================================================
+// 5. TRANSITIONS (Vue transition-group support)
+// ==========================================================================
+.card-transition {
+  display: contents;
+}
+
+.card-slide-enter-active,
+.card-slide-leave-active {
+  transition: $transition-smooth;
+  will-change: transform, opacity;
+}
+
+.card-slide-enter-from {
+  opacity: 0;
+  transform: translateX(24px);
+}
+
+.card-slide-leave-to {
+  opacity: 0;
+  transform: translateX(-24px);
+}

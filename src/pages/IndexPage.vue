@@ -1,245 +1,379 @@
 <template>
-  <q-page class="q-pa-md">
-    <q-input
-      v-model="search"
-      label="Search or type a Chinese symbol (汉字)"
-      outlined
-      dense
-      class="q-mb-md"
-      @keyup.enter="searchSymbol"
-    >
-      <template v-slot:append>
-        <q-icon name="search" class="cursor-pointer" @click="searchSymbol" />
-      </template>
-    </q-input>
-
-    <q-btn color="primary" icon="add" label="Add New Symbol" class="q-ma-sm" @click="addNew" />
-    <q-btn color="primary" icon="volume_up" class="q-ma-sm" @click="speakCharacter" />
-    <q-btn color="primary" class="q-ma-sm" label="Show All" @click="goToAllSymbols(false)" />
-    <q-btn color="primary" class="q-ma-sm" label="Kangxi Radicals" @click="goToAllSymbols(true)" />
-    <q-btn-dropdown color="primary" class="q-ma-sm" label="Export Data"
-      ><q-list>
-        <q-item clickable @click="exportFile(symbolsIndex, 'symbolsDetailsData')">
-          <q-btn flat round dense icon="download" />
-          <q-item-section>Symbols</q-item-section>
-        </q-item>
-        <q-item clickable @click="exportFile(storeWordsCollection, 'wordsCollectionData')">
-          <q-btn flat round dense icon="download" />
-          <q-item-section>Words</q-item-section>
-        </q-item>
-        <q-item clickable @click="exportFile(characters, 'MandarinDictionary')">
-          <q-btn flat round dense icon="download" />
-          <q-item-section>Dictionary</q-item-section>
-        </q-item>
-      </q-list>
-    </q-btn-dropdown>
-    <q-btn-dropdown color="primary" class="q-ma-sm" label="Create Excel"
-      ><q-list>
-        <q-item clickable @click="exportExcel(symbolsIndex, 'symbolsDetailsData')">
-          <q-btn flat round dense icon="download" />
-          <q-item-section>Symbols</q-item-section>
-        </q-item>
-        <q-item clickable @click="exportExcel(storeWordsCollection, 'wordsCollectionData')">
-          <q-btn flat round dense icon="download" />
-          <q-item-section>Words</q-item-section>
-        </q-item>
-        <q-item clickable @click="exportExcel(characters, 'MandarinDictionary')">
-          <q-btn flat round dense icon="download" />
-          <q-item-section>Dictionary</q-item-section>
-        </q-item>
-      </q-list>
-    </q-btn-dropdown>
-    <div v-if="missingSymbols.length" class="text-center">
-      <div class="text-bold text-secondary q-mb-xs">
-        Missing characters (10 of {{ unexplained?.length }})
-      </div>
-
-      <span
-        v-for="char in missingSymbols"
-        :key="char"
-        class="q-mr-sm cursor-pointer text-red"
-        @click="onCharacterClick(char)"
-      >
-        {{ char }}
-      </span>
-    </div>
-
-    <q-card flat bordered class="q-pa-sm q-mt-md bg-blue-grey-1">
-      <div class="row items-center q-px-md q-pt-sm">
-        <div class="text-subtitle2 text-uppercase text-weight-bold text-blue-grey-7">
-          Practice Sentences
+  <q-page class="home-page q-pa-md q-pa-lg-xl">
+    <div class="home-content">
+      <section class="welcome-banner">
+        <div class="welcome-copy">
+          <div class="eyebrow">YOUR DAILY PRACTICE</div>
+          <h1>
+            Make a little progress<br class="gt-xs" />
+            every day.
+          </h1>
+          <p>Find a character, explore its meaning, and grow your Mandarin one step at a time.</p>
         </div>
-        <q-space />
-
-        <!-- <div class="row items-center no-wrap">
-          <q-input
-            v-model.number="sentenceJump"
-            type="number"
-            flat
-            bg-color="white"
-            input-class="text-right"
-            @focus="$event.target.select()"
-          />
-          <div class="text-caption q-ml-xs">of {{ allSentences.length }}</div>
-        </div> -->
-        <div class="row items-center no-wrap">
-          <q-input
-            v-model.number="sentenceJump"
-            type="number"
-            dense
-            borderless
-            input-class="text-right text-weight-bold transition-color"
-            class="jump-input"
-            style="width: 60px"
-            @focus="$event.target.select()"
-          />
-          <div class="text-caption q-ml-xs text-blue-grey-7">of {{ allSentences.length }}</div>
+        <div class="welcome-art" aria-hidden="true">
+          <div class="welcome-character">学</div>
+          <div class="art-sparkle sparkle-one">✦</div>
+          <div class="art-sparkle sparkle-two">✦</div>
+          <div class="art-dot"></div>
         </div>
-      </div>
+        <div class="welcome-search">
+          <q-input
+            v-model="search"
+            class="character-search"
+            label="Search a word or Chinese character"
+            placeholder="Try 你好 or hello"
+            outlined
+            @keyup.enter="searchSymbol"
+          >
+            <template v-slot:prepend><q-icon name="search" /></template>
+            <template v-slot:append>
+              <q-btn
+                round
+                unelevated
+                color="primary"
+                icon="arrow_forward"
+                aria-label="Search"
+                :loading="isTranslating"
+                @click="searchSymbol"
+              />
+            </template>
+          </q-input>
+        </div>
+      </section>
 
-      <q-card-section>
-        <q-list bordered separator class="bg-white rounded-borders">
-          <q-item v-for="(item, index) in paginatedSentences" :key="item.id">
-            <q-item-section avatar>
-              <q-avatar color="blue-grey-6" text-color="white" size="sm">
-                {{ sentencePage * 5 + index + 1 }}
-              </q-avatar>
-            </q-item-section>
-
-            <q-item-section>
-              <q-item-label>
-                <span>{{ item.text }}</span>
-              </q-item-label>
-            </q-item-section>
-
-            <q-item-section side>
-              <div class="row no-wrap">
-                <q-btn
-                  flat
-                  round
-                  dense
-                  icon="content_copy"
-                  size="sm"
-                  class="q-mr-xs"
-                  @click="copySentence(item.text)"
-                >
-                  <q-tooltip>Copy Sentence</q-tooltip>
-                </q-btn>
-
-                <q-btn
-                  flat
-                  round
-                  dense
-                  icon="volume_up"
-                  size="sm"
-                  @click="speakText(item.text, 'en')"
+      <section class="quick-actions">
+        <div class="section-heading">
+          <div>
+            <div class="eyebrow">PICK UP WHERE YOU LEFT OFF</div>
+            <h2>What would you like to learn?</h2>
+          </div>
+        </div>
+        <div class="row q-col-gutter-md">
+          <div class="col-12 col-sm-6 col-lg-3">
+            <q-card class="action-card action-green" flat clickable @click="addNew">
+              <q-card-section>
+                <q-avatar class="action-icon" color="green-2" text-color="green-9" icon="add" />
+                <div class="action-title">New character</div>
+                <div class="action-copy">Add a symbol to your collection</div>
+                <q-icon name="arrow_forward" class="action-arrow" />
+              </q-card-section>
+            </q-card>
+          </div>
+          <div class="col-12 col-sm-6 col-lg-3">
+            <q-card class="action-card action-blue" flat clickable @click="goToAllSymbols(false)">
+              <q-card-section>
+                <q-avatar class="action-icon" color="blue-1" text-color="blue-8" icon="grid_view" />
+                <div class="action-title">Explore characters</div>
+                <div class="action-copy">Browse your Mandarin library</div>
+                <q-icon name="arrow_forward" class="action-arrow" />
+              </q-card-section>
+            </q-card>
+          </div>
+          <div class="col-12 col-sm-6 col-lg-3">
+            <q-card class="action-card action-orange" flat clickable @click="goToAllSymbols(true)">
+              <q-card-section>
+                <q-avatar
+                  class="action-icon"
+                  color="orange-2"
+                  text-color="orange-10"
+                  icon="account_tree"
                 />
+                <div class="action-title">Kangxi radicals</div>
+                <div class="action-copy">Learn the building blocks</div>
+                <q-icon name="arrow_forward" class="action-arrow" />
+              </q-card-section>
+            </q-card>
+          </div>
+          <div class="col-12 col-sm-6 col-lg-3">
+            <q-card
+              class="action-card action-purple"
+              flat
+              clickable
+              @click="router.push('/flashcard')"
+            >
+              <q-card-section>
+                <q-avatar class="action-icon" color="purple-1" text-color="purple-8" icon="style" />
+                <div class="action-title">Flashcards</div>
+                <div class="action-copy">Review words at your pace</div>
+                <q-icon name="arrow_forward" class="action-arrow" />
+              </q-card-section>
+            </q-card>
+          </div>
+        </div>
+      </section>
+
+      <section v-if="missingSymbols.length" class="missing-section">
+        <q-card flat class="missing-card">
+          <q-card-section class="row items-center no-wrap">
+            <q-avatar color="amber-2" text-color="amber-10" icon="lightbulb" />
+            <div class="q-ml-md col">
+              <div class="text-weight-bold">Characters to discover</div>
+              <div class="text-caption text-grey-7">
+                {{ unexplained.length }} characters in your words are not in your collection yet.
               </div>
-            </q-item-section>
-          </q-item>
-        </q-list>
-      </q-card-section>
+            </div>
+          </q-card-section>
+          <q-separator />
+          <q-card-section class="missing-symbols">
+            <q-chip
+              v-for="char in missingSymbols"
+              :key="char"
+              clickable
+              color="amber-1"
+              text-color="amber-10"
+              @click="onCharacterClick(char)"
+            >
+              {{ char }}
+            </q-chip>
+          </q-card-section>
+        </q-card>
+      </section>
 
-      <q-card-actions align="center">
-        <q-btn
-          flat
-          icon="chevron_left"
-          label="Prev"
-          :disable="sentencePage === 0"
-          @click="sentencePage--"
-        />
-        <q-btn
-          flat
-          icon-right="chevron_right"
-          label="Next"
-          :disable="(sentencePage + 1) * 5 >= allSentences.length"
-          @click="sentencePage++"
-        />
-      </q-card-actions>
-    </q-card>
-    <!-- 🔁 Sentence Translator (NEW FEATURE) -->
-    <q-card flat bordered class="q-pa-md q-mt-md">
-      <div class="row items-center q-mb-sm">
-        <div class="text-subtitle1">
-          Translation
-          <span class="text-purple q-ml-sm" @click="swapLanguage">
-            {{ sourceLang === 'en' ? 'English → Mandarin' : 'Mandarin → English' }}
-          </span>
+      <div class="row q-col-gutter-lg q-mt-md">
+        <div class="col-12 col-lg-7">
+          <q-card flat class="dashboard-card full-height">
+            <q-card-section class="row items-center">
+              <q-avatar color="blue-1" text-color="blue-8" icon="forum" />
+              <div class="q-ml-md">
+                <div class="dashboard-title">Practice sentences</div>
+                <div class="text-caption text-grey-7">Read, listen, and build confidence</div>
+              </div>
+              <q-space />
+              <div class="row items-center no-wrap sentence-counter">
+                <q-input
+                  v-model.number="sentenceJump"
+                  type="number"
+                  dense
+                  borderless
+                  input-class="text-right text-weight-bold"
+                  class="jump-input"
+                  style="width: 48px"
+                  @focus="$event.target.select()"
+                />
+                <span class="text-caption text-grey-7">of {{ allSentences.length }}</span>
+              </div>
+            </q-card-section>
+            <q-separator />
+            <q-list separator class="sentence-list">
+              <q-item v-for="(item, index) in paginatedSentences" :key="item.id">
+                <q-item-section avatar>
+                  <q-avatar color="green-1" text-color="green-9" size="sm">
+                    {{ sentencePage * 5 + index + 1 }}
+                  </q-avatar>
+                </q-item-section>
+                <q-item-section>
+                  <q-item-label class="sentence-text">{{ item.text }}</q-item-label>
+                </q-item-section>
+                <q-item-section side>
+                  <div class="row no-wrap">
+                    <q-btn
+                      flat
+                      round
+                      dense
+                      icon="content_copy"
+                      size="sm"
+                      aria-label="Copy sentence"
+                      @click="copySentence(item.text)"
+                    >
+                      <q-tooltip>Copy sentence</q-tooltip>
+                    </q-btn>
+                    <q-btn
+                      flat
+                      round
+                      dense
+                      icon="volume_up"
+                      size="sm"
+                      aria-label="Speak sentence"
+                      @click="speakText(item.text, 'en')"
+                    />
+                  </div>
+                </q-item-section>
+              </q-item>
+            </q-list>
+            <q-card-actions align="between" class="sentence-pagination">
+              <q-btn
+                flat
+                no-caps
+                icon="chevron_left"
+                label="Previous"
+                :disable="sentencePage === 0"
+                @click="sentencePage--"
+              />
+              <q-btn
+                flat
+                no-caps
+                icon-right="chevron_right"
+                label="Next"
+                :disable="(sentencePage + 1) * 5 >= allSentences.length"
+                @click="sentencePage++"
+              />
+            </q-card-actions>
+          </q-card>
+        </div>
+
+        <div class="col-12 col-lg-5">
+          <q-card flat class="dashboard-card translation-card full-height">
+            <q-card-section class="row items-center">
+              <q-avatar color="purple-1" text-color="purple-8" icon="translate" />
+              <div class="q-ml-md">
+                <div class="dashboard-title">Sentence translator</div>
+                <div class="text-caption text-grey-7">Practice in both directions</div>
+              </div>
+              <q-space />
+              <q-btn
+                flat
+                dense
+                no-caps
+                color="primary"
+                icon="swap_horiz"
+                :label="sourceLang === 'en' ? 'EN → 中文' : '中文 → EN'"
+                @click="swapLanguage"
+              />
+            </q-card-section>
+            <q-separator />
+            <q-card-section>
+              <q-input
+                v-model="sourceText"
+                :label="sourceLang === 'en' ? 'Write in English' : 'Write in Mandarin'"
+                outlined
+                type="textarea"
+                autogrow
+                class="translator-input"
+              >
+                <template v-slot:append>
+                  <q-btn
+                    flat
+                    round
+                    dense
+                    icon="volume_up"
+                    :disable="!sourceText"
+                    aria-label="Speak source text"
+                    @click="speakText(sourceText, sourceLang)"
+                  />
+                </template>
+              </q-input>
+              <q-btn
+                color="primary"
+                unelevated
+                no-caps
+                icon="translate"
+                label="Translate"
+                :loading="isTranslating"
+                class="full-width q-mb-md"
+                @click="translateSentence"
+              />
+              <div class="translation-result">
+                <div class="row items-center q-mb-sm">
+                  <span class="text-caption text-grey-7">YOUR TRANSLATION</span>
+                  <q-space />
+                  <q-btn
+                    flat
+                    round
+                    dense
+                    icon="volume_up"
+                    :disable="!translatedText"
+                    aria-label="Speak translation"
+                    @click="speakText(translatedText, sourceLang === 'en' ? 'zh' : 'en')"
+                  />
+                </div>
+                <div class="text-body1 text-weight-medium">
+                  {{ translatedText || 'Your translation will appear here.' }}
+                </div>
+              </div>
+              <div v-if="highlightedChars?.length" class="q-mt-md">
+                <div class="text-caption text-grey-7 q-mb-sm">Tap a character to explore it</div>
+                <q-chip
+                  v-for="c in highlightedChars"
+                  :key="c.char"
+                  clickable
+                  :color="c.isNew ? 'red-1' : 'green-1'"
+                  :text-color="c.isNew ? 'red-9' : 'green-9'"
+                  @click="onCharacterClick(c)"
+                >
+                  {{ c.char }}
+                </q-chip>
+              </div>
+            </q-card-section>
+          </q-card>
         </div>
       </div>
 
-      <!-- Source sentence -->
-      <q-input
-        v-model="sourceText"
-        :label="sourceLang === 'en' ? 'English sentence' : 'Mandarin sentence'"
-        outlined
-        type="textarea"
-        class="q-mb-sm"
-      >
-        <!-- 🔊 Speak button inside input -->
-        <template v-slot:append>
-          <q-btn
-            flat
-            round
-            dense
-            icon="volume_up"
-            :disable="!sourceText"
-            @click="speakText(sourceText, sourceLang)"
-          >
-            <q-tooltip>Speak</q-tooltip>
-          </q-btn>
-        </template>
-      </q-input>
-
-      <q-btn
-        color="primary"
-        icon="translate"
-        label="Translate"
-        :loading="isTranslating"
-        @click="translateSentence"
-        class="q-mb-sm"
-      />
-
-      <!-- Translation result -->
-      <q-card flat bordered class="q-pa-md q-mb-sm bg-grey-1">
-        <div class="row items-center q-mb-xs">
-          <div class="text-caption text-grey-7">Translation</div>
-
-          <q-space />
-
-          <q-btn
-            color="primary"
-            flat
-            round
-            dense
-            icon="volume_up"
-            :disable="!translatedText"
-            @click="speakText(translatedText, sourceLang === 'en' ? 'zh' : 'en')"
-          >
-            <q-tooltip>Speak</q-tooltip>
-          </q-btn>
+      <section class="data-tools q-mt-lg">
+        <div class="row items-center q-col-gutter-md">
+          <div class="col-12 col-md">
+            <div class="text-weight-bold">Your learning library</div>
+            <div class="text-caption text-grey-7">Export a backup or create a spreadsheet.</div>
+          </div>
+          <div class="col-12 col-md-auto row q-gutter-sm">
+            <q-btn-dropdown color="white" text-color="dark" outline no-caps label="Export data">
+              <q-list>
+                <q-item
+                  clickable
+                  v-close-popup
+                  @click="exportFile(symbolsIndex, 'symbolsDetailsData')"
+                >
+                  <q-item-section avatar><q-icon name="download" /></q-item-section>
+                  <q-item-section>Symbols</q-item-section>
+                </q-item>
+                <q-item
+                  clickable
+                  v-close-popup
+                  @click="exportFile(storeWordsCollection, 'wordsCollectionData')"
+                >
+                  <q-item-section avatar><q-icon name="download" /></q-item-section>
+                  <q-item-section>Words</q-item-section>
+                </q-item>
+                <q-item
+                  clickable
+                  v-close-popup
+                  @click="exportFile(characters, 'MandarinDictionary')"
+                >
+                  <q-item-section avatar><q-icon name="download" /></q-item-section>
+                  <q-item-section>Dictionary</q-item-section>
+                </q-item>
+              </q-list>
+            </q-btn-dropdown>
+            <q-btn-dropdown color="primary" unelevated no-caps label="Create Excel">
+              <q-list>
+                <q-item
+                  clickable
+                  v-close-popup
+                  @click="exportExcel(symbolsIndex, 'symbolsDetailsData')"
+                >
+                  <q-item-section avatar><q-icon name="table_view" /></q-item-section>
+                  <q-item-section>Symbols</q-item-section>
+                </q-item>
+                <q-item
+                  clickable
+                  v-close-popup
+                  @click="exportExcel(storeWordsCollection, 'wordsCollectionData')"
+                >
+                  <q-item-section avatar><q-icon name="table_view" /></q-item-section>
+                  <q-item-section>Words</q-item-section>
+                </q-item>
+                <q-item
+                  clickable
+                  v-close-popup
+                  @click="exportExcel(characters, 'MandarinDictionary')"
+                >
+                  <q-item-section avatar><q-icon name="table_view" /></q-item-section>
+                  <q-item-section>Dictionary</q-item-section>
+                </q-item>
+              </q-list>
+            </q-btn-dropdown>
+            <q-btn
+              color="white"
+              text-color="dark"
+              outline
+              no-caps
+              icon="volume_up"
+              label="Hear Mandarin"
+              @click="speakCharacter(search)"
+            />
+          </div>
         </div>
-
-        <div class="text-body1 text-weight-medium">
-          {{ translatedText || '—' }}
-        </div>
-      </q-card>
-
-      <!-- Highlight new / existing characters -->
-      <div v-if="highlightedChars?.length">
-        <div class="text-caption text-grey-7 q-mb-xs">Character check (🟥 new | 🟩 existing)</div>
-
-        <span
-          v-for="c in highlightedChars"
-          :key="c.char"
-          :class="[c.isNew ? 'text-red text-bold' : 'text-green', 'cursor-pointer']"
-          class="q-mr-sm"
-          @click="onCharacterClick(c)"
-        >
-          {{ c.char }}
-        </span>
-      </div>
-    </q-card>
+      </section>
+    </div>
 
     <!-- Dialog -->
     <NewCharDialog v-model="showDialog" :symbol="search" @confirm="addSymbol" />
@@ -264,6 +398,31 @@ import ImportExportMixin from 'src/mixins/import-export-mixin.js'
 
 import sentence from 'src/data/sentence.json'
 const { exportFile, exportExcel } = ImportExportMixin()
+
+const geminiModels = ['gemini-2.5-flash-lite', 'gemini-2.5-flash']
+
+async function generateGeminiContent(genAI, prompt) {
+  let lastError
+
+  for (const modelName of geminiModels) {
+    try {
+      return await genAI.getGenerativeModel({ model: modelName }).generateContent(prompt)
+    } catch (error) {
+      lastError = error
+      const status = error?.status
+      const canTryFallback =
+        status === 404 || status === 429 || (Number.isFinite(status) && status >= 500)
+
+      if (!canTryFallback) throw error
+    }
+  }
+
+  throw lastError
+}
+
+function isGeminiTemporarilyUnavailable(error) {
+  return error?.status === 429 || error?.status === 503 || error?.status >= 500
+}
 
 const store = useCharacterStore()
 
@@ -360,13 +519,17 @@ const addNew = () => router.push('/add')
 const goToDetail = (symbol) => router.push(`/char/${symbol}`)
 
 function speakCharacter(symbol) {
-  const match = symbol.match(/[\u4e00-\u9fff]/)
+  const match = symbol?.match(/[\u4e00-\u9fff]/)
   const textToSpeak = match ? match[0] : symbol
+  speakMandarinText(textToSpeak)
+}
 
+function speakMandarinText(text) {
+  if (!text) return
   if (window.cordova && window.TTS) {
     window.TTS.speak(
       {
-        text: textToSpeak,
+        text,
         locale: 'zh-CN',
         rate: 0.5,
         pitch: 1.0,
@@ -374,13 +537,14 @@ function speakCharacter(symbol) {
       () => console.log('Native TTS Success'),
       (err) => $q.notify({ type: 'negative', message: 'TTS Error: ' + err }),
     )
-    $q.notify({ type: 'positive', message: 'Speaking ' + textToSpeak })
+    $q.notify({
+      type: 'positive',
+      message: text.length > 1 ? 'Speaking Mandarin text' : 'Speaking ' + text,
+    })
   }
-  // 2. Electron / Web / Localhost Fallback
   else if (window.speechSynthesis) {
-    // Stop any existing speech
     window.speechSynthesis.cancel()
-    const utterance = new SpeechSynthesisUtterance(textToSpeak)
+    const utterance = new SpeechSynthesisUtterance(text)
     utterance.lang = 'zh-CN'
     utterance.pitch = 1
     utterance.rate = 0.5
@@ -436,8 +600,7 @@ const translateSentence = async () => {
   isTranslating.value = true
 
   try {
-    const genAI = new GoogleGenerativeAI('AIzaSyCjCMY6zFDRHaqHF5Di9x71HD69NL31bAM')
-    const model = genAI.getGenerativeModel({ model: 'gemini-2.5-flash' })
+    const genAI = new GoogleGenerativeAI('AIzaSyA9Nb_htPdCgp3Y21a2Bq2meinCn2UvIvw')
 
     const prompt =
       sourceLang.value === 'en'
@@ -465,7 +628,7 @@ Sentence:
 ${sourceText.value}
 `
 
-    const result = await model.generateContent(prompt)
+    const result = await generateGeminiContent(genAI, prompt)
 
     let output = result.response.text().trim()
 
@@ -489,7 +652,12 @@ ${sourceText.value}
     }
   } catch (e) {
     console.error(e)
-    $q.notify({ color: 'negative', message: 'Translation failed' })
+    $q.notify({
+      color: 'negative',
+      message: isGeminiTemporarilyUnavailable(e)
+        ? 'Gemini is busy right now. Please try again shortly.'
+        : 'Translation failed',
+    })
   } finally {
     isTranslating.value = false
   }
@@ -515,37 +683,38 @@ const analyzeCharacters = (text) => {
 const speakText = (text, lang) => {
   if (!text) return
   if (lang === 'zh') {
-    speakCharacter(text)
+    speakMandarinText(text)
+    return
+  }
+
+  if (!window.speechSynthesis) return
+
+  speechSynthesis.cancel()
+
+  const utter = new SpeechSynthesisUtterance(text)
+  utter.lang = lang
+  utter.pitch = 1 // neutral
+  utter.rate = 0.9 // clear & natural
+  utter.volume = 0.6
+
+  const setVoice = () => {
+    const voices = speechSynthesis.getVoices()
+
+    // Prefer high-quality, clear voices
+    const clearVoice =
+      voices.find((v) => v.lang === lang && /google/i.test(v.name)) ||
+      voices.find((v) => v.lang === lang && /natural|enhanced/i.test(v.name)) ||
+      voices.find((v) => v.lang === lang)
+
+    if (clearVoice) utter.voice = clearVoice
+
+    speechSynthesis.speak(utter)
+  }
+
+  if (speechSynthesis.getVoices().length) {
+    setVoice()
   } else {
-    if (!window.speechSynthesis) return
-
-    speechSynthesis.cancel()
-
-    const utter = new SpeechSynthesisUtterance(text)
-    utter.lang = lang
-    utter.pitch = 1 // neutral
-    utter.rate = 0.9 // clear & natural
-    utter.volume = 0.6
-
-    const setVoice = () => {
-      const voices = speechSynthesis.getVoices()
-
-      // Prefer high-quality, clear voices
-      const clearVoice =
-        voices.find((v) => v.lang === lang && /google/i.test(v.name)) ||
-        voices.find((v) => v.lang === lang && /natural|enhanced/i.test(v.name)) ||
-        voices.find((v) => v.lang === lang)
-
-      if (clearVoice) utter.voice = clearVoice
-
-      speechSynthesis.speak(utter)
-    }
-
-    if (speechSynthesis.getVoices().length) {
-      setVoice()
-    } else {
-      speechSynthesis.onvoiceschanged = setVoice
-    }
+    speechSynthesis.onvoiceschanged = setVoice
   }
 }
 
@@ -559,12 +728,10 @@ const searchSymbol = async () => {
   if (isEnglish) {
     isTranslating.value = true
     try {
-      // Setup Gemini (Replace with your actual API key)
       const genAI = new GoogleGenerativeAI('AIzaSyCjCMY6zFDRHaqHF5Di9x71HD69NL31bAM')
-      const model = genAI.getGenerativeModel({ model: 'gemini-2.5-flash' })
 
       const prompt = `Translate the English word "${trimmed}" into a single Chinese Hanzi character. Output ONLY the character, no pinyin, no explanation.`
-      const result = await model.generateContent(prompt)
+      const result = await generateGeminiContent(genAI, prompt)
       const translatedChar = result.response.text().trim()
 
       if (translatedChar) {
@@ -574,25 +741,13 @@ const searchSymbol = async () => {
       }
     } catch (error) {
       console.log('error', error)
-      ;async (text) => {
-        try {
-          // Check if the browser supports the native translator
-          const canTranslate = await window.ai.translator.capabilities()
-
-          if (canTranslate.available !== 'no') {
-            const translator = await window.ai.translator.create({
-              sourceLanguage: 'en',
-              targetLanguage: 'zh', // Mandarin
-            })
-            return await translator.translate(text)
-          }
-        } catch (err) {
-          console.error('Native AI failed, falling back to Gemini...', err)
-          $q.notify({ color: 'negative', message: 'Translation failed' })
-
-          return null
-        }
-      }
+      $q.notify({
+        color: 'negative',
+        message: isGeminiTemporarilyUnavailable(error)
+          ? 'Gemini is busy right now. Please try again shortly.'
+          : 'Character translation failed',
+      })
+      return
     } finally {
       isTranslating.value = false
     }
