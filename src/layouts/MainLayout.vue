@@ -1,68 +1,93 @@
 <template>
-  <q-layout view="lHh Lpr lFf">
-    <!-- HEADER -->
-    <q-header elevated class="bg-primary text-white">
-      <q-toolbar>
-        <q-toolbar-title> Mandarin Master </q-toolbar-title>
-        <q-btn flat icon="menu">
-          <q-menu transition-show="jump-down" transition-hide="jump-up">
-            <q-list class="text-secondary" style="min-width: 100px">
-              <q-item clickable @click="routePage('/home')">
-                <q-btn flat round dense icon="home" />
-                <q-item-section>Home</q-item-section>
-              </q-item>
-              <q-item clickable @click="routePage('/flashcard')">
-                <q-btn flat round dense icon="style" />
-                <q-item-section>Flashcard</q-item-section>
-              </q-item>
-              <q-item clickable @click="routePage('/vocabulary')">
-                <q-btn flat round dense icon="sync" />
-                <q-item-section>Vacab builder</q-item-section>
-              </q-item>
-               <q-item clickable @click="routePage('/words')">
-                <q-btn flat round dense icon="book" />
-                <q-item-section>Words Dictionary</q-item-section>
-              </q-item>
-              <q-item clickable @click="routePage('/exports')">
-                <q-btn flat round dense icon="download" />
-                <q-item-section>Export</q-item-section>
-              </q-item>
-              <q-item clickable @click="exportToJSONBin()">
-                <q-btn flat round dense icon="sync" />
-                <q-item-section>Cloud</q-item-section>
-              </q-item>
-              <!-- <q-separator />
-              <q-item class="text-red" clickable @click="showLogoutDialog = true">
-                <q-btn flat round dense icon="logout" />
-                <q-item-section>Logout</q-item-section>
-              </q-item> -->
-            </q-list>
-          </q-menu>
-        </q-btn>
+  <q-layout view="hHh Lpr lFf" class="app-shell">
+    <q-header class="app-header">
+      <q-toolbar class="app-toolbar">
+        <q-btn
+          flat
+          round
+          dense
+          icon="menu"
+          class="lt-md app-menu-toggle"
+          aria-label="Open navigation"
+          @click="drawerOpen = !drawerOpen"
+        />
+        <div class="brand-mark gt-sm" aria-hidden="true">文</div>
+        <q-toolbar-title class="app-toolbar-title">
+          <span class="gt-sm">Your learning space</span>
+          <span class="lt-md">Mandarin Master</span>
+        </q-toolbar-title>
+        <q-chip class="learning-stat" icon="auto_stories" color="green-1" text-color="green-9">
+          {{ characters.length }} characters
+        </q-chip>
       </q-toolbar>
-      <!-- LOGOUT CONFIRMATION DIALOG -->
-      <q-dialog v-model="showLogoutDialog">
-        <q-card>
-          <q-card-section class="text-h6"> Confirm Logout </q-card-section>
-
-          <q-card-section> Are you sure you want to logout? </q-card-section>
-
-          <q-card-actions align="right">
-            <q-btn flat label="No" color="primary" v-close-popup />
-            <q-btn flat label="Yes" color="negative" @click="logout" />
-          </q-card-actions>
-        </q-card>
-      </q-dialog>
     </q-header>
 
-    <!-- MAIN CONTENT -->
-    <q-page-container>
+    <q-drawer v-model="drawerOpen" show-if-above :width="258" class="app-drawer">
+      <div class="drawer-brand">
+        <div class="brand-mark">文</div>
+        <div>
+          <div class="brand-name">Mandarin Master</div>
+          <div class="brand-caption">A little practice, every day</div>
+        </div>
+      </div>
+
+      <div class="drawer-label">LEARN</div>
+      <q-list class="drawer-nav">
+        <q-item
+          v-for="item in learningLinks"
+          :key="item.to"
+          clickable
+          v-ripple
+          :to="item.to"
+          exact-active-class="nav-item-active"
+          class="nav-item"
+        >
+          <q-item-section avatar>
+            <q-icon :name="item.icon" />
+          </q-item-section>
+          <q-item-section>{{ item.label }}</q-item-section>
+          <q-item-section v-if="item.to === '/home'" side>
+            <q-icon name="chevron_right" size="18px" />
+          </q-item-section>
+        </q-item>
+      </q-list>
+
+      <div class="drawer-label q-mt-lg">YOUR TOOLS</div>
+      <q-list class="drawer-nav">
+        <q-item clickable v-ripple class="nav-item" @click="routePage('/exports')">
+          <q-item-section avatar><q-icon name="download" /></q-item-section>
+          <q-item-section>Export data</q-item-section>
+        </q-item>
+        <q-item clickable v-ripple class="nav-item" @click="exportToJSONBin()">
+          <q-item-section avatar><q-icon name="cloud_sync" /></q-item-section>
+          <q-item-section>Cloud sync</q-item-section>
+        </q-item>
+      </q-list>
+
+      <div class="drawer-note">
+        <q-icon name="lightbulb" color="amber-8" size="20px" />
+        <span>Small steps add up. Keep your learning streak going!</span>
+      </div>
+    </q-drawer>
+
+    <q-page-container class="app-page-container">
       <router-view />
     </q-page-container>
 
-    <!-- FOOTER (optional) -->
-    <q-footer class="bg-primary text-center text-grey-8">
-      <div class="q-pa-sm text-caption">© 2025 Mandarin Master</div>
+    <q-footer class="mobile-bottom-nav lt-md">
+      <q-tabs
+        dense
+        no-caps
+        align="justify"
+        active-color="primary"
+        indicator-color="transparent"
+        class="mobile-tabs"
+      >
+        <q-route-tab to="/home" exact icon="home" label="Home" />
+        <q-route-tab to="/flashcard" icon="style" label="Cards" />
+        <q-route-tab to="/words" icon="menu_book" label="Words" />
+        <q-route-tab to="/vocabulary" icon="edit_note" label="Practice" />
+      </q-tabs>
     </q-footer>
   </q-layout>
 </template>
@@ -70,78 +95,29 @@
 <script setup>
 import { ref } from 'vue'
 import { useRouter } from 'vue-router'
-// import { useQuasar } from 'quasar'
-// import CryptoJS from 'crypto-js'
 import ImportExportMixin from '../mixins/import-export-mixin.js'
 import { loadCharacters } from 'src/api/character'
-  const characters = ref(loadCharacters())
 
-const showLogoutDialog = ref(false)
+const characters = ref(loadCharacters())
+const drawerOpen = ref(false)
 const router = useRouter()
-// const $q = useQuasar()
 const { exportFile, exportToJSONBin } = ImportExportMixin()
 
-// const SECRET_KEY = 'SUPER_SECRET_KEY_12345'
+const learningLinks = [
+  { label: 'Home', icon: 'home', to: '/home' },
+  { label: 'Characters', icon: 'translate', to: '/all-symbols' },
+  { label: 'Flashcards', icon: 'style', to: '/flashcard' },
+  { label: 'Vocabulary builder', icon: 'edit_note', to: '/vocabulary' },
+  { label: 'Word dictionary', icon: 'menu_book', to: '/words' },
+  { label: 'Add a character', icon: 'add_circle', to: '/add' },
+]
 
-// decrypt function (same as loginPage)
-// function decrypt(cipher) {
-//   try {
-//     const bytes = CryptoJS.AES.decrypt(cipher, SECRET_KEY)
-//     return JSON.parse(bytes.toString(CryptoJS.enc.Utf8))
-//   } catch (e) {
-//     console.log('e', e)
-
-//     return null
-//   }
-// }
-
-// ⭐ Check login when Home button clicked
 function routePage(pageName) {
-  // const encrypted = localStorage.getItem('user')
+  if (pageName === '/exports') {
+    exportFile(characters.value)
+    return
+  }
 
-  // if (!encrypted) {
-  //   $q.notify({
-  //     type: 'warning',
-  //     message: 'You must log in first!',
-  //     top: true,
-  //   })
-  //   router.push('/login')
-  //   return
-  // }
-
-  // const user = decrypt(encrypted)
-
-  // if (!user || !user.email) {
-  //   $q.notify({
-  //     type: 'negative',
-  //     message: 'Invalid session. Please log in again.',
-  //   })
-  //   localStorage.removeItem('user')
-  //   router.push('/login')
-  //   return
-  // }
-
-  // User is logged in → go to home
-  // console.log('pageName', pageName)
-if(pageName==='/exports'){
-
-  exportFile(characters.value)
-  return
-}
   router.push(pageName)
 }
-
-// function logout() {
-//   showLogoutDialog.value = false
-//   localStorage.removeItem('user')
-
-//   $q.notify({ type: 'positive', message: 'Logged out successfully!' })
-//   router.push('/login')
-// }
 </script>
-
-<style>
-.q-layout {
-  min-height: 100vh;
-}
-</style>
