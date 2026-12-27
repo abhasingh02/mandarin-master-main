@@ -3,12 +3,12 @@
     <div class="home-content">
       <section class="welcome-banner">
         <div class="welcome-copy">
-          <div class="eyebrow">YOUR DAILY PRACTICE</div>
+          <div class="eyebrow">{{ t('YOUR DAILY PRACTICE') }}</div>
           <h1>
-            Make a little progress<br class="gt-xs" />
-            every day.
+            {{ t('Make a little progress') }}<br class="gt-xs" />
+            {{ t('every day.') }}
           </h1>
-          <p>Find a character, explore its meaning, and grow your Mandarin one step at a time.</p>
+          <p>{{ t('Find a character, explore its meaning, and grow your Mandarin one step at a time.') }}</p>
         </div>
         <div class="welcome-art" aria-hidden="true">
           <div class="welcome-character">学</div>
@@ -20,8 +20,8 @@
           <q-input
             v-model="search"
             class="character-search"
-            label="Search a word or Chinese character"
-            placeholder="Try 你好 or hello"
+            :label="t('Search a word or Chinese character')"
+            :placeholder="t('Try 你好 or hello')"
             outlined
             @keyup.enter="searchSymbol"
           >
@@ -32,7 +32,7 @@
                 unelevated
                 color="primary"
                 icon="arrow_forward"
-                aria-label="Search"
+                :aria-label="t('Search')"
                 :loading="isTranslating"
                 @click="searchSymbol"
               />
@@ -44,8 +44,8 @@
       <section class="quick-actions">
         <div class="section-heading">
           <div>
-            <div class="eyebrow">PICK UP WHERE YOU LEFT OFF</div>
-            <h2>What would you like to learn?</h2>
+            <div class="eyebrow">{{ t('PICK UP WHERE YOU LEFT OFF') }}</div>
+            <h2>{{ t('What would you like to learn?') }}</h2>
           </div>
         </div>
         <div class="row q-col-gutter-md">
@@ -53,8 +53,8 @@
             <q-card class="action-card action-green" flat clickable @click="addNew">
               <q-card-section>
                 <q-avatar class="action-icon" color="green-2" text-color="green-9" icon="add" />
-                <div class="action-title">New character</div>
-                <div class="action-copy">Add a symbol to your collection</div>
+                <div class="action-title">{{ t('New character') }}</div>
+                <div class="action-copy">{{ t('Add a symbol to your collection') }}</div>
                 <q-icon name="arrow_forward" class="action-arrow" />
               </q-card-section>
             </q-card>
@@ -63,8 +63,8 @@
             <q-card class="action-card action-blue" flat clickable @click="goToAllSymbols(false)">
               <q-card-section>
                 <q-avatar class="action-icon" color="blue-1" text-color="blue-8" icon="grid_view" />
-                <div class="action-title">Explore characters</div>
-                <div class="action-copy">Browse your Mandarin library</div>
+                <div class="action-title">{{ t('Explore characters') }}</div>
+                <div class="action-copy">{{ t('Browse your Mandarin library') }}</div>
                 <q-icon name="arrow_forward" class="action-arrow" />
               </q-card-section>
             </q-card>
@@ -78,8 +78,8 @@
                   text-color="orange-10"
                   icon="account_tree"
                 />
-                <div class="action-title">Kangxi radicals</div>
-                <div class="action-copy">Learn the building blocks</div>
+                <div class="action-title">{{ t('Kangxi radicals') }}</div>
+                <div class="action-copy">{{ t('Learn the building blocks') }}</div>
                 <q-icon name="arrow_forward" class="action-arrow" />
               </q-card-section>
             </q-card>
@@ -93,8 +93,8 @@
             >
               <q-card-section>
                 <q-avatar class="action-icon" color="purple-1" text-color="purple-8" icon="style" />
-                <div class="action-title">Flashcards</div>
-                <div class="action-copy">Review words at your pace</div>
+                <div class="action-title">{{ t('Flashcards') }}</div>
+                <div class="action-copy">{{ t('Review words at your pace') }}</div>
                 <q-icon name="arrow_forward" class="action-arrow" />
               </q-card-section>
             </q-card>
@@ -107,9 +107,9 @@
           <q-card-section class="row items-center no-wrap">
             <q-avatar color="amber-2" text-color="amber-10" icon="lightbulb" />
             <div class="q-ml-md col">
-              <div class="text-weight-bold">Characters to discover</div>
+              <div class="text-weight-bold">{{ t('Characters to discover') }}</div>
               <div class="text-caption text-grey-7">
-                {{ unexplained.length }} characters in your words are not in your collection yet.
+                {{ unexplained.length }} {{ t('characters in your words are not in your collection yet.') }}
               </div>
             </div>
           </q-card-section>
@@ -135,8 +135,8 @@
             <q-card-section class="row items-center">
               <q-avatar color="blue-1" text-color="blue-8" icon="forum" />
               <div class="q-ml-md">
-                <div class="dashboard-title">Practice sentences</div>
-                <div class="text-caption text-grey-7">Read, listen, and build confidence</div>
+                <div class="dashboard-title">{{ t('Practice sentences') }}</div>
+                <div class="text-caption text-grey-7">{{ t('Read, listen, and build confidence') }}</div>
               </div>
               <q-space />
               <div class="row items-center no-wrap sentence-counter">
@@ -150,7 +150,7 @@
                   style="width: 48px"
                   @focus="$event.target.select()"
                 />
-                <span class="text-caption text-grey-7">of {{ allSentences.length }}</span>
+                <span class="text-caption text-grey-7">{{ t('of') }} {{ allSentences.length }}</span>
               </div>
             </q-card-section>
             <q-separator />
@@ -172,10 +172,10 @@
                       dense
                       icon="content_copy"
                       size="sm"
-                      aria-label="Copy sentence"
+                      :aria-label="t('Copy sentence')"
                       @click="copySentence(item.text)"
                     >
-                      <q-tooltip>Copy sentence</q-tooltip>
+                      <q-tooltip>{{ t('Copy sentence') }}</q-tooltip>
                     </q-btn>
                     <q-btn
                       flat
@@ -183,7 +183,7 @@
                       dense
                       icon="volume_up"
                       size="sm"
-                      aria-label="Speak sentence"
+                      :aria-label="t('Speak sentence')"
                       @click="speakText(item.text, 'en')"
                     />
                   </div>
@@ -195,7 +195,7 @@
                 flat
                 no-caps
                 icon="chevron_left"
-                label="Previous"
+                :label="t('Previous')"
                 :disable="sentencePage === 0"
                 @click="sentencePage--"
               />
@@ -203,7 +203,7 @@
                 flat
                 no-caps
                 icon-right="chevron_right"
-                label="Next"
+                :label="t('Next')"
                 :disable="(sentencePage + 1) * 5 >= allSentences.length"
                 @click="sentencePage++"
               />
@@ -216,8 +216,8 @@
             <q-card-section class="row items-center">
               <q-avatar color="purple-1" text-color="purple-8" icon="translate" />
               <div class="q-ml-md">
-                <div class="dashboard-title">Sentence translator</div>
-                <div class="text-caption text-grey-7">Practice in both directions</div>
+                <div class="dashboard-title">{{ t('Sentence translator') }}</div>
+                <div class="text-caption text-grey-7">{{ t('Practice in both directions') }}</div>
               </div>
               <q-space />
               <q-btn
@@ -234,7 +234,7 @@
             <q-card-section>
               <q-input
                 v-model="sourceText"
-                :label="sourceLang === 'en' ? 'Write in English' : 'Write in Mandarin'"
+                :label="sourceLang === 'en' ? t('Write in English') : t('Write in Mandarin')"
                 outlined
                 type="textarea"
                 autogrow
@@ -247,7 +247,7 @@
                     dense
                     icon="volume_up"
                     :disable="!sourceText"
-                    aria-label="Speak source text"
+                    :aria-label="t('Speak source text')"
                     @click="speakText(sourceText, sourceLang)"
                   />
                 </template>
@@ -257,14 +257,14 @@
                 unelevated
                 no-caps
                 icon="translate"
-                label="Translate"
+                :label="t('Translate')"
                 :loading="isTranslating"
                 class="full-width q-mb-md"
                 @click="translateSentence"
               />
               <div class="translation-result">
                 <div class="row items-center q-mb-sm">
-                  <span class="text-caption text-grey-7">YOUR TRANSLATION</span>
+                  <span class="text-caption text-grey-7">{{ t('YOUR TRANSLATION') }}</span>
                   <q-space />
                   <q-btn
                     flat
@@ -272,16 +272,16 @@
                     dense
                     icon="volume_up"
                     :disable="!translatedText"
-                    aria-label="Speak translation"
+                    :aria-label="t('Speak translation')"
                     @click="speakText(translatedText, sourceLang === 'en' ? 'zh' : 'en')"
                   />
                 </div>
                 <div class="text-body1 text-weight-medium">
-                  {{ translatedText || 'Your translation will appear here.' }}
+                  {{ translatedText || t('Your translation will appear here.') }}
                 </div>
               </div>
               <div v-if="highlightedChars?.length" class="q-mt-md">
-                <div class="text-caption text-grey-7 q-mb-sm">Tap a character to explore it</div>
+                <div class="text-caption text-grey-7 q-mb-sm">{{ t('Tap a character to explore it') }}</div>
                 <q-chip
                   v-for="c in highlightedChars"
                   :key="c.char"
@@ -301,11 +301,11 @@
       <section class="data-tools q-mt-lg">
         <div class="row items-center q-col-gutter-md">
           <div class="col-12 col-md">
-            <div class="text-weight-bold">Your learning library</div>
-            <div class="text-caption text-grey-7">Export a backup or create a spreadsheet.</div>
+            <div class="text-weight-bold">{{ t('Your learning library') }}</div>
+            <div class="text-caption text-grey-7">{{ t('Export a backup or create a spreadsheet.') }}</div>
           </div>
           <div class="col-12 col-md-auto row q-gutter-sm">
-            <q-btn-dropdown color="white" text-color="dark" outline no-caps label="Export data">
+            <q-btn-dropdown color="white" text-color="dark" outline no-caps :label="t('Export data')">
               <q-list>
                 <q-item
                   clickable
@@ -313,7 +313,7 @@
                   @click="exportFile(symbolsIndex, 'symbolsDetailsData')"
                 >
                   <q-item-section avatar><q-icon name="download" /></q-item-section>
-                  <q-item-section>Symbols</q-item-section>
+                  <q-item-section>{{ t('Symbols') }}</q-item-section>
                 </q-item>
                 <q-item
                   clickable
@@ -321,7 +321,7 @@
                   @click="exportFile(storeWordsCollection, 'wordsCollectionData')"
                 >
                   <q-item-section avatar><q-icon name="download" /></q-item-section>
-                  <q-item-section>Words</q-item-section>
+                  <q-item-section>{{ t('Words') }}</q-item-section>
                 </q-item>
                 <q-item
                   clickable
@@ -329,11 +329,11 @@
                   @click="exportFile(characters, 'MandarinDictionary')"
                 >
                   <q-item-section avatar><q-icon name="download" /></q-item-section>
-                  <q-item-section>Dictionary</q-item-section>
+                  <q-item-section>{{ t('Dictionary') }}</q-item-section>
                 </q-item>
               </q-list>
             </q-btn-dropdown>
-            <q-btn-dropdown color="primary" unelevated no-caps label="Create Excel">
+            <q-btn-dropdown color="primary" unelevated no-caps :label="t('Create Excel')">
               <q-list>
                 <q-item
                   clickable
@@ -341,7 +341,7 @@
                   @click="exportExcel(symbolsIndex, 'symbolsDetailsData')"
                 >
                   <q-item-section avatar><q-icon name="table_view" /></q-item-section>
-                  <q-item-section>Symbols</q-item-section>
+                  <q-item-section>{{ t('Symbols') }}</q-item-section>
                 </q-item>
                 <q-item
                   clickable
@@ -349,7 +349,7 @@
                   @click="exportExcel(storeWordsCollection, 'wordsCollectionData')"
                 >
                   <q-item-section avatar><q-icon name="table_view" /></q-item-section>
-                  <q-item-section>Words</q-item-section>
+                  <q-item-section>{{ t('Words') }}</q-item-section>
                 </q-item>
                 <q-item
                   clickable
@@ -357,7 +357,7 @@
                   @click="exportExcel(characters, 'MandarinDictionary')"
                 >
                   <q-item-section avatar><q-icon name="table_view" /></q-item-section>
-                  <q-item-section>Dictionary</q-item-section>
+                  <q-item-section>{{ t('Dictionary') }}</q-item-section>
                 </q-item>
               </q-list>
             </q-btn-dropdown>
@@ -367,7 +367,7 @@
               outline
               no-caps
               icon="volume_up"
-              label="Hear Mandarin"
+              :label="t('Hear Mandarin')"
               @click="speakCharacter(search)"
             />
           </div>
@@ -381,6 +381,7 @@
 </template>
 
 <script setup>
+import { t } from 'src/i18n'
 import { ref, computed, onMounted } from 'vue'
 import { useQuasar, copyToClipboard } from 'quasar'
 import { useRouter } from 'vue-router'
@@ -478,7 +479,7 @@ const copySentence = (text) => {
   copyToClipboard(cleanText)
     .then(() => {
       $q.notify({
-        message: 'Sentence copied!',
+        message: t('Sentence copied!'),
         color: 'positive',
         icon: 'check',
         timeout: 1000,
@@ -487,7 +488,7 @@ const copySentence = (text) => {
     })
     .catch(() => {
       $q.notify({
-        message: 'Copy failed',
+        message: t('Copy failed'),
         color: 'negative',
       })
     })
@@ -535,11 +536,11 @@ function speakMandarinText(text) {
         pitch: 1.0,
       },
       () => console.log('Native TTS Success'),
-      (err) => $q.notify({ type: 'negative', message: 'TTS Error: ' + err }),
+      (err) => $q.notify({ type: 'negative', message: t('TTS Error: ') + err }),
     )
     $q.notify({
       type: 'positive',
-      message: text.length > 1 ? 'Speaking Mandarin text' : 'Speaking ' + text,
+      message: text.length > 1 ? t('Speaking Mandarin text') : t('Speaking ') + text,
     })
   }
   else if (window.speechSynthesis) {
@@ -550,22 +551,22 @@ function speakMandarinText(text) {
     utterance.rate = 0.5
     window.speechSynthesis.speak(utterance)
   } else {
-    $q.notify({ type: 'warning', message: 'TTS not supported on this device' })
+    $q.notify({ type: 'warning', message: t('TTS not supported on this device') })
   }
 }
 const showAddButtons = (newSymbols, existed) => {
   $q.dialog({
-    title: 'New Symbols Found',
+    title: t('New Symbols Found'),
     message: `
     ${
       existed && existed.length > 0
-        ? existed.join(', ') + ' are already existed. '
-        : 'No existing symbols. '
+        ? existed.join(', ') + t(' are already existed. ')
+        : t('No existing symbols. ')
     }
     ${
       newSymbols && newSymbols.length > 0
-        ? newSymbols.join(', ') + ' are new characters. Do you want to add these symbols?'
-        : 'No new symbols to add.'
+        ? newSymbols.join(', ') + t(' are new characters. Do you want to add these symbols?')
+        : t('No new symbols to add.')
     }
   `,
     options: {
@@ -655,8 +656,8 @@ ${sourceText.value}
     $q.notify({
       color: 'negative',
       message: isGeminiTemporarilyUnavailable(e)
-        ? 'Gemini is busy right now. Please try again shortly.'
-        : 'Translation failed',
+        ? t('Gemini is busy right now. Please try again shortly.')
+        : t('Translation failed'),
     })
   } finally {
     isTranslating.value = false
@@ -744,8 +745,8 @@ const searchSymbol = async () => {
       $q.notify({
         color: 'negative',
         message: isGeminiTemporarilyUnavailable(error)
-          ? 'Gemini is busy right now. Please try again shortly.'
-          : 'Character translation failed',
+          ? t('Gemini is busy right now. Please try again shortly.')
+          : t('Character translation failed'),
       })
       return
     } finally {

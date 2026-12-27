@@ -1,13 +1,13 @@
 <template>
   <q-page class="q-pa-md">
     <!-- Header -->
-    <div class="text-h5 text-weight-bold q-mb-md text-primary">Words Dictionary</div>
+    <div class="text-h5 text-weight-bold q-mb-md text-primary">{{ t('Words Dictionary') }}</div>
 
     <!-- Search and Filter -->
     <div class="row q-mb-md q-gutter-md">
       <q-input
         v-model="searchQuery"
-        label="Search word or pinyin"
+        :label="t('Search word or pinyin')"
         outlined
         dense
         class="col"
@@ -18,15 +18,15 @@
         </template>
       </q-input>
 
-      <q-btn color="primary" icon="search" label="Search" @click="performSearch" />
+      <q-btn color="primary" icon="search" :label="t('Search')" @click="performSearch" />
 
-      <q-btn color="secondary" icon="clear" label="Clear" @click="clearSearch" />
+      <q-btn color="secondary" icon="clear" :label="t('Clear')" @click="clearSearch" />
     </div>
 
     <!-- Word Count -->
     <div class="q-mb-md">
       <q-chip color="blue-1" text-color="blue-9">
-        Showing {{ filteredWords.length }} of {{ allWords.length }} words
+        {{ t('Showing') }} {{ filteredWords.length }} {{ t('of') }} {{ allWords.length }} {{ t('Words') }}
       </q-chip>
     </div>
     <!-- Custom Pagination -->
@@ -84,7 +84,7 @@
         class="col-12 col-sm-6 col-md-4 word-card"
       >
         <q-card-section>
-          <q-btn flat icon="arrow_back" label="Back" @click="goBack()" class="q-mb-md" />
+          <q-btn flat icon="arrow_back" :label="t('Back')" @click="goBack()" class="q-mb-md" />
           <!-- Mandarin Word (Large) -->
           <div class="text-center q-mb-md">
             <div class="text-h4 text-weight-bold text-primary">
@@ -95,13 +95,13 @@
 
           <!-- Meaning -->
           <div class="bg-grey-1 q-pa-md rounded-borders q-mb-md">
-            <div class="text-caption text-grey-7 q-mb-xs">Meaning</div>
+            <div class="text-caption text-grey-7 q-mb-xs">{{ t('Meaning') }}</div>
             <div class="text-body1 text-weight-medium">{{ word.meaning }}</div>
           </div>
 
           <!-- Character Breakdown -->
           <div class="q-mb-md">
-            <div class="text-caption text-grey-7 q-mb-xs">Characters</div>
+            <div class="text-caption text-grey-7 q-mb-xs">{{ t('Characters') }}</div>
             <div class="row q-gutter-xs">
               <div v-for="(symbol, idx) in word.symbols" :key="idx" class="character-chip">
                 <q-btn
@@ -123,7 +123,7 @@
             outline
             color="primary"
             icon="volume_up"
-            label="Pronounce"
+            :label="t('Pronounce')"
             size="sm"
             class="full-width"
             @click="speakWord(word.word)"
@@ -135,12 +135,13 @@
     <!-- Empty State -->
     <div v-else class="text-center q-pa-lg">
       <q-icon name="search_off" size="64px" color="grey-5" />
-      <div class="text-h6 text-grey-7 q-mt-md">No words found matching "{{ searchQuery }}"</div>
+      <div class="text-h6 text-grey-7 q-mt-md">{{ t('No words found matching \x22') }}{{ searchQuery }}"</div>
     </div>
   </q-page>
 </template>
 
 <script setup>
+import { t } from 'src/i18n'
 import { ref, computed, onMounted } from 'vue'
 import { useRoute, useRouter } from 'vue-router'
 // import { useCharacterStore } from 'src/stores/characterStore'
@@ -233,9 +234,9 @@ function speakWord(symbol) {
         pitch: 1.0,
       },
       () => console.log('Native TTS Success'),
-      (err) => $q.notify({ type: 'negative', message: 'TTS Error: ' + err }),
+      (err) => $q.notify({ type: 'negative', message: t('TTS Error: ') + err }),
     )
-    $q.notify({ type: 'positive', message: 'Speaking ' + symbol })
+    $q.notify({ type: 'positive', message: t('Speaking ') + symbol })
   }
   // 2. Electron / Web / Localhost Fallback
   else if (window.speechSynthesis) {
@@ -247,7 +248,7 @@ function speakWord(symbol) {
     utterance.rate = 0.5
     window.speechSynthesis.speak(utterance)
   } else {
-    $q.notify({ type: 'warning', message: 'TTS not supported on this device' })
+    $q.notify({ type: 'warning', message: t('TTS not supported on this device') })
   }
 }
 

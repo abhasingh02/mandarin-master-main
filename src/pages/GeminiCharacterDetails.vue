@@ -4,13 +4,14 @@
       <q-card flat bordered class="q-pa-lg">
         <q-spinner v-if="!result" size="50px" />
         <div v-if="result" class="markdown-content q-mt-xl" v-html="parsedResult"></div>
-        <q-btn v-if="result" @click="SaveDetails">Edit</q-btn>
+        <q-btn v-if="result" @click="SaveDetails">{{ t('Edit') }}</q-btn>
       </q-card>
     </div>
   </q-page>
 </template>
 
 <script setup>
+import { t } from 'src/i18n'
 import { ref, computed, onMounted } from 'vue'
 import { marked } from 'marked'
 import { useRouter, useRoute } from 'vue-router'

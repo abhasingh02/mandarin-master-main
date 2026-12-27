@@ -2,19 +2,20 @@
   <!-- Reusable Add Confirmation Dialog -->
   <q-dialog v-model="internalModel" persistent>
     <q-card>
-      <q-card-section class="text-h6"> Symbol "{{ symbol }}" not found </q-card-section>
+      <q-card-section class="text-h6"> {{ t('Symbol \x22') }}{{ symbol }}" {{ t('not found') }} </q-card-section>
 
-      <q-card-section> Do you want to add this new symbol to your dictionary? </q-card-section>
+      <q-card-section> {{ t('Do you want to add this new symbol to your dictionary?') }} </q-card-section>
 
       <q-card-actions align="right">
-        <q-btn flat label="No" color="negative" v-close-popup @click="emitCancel" />
-        <q-btn flat label="Yes" color="primary" @click="emitConfirm" />
+        <q-btn flat :label="t('No')" color="negative" v-close-popup @click="emitCancel" />
+        <q-btn flat :label="t('Yes')" color="primary" @click="emitConfirm" />
       </q-card-actions>
     </q-card>
   </q-dialog>
 </template>
 
 <script setup>
+import { t } from 'src/i18n'
 import { computed } from 'vue'
 
 // ✅ Destructure props directly (no unused var warning)

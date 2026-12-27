@@ -2,14 +2,14 @@
   <q-page class="detail-page q-pa-md q-pa-lg-xl">
     <div class="detail-container">
       <div class="detail-toolbar">
-        <q-btn flat no-caps icon="arrow_back" label="Back" class="back-button" @click="goBack" />
+        <q-btn flat no-caps icon="arrow_back" :label="t('Back')" class="back-button" @click="goBack" />
         <div v-if="details" class="detail-actions">
           <q-btn
             flat
             round
             icon="home"
             color="primary"
-            aria-label="Go to home"
+            :aria-label="t('Go to home')"
             @click="$router.push('/home')"
           />
           <q-btn
@@ -17,7 +17,7 @@
             round
             icon="edit"
             color="primary"
-            aria-label="Edit character"
+            :aria-label="t('Edit character')"
             @click="confirmEdit = true"
           />
           <q-btn
@@ -25,7 +25,7 @@
             round
             icon="delete"
             color="negative"
-            aria-label="Delete character"
+            :aria-label="t('Delete character')"
             @click="deleteSymbol"
           />
         </div>
@@ -33,16 +33,16 @@
 
       <q-card v-if="!details" flat class="not-found-card">
         <q-avatar color="grey-2" text-color="grey-7" icon="search_off" size="64px" />
-        <div class="text-h6 q-mt-md">Character not found</div>
-        <div class="text-body2 text-grey-7 q-mt-xs">It may have been removed from your library.</div>
-        <q-btn color="primary" unelevated no-caps icon="home" label="Back to learning" class="q-mt-lg" to="/home" />
+        <div class="text-h6 q-mt-md">{{ t('Character not found') }}</div>
+        <div class="text-body2 text-grey-7 q-mt-xs">{{ t('It may have been removed from your library.') }}</div>
+        <q-btn color="primary" unelevated no-caps icon="home" :label="t('Back to learning')" class="q-mt-lg" to="/home" />
       </q-card>
 
       <div v-else class="character-detail">
         <div class="row q-col-gutter-lg items-stretch">
           <div class="col-12 col-md-4">
             <q-card flat class="character-hero full-height">
-              <div class="character-eyebrow">CHARACTER STUDY</div>
+              <div class="character-eyebrow">{{ t('CHARACTER STUDY') }}</div>
               <button
                 type="button"
                 class="character-glyph"
@@ -52,14 +52,14 @@
                 {{ details.symbol }}
               </button>
               <div class="character-pronunciation">
-                <span>{{ details.pinyin || 'Pinyin unavailable' }}</span>
+                <span>{{ details.pinyin || t('Pinyin unavailable') }}</span>
                 <q-btn
                   flat
                   round
                   dense
                   icon="volume_up"
                   color="primary"
-                  aria-label="Play pronunciation"
+                  :aria-label="t('Play pronunciation')"
                   @click="speakText(details.symbol)"
                 />
               </div>
@@ -68,18 +68,18 @@
                 unelevated
                 no-caps
                 icon="draw"
-                label="Practice writing"
+                :label="t('Practice writing')"
                 class="writing-button"
                 @click="$router.push({ name: 'writing', params: { symbol: details.symbol } })"
               />
               <div class="character-quick-stats">
                 <div>
                   <strong>{{ details.tones?.length || 0 }}</strong>
-                  <span>tone variants</span>
+                  <span>{{ t('tone variants') }}</span>
                 </div>
                 <div>
                   <strong>{{ details.examples?.length || 0 }}</strong>
-                  <span>examples</span>
+                  <span>{{ t('examples') }}</span>
                 </div>
               </div>
             </q-card>
@@ -88,12 +88,12 @@
           <div class="col-12 col-md-8">
             <div class="detail-info-grid">
               <q-card flat class="detail-info-card meaning-card">
-                <div class="info-label"><q-icon name="lightbulb" /> MEANING</div>
+                <div class="info-label"><q-icon name="lightbulb" /> {{ t('Meaning') }}</div>
                 <div class="info-content" v-html="details.meaning || 'No meaning has been added yet.'" />
               </q-card>
 
               <q-card flat class="detail-info-card">
-                <div class="info-label"><q-icon name="account_tree" /> RADICAL & STRUCTURE</div>
+                <div class="info-label"><q-icon name="account_tree" /> {{ t('RADICAL & STRUCTURE') }}</div>
                 <div
                   class="info-content clickable-radical"
                   v-html="formatRadical(details.radical) || 'Not specified'"
@@ -102,12 +102,12 @@
               </q-card>
 
               <q-card v-if="details.variant" flat class="detail-info-card">
-                <div class="info-label"><q-icon name="swap_horiz" /> VARIANT</div>
+                <div class="info-label"><q-icon name="swap_horiz" /> {{ t('VARIANT') }}</div>
                 <div class="info-content" v-html="details.variant" />
               </q-card>
 
               <q-card v-if="details.notes" flat class="detail-info-card">
-                <div class="info-label"><q-icon name="notes" /> NOTES</div>
+                <div class="info-label"><q-icon name="notes" /> {{ t('Notes') }}</div>
                 <div class="info-content" v-html="details.notes" />
               </q-card>
             </div>
@@ -117,8 +117,8 @@
         <q-card flat class="explore-card q-mt-lg">
           <q-card-section class="explore-heading">
             <div>
-              <div class="info-label">GO A LITTLE FURTHER</div>
-              <div class="text-h6 text-weight-bold">Explore this character</div>
+              <div class="info-label">{{ t('GO A LITTLE FURTHER') }}</div>
+              <div class="text-h6 text-weight-bold">{{ t('Explore this character') }}</div>
             </div>
             <q-btn-toggle
               v-model="slide"
@@ -128,9 +128,9 @@
               toggle-text-color="white"
               class="explore-tabs"
               :options="[
-                { label: 'Examples', value: 'examples' },
-                { label: 'Pinyin', value: 'tones' },
-                { label: 'Lookalikes', value: 'lookalikes' },
+                { label: t('examples'), value: 'examples' },
+                { label: t('Pinyin'), value: 'tones' },
+                { label: t('Lookalikes'), value: 'lookalikes' },
               ]"
             />
           </q-card-section>
@@ -165,7 +165,7 @@
                       dense
                       icon="volume_up"
                       color="primary"
-                      aria-label="Play example pronunciation"
+                      :aria-label="t('Play example pronunciation')"
                       @click="speakText(currentExample.word)"
                     />
                   </div>
@@ -175,7 +175,7 @@
                     no-caps
                     color="primary"
                     icon-right="arrow_forward"
-                    label="Find this word"
+                    :label="t('Find this word')"
                     class="q-mt-md"
                     @click="goToWord(currentExample.word)"
                   />
@@ -187,7 +187,7 @@
                       flat
                       no-caps
                       icon="chevron_left"
-                      label="Previous"
+                      :label="t('Previous')"
                       :disable="currentExampleIndex === 0"
                       @click="prevExample"
                     />
@@ -195,7 +195,7 @@
                       flat
                       no-caps
                       icon-right="chevron_right"
-                      label="Next"
+                      :label="t('Next')"
                       :disable="currentExampleIndex === details.examples.length - 1"
                       @click="nextExample"
                     />
@@ -204,7 +204,7 @@
               </template>
               <div v-else class="empty-explore">
                 <q-icon name="menu_book" size="36px" />
-                <span>No examples available yet.</span>
+                <span>{{ t('No examples available yet.') }}</span>
               </div>
             </q-carousel-slide>
 
@@ -226,15 +226,15 @@
                     </div>
                   </q-item-section>
                   <q-item-section>
-                    <q-item-label class="text-weight-bold">{{ tone.toneType || 'Tone variant' }}</q-item-label>
-                    <q-item-label caption>{{ tone.meaning || 'Meaning not available' }}</q-item-label>
+                    <q-item-label class="text-weight-bold">{{ tone.toneType || t('Tone variant') }}</q-item-label>
+                    <q-item-label caption>{{ tone.meaning || t('Meaning not available') }}</q-item-label>
                   </q-item-section>
                   <q-item-section side>
                     <q-btn
                       flat
                       no-caps
                       icon="volume_up"
-                      :label="tone.pinyin || 'Listen'"
+                      :label="tone.pinyin || t('Listen')"
                       color="primary"
                       @click="speakText(tone.word)"
                     />
@@ -243,7 +243,7 @@
               </q-list>
               <div v-else class="empty-explore">
                 <q-icon name="graphic_eq" size="36px" />
-                <span>No tone variations available.</span>
+                <span>{{ t('No tone variations available.') }}</span>
               </div>
             </q-carousel-slide>
 
@@ -265,8 +265,8 @@
                     </div>
                   </q-item-section>
                   <q-item-section v-if="typeof similar !== 'string'">
-                    <q-item-label class="text-weight-bold">{{ similar.pinyin || 'Pinyin unavailable' }}</q-item-label>
-                    <q-item-label caption>{{ similar.meaning || 'Meaning not available' }}</q-item-label>
+                    <q-item-label class="text-weight-bold">{{ similar.pinyin || t('Pinyin unavailable') }}</q-item-label>
+                    <q-item-label caption>{{ similar.meaning || t('Meaning not available') }}</q-item-label>
                   </q-item-section>
                   <q-item-section side v-if="typeof similar !== 'string'">
                     <q-btn
@@ -275,7 +275,7 @@
                       dense
                       icon="volume_up"
                       color="primary"
-                      aria-label="Play similar character pronunciation"
+                      :aria-label="t('Play similar character pronunciation')"
                       @click="speakText(similar.word)"
                     />
                   </q-item-section>
@@ -283,7 +283,7 @@
               </q-list>
               <div v-else class="empty-explore">
                 <q-icon name="auto_awesome" size="36px" />
-                <span>No similar characters found.</span>
+                <span>{{ t('No similar characters found.') }}</span>
               </div>
             </q-carousel-slide>
           </q-carousel>
@@ -293,16 +293,16 @@
 
     <q-dialog v-model="confirmEdit" persistent>
       <q-card>
-        <q-card-section class="text-h6"> Confirm Edit </q-card-section>
+        <q-card-section class="text-h6"> {{ t('Confirm Edit') }} </q-card-section>
 
         <q-card-section>
-          Are you sure you want to edit the details of "<b>{{ details.symbol }}</b
+          {{ t('Are you sure you want to edit the details of \x22') }}<b>{{ details.symbol }}</b
           >"?
         </q-card-section>
 
         <q-card-actions align="right">
-          <q-btn flat label="No" color="negative" v-close-popup />
-          <q-btn flat label="Yes" color="primary" @click="goToEditPage" />
+          <q-btn flat :label="t('No')" color="negative" v-close-popup />
+          <q-btn flat :label="t('Yes')" color="primary" @click="goToEditPage" />
         </q-card-actions>
       </q-card>
     </q-dialog>
@@ -311,6 +311,7 @@
 </template>
 
 <script setup>
+import { t } from 'src/i18n'
 import { ref, watch, onMounted, computed } from 'vue' // Added onMounted and computed
 import { useRoute, useRouter } from 'vue-router'
 import {
@@ -530,9 +531,9 @@ function speakText(symbol) {
         pitch: 1.0,
       },
       () => console.log('Native TTS Success'),
-      (err) => $q.notify({ type: 'negative', message: 'TTS Error: ' + err }),
+      (err) => $q.notify({ type: 'negative', message: t('TTS Error: ') + err }),
     )
-    $q.notify({ type: 'positive', message: 'Speaking ' + symbol })
+    $q.notify({ type: 'positive', message: t('Speaking ') + symbol })
   }
   // 2. Electron / Web / Localhost Fallback
   else if (window.speechSynthesis) {
@@ -544,7 +545,7 @@ function speakText(symbol) {
     utterance.rate = 0.5
     window.speechSynthesis.speak(utterance)
   } else {
-    $q.notify({ type: 'warning', message: 'TTS not supported on this device' })
+    $q.notify({ type: 'warning', message: t('TTS not supported on this device') })
   }
 }
 
@@ -555,11 +556,11 @@ const goBack = () => {
 
 function deleteSymbol() {
   $q.dialog({
-    title: 'Delete Symbol',
+    title: t('Delete Symbol'),
     message: `Are you sure you want to delete "${details.value.symbol}"?`,
     persistent: true,
-    ok: { label: 'Yes', color: 'negative' },
-    cancel: { label: 'No', color: 'primary' },
+    ok: { label: t('Yes'), color: 'negative' },
+    cancel: { label: t('No'), color: 'primary' },
   }).onOk(() => {
     const index = allChars.findIndex((item) => item.symbol === details.value?.symbol)
 
@@ -567,7 +568,7 @@ function deleteSymbol() {
       allChars.splice(index, 1)
       saveCharacters(allChars)
       router.push('/home')
-      $q.notify({ type: 'positive', message: 'Symbol deleted successfully' })
+      $q.notify({ type: 'positive', message: t('Symbol deleted successfully') })
     }
   })
 }

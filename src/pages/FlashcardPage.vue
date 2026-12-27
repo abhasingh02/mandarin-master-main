@@ -1,16 +1,16 @@
 <template>
   <q-page class="q-pa-md">
-    <p class="text-h6">Flashcards</p>
+    <p class="text-h6">{{ t('Flashcards') }}</p>
     <div class="q-gutter-sm">
       <div row class="justify-center">
         <q-btn-toggle
           glossy
           v-model="slide"
           :options="[
-            { label: 'Create', value: 'Create' },
-            { label: 'List', value: 'List' },
-            { label: 'View', value: 'View' },
-            { label: 'Edit', value: 'Edit' },
+            { label: t('Create'), value: 'Create' },
+            { label: t('List'), value: 'List' },
+            { label: t('View'), value: 'View' },
+            { label: t('Edit'), value: 'Edit' },
           ]"
         />
         <div>
@@ -19,41 +19,41 @@
               <div>
                 <q-card flat bordered>
                   <q-card-section>
-                    <q-btn class="q-mx-sm" color="accent" label="Open" @click="openCard" />
+                    <q-btn class="q-mx-sm" color="accent" :label="t('Open')" @click="openCard" />
                     <q-btn
                       class="q-mx-sm"
                       color="accent"
                       outline
-                      label="Save"
+                      :label="t('Save')"
                       @click="saveCardsAndExport"
                     />
                   </q-card-section>
-                  <q-card-section class="text-h6">Add Flashcard </q-card-section>
+                  <q-card-section class="text-h6">{{ t('Add Flashcard') }} </q-card-section>
                   <q-card-section>
                     <div class="col-12 col-sm-6">
-                      <q-input v-model="newFront" label="Front (term)" filled bordered />
+                      <q-input v-model="newFront" :label="t('Front (term)')" filled bordered />
                     </div>
 
                     <div class="col-12 col-sm-6">
-                      <q-input v-model="newBack" label="Back (definition)" filled bordered />
+                      <q-input v-model="newBack" :label="t('Back (definition)')" filled bordered />
                     </div>
                   </q-card-section>
 
                   <q-card-actions align="right">
-                    <q-btn color="primary" label="Add" @click="addFlashcard" />
-                    <q-btn color="secondary" label="Clear" flat @click="clearInputs" />
+                    <q-btn color="primary" :label="t('Add')" @click="addFlashcard" />
+                    <q-btn color="secondary" :label="t('Clear')" flat @click="clearInputs" />
                   </q-card-actions>
                 </q-card>
                 <q-card flat bordered>
-                  <q-card-section class="text-h6"> Generate Flashcards From Table </q-card-section>
+                  <q-card-section class="text-h6"> {{ t('Generate Flashcards From Table') }} </q-card-section>
                   <q-card-section>
                     <q-input
                       v-model="excelPaste"
                       type="textarea"
                       filled
                       autogrow
-                      label="Paste rows from Excel (Front | Back)"
-                      placeholder="Copy rows from Excel and paste here..."
+                      :label="t('Paste rows from Excel (Front | Back)')"
+                      :placeholder="t('Copy rows from Excel and paste here...')"
                       @paste="handleExcelPaste"
                     />
                   </q-card-section>
@@ -61,7 +61,7 @@
                     <q-btn
                       color="primary"
                       icon="upload"
-                      label="Upload Excel"
+                      :label="t('Upload Excel')"
                       @click="triggerFile"
                       flat
                     />
@@ -72,8 +72,8 @@
                       style="display: none"
                       @change="handleExcelFile"
                     />
-                    <q-btn color="primary" label="Generate" @click="generateFromTable" />
-                    <q-btn color="primary" outline label="Append" @click="appendFromTable" />
+                    <q-btn color="primary" :label="t('Generate')" @click="generateFromTable" />
+                    <q-btn color="primary" outline :label="t('Append')" @click="appendFromTable" />
                   </q-card-actions>
                 </q-card>
               </div>
@@ -82,7 +82,7 @@
               <div class="list-and-view q-gutter-md">
                 <q-card flat bordered class="list q-pa-sm">
                   <q-card-section class="row justify-between items-center text-h6">
-                    <span>List ({{ showCards?.length }})</span>
+                    <span>{{ t('List (') }}{{ showCards?.length }})</span>
                     <q-btn flat icon="refresh" @click="refreshCards" />
                   </q-card-section>
 
@@ -110,8 +110,8 @@
               <div v-if="active">
                 <!-- NAV BUTTONS -->
                 <div class="nav-buttons">
-                  <q-btn color="primary" outline label="⟨ Prev" @click="prevCard" />
-                  <q-btn color="primary" outline label="Next ⟩" @click="nextCard" />
+                  <q-btn color="primary" outline :label="t('⟨ Prev')" @click="prevCard" />
+                  <q-btn color="primary" outline :label="t('Next ⟩')" @click="nextCard" />
                   <div class="text-caption">{{ activeIndex + 1 }} / {{ flashcards.length }}</div>
                 </div>
                 <div class="text-center q-mb-sm">
@@ -131,7 +131,7 @@
                     />
                   </span>
                   <div class="text-bold text-red">
-                    {{ flipped ? 'Back side' : 'Front side' }}
+                    {{ flipped ? t('Back side') : t('Front side') }}
                   </div>
                 </div>
                 <div class="row items-center justify-center">
@@ -159,7 +159,7 @@
                   />
                 </div>
               </div>
-              <div v-else>No card to view</div>
+              <div v-else>{{ t('No card to view') }}</div>
             </q-carousel-slide>
 
             <q-carousel-slide name="Edit">
@@ -167,7 +167,7 @@
                 <q-card flat bordered class="list q-pa-sm">
                   <q-card-section class="row items-center justify-between q-pa-sm bg-grey-2">
                     <section class="col q-ml-lg text-purple items-center">
-                      <div class="text-h6">List ({{ filtered.length }})</div>
+                      <div class="text-h6">{{ t('List (') }}{{ filtered.length }})</div>
                     </section>
                     <section>
                       <div class="col">
@@ -176,7 +176,7 @@
                           filled
                           dense
                           clearable
-                          placeholder="Search front/back..."
+                          :placeholder="t('Search front/back...')"
                           prefix="🔍"
                         />
                       </div>
@@ -195,19 +195,19 @@
                         @click="toggleSelectAll"
                       />
                     </div>
-                    <div v-if="selectAll" class="text-italic">----All cards selected----</div>
+                    <div v-if="selectAll" class="text-italic">{{ t('----All cards selected----') }}</div>
                     <div>
                       <q-btn
                         size="sm"
                         color="positive"
                         class="col q-mx-lg"
-                        label="View"
+                        :label="t('View')"
                         @click="viewSelected"
                       />
                       <q-btn
                         size="sm"
                         color="negative"
-                        label="Delete Selected"
+                        :label="t('Delete Selected')"
                         @click.stop="deleteSelected"
                       />
                     </div>
@@ -238,7 +238,7 @@
                           size="sm"
                           color="primary"
                           flat
-                          label="Edit"
+                          :label="t('Edit')"
                           @click.stop="startEdit(card)"
                         />
                       </q-item-section>
@@ -254,14 +254,14 @@
     <q-dialog v-model="editing">
       <q-card class="q-pa-md" style="min-width: 350px; max-width: 500px">
         <q-card-section class="bg-primary text-white text-center">
-          <div class="text-h6">Edit Flashcard</div>
+          <div class="text-h6">{{ t('Edit Flashcard') }}</div>
         </q-card-section>
         <q-card-section class="q-gutter-md">
-          <q-input outlined v-model="editDraft.front" label="Front (Term)" dense />
+          <q-input outlined v-model="editDraft.front" :label="t('Front (term)')" dense />
           <q-input
             outlined
             v-model="editDraft.back"
-            label="Back (Definition)"
+            :label="t('Back (definition)')"
             type="textarea"
             autogrow
             dense
@@ -269,16 +269,16 @@
         </q-card-section>
         <q-separator />
         <q-card-section class="row justify-end q-gutter-sm">
-          <q-btn color="primary" unelevated label="Save" @click="applyEdit" />
-          <q-btn color="negative" flat label="Cancel" @click="cancelEdit" />
+          <q-btn color="primary" unelevated :label="t('Save')" @click="applyEdit" />
+          <q-btn color="negative" flat :label="t('Cancel')" @click="cancelEdit" />
         </q-card-section>
       </q-card>
     </q-dialog>
     <q-dialog v-model="columnDialog">
       <q-card style="min-width: 350px">
         <q-card-section>
-          <div class="text-h6">Select Columns</div>
-          <div>Choose column for Front and Back</div>
+          <div class="text-h6">{{ t('Select Columns') }}</div>
+          <div>{{ t('Choose column for Front and Back') }}</div>
         </q-card-section>
 
         <q-card-section class="q-gutter-md">
@@ -286,7 +286,7 @@
           <q-select
             v-model="frontCol"
             :options="columnOptions"
-            label="Front Column"
+            :label="t('Front Column')"
             outlined
             dense
             emit-value
@@ -297,7 +297,7 @@
           <q-select
             v-model="backCol"
             :options="columnOptions"
-            label="Back Column"
+            :label="t('Back Column')"
             outlined
             dense
             emit-value
@@ -306,8 +306,8 @@
         </q-card-section>
 
         <q-card-actions align="right">
-          <q-btn flat label="Cancel" v-close-popup />
-          <q-btn flat label="OK" color="primary" @click="confirmColumnSelection" />
+          <q-btn flat :label="t('Cancel')" v-close-popup />
+          <q-btn flat :label="t('OK')" color="primary" @click="confirmColumnSelection" />
         </q-card-actions>
       </q-card>
     </q-dialog>
@@ -315,6 +315,7 @@
 </template>
 
 <script setup>
+import { t } from 'src/i18n'
 import { ref, computed, watch, onMounted, onBeforeUnmount } from 'vue'
 import { useRouter, useRoute } from 'vue-router'
 import { useQuasar } from 'quasar'
@@ -405,7 +406,7 @@ function askColumnSelection() {
 }
 function confirmColumnSelection() {
   if (!frontCol.value || !backCol.value) {
-    $q.notify({ type: 'warning', message: 'Please select both columns' })
+    $q.notify({ type: 'warning', message: t('Please select both columns') })
     return
   }
 
@@ -533,7 +534,7 @@ const speakCharacter = () => {
   utterance.pitch = 1
   utterance.rate = 0.5
   speechSynthesis.speak(utterance)
-  $q.notify({ type: 'positive', color: 'blue', message: 'Speaking ' + active.value.front })
+  $q.notify({ type: 'positive', color: 'blue', message: t('Speaking ') + active.value.front })
 }
 
 const showCards = computed(() => {
@@ -576,19 +577,19 @@ function toggleSelectAll() {
 
 function deleteSelected() {
   if (selectedIds.value.length === 0) {
-    $q.notify({ type: 'warning', message: 'No card selected to delete' })
+    $q.notify({ type: 'warning', message: t('No card selected to delete') })
     return
   } else if (selectedIds.value.length === filtered.value.length) {
     $q.dialog({
-      title: 'Confirm Delete',
-      message: `Delete <span style="color: red; font-weight: bold;">ALL</span> flashcards? This cannot be undone.`,
+      title: t('Confirm Delete'),
+      message: t('Delete all flashcards? This cannot be undone.'),
       html: true,
       ok: {
-        label: 'Delete',
+        label: t('Delete'),
         color: 'negative',
       },
       cancel: {
-        label: 'Cancel',
+        label: t('Cancel'),
       },
       persistent: true,
     }).onOk(() => {
@@ -598,10 +599,10 @@ function deleteSelected() {
     })
   } else {
     $q.dialog({
-      title: 'Confirm Delete',
-      message: selectedIds.value.length + ' card(s) will be deleted. This cannot be undone.',
-      ok: { label: 'Delete', color: 'negative' },
-      cancel: { label: 'Cancel' },
+      title: t('Confirm Delete'),
+      message: selectedIds.value.length + t(' card(s) will be deleted. This cannot be undone.'),
+      ok: { label: t('Delete'), color: 'negative' },
+      cancel: { label: t('Cancel') },
       persistent: true,
     }).onOk(() => {
       selectedIds.value.forEach((id) => {
@@ -623,19 +624,19 @@ function deleteSelected() {
 
 function viewSelected() {
   if (selectedIds.value.length === 0) {
-    $q.notify({ type: 'warning', message: 'No card selected to view' })
+    $q.notify({ type: 'warning', message: t('No card selected to view') })
     return
   } else {
     $q.dialog({
-      title: 'Cards to View',
-      message: selectedIds.value.length + ' card(s) are selected. View only these cards?',
-      ok: { label: 'View', color: 'positive' },
-      cancel: { label: 'Cancel' },
+      title: t('Cards to View'),
+      message: selectedIds.value.length + t(' card(s) are selected. View only these cards?'),
+      ok: { label: t('View'), color: 'positive' },
+      cancel: { label: t('Cancel') },
       persistent: true,
     }).onOk(() => {
       const selectedCards = flashcards.value.filter((c) => selectedIds.value.includes(c.id))
       if (selectedCards.length === 0) {
-        $q.notify({ type: 'warning', message: 'Selected cards not found' })
+        $q.notify({ type: 'warning', message: t('Selected cards not found') })
         return
       }
       flashcards.value = selectedCards
@@ -682,12 +683,12 @@ function saveCardsAndExport() {
     })
     .filter(Boolean) // remove nulls if any
   if (!filteredData.length) {
-    $q.notify({ type: 'negative', color: 'red', message: 'No matching characters to save' })
+    $q.notify({ type: 'negative', color: 'red', message: t('No matching characters to save') })
     return
   } else {
     store.saveNewList(filteredData)
     exportFile(filteredData)
-    $q.notify({ type: 'positive', color: 'red', message: 'Saved' })
+    $q.notify({ type: 'positive', color: 'red', message: t('Saved') })
   }
 }
 
@@ -748,7 +749,7 @@ function openCard(selected) {
     reader.readAsText(file)
   }
   inp.click()
-  $q.notify({ type: 'positive', color: 'blue', message: 'Flashcard file imported' })
+  $q.notify({ type: 'positive', color: 'blue', message: t('Flashcard file imported') })
 }
 
 const filtered = computed(() => {

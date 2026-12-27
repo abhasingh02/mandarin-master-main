@@ -1,4 +1,4 @@
-# to learn mandarin (mandarin-master)
+# SinoNest
 
 Created by Abha singh (abhasingh.02@gmail.com)
 

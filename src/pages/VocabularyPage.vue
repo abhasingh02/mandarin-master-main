@@ -3,26 +3,26 @@
     <div style="max-width: 900px; width: 100%">
       <div class="row items-center q-mb-md">
         <q-icon name="storage" color="primary" size="52px" class="q-mr-md" />
-        <div class="text-h5">Smart Vocabulary – LingoBaby</div>
+        <div class="text-h5">{{ t('Smart Vocabulary – LingoBaby') }}</div>
       </div>
 
-      <q-input v-model="text" filled label="Type a sentence" @keyup.enter="onAdd" />
+      <q-input v-model="text" filled :label="t('Type a sentence')" @keyup.enter="onAdd" />
 
       <div class="row q-gutter-sm q-mt-md">
-        <q-btn color="primary" label="Add Sentence" @click="onAdd" />
-        <q-btn color="secondary" label="Search Word" @click="onSearch" />
-        <q-btn color="orange-9" label="Export JSON" icon="download" @click="onExportJSON" />
+        <q-btn color="primary" :label="t('Add Sentence')" @click="onAdd" />
+        <q-btn color="secondary" :label="t('Search Word')" @click="onSearch" />
+        <q-btn color="orange-9" :label="t('Export JSON')" icon="download" @click="onExportJSON" />
 
-        <q-btn color="blue-7" label="Download Doc" icon="article" @click="onDownloadDoc" />
-        <q-btn color="green-7" label="Download Excel" icon="table_view" @click="onDownloadExcel" />
-        <q-btn flat label="Reset" color="grey" @click="clearAll" />
+        <q-btn color="blue-7" :label="t('Download Doc')" icon="article" @click="onDownloadDoc" />
+        <q-btn color="green-7" :label="t('Download Excel')" icon="table_view" @click="onDownloadExcel" />
+        <q-btn flat :label="t('Reset')" color="grey" @click="clearAll" />
       </div>
 
       <q-separator spaced />
 
       <q-table
         v-if="vocabulary.length > 0"
-        title="Vocabulary Data"
+        :title="t('Vocabulary Data')"
         :rows="vocabulary"
         :columns="columns"
         row-key="word"
@@ -40,7 +40,7 @@
                 :disable="props.rowIndex === 0"
                 @click="moveUp(props.rowIndex)"
               >
-                <q-tooltip>Move Up</q-tooltip>
+                <q-tooltip>{{ t('Move Up') }}</q-tooltip>
               </q-btn>
 
               <!-- ⬇ MOVE DOWN -->
@@ -52,7 +52,7 @@
                 :disable="props.rowIndex === vocabulary.length - 1"
                 @click="moveDown(props.rowIndex)"
               >
-                <q-tooltip>Move Down</q-tooltip>
+                <q-tooltip>{{ t('Move Down') }}</q-tooltip>
               </q-btn>
 
               <!-- 📋 COPY -->
@@ -64,7 +64,7 @@
                 icon="content_copy"
                 @click="copyWord(props.row)"
               >
-                <q-tooltip>Copy</q-tooltip>
+                <q-tooltip>{{ t('Copy') }}</q-tooltip>
               </q-btn>
 
               <!-- 🗑 DELETE -->
@@ -76,7 +76,7 @@
                 icon="delete"
                 @click="deleteWord(props.row.word)"
               >
-                <q-tooltip>Delete</q-tooltip>
+                <q-tooltip>{{ t('Delete') }}</q-tooltip>
               </q-btn>
             </div>
           </q-td>
@@ -86,7 +86,7 @@
       <q-card flat bordered class="q-pa-sm q-mt-md bg-blue-grey-1">
         <div class="row items-center q-px-md q-pt-sm">
           <div class="text-subtitle2 text-uppercase text-weight-bold text-blue-grey-7">
-            Practice Sentences
+            {{ t('Practice sentences') }}
           </div>
           <q-space />
           <div class="row items-center no-wrap">
@@ -100,7 +100,7 @@
               style="width: 60px"
               @focus="$event.target.select()"
             />
-            <div class="text-caption q-ml-xs text-blue-grey-7">of {{ savedSenetences.length }}</div>
+            <div class="text-caption q-ml-xs text-blue-grey-7">{{ t('of') }} {{ savedSenetences.length }}</div>
           </div>
         </div>
 
@@ -130,7 +130,7 @@
                     class="q-mr-xs"
                     @click="copySentence(item.text)"
                   >
-                    <q-tooltip>Copy Sentence</q-tooltip>
+                    <q-tooltip>{{ t('Copy sentence') }}</q-tooltip>
                   </q-btn>
 
                   <q-btn
@@ -151,14 +151,14 @@
           <q-btn
             flat
             icon="chevron_left"
-            label="Prev"
+            :label="t('Prev')"
             :disable="sentencePage === 0"
             @click="sentencePage--"
           />
           <q-btn
             flat
             icon-right="chevron_right"
-            label="Next"
+            :label="t('Next')"
             :disable="(sentencePage + 1) * 5 >= allSentences.length"
             @click="sentencePage++"
           />
@@ -169,6 +169,7 @@
 </template>
 
 <script setup>
+import { t } from 'src/i18n'
 import { ref, computed, onMounted } from 'vue'
 import { exportFile, copyToClipboard, useQuasar } from 'quasar'
 import sentence from 'src/data/sentence.json'
@@ -182,23 +183,23 @@ const savedSenetences = ref([])
 const vocabulary = ref(JSON.parse(localStorage.getItem('lingobaby_data') || '[]'))
 
 // const columns = [
-//   { name: 'word', label: 'Word', field: 'word', align: 'left', sortable: true },
-//   { name: 'sentence', label: 'Original Sentence', field: 'sentence', align: 'left' },
-//   { name: 'datetime', label: 'Date Added', field: 'datetime', align: 'right' },
+//   { name: 'word', label: t('Word'), field: 'word', align: 'left', sortable: true },
+//   { name: 'sentence', label: t('Original Sentence'), field: 'sentence', align: 'left' },
+//   { name: 'datetime', label: t('Date Added'), field: 'datetime', align: 'right' },
 // ]
-const columns = [
-  { name: 'word', label: 'Word', field: 'word', align: 'left', sortable: true },
-  { name: 'sentence', label: 'Original Sentence', field: 'sentence', align: 'left' },
-  { name: 'datetime', label: 'Date Added', field: 'datetime', align: 'right' },
+const columns = computed(() => [
+  { name: 'word', label: t('Word'), field: 'word', align: 'left', sortable: true },
+  { name: 'sentence', label: t('Original Sentence'), field: 'sentence', align: 'left' },
+  { name: 'datetime', label: t('Date Added'), field: 'datetime', align: 'right' },
 
   // 🔴 Action column
   {
     name: 'actions',
-    label: 'Actions',
+    label: t('Actions'),
     field: 'actions',
     align: 'center',
   },
-]
+])
 
 onMounted(async () => {
   try {
@@ -286,7 +287,7 @@ function copyWord(row) {
   copyToClipboard(text)
     .then(() => {
       $q.notify({
-        message: 'Copied to clipboard',
+        message: t('Copied to clipboard'),
         color: 'positive',
         icon: 'check',
         timeout: 1000,
@@ -294,7 +295,7 @@ function copyWord(row) {
     })
     .catch(() => {
       $q.notify({
-        message: 'Copy failed',
+        message: t('Copy failed'),
         color: 'negative',
       })
     })
@@ -302,7 +303,7 @@ function copyWord(row) {
 
 function deleteWord(word) {
   $q.dialog({
-    title: 'Confirm Delete',
+    title: t('Confirm Delete'),
     message: `Delete "${word}" from vocabulary?`,
     cancel: true,
     persistent: true,
@@ -312,7 +313,7 @@ function deleteWord(word) {
 
     $q.notify({
       color: 'negative',
-      message: 'Word deleted',
+      message: t('Word deleted'),
     })
   })
 }
@@ -340,14 +341,14 @@ function copySentence(text) {
   copyToClipboard(cleanText)
     .then(() => {
       $q.notify({
-        message: 'Sentence copied!',
+        message: t('Sentence copied!'),
         color: 'positive',
         icon: 'check',
         timeout: 1000,
       })
     })
     .catch(() => {
-      $q.notify({ message: 'Copy failed', color: 'negative' })
+      $q.notify({ message: t('Copy failed'), color: 'negative' })
     })
 }
 
@@ -364,9 +365,9 @@ function speakText(symbol, lang = 'en-US') {
         pitch: 1.0,
       },
       () => console.log('Native TTS Success'),
-      (err) => $q.notify({ type: 'negative', message: 'TTS Error: ' + err }),
+      (err) => $q.notify({ type: 'negative', message: t('TTS Error: ') + err }),
     )
-    $q.notify({ type: 'positive', message: 'Speaking ' + textToSpeak })
+    $q.notify({ type: 'positive', message: t('Speaking ') + textToSpeak })
   }
   // 2. Electron / Web / Localhost Fallback
   else if (window.speechSynthesis) {
@@ -378,7 +379,7 @@ function speakText(symbol, lang = 'en-US') {
     utterance.rate = 0.5
     window.speechSynthesis.speak(utterance)
   } else {
-    $q.notify({ type: 'warning', message: 'TTS not supported on this device' })
+    $q.notify({ type: 'warning', message: t('TTS not supported on this device') })
   }
 }
 
@@ -440,7 +441,7 @@ function onDownloadDoc() {
 
 function onDownloadExcel() {
   if (vocabulary.value.length === 0) {
-    $q.notify({ message: 'No data to export', color: 'warning' })
+    $q.notify({ message: t('No data to export'), color: 'warning' })
     return
   }
 

@@ -8,17 +8,25 @@
           dense
           icon="menu"
           class="lt-md app-menu-toggle"
-          aria-label="Open navigation"
+          :aria-label="t('Open navigation')"
           @click="drawerOpen = !drawerOpen"
         />
         <div class="brand-mark gt-sm" aria-hidden="true">文</div>
-        <q-toolbar-title class="app-toolbar-title">
-          <span class="gt-sm">Your learning space</span>
-          <span class="lt-md">Mandarin Master</span>
-        </q-toolbar-title>
-        <q-chip class="learning-stat" icon="auto_stories" color="green-1" text-color="green-9">
-          {{ characters.length }} characters
-        </q-chip>
+        <q-toolbar-title class="app-toolbar-title"> SinoNest </q-toolbar-title>
+        <q-select
+          v-model="locale"
+          dense
+          borderless
+          emit-value
+          map-options
+          :options="languages"
+          option-value="code"
+          option-label="native"
+          :label="t('Interface')"
+          style="min-width: 106px"
+        >
+          <template #prepend><q-icon name="language" /></template>
+        </q-select>
       </q-toolbar>
     </q-header>
 
@@ -26,47 +34,63 @@
       <div class="drawer-brand">
         <div class="brand-mark">文</div>
         <div>
-          <div class="brand-name">Mandarin Master</div>
-          <div class="brand-caption">A little practice, every day</div>
+          <div class="brand-name">SinoNest</div>
+          <div class="brand-caption">{{ t('A little practice, every day') }}</div>
         </div>
       </div>
 
-      <div class="drawer-label">LEARN</div>
+      <div class="drawer-label">{{ t('LEARN') }}</div>
       <q-list class="drawer-nav">
         <q-item
-          v-for="item in learningLinks"
-          :key="item.to"
-          clickable
-          v-ripple
-          :to="item.to"
-          exact-active-class="nav-item-active"
+          v-for="link in studyLinks"
+          :key="link.to"
+          :to="link.to"
           class="nav-item"
+          exact-active-class="nav-item-active"
+          ><q-item-section avatar><q-icon :name="link.icon" /></q-item-section
+          ><q-item-section>{{ t(link.label) }}</q-item-section></q-item
         >
-          <q-item-section avatar>
-            <q-icon :name="item.icon" />
-          </q-item-section>
-          <q-item-section>{{ item.label }}</q-item-section>
-          <q-item-section v-if="item.to === '/home'" side>
-            <q-icon name="chevron_right" size="18px" />
-          </q-item-section>
-        </q-item>
       </q-list>
+      <q-expansion-item
+        icon="translate"
+        :label="t('Mandarin library')"
+        :default-opened="!$route.meta.study"
+      >
+        <q-list class="drawer-nav">
+          <q-item
+            v-for="item in learningLinks"
+            :key="item.to"
+            clickable
+            v-ripple
+            :to="item.to"
+            exact-active-class="nav-item-active"
+            class="nav-item"
+          >
+            <q-item-section avatar>
+              <q-icon :name="item.icon" />
+            </q-item-section>
+            <q-item-section>{{ item.label }}</q-item-section>
+            <q-item-section v-if="item.to === '/mandarin'" side>
+              <q-icon name="chevron_right" size="18px" />
+            </q-item-section>
+          </q-item>
+        </q-list>
 
-      <div class="drawer-label q-mt-lg">YOUR TOOLS</div>
-      <q-list class="drawer-nav">
-        <q-item clickable v-ripple class="nav-item" @click="routePage('/exports')">
-          <q-item-section avatar><q-icon name="download" /></q-item-section>
-          <q-item-section>Export data</q-item-section>
-        </q-item>
-        <q-item clickable v-ripple class="nav-item" @click="exportToJSONBin()">
-          <q-item-section avatar><q-icon name="cloud_sync" /></q-item-section>
-          <q-item-section>Cloud sync</q-item-section>
-        </q-item>
-      </q-list>
-
+        <div class="drawer-label q-mt-lg">{{ t('YOUR TOOLS') }}</div>
+        <q-list class="drawer-nav">
+          <q-item clickable v-ripple class="nav-item" @click="routePage('/exports')">
+            <q-item-section avatar><q-icon name="download" /></q-item-section>
+            <q-item-section>{{ t('Export data') }}</q-item-section>
+          </q-item>
+          <q-item clickable v-ripple class="nav-item" @click="exportToJSONBin()">
+            <q-item-section avatar><q-icon name="cloud_sync" /></q-item-section>
+            <q-item-section>{{ t('Cloud sync') }}</q-item-section>
+          </q-item>
+        </q-list>
+      </q-expansion-item>
       <div class="drawer-note">
         <q-icon name="lightbulb" color="amber-8" size="20px" />
-        <span>Small steps add up. Keep your learning streak going!</span>
+        <span>{{ t('Small steps add up. Keep your learning streak going!') }}</span>
       </div>
     </q-drawer>
 
@@ -83,34 +107,41 @@
         indicator-color="transparent"
         class="mobile-tabs"
       >
-        <q-route-tab to="/home" exact icon="home" label="Home" />
-        <q-route-tab to="/flashcard" icon="style" label="Cards" />
-        <q-route-tab to="/words" icon="menu_book" label="Words" />
-        <q-route-tab to="/vocabulary" icon="edit_note" label="Practice" />
-      </q-tabs>
+        <q-route-tab
+          v-for="link in studyLinks"
+          :key="link.to"
+          :to="link.to"
+          :icon="link.icon"
+          :label="t(link.label)"
+          exact
+      /></q-tabs>
     </q-footer>
   </q-layout>
 </template>
 
 <script setup>
-import { ref } from 'vue'
+import { studyLinks } from 'src/data/courses'
+import { t, locale, languages, setupLanguage } from 'src/i18n'
+import { computed, ref } from 'vue'
 import { useRouter } from 'vue-router'
 import ImportExportMixin from '../mixins/import-export-mixin.js'
 import { loadCharacters } from 'src/api/character'
 
+setupLanguage()
 const characters = ref(loadCharacters())
 const drawerOpen = ref(false)
 const router = useRouter()
 const { exportFile, exportToJSONBin } = ImportExportMixin()
 
-const learningLinks = [
-  { label: 'Home', icon: 'home', to: '/home' },
-  { label: 'Characters', icon: 'translate', to: '/all-symbols' },
-  { label: 'Flashcards', icon: 'style', to: '/flashcard' },
-  { label: 'Vocabulary builder', icon: 'edit_note', to: '/vocabulary' },
-  { label: 'Word dictionary', icon: 'menu_book', to: '/words' },
-  { label: 'Add a character', icon: 'add_circle', to: '/add' },
-]
+const learningLinks = computed(() => [
+  { label: t('Mandarin library'), icon: 'school', to: '/mandarin' },
+
+  { label: t('Characters'), icon: 'translate', to: '/all-symbols' },
+  { label: t('Flashcards'), icon: 'style', to: '/flashcard' },
+  { label: t('Vocabulary builder'), icon: 'edit_note', to: '/vocabulary' },
+  { label: t('Word dictionary'), icon: 'menu_book', to: '/words' },
+  { label: t('Add a character'), icon: 'add_circle', to: '/add' },
+])
 
 function routePage(pageName) {
   if (pageName === '/exports') {

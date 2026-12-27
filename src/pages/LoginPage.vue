@@ -2,18 +2,18 @@
   <q-page class="row justify-center items-center q-pa-md bg-grey-2">
     <q-card class="q-pa-lg shadow-4" style="width: 400px; max-width: 95%">
       <!-- Title -->
-      <div class="text-h5 text-center q-mb-md">🔐 Login / Signup</div>
+      <div class="text-h5 text-center q-mb-md">{{ t('🔐 Login / Signup') }}</div>
 
       <!-- EMAIL FORM -->
       <q-form class="q-gutter-md">
         <!-- Email -->
-        <q-input filled v-model="email" label="Email" type="email" prepend-icon="mail" />
+        <q-input filled v-model="email" :label="t('Email')" type="email" prepend-icon="mail" />
 
         <!-- Password -->
         <q-input
           filled
           v-model="password"
-          label="Password"
+          :label="t('Password')"
           :type="showPassword ? 'text' : 'password'"
           prepend-icon="lock"
         >
@@ -27,14 +27,14 @@
         </q-input>
 
         <!-- Login -->
-        <q-btn label="Login" color="primary" class="full-width" @click="handleEmailLogin" />
+        <q-btn :label="t('Login')" color="primary" class="full-width" @click="handleEmailLogin" />
 
         <!-- Signup -->
-        <q-btn label="Signup" color="secondary" class="full-width q-mt-sm" @click="handleSignup" />
+        <q-btn :label="t('Signup')" color="secondary" class="full-width q-mt-sm" @click="handleSignup" />
       </q-form>
 
       <!-- Divider -->
-      <div class="text-center q-mt-md text-grey">───── Or Continue With ─────</div>
+      <div class="text-center q-mt-md text-grey">{{ t('───── Or Continue With ─────') }}</div>
 
       <!-- GOOGLE LOGIN -->
       <q-btn
@@ -49,13 +49,14 @@
           src="https://developers.google.com/identity/images/g-logo.png"
           style="width: 20px; margin-right: 10px"
         />
-        Sign up / Login with Google
+        {{ t('Sign up / Login with Google') }}
       </q-btn>
     </q-card>
   </q-page>
 </template>
 
 <script setup>
+import { t } from 'src/i18n'
 import { ref, onMounted } from 'vue'
 import { useRouter } from 'vue-router'
 import { useQuasar } from 'quasar'
@@ -109,7 +110,7 @@ function initGoogle() {
 
 function handleGoogleSignup() {
   if (!window.googleReady) {
-    $q.notify({ type: 'negative', message: 'Google not loaded yet...' })
+    $q.notify({ type: 'negative', message: t('Google not loaded yet...') })
     return
   }
 
@@ -148,7 +149,7 @@ function handleGoogleResponse(response) {
 // EMAIL SIGNUP (store encrypted password)
 function handleSignup() {
   if (!email.value || !password.value) {
-    $q.notify({ type: 'negative', message: 'Enter email & password' })
+    $q.notify({ type: 'negative', message: t('Enter email & password') })
     return
   }
 
@@ -157,7 +158,7 @@ function handleSignup() {
   const exists = usersDb.find((u) => u.email === email.value)
 
   if (exists) {
-    $q.notify({ type: 'negative', message: 'Email already exists' })
+    $q.notify({ type: 'negative', message: t('Email already exists') })
     return
   }
 
@@ -168,7 +169,7 @@ function handleSignup() {
 
   localStorage.setItem('usersDb', JSON.stringify(usersDb))
 
-  $q.notify({ type: 'positive', message: 'Signup successful!' })
+  $q.notify({ type: 'positive', message: t('Signup successful!') })
 
   localStorage.setItem('user', encrypt({ email: email.value }))
   router.push('/home')
@@ -181,7 +182,7 @@ function handleEmailLogin() {
   const exists = usersDb.find((u) => u.email === email.value)
 
   if (!exists) {
-    $q.notify({ type: 'negative', message: 'No account found' })
+    $q.notify({ type: 'negative', message: t('No account found') })
     return
   }
 
@@ -189,12 +190,12 @@ function handleEmailLogin() {
     const decrypted = decrypt(exists.password)
 
     if (decrypted !== password.value) {
-      $q.notify({ type: 'negative', message: 'Incorrect password' })
+      $q.notify({ type: 'negative', message: t('Incorrect password') })
       return
     }
   }
 
-  $q.notify({ type: 'positive', message: 'Login successful!' })
+  $q.notify({ type: 'positive', message: t('Login successful!') })
 
   localStorage.setItem('user', encrypt({ email: email.value }))
   router.push('/home')
@@ -209,7 +210,7 @@ function logout() {
 
   $q.notify({
     type: 'positive',
-    message: 'Logged out successfully!',
+    message: t('Logged out successfully!'),
   })
 
   // Redirect to login page

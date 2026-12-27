@@ -1,0 +1,1752 @@
+{
+  "Home": [
+    "首页",
+    "主頁",
+    "ホーム",
+    "홈",
+    "Trang chủ"
+  ],
+  "Cards": [
+    "卡片",
+    "卡片",
+    "カード",
+    "카드",
+    "Thẻ"
+  ],
+  "Words": [
+    "词语",
+    "詞語",
+    "単語",
+    "단어",
+    "Từ"
+  ],
+  "Practice": [
+    "练习",
+    "練習",
+    "練習",
+    "연습",
+    "Luyện tập"
+  ],
+  "Characters": [
+    "汉字",
+    "漢字",
+    "漢字",
+    "한자",
+    "Chữ Hán"
+  ],
+  "Flashcards": [
+    "记忆卡",
+    "溫習卡",
+    "暗記カード",
+    "암기 카드",
+    "Thẻ ghi nhớ"
+  ],
+  "Vocabulary builder": [
+    "词汇练习",
+    "詞彙練習",
+    "語彙練習",
+    "어휘 연습",
+    "Luyện từ"
+  ],
+  "Word dictionary": [
+    "词典",
+    "詞典",
+    "辞書",
+    "사전",
+    "Từ điển"
+  ],
+  "Add a character": [
+    "添加汉字",
+    "加入漢字",
+    "漢字を追加",
+    "한자 추가",
+    "Thêm chữ"
+  ],
+  "Open navigation": [
+    "打开菜单",
+    "開啟選單",
+    "メニューを開く",
+    "메뉴 열기",
+    "Mở menu"
+  ],
+  "Your learning space": [
+    "学习空间",
+    "學習空間",
+    "学習スペース",
+    "학습 공간",
+    "Góc học tập"
+  ],
+  "characters": [
+    "个汉字",
+    "個漢字",
+    "文字",
+    "자",
+    "chữ"
+  ],
+  "A little practice, every day": [
+    "每天练一点",
+    "每日練少少",
+    "毎日少しずつ",
+    "매일 조금씩",
+    "Mỗi ngày một chút"
+  ],
+  "LEARN": [
+    "学习",
+    "學習",
+    "学ぶ",
+    "학습",
+    "Học"
+  ],
+  "YOUR TOOLS": [
+    "工具",
+    "工具",
+    "ツール",
+    "도구",
+    "Công cụ"
+  ],
+  "Export data": [
+    "导出数据",
+    "匯出資料",
+    "データ出力",
+    "데이터 내보내기",
+    "Xuất dữ liệu"
+  ],
+  "Cloud sync": [
+    "云同步",
+    "雲端同步",
+    "クラウド同期",
+    "클라우드 동기화",
+    "Đồng bộ đám mây"
+  ],
+  "Small steps add up. Keep your learning streak going!": [
+    "积少成多，坚持每天学习！",
+    "積少成多，記住日日學呀！",
+    "毎日の積み重ねを大切に！",
+    "매일 꾸준히 공부해 보세요!",
+    "Hãy duy trì học mỗi ngày!"
+  ],
+  "YOUR DAILY PRACTICE": [
+    "每日练习",
+    "每日練習",
+    "今日の練習",
+    "오늘의 연습",
+    "Luyện tập hằng ngày"
+  ],
+  "Make a little progress": [
+    "进步一点",
+    "進步少少",
+    "一歩ずつ前進",
+    "조금씩 성장해요",
+    "Tiến bộ từng chút"
+  ],
+  "every day.": [
+    "每一天。",
+    "每一日。",
+    "毎日。",
+    "매일매일.",
+    "mỗi ngày."
+  ],
+  "Find a character, explore its meaning, and grow your Mandarin one step at a time.": [
+    "查找汉字，了解字义，逐步提高普通话水平。",
+    "搵個漢字，了解字義，一步步學好普通話。",
+    "漢字を調べて意味を学び、中国語を身につけましょう。",
+    "한자를 찾고 뜻을 익히며 중국어 실력을 키워 보세요.",
+    "Tra chữ, tìm hiểu nghĩa và từng bước học tiếng Trung."
+  ],
+  "Search a word or Chinese character": [
+    "搜索单词或汉字",
+    "搵詞語或漢字",
+    "単語や漢字を検索",
+    "단어나 한자 검색",
+    "Tìm từ hoặc chữ Hán"
+  ],
+  "Try 你好 or hello": [
+    "试试你好或 hello",
+    "試下你好或者 hello",
+    "例 你好、hello",
+    "예시 你好 또는 hello",
+    "Thử 你好 hoặc hello"
+  ],
+  "Search": [
+    "搜索",
+    "搜尋",
+    "検索",
+    "검색",
+    "Tìm"
+  ],
+  "PICK UP WHERE YOU LEFT OFF": [
+    "继续学习",
+    "繼續學習",
+    "続きから学ぶ",
+    "이어서 학습",
+    "Học tiếp"
+  ],
+  "What would you like to learn?": [
+    "想学什么？",
+    "想學咩？",
+    "何を学びますか？",
+    "무엇을 배울까요?",
+    "Bạn muốn học gì?"
+  ],
+  "New character": [
+    "新字",
+    "新字",
+    "新しい漢字",
+    "새 한자",
+    "Chữ mới"
+  ],
+  "Add a symbol to your collection": [
+    "添加到字库",
+    "加入字庫",
+    "漢字を登録",
+    "한자 모음에 추가",
+    "Thêm vào bộ sưu tập"
+  ],
+  "Explore characters": [
+    "探索汉字",
+    "探索漢字",
+    "漢字を探す",
+    "한자 탐색",
+    "Khám phá chữ Hán"
+  ],
+  "Browse your Mandarin library": [
+    "浏览字库",
+    "瀏覽字庫",
+    "漢字一覧を見る",
+    "한자 모음 보기",
+    "Xem kho chữ"
+  ],
+  "Kangxi radicals": [
+    "康熙部首",
+    "康熙部首",
+    "康熙部首",
+    "강희자전 부수",
+    "Bộ thủ Khang Hy"
+  ],
+  "Learn the building blocks": [
+    "认识基本部件",
+    "認識基本部件",
+    "漢字の構成を学ぶ",
+    "한자 구성 익히기",
+    "Học các thành phần cơ bản"
+  ],
+  "Review words at your pace": [
+    "按自己的节奏复习",
+    "跟自己步伐溫習",
+    "自分のペースで復習",
+    "내 속도에 맞게 복습",
+    "Ôn theo tốc độ của bạn"
+  ],
+  "Characters to discover": [
+    "待学汉字",
+    "未學嘅字",
+    "未登録の漢字",
+    "새로 배울 한자",
+    "Chữ cần khám phá"
+  ],
+  "characters in your words are not in your collection yet.": [
+    "个字尚未加入字库。",
+    "個字仲未加入字庫。",
+    "文字が未登録です。",
+    "자가 아직 등록되지 않았습니다.",
+    "chữ trong các từ chưa có trong bộ sưu tập."
+  ],
+  "Practice sentences": [
+    "例句练习",
+    "例句練習",
+    "例文練習",
+    "문장 연습",
+    "Luyện câu"
+  ],
+  "Read, listen, and build confidence": [
+    "多读多听，增强信心",
+    "多讀多聽，建立信心",
+    "読んで聞いて自信をつけよう",
+    "읽고 들으며 자신감을 키우세요",
+    "Đọc và nghe để tự tin hơn"
+  ],
+  "of": [
+    "/",
+    "/",
+    "/",
+    "/",
+    "/"
+  ],
+  "Copy sentence": [
+    "复制句子",
+    "複製句子",
+    "文をコピー",
+    "문장 복사",
+    "Sao chép câu"
+  ],
+  "Speak sentence": [
+    "朗读句子",
+    "讀出句子",
+    "文を読み上げる",
+    "문장 듣기",
+    "Đọc câu"
+  ],
+  "Previous": [
+    "上一个",
+    "上一個",
+    "前へ",
+    "이전",
+    "Trước"
+  ],
+  "Next": [
+    "下一个",
+    "下一個",
+    "次へ",
+    "다음",
+    "Tiếp"
+  ],
+  "Sentence translator": [
+    "句子翻译",
+    "句子翻譯",
+    "文の翻訳",
+    "문장 번역",
+    "Dịch câu"
+  ],
+  "Practice in both directions": [
+    "双向练习",
+    "雙向練習",
+    "双方向で練習",
+    "양방향 연습",
+    "Luyện hai chiều"
+  ],
+  "Speak source text": [
+    "朗读原文",
+    "讀出原文",
+    "原文を読み上げる",
+    "원문 듣기",
+    "Đọc bản gốc"
+  ],
+  "Translate": [
+    "翻译",
+    "翻譯",
+    "翻訳",
+    "번역",
+    "Dịch"
+  ],
+  "YOUR TRANSLATION": [
+    "译文",
+    "譯文",
+    "訳文",
+    "번역 결과",
+    "Bản dịch"
+  ],
+  "Speak translation": [
+    "朗读译文",
+    "讀出譯文",
+    "訳文を読み上げる",
+    "번역 듣기",
+    "Đọc bản dịch"
+  ],
+  "Your translation will appear here.": [
+    "译文将在这里显示。",
+    "譯文會喺呢度顯示。",
+    "ここに訳文が表示されます。",
+    "번역이 여기에 표시됩니다.",
+    "Bản dịch sẽ hiện ở đây."
+  ],
+  "Tap a character to explore it": [
+    "点击汉字查看详情",
+    "撳個字睇詳情",
+    "漢字をタップして詳細を見る",
+    "한자를 눌러 자세히 보기",
+    "Chạm vào chữ để xem"
+  ],
+  "Your learning library": [
+    "学习资料库",
+    "學習資料庫",
+    "学習ライブラリ",
+    "학습 자료실",
+    "Thư viện học tập"
+  ],
+  "Export a backup or create a spreadsheet.": [
+    "导出备份或创建表格。",
+    "匯出備份或者建立試算表。",
+    "バックアップや表を作成します。",
+    "백업을 내보내거나 표를 만드세요.",
+    "Xuất bản sao lưu hoặc tạo bảng tính."
+  ],
+  "Symbols": [
+    "字符",
+    "字符",
+    "文字",
+    "문자",
+    "Ký tự"
+  ],
+  "Dictionary": [
+    "词典",
+    "詞典",
+    "辞書",
+    "사전",
+    "Từ điển"
+  ],
+  "Create Excel": [
+    "创建 Excel",
+    "建立 Excel",
+    "Excel 作成",
+    "Excel 만들기",
+    "Tạo Excel"
+  ],
+  "Hear Mandarin": [
+    "听普通话",
+    "聽普通話",
+    "中国語を聞く",
+    "중국어 듣기",
+    "Nghe tiếng Trung"
+  ],
+  "Write in English": [
+    "输入英语",
+    "輸入英文",
+    "英語で入力",
+    "영어로 입력",
+    "Nhập tiếng Anh"
+  ],
+  "Write in Mandarin": [
+    "输入中文",
+    "輸入中文",
+    "中国語で入力",
+    "중국어로 입력",
+    "Nhập tiếng Trung"
+  ],
+  "Back": [
+    "返回",
+    "返回",
+    "戻る",
+    "뒤로",
+    "Quay lại"
+  ],
+  "✏️ Edit Character": [
+    "✏️ 编辑汉字",
+    "✏️ 編輯漢字",
+    "✏️ 漢字を編集",
+    "✏️ 한자 편집",
+    "✏️ Sửa chữ"
+  ],
+  "➕ Add New Character": [
+    "➕ 添加汉字",
+    "➕ 加入漢字",
+    "➕ 漢字を追加",
+    "➕ 한자 추가",
+    "➕ Thêm chữ"
+  ],
+  "Symbol (汉字)": [
+    "汉字",
+    "漢字",
+    "漢字",
+    "한자",
+    "Chữ Hán"
+  ],
+  "Pinyin": [
+    "拼音",
+    "拼音",
+    "ピンイン",
+    "병음",
+    "Bính âm"
+  ],
+  "Meaning": [
+    "含义",
+    "意思",
+    "意味",
+    "뜻",
+    "Nghĩa"
+  ],
+  "Radical and Structure": [
+    "部首与结构",
+    "部首同結構",
+    "部首と構造",
+    "부수와 구조",
+    "Bộ thủ và cấu trúc"
+  ],
+  "Click to edit Radical and Structure": [
+    "点击编辑部首与结构",
+    "撳呢度編輯部首同結構",
+    "クリックして部首と構造を編集",
+    "눌러서 부수와 구조 편집",
+    "Nhấn để sửa bộ thủ và cấu trúc"
+  ],
+  "Notes": [
+    "笔记",
+    "筆記",
+    "メモ",
+    "메모",
+    "Ghi chú"
+  ],
+  "Word": [
+    "词语",
+    "詞語",
+    "単語",
+    "단어",
+    "Từ"
+  ],
+  "Meaning(s)": [
+    "释义",
+    "釋義",
+    "語義",
+    "의미",
+    "Các nghĩa"
+  ],
+  "Examples:": [
+    "例子",
+    "例子",
+    "例",
+    "예시",
+    "Ví dụ"
+  ],
+  "Similar-looking Characters:": [
+    "形近字",
+    "形近字",
+    "似た漢字",
+    "비슷한 한자",
+    "Chữ gần giống"
+  ],
+  "Write formatted meaning here...": [
+    "输入详细释义…",
+    "輸入詳細釋義…",
+    "意味を入力…",
+    "뜻 입력…",
+    "Nhập nghĩa chi tiết…"
+  ],
+  "Cancel": [
+    "取消",
+    "取消",
+    "キャンセル",
+    "취소",
+    "Hủy"
+  ],
+  "Save": [
+    "保存",
+    "儲存",
+    "保存",
+    "저장",
+    "Lưu"
+  ],
+  "Update Character": [
+    "更新汉字",
+    "更新漢字",
+    "漢字を更新",
+    "한자 수정",
+    "Cập nhật chữ"
+  ],
+  "Save Character": [
+    "保存汉字",
+    "儲存漢字",
+    "漢字を保存",
+    "한자 저장",
+    "Lưu chữ"
+  ],
+  "No": [
+    "否",
+    "唔係",
+    "いいえ",
+    "아니요",
+    "Không"
+  ],
+  "Yes": [
+    "是",
+    "係",
+    "はい",
+    "예",
+    "Có"
+  ],
+  "YOUR CHARACTER LIBRARY": [
+    "我的字库",
+    "我嘅字庫",
+    "漢字ライブラリ",
+    "내 한자 모음",
+    "Kho chữ Hán"
+  ],
+  "Discover the building blocks behind Chinese characters.": [
+    "了解汉字的基本组成。",
+    "認識漢字嘅基本組成。",
+    "漢字の基本構成を学びましょう。",
+    "한자의 기본 구성을 알아보세요.",
+    "Khám phá các thành phần của chữ Hán."
+  ],
+  "Browse your collection and open any character to learn more.": [
+    "浏览字库，点击汉字查看详情。",
+    "瀏覽字庫，撳個字睇詳情。",
+    "一覧から漢字を選んで詳しく見ましょう。",
+    "한자를 선택해 자세히 보세요.",
+    "Chọn chữ trong bộ sưu tập để xem chi tiết."
+  ],
+  "radicals": [
+    "个部首",
+    "個部首",
+    "部首",
+    "개 부수",
+    "bộ thủ"
+  ],
+  "Your collection": [
+    "我的收藏",
+    "我嘅收藏",
+    "コレクション",
+    "내 모음",
+    "Bộ sưu tập"
+  ],
+  "Showing": [
+    "显示",
+    "顯示",
+    "表示中",
+    "표시",
+    "Hiển thị"
+  ],
+  "Per page": [
+    "每页",
+    "每頁",
+    "表示件数",
+    "페이지당",
+    "Mỗi trang"
+  ],
+  "Radical": [
+    "部首",
+    "部首",
+    "部首",
+    "부수",
+    "Bộ thủ"
+  ],
+  "Explore character": [
+    "查看汉字",
+    "睇漢字",
+    "漢字を見る",
+    "한자 보기",
+    "Xem chữ"
+  ],
+  "No characters to show": [
+    "暂无汉字",
+    "暫時冇漢字",
+    "漢字がありません",
+    "표시할 한자가 없습니다",
+    "Chưa có chữ"
+  ],
+  "Add a character to start growing your collection.": [
+    "添加汉字，建立自己的字库。",
+    "加入漢字建立自己嘅字庫。",
+    "漢字を追加しましょう。",
+    "한자를 추가해 보세요.",
+    "Thêm chữ để bắt đầu bộ sưu tập."
+  ],
+  "Go to home": [
+    "回到首页",
+    "返主頁",
+    "ホームへ",
+    "홈으로",
+    "Về trang chủ"
+  ],
+  "Edit character": [
+    "编辑汉字",
+    "編輯漢字",
+    "漢字を編集",
+    "한자 편집",
+    "Sửa chữ"
+  ],
+  "Delete character": [
+    "删除汉字",
+    "刪除漢字",
+    "漢字を削除",
+    "한자 삭제",
+    "Xóa chữ"
+  ],
+  "Character not found": [
+    "找不到汉字",
+    "搵唔到漢字",
+    "漢字が見つかりません",
+    "한자를 찾을 수 없습니다",
+    "Không tìm thấy chữ"
+  ],
+  "It may have been removed from your library.": [
+    "可能已从字库中删除。",
+    "可能已經喺字庫刪除咗。",
+    "削除された可能性があります。",
+    "이미 삭제되었을 수 있습니다.",
+    "Chữ có thể đã bị xóa."
+  ],
+  "Back to learning": [
+    "继续学习",
+    "繼續學習",
+    "学習に戻る",
+    "학습으로 돌아가기",
+    "Quay lại học"
+  ],
+  "CHARACTER STUDY": [
+    "汉字学习",
+    "漢字學習",
+    "漢字学習",
+    "한자 학습",
+    "Học chữ Hán"
+  ],
+  "Pinyin unavailable": [
+    "暂无拼音",
+    "冇拼音",
+    "ピンインなし",
+    "병음 없음",
+    "Chưa có bính âm"
+  ],
+  "Play pronunciation": [
+    "播放发音",
+    "播放讀音",
+    "発音を聞く",
+    "발음 듣기",
+    "Nghe phát âm"
+  ],
+  "Practice writing": [
+    "书写练习",
+    "書寫練習",
+    "書き取り練習",
+    "쓰기 연습",
+    "Luyện viết"
+  ],
+  "tone variants": [
+    "种声调",
+    "種聲調",
+    "種類の声調",
+    "개 성조",
+    "biến thể thanh điệu"
+  ],
+  "examples": [
+    "例子",
+    "例子",
+    "例",
+    "예시",
+    "ví dụ"
+  ],
+  "RADICAL & STRUCTURE": [
+    "部首与结构",
+    "部首同結構",
+    "部首と構造",
+    "부수와 구조",
+    "Bộ thủ và cấu trúc"
+  ],
+  "VARIANT": [
+    "异体字",
+    "異體字",
+    "異体字",
+    "이체자",
+    "Dị thể"
+  ],
+  "GO A LITTLE FURTHER": [
+    "深入学习",
+    "深入學習",
+    "さらに学ぶ",
+    "더 알아보기",
+    "Học thêm"
+  ],
+  "Explore this character": [
+    "探索这个字",
+    "認識呢個字",
+    "この漢字を調べる",
+    "이 한자 살펴보기",
+    "Khám phá chữ này"
+  ],
+  "Play example pronunciation": [
+    "朗读例子",
+    "讀出例子",
+    "例を読み上げる",
+    "예시 듣기",
+    "Nghe ví dụ"
+  ],
+  "Find this word": [
+    "查找此词",
+    "搵呢個詞",
+    "この単語を検索",
+    "이 단어 찾기",
+    "Tra từ này"
+  ],
+  "No examples available yet.": [
+    "暂无例子。",
+    "暫時冇例子。",
+    "例はありません。",
+    "예시가 없습니다.",
+    "Chưa có ví dụ."
+  ],
+  "Tone variant": [
+    "变调",
+    "變調",
+    "声調の違い",
+    "성조 변형",
+    "Biến thể thanh điệu"
+  ],
+  "Meaning not available": [
+    "暂无释义",
+    "冇釋義",
+    "意味なし",
+    "뜻 없음",
+    "Chưa có nghĩa"
+  ],
+  "No tone variations available.": [
+    "暂无其他声调。",
+    "冇其他聲調。",
+    "他の声調はありません。",
+    "다른 성조가 없습니다.",
+    "Không có thanh điệu khác."
+  ],
+  "Play similar character pronunciation": [
+    "朗读形近字",
+    "讀出形近字",
+    "似た漢字の発音を聞く",
+    "비슷한 한자 듣기",
+    "Nghe chữ gần giống"
+  ],
+  "No similar characters found.": [
+    "没有形近字。",
+    "搵唔到形近字。",
+    "似た漢字はありません。",
+    "비슷한 한자가 없습니다.",
+    "Không có chữ gần giống."
+  ],
+  "Confirm Edit": [
+    "确认编辑",
+    "確認編輯",
+    "編集の確認",
+    "편집 확인",
+    "Xác nhận sửa"
+  ],
+  "Are you sure you want to edit the details of \"": [
+    "确定要编辑这个字吗？“",
+    "確定要改呢個字？“",
+    "編集しますか？ \"",
+    "편집할까요? \"",
+    "Bạn muốn sửa chữ \""
+  ],
+  "Lookalikes": [
+    "形近字",
+    "形近字",
+    "似た漢字",
+    "비슷한 한자",
+    "Chữ gần giống"
+  ],
+  "Listen": [
+    "收听",
+    "聽",
+    "聞く",
+    "듣기",
+    "Nghe"
+  ],
+  "Oops. Nothing here...": [
+    "页面不存在…",
+    "搵唔到頁面…",
+    "ページがありません…",
+    "페이지가 없습니다…",
+    "Không tìm thấy trang…"
+  ],
+  "Go Home": [
+    "返回首页",
+    "返主頁",
+    "ホームへ",
+    "홈으로",
+    "Về trang chủ"
+  ],
+  "Open": [
+    "打开",
+    "開啟",
+    "開く",
+    "열기",
+    "Mở"
+  ],
+  "Add Flashcard": [
+    "添加卡片",
+    "加入卡片",
+    "カード追加",
+    "카드 추가",
+    "Thêm thẻ"
+  ],
+  "Front (term)": [
+    "正面（词语）",
+    "正面（詞語）",
+    "表（単語）",
+    "앞면(단어)",
+    "Mặt trước (từ)"
+  ],
+  "Back (definition)": [
+    "背面（定义）",
+    "背面（定義）",
+    "裏（定義）",
+    "뒷면(정의)",
+    "Mặt sau (nghĩa)"
+  ],
+  "Add": [
+    "添加",
+    "加入",
+    "追加",
+    "추가",
+    "Thêm"
+  ],
+  "Clear": [
+    "清空",
+    "清空",
+    "クリア",
+    "지우기",
+    "Xóa hết"
+  ],
+  "Generate Flashcards From Table": [
+    "从表格生成卡片",
+    "由表格產生卡片",
+    "表からカードを作成",
+    "표에서 카드 만들기",
+    "Tạo thẻ từ bảng"
+  ],
+  "Paste rows from Excel (Front | Back)": [
+    "粘贴 Excel 行（正面 / 背面）",
+    "貼上 Excel 列（正面 / 背面）",
+    "Excel の行を貼り付け（表 / 裏）",
+    "Excel 행 붙여넣기 (앞면 / 뒷면)",
+    "Dán hàng Excel (trước / sau)"
+  ],
+  "Copy rows from Excel and paste here...": [
+    "在此粘贴 Excel 数据…",
+    "喺呢度貼上 Excel 資料…",
+    "Excel からコピーして貼り付け…",
+    "Excel에서 복사해 붙여넣기…",
+    "Dán dữ liệu từ Excel…"
+  ],
+  "Upload Excel": [
+    "上传 Excel",
+    "上載 Excel",
+    "Excel をアップロード",
+    "Excel 업로드",
+    "Tải Excel lên"
+  ],
+  "Generate": [
+    "生成",
+    "產生",
+    "生成",
+    "생성",
+    "Tạo"
+  ],
+  "Append": [
+    "追加",
+    "附加",
+    "追記",
+    "이어 붙이기",
+    "Thêm vào"
+  ],
+  "List (": [
+    "列表 (",
+    "列表 (",
+    "一覧 (",
+    "목록 (",
+    "Danh sách ("
+  ],
+  "⟨ Prev": [
+    "⟨ 上一张",
+    "⟨ 上一張",
+    "⟨ 前へ",
+    "⟨ 이전",
+    "⟨ Trước"
+  ],
+  "Next ⟩": [
+    "下一张 ⟩",
+    "下一張 ⟩",
+    "次へ ⟩",
+    "다음 ⟩",
+    "Tiếp ⟩"
+  ],
+  "Back side": [
+    "背面",
+    "背面",
+    "裏面",
+    "뒷면",
+    "Mặt sau"
+  ],
+  "Front side": [
+    "正面",
+    "正面",
+    "表面",
+    "앞면",
+    "Mặt trước"
+  ],
+  "No card to view": [
+    "暂无卡片",
+    "暫時冇卡片",
+    "カードなし",
+    "카드 없음",
+    "Chưa có thẻ"
+  ],
+  "Search front/back...": [
+    "搜索正反面…",
+    "搜尋正反面…",
+    "両面を検索…",
+    "앞뒷면 검색…",
+    "Tìm cả hai mặt…"
+  ],
+  "----All cards selected----": [
+    "已全选",
+    "已全選",
+    "全選択中",
+    "모두 선택됨",
+    "Đã chọn tất cả"
+  ],
+  "View": [
+    "查看",
+    "查看",
+    "表示",
+    "보기",
+    "Xem"
+  ],
+  "Delete Selected": [
+    "删除所选",
+    "刪除所選",
+    "選択項目を削除",
+    "선택 삭제",
+    "Xóa mục đã chọn"
+  ],
+  "Edit": [
+    "编辑",
+    "編輯",
+    "編集",
+    "편집",
+    "Sửa"
+  ],
+  "Edit Flashcard": [
+    "编辑卡片",
+    "編輯卡片",
+    "カード編集",
+    "카드 편집",
+    "Sửa thẻ"
+  ],
+  "Select Columns": [
+    "选择列",
+    "選擇欄位",
+    "列を選択",
+    "열 선택",
+    "Chọn cột"
+  ],
+  "Choose column for Front and Back": [
+    "选择正面和背面对应的列",
+    "揀正面同背面嘅欄位",
+    "表と裏の列を選択",
+    "앞면과 뒷면 열 선택",
+    "Chọn cột cho hai mặt"
+  ],
+  "Front Column": [
+    "正面列",
+    "正面欄",
+    "表の列",
+    "앞면 열",
+    "Cột mặt trước"
+  ],
+  "Back Column": [
+    "背面列",
+    "背面欄",
+    "裏の列",
+    "뒷면 열",
+    "Cột mặt sau"
+  ],
+  "OK": [
+    "确定",
+    "確定",
+    "決定",
+    "확인",
+    "OK"
+  ],
+  "Create": [
+    "创建",
+    "建立",
+    "作成",
+    "만들기",
+    "Tạo"
+  ],
+  "List": [
+    "列表",
+    "列表",
+    "一覧",
+    "목록",
+    "Danh sách"
+  ],
+  "🔐 Login / Signup": [
+    "🔐 登录 / 注册",
+    "🔐 登入 / 註冊",
+    "🔐 ログイン / 登録",
+    "🔐 로그인 / 가입",
+    "🔐 Đăng nhập / Đăng ký"
+  ],
+  "Email": [
+    "邮箱",
+    "電郵",
+    "メールアドレス",
+    "이메일",
+    "Email"
+  ],
+  "Password": [
+    "密码",
+    "密碼",
+    "パスワード",
+    "비밀번호",
+    "Mật khẩu"
+  ],
+  "Login": [
+    "登录",
+    "登入",
+    "ログイン",
+    "로그인",
+    "Đăng nhập"
+  ],
+  "Signup": [
+    "注册",
+    "註冊",
+    "登録",
+    "가입",
+    "Đăng ký"
+  ],
+  "───── Or Continue With ─────": [
+    "或使用",
+    "或者用",
+    "または",
+    "또는",
+    "Hoặc tiếp tục với"
+  ],
+  "Sign up / Login with Google": [
+    "使用 Google 注册或登录",
+    "用 Google 註冊或登入",
+    "Google で登録・ログイン",
+    "Google로 가입 또는 로그인",
+    "Đăng ký / Đăng nhập bằng Google"
+  ],
+  "Smart Vocabulary – LingoBaby": [
+    "智能词汇 – LingoBaby",
+    "智能詞彙 – LingoBaby",
+    "スマート単語帳 – LingoBaby",
+    "스마트 단어장 – LingoBaby",
+    "Từ vựng thông minh – LingoBaby"
+  ],
+  "Type a sentence": [
+    "输入句子",
+    "輸入句子",
+    "文を入力",
+    "문장 입력",
+    "Nhập câu"
+  ],
+  "Add Sentence": [
+    "添加句子",
+    "加入句子",
+    "文を追加",
+    "문장 추가",
+    "Thêm câu"
+  ],
+  "Search Word": [
+    "搜索词语",
+    "搜尋詞語",
+    "単語検索",
+    "단어 검색",
+    "Tìm từ"
+  ],
+  "Export JSON": [
+    "导出 JSON",
+    "匯出 JSON",
+    "JSON 出力",
+    "JSON 내보내기",
+    "Xuất JSON"
+  ],
+  "Download Doc": [
+    "下载文档",
+    "下載文件",
+    "文書をダウンロード",
+    "문서 다운로드",
+    "Tải tài liệu"
+  ],
+  "Download Excel": [
+    "下载 Excel",
+    "下載 Excel",
+    "Excel をダウンロード",
+    "Excel 다운로드",
+    "Tải Excel"
+  ],
+  "Reset": [
+    "重置",
+    "重設",
+    "リセット",
+    "초기화",
+    "Đặt lại"
+  ],
+  "Vocabulary Data": [
+    "词汇数据",
+    "詞彙資料",
+    "語彙データ",
+    "어휘 데이터",
+    "Dữ liệu từ vựng"
+  ],
+  "Move Up": [
+    "上移",
+    "上移",
+    "上へ",
+    "위로",
+    "Lên"
+  ],
+  "Move Down": [
+    "下移",
+    "下移",
+    "下へ",
+    "아래로",
+    "Xuống"
+  ],
+  "Copy": [
+    "复制",
+    "複製",
+    "コピー",
+    "복사",
+    "Sao chép"
+  ],
+  "Delete": [
+    "删除",
+    "刪除",
+    "削除",
+    "삭제",
+    "Xóa"
+  ],
+  "Prev": [
+    "上一条",
+    "上一項",
+    "前へ",
+    "이전",
+    "Trước"
+  ],
+  "Original Sentence": [
+    "原句",
+    "原句",
+    "原文",
+    "원문",
+    "Câu gốc"
+  ],
+  "Date Added": [
+    "添加日期",
+    "加入日期",
+    "追加日",
+    "추가일",
+    "Ngày thêm"
+  ],
+  "Actions": [
+    "操作",
+    "操作",
+    "操作",
+    "작업",
+    "Thao tác"
+  ],
+  "Words Dictionary": [
+    "词典",
+    "詞典",
+    "辞書",
+    "사전",
+    "Từ điển"
+  ],
+  "Search word or pinyin": [
+    "搜索词语或拼音",
+    "搜尋詞語或拼音",
+    "単語やピンインで検索",
+    "단어 또는 병음 검색",
+    "Tìm từ hoặc bính âm"
+  ],
+  "Pronounce": [
+    "发音",
+    "讀音",
+    "発音",
+    "발음",
+    "Phát âm"
+  ],
+  "No words found matching \"": [
+    "找不到匹配的词语 “",
+    "搵唔到符合嘅詞語 “",
+    "該当する単語なし \"",
+    "검색 결과 없음 \"",
+    "Không tìm thấy từ khớp với \""
+  ],
+  "Writing Symbol": [
+    "书写汉字",
+    "寫漢字",
+    "漢字を書く",
+    "한자 쓰기",
+    "Viết chữ"
+  ],
+  "Show": [
+    "显示",
+    "顯示",
+    "表示",
+    "표시",
+    "Hiện"
+  ],
+  "Animate": [
+    "演示",
+    "示範",
+    "筆順再生",
+    "획순 재생",
+    "Xem nét viết"
+  ],
+  "Symbol \"": [
+    "汉字 “",
+    "漢字 “",
+    "漢字 \"",
+    "한자 \"",
+    "Chữ \""
+  ],
+  "not found": [
+    "未找到",
+    "搵唔到",
+    "が見つかりません",
+    "찾을 수 없음",
+    "không tìm thấy"
+  ],
+  "Do you want to add this new symbol to your dictionary?": [
+    "要将这个字添加到字典吗？",
+    "想唔想將呢個字加入字典？",
+    "この漢字を辞書に追加しますか？",
+    "이 한자를 사전에 추가할까요?",
+    "Bạn muốn thêm chữ này vào từ điển?"
+  ],
+  "Confirm Delete": [
+    "确认删除",
+    "確認刪除",
+    "削除の確認",
+    "삭제 확인",
+    "Xác nhận xóa"
+  ],
+  "Delete Symbol": [
+    "删除汉字",
+    "刪除漢字",
+    "漢字を削除",
+    "한자 삭제",
+    "Xóa chữ"
+  ],
+  "Language": [
+    "语言",
+    "語言",
+    "言語",
+    "언어",
+    "Ngôn ngữ"
+  ],
+  "Sentence copied!": [
+    "已复制句子",
+    "複製咗句子",
+    "文をコピーしました",
+    "문장 복사 완료",
+    "Đã sao chép câu"
+  ],
+  "Copy failed": [
+    "复制失败",
+    "複製失敗",
+    "コピー失敗",
+    "복사 실패",
+    "Sao chép thất bại"
+  ],
+  "Copied to clipboard": [
+    "已复制",
+    "已複製",
+    "コピーしました",
+    "복사 완료",
+    "Đã sao chép"
+  ],
+  "Speaking ": [
+    "正在朗读 ",
+    "讀緊 ",
+    "読み上げ中 ",
+    "읽는 중 ",
+    "Đang đọc "
+  ],
+  "Speaking Mandarin text": [
+    "正在朗读普通话",
+    "讀緊普通話",
+    "中国語を読み上げ中",
+    "중국어 읽는 중",
+    "Đang đọc tiếng Trung"
+  ],
+  "TTS Error: ": [
+    "朗读错误 ",
+    "朗讀出錯 ",
+    "読み上げエラー ",
+    "음성 오류 ",
+    "Lỗi đọc "
+  ],
+  "TTS not supported on this device": [
+    "设备不支持朗读",
+    "裝置唔支援朗讀",
+    "読み上げ非対応の端末です",
+    "음성 미지원 기기입니다",
+    "Thiết bị không hỗ trợ đọc"
+  ],
+  "Translation failed": [
+    "翻译失败",
+    "翻譯失敗",
+    "翻訳失敗",
+    "번역 실패",
+    "Dịch thất bại"
+  ],
+  "Character translation failed": [
+    "汉字翻译失败",
+    "漢字翻譯失敗",
+    "漢字の翻訳に失敗しました",
+    "한자 번역 실패",
+    "Không dịch được chữ"
+  ],
+  "Gemini is busy right now. Please try again shortly.": [
+    "Gemini 繁忙，请稍后重试。",
+    "Gemini 忙緊，請稍後再試。",
+    "Gemini が混み合っています。後でお試しください。",
+    "Gemini 사용량이 많습니다. 잠시 후 다시 시도하세요.",
+    "Gemini đang bận. Vui lòng thử lại sau."
+  ],
+  "New Symbols Found": [
+    "发现新字",
+    "搵到新字",
+    "新しい漢字",
+    "새 한자 발견",
+    "Tìm thấy chữ mới"
+  ],
+  " are already existed. ": [
+    " 已存在。",
+    " 已經有喇。",
+    " は登録済みです。",
+    " 이미 등록됨. ",
+    " đã tồn tại. "
+  ],
+  "No existing symbols. ": [
+    "没有已收录的字。",
+    "冇重複嘅字。",
+    "登録済みの文字なし。",
+    "등록된 글자 없음. ",
+    "Không có chữ trùng. "
+  ],
+  " are new characters. Do you want to add these symbols?": [
+    " 是新字。要添加吗？",
+    " 係新字。要加入嗎？",
+    " を追加しますか？",
+    " 추가할까요?",
+    " là chữ mới. Bạn muốn thêm không?"
+  ],
+  "No new symbols to add.": [
+    "没有新字。",
+    "冇新字。",
+    "新しい漢字はありません。",
+    "새 한자가 없습니다.",
+    "Không có chữ mới."
+  ],
+  "Symbol deleted successfully": [
+    "已删除汉字",
+    "已刪除漢字",
+    "漢字を削除しました",
+    "한자 삭제 완료",
+    "Đã xóa chữ"
+  ],
+  "Word deleted": [
+    "已删除词语",
+    "已刪除詞語",
+    "単語を削除しました",
+    "단어 삭제 완료",
+    "Đã xóa từ"
+  ],
+  "Delete all flashcards? This cannot be undone.": [
+    "删除所有卡片？无法撤销。",
+    "刪除晒所有卡片？無法復原。",
+    "全カードを削除しますか？元に戻せません。",
+    "모든 카드를 삭제할까요? 되돌릴 수 없습니다.",
+    "Xóa tất cả thẻ? Không thể hoàn tác."
+  ],
+  " card(s) will be deleted. This cannot be undone.": [
+    " 张卡片将被删除，无法撤销。",
+    " 張卡片會被刪除，無法復原。",
+    " 枚を削除します。元に戻せません。",
+    " 장을 삭제합니다. 되돌릴 수 없습니다.",
+    " thẻ sẽ bị xóa. Không thể hoàn tác."
+  ],
+  "Cards to View": [
+    "查看卡片",
+    "睇卡片",
+    "カード表示",
+    "카드 보기",
+    "Xem thẻ"
+  ],
+  " card(s) are selected. View only these cards?": [
+    " 张卡片已选中。只看这些卡片吗？",
+    " 張卡片已揀。淨係睇呢啲？",
+    " 枚を選択中。選択分だけ表示しますか？",
+    " 장 선택됨. 선택한 카드만 볼까요?",
+    " thẻ đã chọn. Chỉ xem các thẻ này?"
+  ],
+  "Enter email & password": [
+    "请输入邮箱和密码",
+    "請輸入電郵同密碼",
+    "メールとパスワードを入力してください",
+    "이메일과 비밀번호 입력",
+    "Nhập email và mật khẩu"
+  ],
+  "Email already exists": [
+    "邮箱已存在",
+    "電郵已存在",
+    "登録済みのメールです",
+    "이미 등록된 이메일",
+    "Email đã tồn tại"
+  ],
+  "Signup successful!": [
+    "注册成功",
+    "註冊成功",
+    "登録完了",
+    "가입 완료",
+    "Đăng ký thành công"
+  ],
+  "No account found": [
+    "找不到账号",
+    "搵唔到帳戶",
+    "アカウントがありません",
+    "계정 없음",
+    "Không tìm thấy tài khoản"
+  ],
+  "Incorrect password": [
+    "密码错误",
+    "密碼錯誤",
+    "パスワードが違います",
+    "비밀번호 오류",
+    "Sai mật khẩu"
+  ],
+  "Login successful!": [
+    "登录成功",
+    "登入成功",
+    "ログインしました",
+    "로그인 완료",
+    "Đã đăng nhập"
+  ],
+  "Logged out successfully!": [
+    "已退出",
+    "已登出",
+    "ログアウトしました",
+    "로그아웃 완료",
+    "Đã đăng xuất"
+  ],
+  "Google not loaded yet...": [
+    "Google 尚未加载",
+    "Google 未載入",
+    "Google 読み込み中",
+    "Google 로딩 중",
+    "Đang tải Google"
+  ],
+  "Please select both columns": [
+    "请选择两列",
+    "請揀兩欄",
+    "両方の列を選択してください",
+    "두 열을 선택하세요",
+    "Chọn cả hai cột"
+  ],
+  "No card selected to delete": [
+    "未选择要删除的卡片",
+    "未揀要刪嘅卡片",
+    "削除するカードを選択してください",
+    "삭제할 카드를 선택하세요",
+    "Chưa chọn thẻ để xóa"
+  ],
+  "No card selected to view": [
+    "未选择要查看的卡片",
+    "未揀要睇嘅卡片",
+    "表示するカードを選択してください",
+    "볼 카드를 선택하세요",
+    "Chưa chọn thẻ để xem"
+  ],
+  "Selected cards not found": [
+    "找不到所选卡片",
+    "搵唔到所選卡片",
+    "選択したカードがありません",
+    "선택한 카드 없음",
+    "Không tìm thấy thẻ đã chọn"
+  ],
+  "No matching characters to save": [
+    "没有匹配的汉字",
+    "冇符合嘅漢字",
+    "一致する漢字なし",
+    "일치하는 한자 없음",
+    "Không có chữ phù hợp"
+  ],
+  "Saved": [
+    "已保存",
+    "已儲存",
+    "保存しました",
+    "저장 완료",
+    "Đã lưu"
+  ],
+  "Flashcard file imported": [
+    "已导入卡片",
+    "已匯入卡片",
+    "カードを読み込みました",
+    "카드 가져오기 완료",
+    "Đã nhập thẻ"
+  ],
+  "Export File": [
+    "导出文件",
+    "匯出檔案",
+    "ファイル出力",
+    "파일 내보내기",
+    "Xuất tệp"
+  ],
+  "Enter file name": [
+    "输入文件名",
+    "輸入檔名",
+    "ファイル名を入力",
+    "파일 이름 입력",
+    "Nhập tên tệp"
+  ],
+  "No data to export": [
+    "没有可导出的数据",
+    "冇資料匯出",
+    "出力データなし",
+    "내보낼 데이터 없음",
+    "Không có dữ liệu để xuất"
+  ],
+  "✅ Character updated successfully!": [
+    "✅ 已更新汉字",
+    "✅ 已更新漢字",
+    "✅ 漢字を更新しました",
+    "✅ 한자 수정 완료",
+    "✅ Đã cập nhật chữ"
+  ],
+  "✅ Character saved successfully!": [
+    "✅ 已保存汉字",
+    "✅ 已儲存漢字",
+    "✅ 漢字を保存しました",
+    "✅ 한자 저장 완료",
+    "✅ Đã lưu chữ"
+  ],
+  "Interface": [
+    "界面语言",
+    "介面語言",
+    "表示言語",
+    "표시 언어",
+    "Giao diện"
+  ],
+  "Study language": [
+    "学习语言",
+    "學習語言",
+    "学習言語",
+    "학습 언어",
+    "Ngôn ngữ học"
+  ],
+  "Learned": [
+    "已掌握",
+    "學識咗",
+    "習得済み",
+    "학습 완료",
+    "Đã học"
+  ],
+  "Lesson": [
+    "课程",
+    "課堂",
+    "レッスン",
+    "수업",
+    "Bài học"
+  ],
+  "Shuffle": [
+    "随机排序",
+    "隨機排序",
+    "シャッフル",
+    "섞기",
+    "Trộn"
+  ],
+  "No results": [
+    "没有结果",
+    "冇結果",
+    "結果なし",
+    "결과 없음",
+    "Không có kết quả"
+  ],
+  "Lesson complete": [
+    "课程完成",
+    "完成課堂",
+    "レッスン完了",
+    "수업 완료",
+    "Hoàn thành bài học"
+  ],
+  "Score": [
+    "得分",
+    "分數",
+    "スコア",
+    "점수",
+    "Điểm"
+  ],
+  "Try again": [
+    "再试一次",
+    "再試一次",
+    "もう一度",
+    "다시 시도",
+    "Thử lại"
+  ],
+  "Next lesson": [
+    "下一课",
+    "下一課",
+    "次のレッスン",
+    "다음 수업",
+    "Bài tiếp"
+  ],
+  "Correct!": [
+    "正确！",
+    "啱喇！",
+    "正解！",
+    "정답!",
+    "Đúng rồi!"
+  ],
+  "Answer": [
+    "正确答案",
+    "正確答案",
+    "正解",
+    "정답",
+    "Đáp án"
+  ],
+  "Show meaning": [
+    "显示释义",
+    "睇意思",
+    "意味を見る",
+    "뜻 보기",
+    "Xem nghĩa"
+  ],
+  "Mark as learned": [
+    "标记为已掌握",
+    "標記為已學識",
+    "習得済みにする",
+    "학습 완료 표시",
+    "Đánh dấu đã học"
+  ],
+  "Finish": [
+    "完成",
+    "完成",
+    "終了",
+    "완료",
+    "Xong"
+  ],
+  "Voice unavailable": [
+    "无法播放，请检查设备语音设置。",
+    "播唔到，請檢查裝置語音設定。",
+    "端末の音声設定を確認してください。",
+    "기기 음성 설정을 확인하세요.",
+    "Hãy kiểm tra cài đặt giọng nói."
+  ],
+  "Mandarin library": [
+    "普通话资料库",
+    "普通話資料庫",
+    "中国語ライブラリ",
+    "중국어 자료실",
+    "Kho tiếng Trung"
+  ],
+  "Greetings": [
+    "问候",
+    "打招呼",
+    "あいさつ",
+    "인사",
+    "Chào hỏi"
+  ],
+  "Food and drink": [
+    "饮食",
+    "飲食",
+    "食べ物と飲み物",
+    "음식과 음료",
+    "Đồ ăn và thức uống"
+  ],
+  "Getting around": [
+    "出行",
+    "出行",
+    "移動",
+    "길 찾기",
+    "Đi lại"
+  ],
+  "Everyday phrases": [
+    "日常用语",
+    "日常用語",
+    "日常会話",
+    "일상 표현",
+    "Giao tiếp hằng ngày"
+  ]
+}

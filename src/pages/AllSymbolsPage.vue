@@ -1,32 +1,32 @@
 <template>
   <q-page class="symbols-page q-pa-md q-pa-lg-xl">
     <div class="symbols-content">
-      <q-btn flat no-caps icon="arrow_back" label="Back" class="symbols-back" @click="$router.back()" />
+      <q-btn flat no-caps icon="arrow_back" :label="t('Back')" class="symbols-back" @click="$router.back()" />
 
       <section class="symbols-hero">
         <div class="symbols-hero-copy">
-          <div class="symbols-eyebrow">YOUR CHARACTER LIBRARY</div>
-          <h1>{{ kangxi ? 'Kangxi radicals' : 'Explore characters' }}</h1>
+          <div class="symbols-eyebrow">{{ t('YOUR CHARACTER LIBRARY') }}</div>
+          <h1>{{ kangxi ? t('Kangxi radicals') : t('Explore characters') }}</h1>
           <p>
             {{ kangxi
-              ? 'Discover the building blocks behind Chinese characters.'
-              : 'Browse your collection and open any character to learn more.' }}
+              ? t('Discover the building blocks behind Chinese characters.')
+              : t('Browse your collection and open any character to learn more.') }}
           </p>
         </div>
         <div class="symbols-count">
           <q-avatar color="white" text-color="green-9" icon="translate" />
           <div>
             <strong>{{ allChars.length.toLocaleString() }}</strong>
-            <span>{{ kangxi ? 'radicals' : 'characters' }}</span>
+            <span>{{ kangxi ? t('radicals') : t('characters') }}</span>
           </div>
         </div>
       </section>
 
       <section class="symbols-toolbar">
         <div class="symbols-results">
-          <div class="text-weight-bold">Your collection</div>
+          <div class="text-weight-bold">{{ t('Your collection') }}</div>
           <div class="text-caption text-grey-7">
-            Showing {{ firstVisibleIndex }}–{{ lastVisibleIndex }} of {{ allChars.length }}
+            {{ t('Showing') }} {{ firstVisibleIndex }}–{{ lastVisibleIndex }} {{ t('of') }} {{ allChars.length }}
           </div>
         </div>
         <q-select
@@ -36,7 +36,7 @@
           outlined
           emit-value
           map-options
-          label="Per page"
+          :label="t('Per page')"
           class="symbols-page-size"
         />
       </section>
@@ -67,11 +67,11 @@
             <div class="symbol-card-top">
               <span class="symbol-index">{{ char.index || char.id }}</span>
               <q-badge v-if="kangxi || char.isRadical" color="green-1" text-color="green-9">
-                Radical
+                {{ t('Radical') }}
               </q-badge>
             </div>
             <div class="symbol-glyph">{{ char.symbol }}</div>
-            <div class="symbol-pinyin">{{ char.pinyin || 'Explore character' }}</div>
+            <div class="symbol-pinyin">{{ char.pinyin || t('Explore character') }}</div>
             <div v-if="char.meaning" class="symbol-meaning">{{ char.meaning }}</div>
             <q-icon name="arrow_outward" class="symbol-open-icon" />
           </q-card>
@@ -80,8 +80,8 @@
 
       <q-card v-else flat class="empty-symbols">
         <q-avatar color="green-1" text-color="green-9" icon="translate" size="58px" />
-        <div class="text-h6 q-mt-md">No characters to show</div>
-        <div class="text-body2 text-grey-7">Add a character to start growing your collection.</div>
+        <div class="text-h6 q-mt-md">{{ t('No characters to show') }}</div>
+        <div class="text-body2 text-grey-7">{{ t('Add a character to start growing your collection.') }}</div>
       </q-card>
 
       <div v-if="maxPages > 1" class="pagination-wrap pagination-bottom">
@@ -99,6 +99,7 @@
 </template>
 
 <script setup>
+import { t } from 'src/i18n'
 import { ref, onMounted, computed, watch } from 'vue'
 import { loadCharacters, saveCharacters, showRadicals } from 'src/api/character'
 import { useRouter, useRoute } from 'vue-router'

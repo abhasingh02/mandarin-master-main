@@ -1,3 +1,4 @@
+import { t } from 'src/i18n'
 // src/mixins/fileMixin.js
 import { ref } from 'vue'
 import { useQuasar } from 'quasar'
@@ -27,8 +28,8 @@ export default function useFileMixin() {
     const filenameInput = defaultName || 'MandarinDictionary'
 
     $q.dialog({
-      title: 'Export File',
-      message: 'Enter file name',
+      title: t('Export File'),
+      message: t('Enter file name'),
       prompt: {
         model: filenameInput,
         type: 'text',

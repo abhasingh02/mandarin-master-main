@@ -1,13 +1,13 @@
 <template>
   <q-page class="q-pa-md text-center">
     <div class="row items-center justify-between q-mb-md">
-      <q-btn flat icon="arrow_back" label="Back" @click="$router.back()" class="q-mb-md" />
+      <q-btn flat icon="arrow_back" :label="t('Back')" @click="$router.back()" class="q-mb-md" />
     </div>
-    <h6 class="text-purple">Writing Symbol</h6>
+    <h6 class="text-purple">{{ t('Writing Symbol') }}</h6>
 
-    <q-btn color="primary" class="q-ma-sm" @click="renderCharacter">Show </q-btn>
-    <q-btn color="primary" class="q-ma-sm" @click="animateStroke">Animate </q-btn>
-    <q-btn color="primary" class="q-ma-sm" @click="quizUser">Practice</q-btn>
+    <q-btn color="primary" class="q-ma-sm" @click="renderCharacter">{{ t('Show') }} </q-btn>
+    <q-btn color="primary" class="q-ma-sm" @click="animateStroke">{{ t('Animate') }} </q-btn>
+    <q-btn color="primary" class="q-ma-sm" @click="quizUser">{{ t('Practice') }}</q-btn>
     <div id="character-target" class="drawing-board"></div>
 
     <p v-if="message">{{ message }}</p>
@@ -15,6 +15,7 @@
 </template>
 
 <script setup>
+import { t } from 'src/i18n'
 import { ref, onMounted } from 'vue'
 import { useRoute } from 'vue-router'
 import HanziWriter from 'hanzi-writer'

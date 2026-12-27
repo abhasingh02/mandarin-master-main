@@ -1,3 +1,4 @@
+import { studyLinks } from 'src/data/courses'
 const routes = [
   {
     path: '/',
@@ -10,8 +11,13 @@ const routes = [
       { path: 'login', component: () => import('pages/LoginPage.vue') },
 
       // Protected pages
+      ...studyLinks.map(({ to }) => ({
+        path: to,
+        component: () => import('pages/StudyPage.vue'),
+        meta: { study: to.split('/').pop() },
+      })),
       {
-        path: 'home',
+        path: 'mandarin',
         component: () => import('pages/IndexPage.vue'),
       },
       {

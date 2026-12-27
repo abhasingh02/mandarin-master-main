@@ -4,19 +4,19 @@
     <q-spinner color="primary" size="50px" />
   </div>
   <q-page v-else class="q-pa-md">
-    <q-btn flat icon="arrow_back" label="Back" @click="$router.back()" />
+    <q-btn flat icon="arrow_back" :label="t('Back')" @click="$router.back()" />
     <div class="text-h5 q-my-md text-center">
-      {{ isEditMode ? '✏️ Edit Character' : '➕ Add New Character' }}
+      {{ isEditMode ? t('✏️ Edit Character') : t('➕ Add New Character') }}
     </div>
 
     <q-form @submit.prevent="saveCharacter" class="q-gutter-md">
-      <q-input v-model="symbol" label="Symbol (汉字)" outlined required />
-      <q-input v-model="pinyin" label="Pinyin" outlined />
-      <q-input v-model="meaning" label="Meaning" outlined />
+      <q-input v-model="symbol" :label="t('Symbol (汉字)')" outlined required />
+      <q-input v-model="pinyin" :label="t('Pinyin')" outlined />
+      <q-input v-model="meaning" :label="t('Meaning')" outlined />
       <q-input
         v-model="radical"
-        label="Radical and Structure"
-        placeholder="Click to edit Radical and Structure"
+        :label="t('Radical and Structure')"
+        :placeholder="t('Click to edit Radical and Structure')"
         outlined
         readonly
         @click="(openMeaningDialog(), (inputType = 'radical'))"
@@ -25,7 +25,7 @@
       />
       <q-input
         v-model="notes"
-        label="Notes"
+        :label="t('Notes')"
         outlined
         readonly
         @click="(openMeaningDialog(), (inputType = 'notes'))"
@@ -36,33 +36,33 @@
         <div class="row q-col-gutter-md q-mb-sm" v-for="(tone, i) in tones" :key="i">
           <div class="col">
             {{ tone.label }}
-            <q-input v-model="tone.word" label="Word" outlined dense />
+            <q-input v-model="tone.word" :label="t('Word')" outlined dense />
           </div>
 
           <div class="col">
-            Pinyin
-            <q-input v-model="tone.pinyin" label="Pinyin" outlined dense />
+            {{ t('Pinyin') }}
+            <q-input v-model="tone.pinyin" :label="t('Pinyin')" outlined dense />
           </div>
 
           <div class="col">
-            Meaning(s)
-            <q-input v-model="tone.meaning" label="Meaning" outlined dense />
+            {{ t('Meaning(s)') }}
+            <q-input v-model="tone.meaning" :label="t('Meaning')" outlined dense />
           </div>
         </div>
       </div>
 
       <q-separator class="q-my-md" />
 
-      <div class="text-subtitle2">Examples:</div>
+      <div class="text-subtitle2">{{ t('Examples:') }}</div>
       <div v-for="(ex, i) in examples" :key="i" class="row q-col-gutter-md q-mb-sm">
         <div class="col">
-          <q-input v-model="ex.word" label="Word" outlined />
+          <q-input v-model="ex.word" :label="t('Word')" outlined />
         </div>
         <div class="col">
-          <q-input v-model="ex.pinyin" label="Pinyin" outlined />
+          <q-input v-model="ex.pinyin" :label="t('Pinyin')" outlined />
         </div>
         <div class="col">
-          <q-input v-model="ex.meaning" label="Meaning" outlined />
+          <q-input v-model="ex.meaning" :label="t('Meaning')" outlined />
         </div>
         <div class="col-auto flex items-center">
           <q-btn
@@ -76,16 +76,16 @@
           <q-btn v-else dense flat icon="add" color="primary" @click="addExample(ex)" />
         </div>
       </div>
-      <div class="text-subtitle2">Similar-looking Characters:</div>
+      <div class="text-subtitle2">{{ t('Similar-looking Characters:') }}</div>
       <div v-for="(ex, i) in similars" :key="i" class="row q-col-gutter-md q-mb-sm">
         <div class="col">
-          <q-input v-model="ex.word" label="Word" outlined />
+          <q-input v-model="ex.word" :label="t('Word')" outlined />
         </div>
         <div class="col">
-          <q-input v-model="ex.pinyin" label="Pinyin" outlined />
+          <q-input v-model="ex.pinyin" :label="t('Pinyin')" outlined />
         </div>
         <div class="col">
-          <q-input v-model="ex.meaning" label="Meaning" outlined />
+          <q-input v-model="ex.meaning" :label="t('Meaning')" outlined />
         </div>
         <div class="col-auto flex items-center">
           <q-btn
@@ -101,7 +101,7 @@
       </div>
       <div class="text-center">
         <q-btn
-          :label="isEditMode ? 'Update Character' : 'Save Character'"
+          :label="isEditMode ? t('Update Character') : t('Save Character')"
           color="primary"
           type="submit"
         />
@@ -112,7 +112,7 @@
     <q-dialog v-model="showMeaningDialog" persistent>
       <q-card style="min-width: 600px; max-width: 90vw">
         <q-card-section class="row items-center justify-between">
-          <div class="text-h6">Meaning</div>
+          <div class="text-h6">{{ t('Meaning') }}</div>
           <q-btn flat round dense icon="close" @click="closeMeaningDialog" />
         </q-card-section>
 
@@ -140,13 +140,13 @@
               ],
             ]"
             min-height="200px"
-            placeholder="Write formatted meaning here..."
+            :placeholder="t('Write formatted meaning here...')"
           />
         </q-card-section>
 
         <q-card-actions align="right">
-          <q-btn flat label="Cancel" color="secondary" @click="closeMeaningDialog" />
-          <q-btn flat label="Save" color="primary" @click="saveMeaning" />
+          <q-btn flat :label="t('Cancel')" color="secondary" @click="closeMeaningDialog" />
+          <q-btn flat :label="t('Save')" color="primary" @click="saveMeaning" />
         </q-card-actions>
       </q-card>
     </q-dialog>
@@ -154,6 +154,7 @@
 </template>
 
 <script setup>
+import { t } from 'src/i18n'
 import { ref, onMounted, computed } from 'vue'
 import { useRouter, useRoute } from 'vue-router'
 import {
@@ -408,10 +409,10 @@ async function saveCharacter() {
   // Save character
   if (route.query.symbol && route.query.editing) {
     updateCharacter(charData)
-    $q.notify({ message: '✅ Character updated successfully!', color: 'positive' })
+    $q.notify({ message: t('✅ Character updated successfully!'), color: 'positive' })
   } else {
     addCharacter(charData)
-    $q.notify({ message: '✅ Character saved successfully!', color: 'positive' })
+    $q.notify({ message: t('✅ Character saved successfully!'), color: 'positive' })
   }
 
   router.push(`/char/${charData.symbol}`)
